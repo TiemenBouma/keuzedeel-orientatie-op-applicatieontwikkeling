@@ -9,27 +9,55 @@ soort: examen
 === start | Zo werkt het
 ## Wat ga je doen?
 
-Je maakt een eigen website en je voert daarna een gesprek over die website. Zo laat je zien dat je begrijpt wat je hebt gemaakt.
+Je maakt een eigen website voor een opdrachtgever. Daarna voer je op het examen een gesprek over die website. Zo laat je zien dat je begrijpt wat je hebt gemaakt.
 
 Je kunt het vergelijken met een film navertellen aan iemand die er niet bij was. Jij vertelt wat er precies gebeurde. De beoordelaars vragen door: wat deed je precies, waarom deed je dat en wat was het resultaat?
 
 !!! onthoud "Er komt niets nieuws bij"
     Alles wat je nodig hebt, heb je in module 1 tot en met 5 al een keer gemaakt. Gebruik je eigen opdrachtmappen en de naslag van die modules.
 
-## In drie stappen
+## In vier stappen
 
-1. **Maak je website.** Kies een van deze drie opdrachten en bespreek je keuze vooraf met je docent: een casus die je van je docent krijgt, een opdracht van je stage, of een eigen idee. Spreek ook af wie je opdrachtgever is. Bij een casus en bij een eigen idee is dat je docent, bij een stageopdracht je stagebegeleider.
-2. **Lever in.** Lever je website en je bijlage in als `eindopdracht-jouwnaam.zip`. Je docent controleert of alles erin zit. Dat heet de toegangscheck.
-3. **Voer het gesprek.** Je laat je website zien en beantwoordt vragen over je eigen code, de wensen van je opdrachtgever, testen en een nieuwe wens.
+Je werkt in vier stappen naar het examen. Bij stap 1, 2 en 3 hoort een opdracht. Je begint pas aan de volgende stap als de stap ervoor is goedgekeurd.
 
-!!! tip "Eerst de toegangscheck"
-    Je mag het gesprek pas voeren als je website en bijlage aan de minimumeisen voldoen. Ontbreekt er iets? Dan hoor je wat er mist en lever je opnieuw in. Dit kost je geen examenkans.
+### Stap 1. Kies een opdrachtgever en schrijf je eisen op (opdracht 1)
+
+Kies eerst wat je gaat maken. Je hebt drie mogelijkheden: een casus die je van je docent krijgt, een opdracht van je stage, of een eigen idee. Bespreek je keuze vooraf met je docent. Spreek ook af wie je opdrachtgever is. Bij een casus en bij een eigen idee is dat je docent. Bij een stageopdracht is dat je stagebegeleider.
+
+Daarna schrijf je een document met eisen. Daarin laat je je opdrachtgever weten wat je gaat maken: welke pagina's je website krijgt, wat er op die pagina's komt te staan en wat je JavaScript gaat doen. Schrijf minstens 3 eisen op.
+
+Je opdrachtgever leest je document en keurt het goed of af. Is het goedgekeurd? Dan ga je naar stap 2. Is het afgekeurd? Dan hoor je waarom. Je past je document aan en levert het opnieuw in.
+
+!!! let-op "Denk aan de minimumeisen"
+    Je website moet ook voldoen aan de minimumeisen op de pagina **Je website**. Zorg dat je eisen daarbij passen. Er moet bijvoorbeeld altijd een invoerveld met een knop in je website zitten.
+
+### Stap 2. Maak je website en laat hem zien (opdracht 2)
+
+Maak je website volgens je goedgekeurde eisen en de minimumeisen. Is je website klaar? Dan laat je hem zien aan je opdrachtgever. Je opdrachtgever geeft je daarna **schriftelijk** feedback: wat is goed en wat moet er anders.
+
+### Stap 3. Verwerk de feedback en test je website (opdracht 3)
+
+1. **Verwerk de feedback.** Pas je website aan met de feedback van je opdrachtgever.
+2. **Test je website.** Probeer alles op je website uit en schrijf je tests op in een testrapport. Vind je een fout? Los die dan op en schrijf in je testrapport wat je hebt opgelost.
+3. **Schrijf je rapport.** Daarin staat hoe je de feedback hebt verwerkt, je testrapport en welke hulp je hebt gehad. Op de pagina **Je website** lees je precies wat erin moet.
+4. **Lever in.** Lever je website en je rapport samen in als `eindopdracht-jouwnaam.zip`.
+
+### Stap 4. Schrijf je in voor het examen
+
+Je docent beoordeelt opdracht 3. Is opdracht 3 goed? Dan is module 6 goedgekeurd en mag je je inschrijven voor het examen. Het examen is een gesprek over je eigen website. Hoe dat gaat, lees je op de pagina **Het gesprek**.
+
+!!! onthoud "Dit heb je na stap 3 ingeleverd"
+    - je website
+    - je rapport, met daarin hoe je de feedback hebt verwerkt en je testrapport
+
+!!! tip "Eerst opdracht 3 goed, dan het examen"
+    Je mag je pas inschrijven voor het examen als opdracht 3 is goedgekeurd. Is er nog iets niet goed? Dan hoor je wat er mist. Je past het aan en levert opnieuw in. Dit kost je geen examenkans.
 
 ## Hulp en AI
 
 Je mag hulp vragen aan anderen en AI gebruiken, bijvoorbeeld ChatGPT. Dit zijn de regels:
 
-- Je schrijft in je bijlage welke hulp je hebt gehad en waarvoor.
+- Je schrijft in je rapport (opdracht 3) welke hulp je hebt gehad en waarvoor.
 - Je moet alles op je website zelf kunnen uitleggen. Kun je iets niet uitleggen, dan krijg je bij dat onderdeel van het gesprek punten aftrek.
 
 === website | Je website
@@ -53,36 +81,38 @@ Dit moet er minstens in je website zitten.
     - Invoerveld, knop, if en else: module 5
     - De Console: module 3 en 5
 
-## De bijlage
+## Je rapport
 
-Lever bij je website een korte bijlage in, van maximaal één A4. Daarin staan:
+Bij opdracht 3 lever je naast je website een rapport in. Daarin staan drie dingen:
 
-- **Wensenlijst:** minstens 3 wensen van je opdrachtgever.
-- **Testlijstje:** minstens 5 tests, waarvan minstens één over je JavaScript.
+- **Feedback verwerkt:** de feedback die je van je opdrachtgever hebt gekregen, en per punt wat je in je website hebt veranderd.
+- **Testrapport:** minstens 5 tests, waarvan minstens één over je JavaScript. Bij elke test schrijf je op wat je test, wat je verwacht, wat er gebeurde en of het goed of fout ging. Ging het fout? Schrijf dan ook op hoe je het hebt opgelost.
 - **Hulp:** welke hulp of AI je hebt gebruikt en waarvoor. Geen hulp gehad? Schrijf dat dan op.
 
-Zo kan je testlijstje eruitzien:
+Zo kan een regel in je testrapport eruitzien:
 
 | Wat test ik? | Wat verwacht ik? | Wat gebeurde er? | Goed of fout? |
 |---|---|---|---|
 | Ik klik op de knop en vul niets in. | Er komt een melding dat ik iets moet invullen. | Er gebeurde niets. | Fout, daarna opgelost. |
 
-## Checklist voor je inlevert
+## Checklist voor opdracht 3
 
 - Je website opent met Live Server, met eigen `style.css` en `script.js`
 - HTML: minstens twee pagina's, werkend menu, koppen, tekst, foto met alt-tekst
 - CSS: kleuren, lettertype, ruimte en één keer flexbox
 - JavaScript: invoerveld, knop, if en else, minstens twee meldingen op de pagina
 - Console: geen rode foutmeldingen bij normaal gebruik
-- Bijlage: minstens 3 wensen en 5 tests (minstens één over JavaScript)
-- Bijlage: hulp en AI ingevuld
-- Alles in één zip: `eindopdracht-jouwnaam.zip`
+- De feedback van je opdrachtgever is verwerkt in je website
+- Rapport: per punt van de feedback wat je hebt veranderd
+- Rapport: testrapport met minstens 5 tests (minstens één over JavaScript)
+- Rapport: hulp en AI ingevuld
+- Website en rapport samen in één zip: `eindopdracht-jouwnaam.zip`
 {: .checklist}
 
 === gesprek | Het gesprek
 ## Zo verloopt het gesprek
 
-Je praat 20 minuten met twee beoordelaars over je eigen website. Je website, je code en je bijlage staan open op je laptop.
+Je praat 20 minuten met twee beoordelaars over je eigen website. Je website, je code en je rapport staan open op je laptop.
 {: .sub}
 
 | Tijd | Wat gebeurt er? |
@@ -90,7 +120,7 @@ Je praat 20 minuten met twee beoordelaars over je eigen website. Je website, je 
 | 1 minuut | De beoordelaars heten je welkom en leggen uit hoe het gesprek gaat. |
 | 3 minuten | Je laat je website zien alsof de beoordelaar je opdrachtgever is. Je vraagt of de opdrachtgever akkoord is. |
 | 8 minuten | Je legt je eigen code uit. De beoordelaar noemt een kleine wijziging in je code. Jij zegt eerst wat er dan gebeurt en probeert het daarna uit. |
-| 2 minuten | Je vertelt over de wensen van je opdrachtgever en waarom je website daarbij past. |
+| 2 minuten | Je vertelt over de eisen van je opdrachtgever en waarom je website daarbij past. |
 | 3 minuten | Je vertelt hoe je hebt getest en hoe je een fout hebt opgelost. |
 | 2 minuten | Je krijgt een nieuwe wens en vertelt hoe je die zou aanpakken. |
 | 1 minuut | Je mag nog iets zeggen of vragen. Je hoort wanneer je de uitslag krijgt. |
@@ -103,8 +133,8 @@ Je praat 20 minuten met twee beoordelaars over je eigen website. Je website, je 
 1. **Je HTML en CSS uitleggen.** Je legt aangewezen stukken van je eigen code in je eigen woorden uit.
 2. **Je JavaScript uitleggen.** Stap voor stap: wat gebeurt er van de klik tot de melding? *Dit onderdeel moet voldoende zijn.*
 3. **Voorspellen en testen.** Je zegt wat een kleine wijziging in je code doet, probeert het uit en legt de uitkomst uit. *Dit onderdeel moet voldoende zijn.*
-4. **Wensen.** Je laat zien hoe de wensen van je opdrachtgever in je website zitten.
-5. **Testen.** Je legt met je testlijstje uit wat je hebt getest, wat je verwachtte en wat er gebeurde.
+4. **Eisen.** Je laat zien hoe de eisen van je opdrachtgever in je website zitten.
+5. **Testen.** Je legt met je testrapport uit wat je hebt getest, wat je verwachtte en wat er gebeurde.
 6. **Een fout.** Je vertelt over een fout uit je eigen werk: wat ging er mis, wat was de oorzaak en hoe heb je het opgelost?
 7. **Opleveren.** Je laat zien hoe je website werkt en vraagt of de opdrachtgever akkoord is.
 8. **Een nieuwe wens.** Je legt uit hoe je een nieuwe wens zou aanpakken: welk bestand, wat verandert er en hoe test je het?
@@ -126,8 +156,8 @@ Per onderdeel krijg je onvoldoende, voldoende of goed.
 - Lees je eigen code door. Weet je van elk stuk wat het doet?
 - Vertel hardop aan een klasgenoot wat er gebeurt als iemand op je knop klikt.
 - Kies een fout die je bent tegengekomen. Wat ging er mis en hoe heb je het opgelost?
-- Bedenk waarom jouw website past bij de wensen van je opdrachtgever.
-- Laad je laptop op. Zet VS Code, Live Server en je bijlage klaar.
+- Bedenk waarom jouw website past bij de eisen van je opdrachtgever.
+- Laad je laptop op. Zet VS Code, Live Server en je rapport klaar.
 {: .checklist}
 
 !!! tip "Oefen het voorspellen"
@@ -137,7 +167,7 @@ Per onderdeel krijg je onvoldoende, voldoende of goed.
     - Wat doet deze regel CSS?
     - Wat gebeurt er als iemand op je knop klikt?
     - Wat gebeurt er als je dit getal of dit teken verandert?
-    - Waarom past jouw website bij de wensen van je opdrachtgever?
+    - Waarom past jouw website bij de eisen van je opdrachtgever?
     - Hoe heb je getest dat je knop werkt?
     - Je opdrachtgever wil een extra pagina. Hoe pak je dat aan?
 

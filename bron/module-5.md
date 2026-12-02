@@ -1047,7 +1047,7 @@ small{color:#5b6075}
 ```
 
 !!! tip "Test alle wegen"
-    Test je spel vier keer: met een leeg vakje, te hoog, te laag en precies goed. Zo weet je zeker dat elk stuk van je if werkt. Dit lijstje kun je straks ook gebruiken voor het testlijstje van je examen.
+    Test je spel vier keer: met een leeg vakje, te hoog, te laag en precies goed. Zo weet je zeker dat elk stuk van je if werkt. Dit lijstje kun je straks ook gebruiken voor het testrapport van je eindopdracht in module 6.
 
 ??? check "Check: hoger of lager"
     **1. geheim is 42 en gok is 30. Welke melding komt er?**

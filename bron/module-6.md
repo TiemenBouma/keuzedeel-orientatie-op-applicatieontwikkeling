@@ -24,23 +24,23 @@ Je werkt in vier stappen naar het examen. Bij stap 1, 2 en 3 hoort een opdracht.
 
 Kies eerst wat je gaat maken. Je hebt drie mogelijkheden: een casus die je van je docent krijgt, een opdracht van je stage, of een eigen idee. Bespreek je keuze vooraf met je docent. Spreek ook af wie je opdrachtgever is. Bij een casus en bij een eigen idee is dat je docent. Bij een stageopdracht is dat je stagebegeleider.
 
-Daarna schrijf je een document met eisen. Daarin laat je je opdrachtgever weten wat je gaat maken: welke pagina's je website krijgt, wat er op die pagina's komt te staan en wat je JavaScript gaat doen. Schrijf minstens 3 eisen op.
+Daarna schrijf je een document met eisen. Daarin laat je je opdrachtgever weten wat je gaat maken. Wat er minstens in je document moet staan, lees je op de pagina **De eisen**.
 
 Je opdrachtgever leest je document en keurt het goed of af. Is het goedgekeurd? Dan ga je naar stap 2. Is het afgekeurd? Dan hoor je waarom. Je past je document aan en levert het opnieuw in.
 
-!!! let-op "Denk aan de minimumeisen"
-    Je website moet ook voldoen aan de minimumeisen op de pagina **Je website**. Zorg dat je eisen daarbij passen. Er moet bijvoorbeeld altijd een invoerveld met een knop in je website zitten.
+!!! let-op "Denk aan de eisen voor je website"
+    Je website moet ook voldoen aan de eisen op de pagina **De eisen**. Zorg dat de eisen in je document daarbij passen. Er moet bijvoorbeeld altijd een invoerveld met een knop in je website zitten.
 
 ### Stap 2. Maak je website en laat hem zien (opdracht 2)
 
-Maak je website volgens je goedgekeurde eisen en de minimumeisen. Is je website klaar? Dan laat je hem zien aan je opdrachtgever. Je opdrachtgever geeft je daarna **schriftelijk** feedback: wat is goed en wat moet er anders.
+Maak je website volgens je goedgekeurde document en de eisen op de pagina **De eisen**. Is je website klaar? Dan laat je hem zien aan je opdrachtgever. Je opdrachtgever geeft je daarna **schriftelijk** feedback: wat is goed en wat moet er anders.
 
 ### Stap 3. Verwerk de feedback en test je website (opdracht 3)
 
 1. **Verwerk de feedback.** Pas je website aan met de feedback van je opdrachtgever.
 2. **Test je website.** Probeer alles op je website uit en schrijf je tests op in een testrapport. Vind je een fout? Los die dan op en schrijf in je testrapport wat je hebt opgelost.
-3. **Schrijf je rapport.** Daarin staat hoe je de feedback hebt verwerkt, je testrapport en welke hulp je hebt gehad. Op de pagina **Je website** lees je precies wat erin moet.
-4. **Lever in.** Lever je website en je rapport samen in als `eindopdracht-jouwnaam.zip`.
+3. **Schrijf je rapport.** Daarin staat hoe je de feedback hebt verwerkt, je testrapport en welke hulp je hebt gehad. Op de pagina **De eisen** lees je precies wat erin moet.
+4. **Lever in.** Lever je website en je rapport samen in. Hoe, lees je op de pagina **De eisen**.
 
 ### Stap 4. Schrijf je in voor het examen
 
@@ -50,9 +50,6 @@ Je docent beoordeelt opdracht 3. Is opdracht 3 goed? Dan is module 6 goedgekeurd
     - je website
     - je rapport, met daarin hoe je de feedback hebt verwerkt en je testrapport
 
-!!! tip "Eerst opdracht 3 goed, dan het examen"
-    Je mag je pas inschrijven voor het examen als opdracht 3 is goedgekeurd. Is er nog iets niet goed? Dan hoor je wat er mist. Je past het aan en levert opnieuw in. Dit kost je geen examenkans.
-
 ## Hulp en AI
 
 Je mag hulp vragen aan anderen en AI gebruiken, bijvoorbeeld ChatGPT. Dit zijn de regels:
@@ -60,11 +57,21 @@ Je mag hulp vragen aan anderen en AI gebruiken, bijvoorbeeld ChatGPT. Dit zijn d
 - Je schrijft in je rapport (opdracht 3) welke hulp je hebt gehad en waarvoor.
 - Je moet alles op je website zelf kunnen uitleggen. Kun je iets niet uitleggen, dan krijg je bij dat onderdeel van het gesprek punten aftrek.
 
-=== website | Je website
-## Minimumeisen
+=== website | De eisen
+## Alle eisen op een rij
 
-Dit moet er minstens in je website zitten.
+Hier staan alle eisen voor opdracht 1, 2 en 3. Lever je iets in? Loop dan eerst deze pagina na.
 {: .sub}
+
+### Je document met eisen (opdracht 1)
+
+| Onderdeel | Dit moet er minstens zijn |
+|---|---|
+| **Eisen** | Minstens 3 eisen van je opdrachtgever. |
+| **Wat je maakt** | Je schrijft op welke pagina's je website krijgt, wat er op die pagina's komt te staan en wat je JavaScript gaat doen. |
+| **Past bij je website** | Je eisen passen bij de eisen voor je website hieronder. |
+
+### Je website (opdracht 2 en 3)
 
 | Onderdeel | Dit moet er minstens zijn |
 |---|---|
@@ -73,6 +80,7 @@ Dit moet er minstens in je website zitten.
 | **CSS** | Eigen kleuren, een zelfgekozen lettertype (font-family) en ruimte (padding of margin). Minstens één keer elementen naast elkaar met `display: flex`. |
 | **JavaScript** | Een invoerveld en een knop. Na een klik leest je code wat er is ingevuld. Met `if` en `else` kiest je code tussen minstens twee meldingen. De melding komt op de pagina te staan. |
 | **Console** | Bij normaal gebruik staan er geen rode foutmeldingen in de Console. |
+| **Feedback** | Bij opdracht 3: de feedback van je opdrachtgever is verwerkt in je website. |
 
 ??? hint "Waar vind je dit terug?"
     - Pagina's, menu en foto: module 1 en 2
@@ -81,13 +89,13 @@ Dit moet er minstens in je website zitten.
     - Invoerveld, knop, if en else: module 5
     - De Console: module 3 en 5
 
-## Je rapport
+### Je rapport (opdracht 3)
 
-Bij opdracht 3 lever je naast je website een rapport in. Daarin staan drie dingen:
-
-- **Feedback verwerkt:** de feedback die je van je opdrachtgever hebt gekregen, en per punt wat je in je website hebt veranderd.
-- **Testrapport:** minstens 5 tests, waarvan minstens één over je JavaScript. Bij elke test schrijf je op wat je test, wat je verwacht, wat er gebeurde en of het goed of fout ging. Ging het fout? Schrijf dan ook op hoe je het hebt opgelost.
-- **Hulp:** welke hulp of AI je hebt gebruikt en waarvoor. Geen hulp gehad? Schrijf dat dan op.
+| Onderdeel | Dit moet er minstens zijn |
+|---|---|
+| **Feedback verwerkt** | De feedback die je van je opdrachtgever hebt gekregen, en per punt wat je in je website hebt veranderd. |
+| **Testrapport** | Minstens 5 tests, waarvan minstens één over je JavaScript. Bij elke test schrijf je op wat je test, wat je verwacht, wat er gebeurde en of het goed of fout ging. Ging het fout? Schrijf dan ook op hoe je het hebt opgelost. |
+| **Hulp** | Welke hulp of AI je hebt gebruikt en waarvoor. Geen hulp gehad? Schrijf dat dan op. |
 
 Zo kan een regel in je testrapport eruitzien:
 
@@ -95,19 +103,9 @@ Zo kan een regel in je testrapport eruitzien:
 |---|---|---|---|
 | Ik klik op de knop en vul niets in. | Er komt een melding dat ik iets moet invullen. | Er gebeurde niets. | Fout, daarna opgelost. |
 
-## Checklist voor opdracht 3
+### Inleveren (opdracht 3)
 
-- Je website opent met Live Server, met eigen `style.css` en `script.js`
-- HTML: minstens twee pagina's, werkend menu, koppen, tekst, foto met alt-tekst
-- CSS: kleuren, lettertype, ruimte en één keer flexbox
-- JavaScript: invoerveld, knop, if en else, minstens twee meldingen op de pagina
-- Console: geen rode foutmeldingen bij normaal gebruik
-- De feedback van je opdrachtgever is verwerkt in je website
-- Rapport: per punt van de feedback wat je hebt veranderd
-- Rapport: testrapport met minstens 5 tests (minstens één over JavaScript)
-- Rapport: hulp en AI ingevuld
-- Website en rapport samen in één zip: `eindopdracht-jouwnaam.zip`
-{: .checklist}
+Lever je website en je rapport samen in één zip in: `eindopdracht-jouwnaam.zip`.
 
 === gesprek | Het gesprek
 ## Zo verloopt het gesprek

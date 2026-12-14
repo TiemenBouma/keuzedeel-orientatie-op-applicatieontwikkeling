@@ -119,6 +119,9 @@ def pagina_html(titel, inhoud, diepte, extra_head=""):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(titel)}</title>
 <link rel="stylesheet" href="{pre}assets/style.css">
+<link rel="icon" href="{pre}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{pre}assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{pre}assets/apple-touch-icon.png">
 {extra_head}</head>
 <body>
 <header class="site">

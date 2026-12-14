@@ -331,7 +331,7 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
     De browser tekent de tags van boven naar beneden. Zet je de `<footer>` bovenaan in je `<body>`, dan staat hij ook bovenaan op je pagina.
 
 ??? check "Check: semantische tags"
-    **1. Welke tag gebruik je voor je menu?**
+    **1. Je maakt een menu met links naar de pagina's van je site. In welke tag zet je dat menu?**
 
     - A. `<navigatie>`
     - B. `<nav>`
@@ -435,7 +435,7 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
     - C. `contact { }`
     - D. `id=contact { }`
 
-    **2. Wat doet `<a href="#contact">`?**
+    **2. Op je pagina staat de link `<a href="#contact">Contact</a>`. Wat gebeurt er als je erop klikt?**
 
     - A. Opent een nieuwe pagina
     - B. Springt naar het element met dat id
@@ -605,7 +605,7 @@ Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je fot
     Typ `src="` en druk daarna op Ctrl + Spatie. VS Code laat zien welke bestanden en mappen er echt zijn. Kies je er een, dan is het pad altijd goed.
 
 ??? check "Check: paden"
-    **1. Je foto staat in de map `images`. Wat zet je in `src`?**
+    **1. Je HTML-bestand staat naast de map `images`. In die map staat `foto.jpg`. Wat zet je in de `src` van je `<img>`?**
 
     - A. `foto.jpg`
     - B. `images/foto.jpg`
@@ -708,14 +708,14 @@ hobbys.html
     Kopieer eerst je `<nav>` naar alle pagina's. Zet daarna op elke pagina `class="actief"` bij de link naar die pagina zelf. Zo vergeet je niets.
 
 ??? check "Check: de menubalk"
-    **1. Wat zet je binnen een `<li>` van je menu?**
+    **1. Je menu is een `<nav>` met daarin een `<ul>`, en elke menuregel is een `<li>`. Wat zet je binnen elke `<li>`?**
 
     - A. Een `<ul>`
     - B. Een `<a>`
     - C. Een `<nav>`
     - D. Een `<div>`
 
-    **2. Waarom geef je één link de class `actief`?**
+    **2. In een menu geef je vaak één link een extra class, bijvoorbeeld `class="actief"`. Waarom doe je dat?**
 
     - A. Anders werkt de link niet
     - B. Om te laten zien op welke pagina je bent
@@ -809,7 +809,7 @@ nav a:hover {
     Beweeg met je muis over je menu zonder te klikken. Verandert de kleur? Dan werkt je hover.
 
 ??? check "Check: menu opmaken"
-    **1. Waarmee haal je de bolletjes uit je menu?**
+    **1. Je menu is een `<ul>`, en voor elke link staat nog een bolletje. Met welke CSS-regel haal je die bolletjes weg?**
 
     - A. `text-decoration: none`
     - B. `list-style: none`

@@ -239,7 +239,7 @@ Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg
     - C. `/h1`
     - D. `<stop>`
 
-    **2. Welke tag gebruik je voor een kopje onder je titel?**
+    **2. De titel bovenaan je pagina staat in een `<h1>`. Welke tag gebruik je voor een kopje daaronder?**
 
     - A. `<p>`
     - B. `<h2>`
@@ -330,7 +330,7 @@ Het verschil zie je meteen in de browser.
     - C. In de `<title>`
     - D. In de `<meta>`
 
-    **2. Wat typ je voor het skelet in VS Code?**
+    **2. Je hebt in VS Code een leeg bestand `index.html`. Wat typ je om in één keer het HTML-skelet (de basiscode van een pagina) te krijgen?**
 
     - A. `?` en Tab
     - B. `!` en Tab
@@ -477,7 +477,7 @@ Deze twee tags hebben extra informatie nodig. Die extra informatie heet een **at
     Blinde bezoekers laten de tekst voorlezen door hun computer. En als je foto kapot is, zie je de alt-tekst staan.
 
 ??? check "Check: links en plaatjes"
-    **1. Wat hoort er bij `<img>` om het plaatje te vinden?**
+    **1. Welk attribuut geef je een `<img>` mee, zodat de browser weet waar het plaatje staat?**
 
     - A. `href`
     - B. `src`
@@ -576,12 +576,12 @@ index.html, in de head
     Tussen eigenschap en waarde staat een dubbele punt. De puntkomma sluit de regel af.
 
 ??? check "Check: CSS koppelen"
-    **1. In welk deel van je HTML zet je de `<link>`?**
+    **1. Je koppelt je CSS-bestand aan je HTML met `<link rel="stylesheet" href="style.css">`. In welk deel van je HTML zet je die regel?**
 
     - A. In de `<body>`
     - B. In de `<head>`
     - C. Onderaan
-    - D. In de css
+    - D. In `style.css`
 
     **2. Welke CSS-regel is goed geschreven?**
 
@@ -672,7 +672,7 @@ p { color: gray; }
     - C. `knop`
     - D. `*knop`
 
-    **2. Waar schrijf je de punt van `.knop`?**
+    **2. Je geeft een element de class `knop` en maakt daar een CSS-regel voor. Waar schrijf je de punt voor `knop`?**
 
     - A. In je HTML
     - B. In je CSS
@@ -879,19 +879,19 @@ Maak je van een link een knop, dan moet je op één ding letten.
 </div>
 
 ??? check "Check: het boxmodel"
-    **1. Welke ruimte zit binnen de rand?**
+    **1. Een element heeft een rand (`border`). Hoe heet de ruimte tussen de rand en de inhoud, dus binnen de rand?**
 
     - A. `margin`
     - B. `padding`
     - C. `border`
     - D. `radius`
 
-    **2. Bij `padding: 10px 30px;` wat doet die `30px`?**
+    **2. Een element heeft `padding: 10px 30px;`. Aan welke kanten van het element komt de `30px` ruimte?**
 
     - A. boven en onder
     - B. links en rechts
     - C. alleen links
-    - D. de rand
+    - D. alleen boven
 
     ??? antwoord "Bekijk de antwoorden"
         **1. B – `padding`.** Padding zit tussen de rand en je tekst. De ruimte buiten de rand heet `margin`.

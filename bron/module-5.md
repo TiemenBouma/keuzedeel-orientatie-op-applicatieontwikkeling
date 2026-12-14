@@ -195,14 +195,14 @@ console.log("Hallo vanuit script.js!");
     Met `console.log("...")` schrijf je een bericht in de Console. Zo kun je altijd even controleren of je script werkt. Bezoekers van je site zien dit niet.
 
 ??? check "Check: kennismaken"
-    **1. Waar zet je de regel `<script src="script.js" defer></script>`?**
+    **1. Je koppelt `script.js` aan je HTML-pagina met `<script src="script.js" defer></script>`. Waar zet je die regel?**
 
     - A. In `style.css`
-    - B. In de `<head>` van `spel.html`
+    - B. In de `<head>` van je HTML-bestand
     - C. In `script.js` zelf
     - D. Achter de `</html>`
 
-    **2. In de Console staat een rode regel. Wat betekent dat?**
+    **2. Je kijkt in de DevTools bij de Console en ziet een rode regel. Wat betekent dat?**
 
     - A. Er zit een fout in je JavaScript
     - B. Je bericht van `console.log`
@@ -210,7 +210,7 @@ console.log("Hallo vanuit script.js!");
     - D. Je pagina is helemaal klaar
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – In de `<head>` van `spel.html`.** Net als de link naar `style.css` staat de script-regel in de `<head>`. Door `defer` wacht de browser tot de hele pagina klaar is. In `style.css` en `script.js` zelf hoort geen HTML, en achter `</html>` mag niets meer staan.
+        **1. B – In de `<head>` van je HTML-bestand.** Net als de link naar `style.css` staat de script-regel in de `<head>`. Door `defer` wacht de browser tot de hele pagina klaar is. In `style.css` en `script.js` zelf hoort geen HTML, en achter `</html>` mag niets meer staan.
 
         **2. A – Er zit een fout in je JavaScript.** Rood betekent een fout: daar stopt je JavaScript. Een gewoon bericht van `console.log` is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).
 
@@ -331,7 +331,7 @@ console.log("5" + 5);
     Is één van de twee tekst, dan wordt het samen tekst. "5" + 5 wordt dan "55". Dit kom je in blok 6 weer tegen bij een invoerveld.
 
 ??? check "Check: variabelen"
-    **1. Het aantal pogingen wordt later groter. Hoe maak je die variabele?**
+    **1. Je maakt een variabele `pogingen` die begint bij `0`. Later in je code wordt de waarde steeds 1 groter. Hoe maak je die variabele?**
 
     - A. `const pogingen = 0;`
     - B. `let pogingen = 0;`
@@ -491,7 +491,7 @@ small{color:#5b6075}
     - C. `document.querySelector(".uitslag");`
     - D. `document.find("#uitslag");`
 
-    **2. Wat doet `melding.textContent = "Hoger!";`?**
+    **2. In de variabele `melding` staat een `<p>` van je pagina, die je met `querySelector` hebt gevonden. Wat doet `melding.textContent = "Hoger!";`?**
 
     - A. Het schrijft Hoger! in de Console
     - B. Het zet Hoger! in het element op de pagina
@@ -623,7 +623,7 @@ small{color:#5b6075}
     Een regel die begint met // is een opmerking. JavaScript slaat die over. Zo kun je in je eigen woorden opschrijven wat je code doet. Dat helpt je ook bij het examen.
 
 ??? check "Check: een knop die werkt"
-    **1. Wanneer wordt de code tussen de `{ }` van de `function` uitgevoerd?**
+    **1. In de variabele `knop` staat een `<button>`. Je schrijft `knop.addEventListener("click", function () { ... });`. Wanneer wordt de code tussen de `{ }` van de `function` uitgevoerd?**
 
     - A. Als de pagina laadt
     - B. Als iemand op de knop klikt
@@ -794,14 +794,14 @@ small{color:#5b6075}
     Klik op je knop en kijk in Elements naar het element. Je ziet de class erbij komen en weer verdwijnen. Zo weet je zeker dat je JavaScript werkt, ook als je CSS nog niet klopt.
 
 ??? check "Check: classes aan en uit"
-    **1. Welke regel geeft de melding de class `goed`?**
+    **1. In de variabele `melding` staat een `<p>` van je pagina. Welke regel geeft dat element de class `goed`?**
 
     - A. `melding.classList.add(".goed");`
     - B. `melding.classList.add("goed");`
     - C. `melding.class = goed;`
     - D. `melding.classList.remove("goed");`
 
-    **2. Een `<p>` heeft de class `verborgen`. Je voert `regels.classList.toggle("verborgen");` uit. Wat gebeurt er?**
+    **2. In je CSS staat `.verborgen { display: none; }`. Op je pagina staat een `<p>` met de class `verborgen`, dus je ziet die tekst niet. Die `<p>` staat in de variabele `regels`. Je voert `regels.classList.toggle("verborgen");` uit. Wat gebeurt er?**
 
     - A. De class gaat weg en je ziet de tekst
     - B. De class komt er nog een keer bij
@@ -922,14 +922,14 @@ small{color:#5b6075}
     Zonder `Number()` is de invoer tekst. Typt iemand 50, dan wordt `invoer.value + 1` niet `51` maar `"501"`. Net als `"5" + 5` in blok 2.
 
 ??? check "Check: invoer lezen"
-    **1. Welke regel leest wat er in `<input id="gok">` is getypt? (`invoer` is dat element)**
+    **1. In de variabele `invoer` staat het invoervak `<input id="gok">`. Met welke code lees je wat er in dat vak is getypt?**
 
     - A. `invoer.textContent`
     - B. `invoer.value`
     - C. `invoer.input`
     - D. `invoer.number`
 
-    **2. Iemand typt 8 in het vakje. Wat geeft `invoer.value + 2`?**
+    **2. In de variabele `invoer` staat een `<input>`. Iemand typt 8 in dat vak. Wat is de uitkomst van `invoer.value + 2`?**
 
     - A. `10`
     - B. `82`
@@ -1067,7 +1067,7 @@ small{color:#5b6075}
     Test je spel vier keer: met een leeg vakje, te hoog, te laag en precies goed. Zo weet je zeker dat elk stuk van je `if` werkt. Dit lijstje kun je straks ook gebruiken voor het testrapport van je eindopdracht in module 6.
 
 ??? check "Check: hoger of lager"
-    **1. `geheim` is `42` en `gok` is `30`. Welke melding komt er?**
+    **1. De variabele `geheim` is `42` en de variabele `gok` is `30`. Welke melding geeft deze code?**
 
     ```js
     if (gok > geheim) → Lager!
@@ -1080,7 +1080,7 @@ small{color:#5b6075}
     - C. Goed geraden!
     - D. Geen melding
 
-    **2. Met welke regel kijk je of `gok` gelijk is aan `geheim`?**
+    **2. Met welke regel kijk je of de variabele `gok` gelijk is aan de variabele `geheim`?**
 
     - A. `if (gok = geheim)`
     - B. `if (gok === geheim)`
@@ -1241,7 +1241,7 @@ document.querySelector("#opnieuw").addEventListener("click", function () {
     - C. 1 tot en met 11
     - D. Altijd 10
 
-    **2. Waarom staat `let pogingen = 0;` buiten de `function`?**
+    **2. De variabele `pogingen` telt hoe vaak iemand op de knop Raad! klikt. Bij elke klik doet de `function` van die knop `pogingen = pogingen + 1;`. Waarom staat `let pogingen = 0;` buiten die `function`?**
 
     - A. Anders begint de teller bij elke klik weer bij 0
     - B. Dan staat het netter

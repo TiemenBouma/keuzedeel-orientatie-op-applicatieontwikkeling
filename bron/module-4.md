@@ -133,7 +133,7 @@ Waarom staan sommige dingen onder elkaar, en andere naast elkaar?
     Klik in de DevTools op een element. Typ bij Computed in het zoekvak (Filter) het woord `display`. Dan zie je of het `block` of `inline` is.
 
 ??? check "Check: block en inline"
-    **1. Je hebt drie `<div>`'s met een kaart erin. Hoe staan ze op je pagina?**
+    **1. Je hebt drie `<div>`'s achter elkaar in je HTML, met in elke `<div>` een kaart. In je CSS staat nog geen `display` of `flex`. Hoe staan de `<div>`'s op je pagina?**
 
     - A. Naast elkaar
     - B. Onder elkaar
@@ -230,7 +230,7 @@ Flexbox werkt op de items die direct in de container staan.
     In Elements staat nu `flex` achter je container. Klik erop: je ziet paarse lijnen om elk item.
 
 ??? check "Check: display: flex"
-    **1. Waar zet je `display: flex`?**
+    **1. Je wilt drie kaarten naast elkaar zetten. De kaarten staan samen in één `<div>`. Waar zet je `display: flex`?**
 
     - A. Op elke kaart
     - B. Op de doos om de kaarten
@@ -351,7 +351,7 @@ Je bepaalt zelf of de items naast of onder elkaar staan.
     - C. Items `20px` breed
     - D. Tekst `20px` groot
 
-    **2. Welke regel zet de items onder elkaar?**
+    **2. Welke regel op een flex-container zet de items onder elkaar, in plaats van naast elkaar?**
 
     - A. `flex-direction: row;`
     - B. `flex-direction: column;`
@@ -432,14 +432,14 @@ footer {
     Klik bij Styles op het icoontje naast `display: flex`. Klik op de knoppen bij `justify-content` en kijk wat er gebeurt.
 
 ??? check "Check: justify-content"
-    **1. Je wilt je naam links en je menu rechts. Welke waarde kies je?**
+    **1. Je header heeft `display: flex`. Daarin staan je naam en je menu. Je wilt je naam helemaal links en je menu helemaal rechts. Welke waarde geef je aan `justify-content`?**
 
     - A. `center`
     - B. `flex-start`
     - C. `space-between`
     - D. `flex-end`
 
-    **2. Waar zet je `justify-content`?**
+    **2. Je wilt met `justify-content` de items in een flex-rij verdelen. Waar zet je `justify-content`?**
 
     - A. Op de container
     - B. Op elk item
@@ -531,14 +531,14 @@ Het bekendste voorbeeld van `align-items: center`.
     Zonder `align-items` is de waarde `stretch`. Daarom zijn je kaarten sinds opdracht 2 even hoog.
 
 ??? check "Check: align-items"
-    **1. Kaarten in een rij zijn even hoog, ook met weinig tekst. Hoe komt dat?**
+    **1. Kaarten staan met `display: flex` naast elkaar in een rij. Ze zijn allemaal even hoog, ook de kaart met weinig tekst. Hoe komt dat?**
 
     - A. Door `gap`
     - B. Door `stretch`
     - C. Door `justify-content`
     - D. Door `max-width`
 
-    **2. Tekst moet in de hoogte in het midden naast een foto staan. Wat gebruik je?**
+    **2. Een foto en een stuk tekst staan met `display: flex` naast elkaar. De tekst moet in de hoogte in het midden staan, naast de foto. Welke regel zet je op de container?**
 
     - A. `justify-content: center;`
     - B. `text-align: center;`
@@ -636,14 +636,14 @@ Laat de items de ruimte eerlijk verdelen.
     `display`, `gap`, `justify-content`, `align-items` en `flex-wrap` zet je op de container. `flex` en `min-width` zet je op het item.
 
 ??? check "Check: kaarten in een rij"
-    **1. Wat doet `flex-wrap: wrap`?**
+    **1. Wat doet `flex-wrap: wrap` op een flex-container?**
 
-    - A. Items even breed
-    - B. Naar een nieuwe regel
-    - C. Een rand om de items
-    - D. Tekst afbreken
+    - A. Alle items worden even breed
+    - B. Items die niet meer passen, gaan naar een nieuwe regel
+    - C. Er komt een rand om de items
+    - D. Lange woorden worden afgebroken
 
-    **2. Drie kaarten hebben `flex: 1`. Hoe breed worden ze?**
+    **2. Drie kaarten staan naast elkaar in een flex-container en hebben alle drie `flex: 1`. Hoe breed worden ze?**
 
     - A. Allemaal even breed
     - B. `1` pixel breed
@@ -651,7 +651,7 @@ Laat de items de ruimte eerlijk verdelen.
     - D. Zo breed als het scherm
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – naar een nieuwe regel.** wrap betekent: laat het doorlopen. Items die niet meer passen, gaan naar de volgende regel. Even breed maken doe je met `flex: 1`, een rand met `border`.
+        **1. B – Items die niet meer passen, gaan naar een nieuwe regel.** wrap betekent: laat het doorlopen. Items die niet meer passen, gaan naar de volgende regel. Even breed maken doe je met `flex: 1`, een rand met `border`.
 
         **2. A – allemaal even breed.** `flex: 1` betekent: neem een even groot deel van de ruimte. Het is geen maat in pixels.
 
@@ -756,14 +756,14 @@ header {
     Stond je `<header>` in het midden met `text-align: center`? Flex regelt nu waar alles staat. Geef je `<h1>` ook `margin: 0`.
 
 ??? check "Check: header en menu"
-    **1. Je `<li>`'s staan met flex naast elkaar. Welke regel mag weg?**
+    **1. Je menu-items (de `<li>`'s) stonden naast elkaar met `display: inline-block`. Nu zet je `display: flex` op `nav ul`, zodat flex de `<li>`'s naast elkaar zet. Welke regel mag nu weg?**
 
     - A. `display: flex` bij `nav ul`
     - B. `display: inline-block` bij `nav li`
     - C. `list-style: none`
     - D. `color` bij `nav a`
 
-    **2. Header met `display: flex`. Naam en menu staan niet even hoog. Wat helpt?**
+    **2. Je header heeft `display: flex`. Je naam en je menu staan naast elkaar, maar niet op dezelfde hoogte. Welke regel zet je op de header?**
 
     - A. `align-items: center;`
     - B. `justify-content: center;`
@@ -860,11 +860,11 @@ Met een media query geef je regels die alleen op een smal scherm gelden.
     Mist er een `}`, dan werkt alles eronder niet meer. Sla op, dan springt Prettier je code in. Staat de laatste `}` niet helemaal links? Dan mist er ergens een `}`.
 
 ??? check "Check: op je telefoon"
-    **1. Wanneer geldt de CSS in `@media (max-width: 600px)`?**
+    **1. In `style.css` staat CSS binnen `@media (max-width: 600px) { }`. Wanneer geldt die CSS?**
 
     - A. Altijd
-    - B. Scherm `600px` of smaller
-    - C. Scherm breder dan `600px`
+    - B. Als het scherm `600px` breed is of smaller
+    - C. Als het scherm breder is dan `600px`
     - D. Alleen bij printen
 
     **2. Waar zet je je media query in `style.css`?**

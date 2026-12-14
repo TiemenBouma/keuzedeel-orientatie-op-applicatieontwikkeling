@@ -124,7 +124,7 @@ Vier dingen die je in deze module steeds tegenkomt.
     - C. Ctrl + S
     - D. F12
 
-    **2. In Styles staat een regel met een streep erdoor. Wat betekent dat?**
+    **2. Je kijkt in de DevTools bij Styles. Daar staat een CSS-regel met een streep erdoor. Wat betekent dat?**
 
     - A. Er zit een typefout in
     - B. Een andere regel wint
@@ -307,14 +307,14 @@ h1 {
     Kijk of de naam precies zo gespeld is als op Google Fonts, met precies dezelfde hoofdletters. Zonder internet laadt het lettertype niet.
 
 ??? check "Check: Google Fonts"
-    **1. Waar plak je de link-regels van Google Fonts?**
+    **1. Google Fonts geeft je een paar `<link>`-regels om te kopiëren. Waar in je HTML plak je die?**
 
     - A. In `style.css`
     - B. In de `<body>`
     - C. In de `<head>`
     - D. In de `<footer>`
 
-    **2. Welke regel is het best geschreven?**
+    **2. Je wilt het lettertype Open Sans gebruiken. Welke CSS-regel is het best geschreven?**
 
     - A. `font-family: "Open Sans", sans-serif;`
     - B. `font-family: Open Sans;`
@@ -404,7 +404,7 @@ Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (
     - C. Maakt de kleur rood
     - D. Maakt de kleur half doorzichtig
 
-    **2. Wat is het best te lezen?**
+    **2. Welke kleur tekst op welke achtergrond is het best te lezen?**
 
     - A. Lichtgrijze tekst op wit
     - B. Gele tekst op wit
@@ -495,14 +495,14 @@ header {
     Kies een rustige foto en maak je tekst wit. In blok 6 leer je een donker laagje over de foto te leggen.
 
 ??? check "Check: achtergrondfoto"
-    **1. `style.css` en de map `images` staan naast elkaar. Wat is goed?**
+    **1. Je wilt in `style.css` de foto `header.jpg` als achtergrond gebruiken. De foto staat in de map `images`, en die map staat naast `style.css`. Welke code is goed?**
 
     - A. `url("header.jpg")`
     - B. `url("images/header.jpg")`
     - C. `url("../header.jpg")`
     - D. `src("images/header.jpg")`
 
-    **2. Waarmee vult de foto het hele vlak, zonder lege plekken?**
+    **2. Een element heeft een achtergrondfoto. Met welke regel vult de foto het hele vlak, zonder lege plekken?**
 
     - A. `background-size: cover;`
     - B. `background-repeat: repeat;`
@@ -617,7 +617,7 @@ Houd het rustig: een lichte, vage schaduw ziet er netter uit dan een harde zwart
     Alleen om de letters, niet om een blok. Handig voor witte tekst op een foto. De vier waarden betekenen hetzelfde als bij `box-shadow`: opzij, omlaag, hoe vaag en de kleur. `h1 { text-shadow: 1px 1px 3px black; }`
 
 ??? check "Check: verloop en schaduw"
-    **1. Bij welke eigenschap schrijf je `linear-gradient`?**
+    **1. Je wilt een verloop van twee kleuren als achtergrond maken met `linear-gradient`. Bij welke CSS-eigenschap schrijf je dat?**
 
     - A. `color`
     - B. `background-image`
@@ -708,14 +708,14 @@ img {
     `text-align: center` zet de tekst in het midden. `margin: 0 auto` zet het hele blok in het midden.
 
 ??? check "Check: breedte en centreren"
-    **1. Welke regel zet een blok met `max-width` in het midden?**
+    **1. Een blok heeft `max-width: 800px` en staat links op de pagina. Welke regel zet het blok in het midden?**
 
     - A. `margin: 0 auto;`
     - B. `text-align: center;`
     - C. `padding: auto;`
     - D. `align: middle;`
 
-    **2. Wat doet `max-width: 800px` op een telefoon van `400px` breed?**
+    **2. Een blok heeft `max-width: 800px`. Wat gebeurt er met dat blok op een telefoon met een scherm van `400px` breed?**
 
     - A. Het blok steekt uit het scherm
     - B. De letters worden kleiner
@@ -806,14 +806,14 @@ nav a {
     Tussen `0.2s` en `0.5s` voelt goed. Duurt het langer, dan zit je bezoeker te wachten.
 
 ??? check "Check: hover en overgang"
-    **1. Waar zet je `transition` neer?**
+    **1. Een element met de class `kaart` krijgt bij `.kaart:hover` een andere kleur. Je wilt dat die kleur rustig verandert, met `transition`. Waar zet je `transition`?**
 
     - A. Alleen bij `:hover`
     - B. In je HTML
     - C. Bij de gewone regel, zoals `.kaart`
     - D. In de `<head>`
 
-    **2. Welke selector is goed geschreven?**
+    **2. Een element met de class `kaart` moet veranderen als je muis erop staat. Welke selector is goed geschreven?**
 
     - A. `.kaart :hover`
     - B. `.kaart:hover`

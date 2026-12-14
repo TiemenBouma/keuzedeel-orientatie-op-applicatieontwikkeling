@@ -45,8 +45,8 @@
     <h2>Koppen en lijstjes</h2>
 <p class="sub">Zo krijgt je pagina structuur.</p>
 <ol>
-<li><strong>Koppen: h1 tot en met h6.</strong> h1 is de grootste, h6 de kleinste. Gebruik h1 voor de titel van je pagina en h2 voor de kopjes daaronder.</li>
-<li><strong>Lijstje: ul met li erin.</strong> De <code>&lt;ul&gt;</code> is de lijst zelf. Elke <code>&lt;li&gt;</code> is één regel met een bolletje ervoor.</li>
+<li><strong>Koppen: <code>&lt;h1&gt;</code> tot en met <code>&lt;h6&gt;</code>.</strong> <code>&lt;h1&gt;</code> is de grootste, <code>&lt;h6&gt;</code> de kleinste. Gebruik <code>&lt;h1&gt;</code> voor de titel van je pagina en <code>&lt;h2&gt;</code> voor de kopjes daaronder.</li>
+<li><strong>Lijstje: <code>&lt;ul&gt;</code> met <code>&lt;li&gt;</code> erin.</strong> De <code>&lt;ul&gt;</code> is de lijst zelf. Elke <code>&lt;li&gt;</code> is één regel met een bolletje ervoor.</li>
 <li><strong>Nummers in plaats van bolletjes?</strong> Gebruik dan <code>&lt;ol&gt;</code> in plaats van <code>&lt;ul&gt;</code>. De <code>&lt;li&gt;</code>-regels erin verander je niet.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h2</span><span class="p">&gt;</span>Mijn hobby's<span class="p">&lt;/</span><span class="nt">h2</span><span class="p">&gt;</span>
@@ -66,7 +66,7 @@
 &lt;ol&gt;&lt;li&gt;Eerst dit&lt;/li&gt;&lt;li&gt;Daarna dit&lt;/li&gt;&lt;/ol&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Engelse woorden</p>
-<p>ul staat voor <em>unordered list</em> (lijst zonder volgorde), ol voor <em>ordered list</em> (lijst met volgorde), li voor <em>list item</em> (regel van de lijst).</p>
+<p><code>&lt;ul&gt;</code> staat voor <em>unordered list</em> (lijst zonder volgorde), <code>&lt;ol&gt;</code> voor <em>ordered list</em> (lijst met volgorde), <code>&lt;li&gt;</code> voor <em>list item</em> (regel van de lijst).</p>
 </div>
 <details class="check">
 <summary>Check: koppen en lijstjes</summary>
@@ -77,7 +77,7 @@
 <li>C. <code>&lt;ul&gt;</code></li>
 <li>D. <code>&lt;list&gt;</code></li>
 </ul>
-<p><strong>2. Onder je h1 wil je een kopje zetten. Welke tag gebruik je?</strong></p>
+<p><strong>2. Onder je <code>&lt;h1&gt;</code> wil je een kopje zetten. Welke tag gebruik je?</strong></p>
 <ul>
 <li>A. <code>&lt;h0&gt;</code></li>
 <li>B. <code>&lt;h2&gt;</code></li>
@@ -87,15 +87,15 @@
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
 <p><strong>1. C – <code>&lt;ul&gt;</code>.</strong> <code>&lt;ul&gt;</code> is de lijst met bolletjes. <code>&lt;ol&gt;</code> geeft nummers. <code>&lt;li&gt;</code> is één regel in de lijst, niet de lijst zelf. <code>&lt;list&gt;</code> bestaat niet.</p>
-<p><strong>2. B – <code>&lt;h2&gt;</code>.</strong> Onder de h1 komen de h2's. <code>&lt;h0&gt;</code> bestaat niet: de koppen gaan van h1 tot en met h6. <code>&lt;head&gt;</code> is het deel van je pagina dat je niet ziet. <code>&lt;li&gt;</code> is een regel in een lijstje.</p>
+<p><strong>2. B – <code>&lt;h2&gt;</code>.</strong> Onder de <code>&lt;h1&gt;</code> komen de <code>&lt;h2&gt;</code>'s. <code>&lt;h0&gt;</code> bestaat niet: de koppen gaan van <code>&lt;h1&gt;</code> tot en met <code>&lt;h6&gt;</code>. <code>&lt;head&gt;</code> is het deel van je pagina dat je niet ziet. <code>&lt;li&gt;</code> is een regel in een lijstje.</p>
 </details>
 </details>
 <div class="admonition opdracht">
 <p class="admonition-title">4. Koppen en lijstjes</p>
 <p class="meta">Ongeveer 5 minuten · Je werkt in: <code>opdracht-4</code></p>
 <ol>
-<li>Maak in je map <code>opdracht-4</code> een nieuw index.html: ! en dan Tab.</li>
-<li>Kopieer uit je index.html in <code>opdracht-3</code> alles tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>. Plak het in je nieuwe bestand tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>.</li>
+<li>Maak in je map <code>opdracht-4</code> een nieuw <code>index.html</code>: <code>!</code> en dan Tab.</li>
+<li>Kopieer uit je <code>index.html</code> in <code>opdracht-3</code> alles tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>. Plak het in je nieuwe bestand tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>.</li>
 <li>Zet onder je alinea's een <code>&lt;h2&gt;</code> met Mijn hobby's.</li>
 <li>Zet daaronder een lijstje met bolletjes met drie hobby's.</li>
 <li>Zet er nog een <code>&lt;h2&gt;</code> onder met een eigen kopje, bijvoorbeeld Dit wil ik leren.</li>
@@ -111,7 +111,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Je pagina heeft een h1, je tekst, een kopje met een lijstje met bolletjes en een kopje met een lijstje met nummers.</p>
+<p>Je pagina heeft een <code>&lt;h1&gt;</code>, je tekst, een kopje met een lijstje met bolletjes en een kopje met een lijstje met nummers.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Het skelet</a><a class="volgende" href="blok-5.html">Blok 5 · Links en plaatjes →</a></div>

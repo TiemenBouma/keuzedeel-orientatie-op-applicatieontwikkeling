@@ -42,11 +42,11 @@
     <div class="bloklabel">BLOK 6</div>
     <h2 class="paginatitel">Invoer lezen</h2>
     <h2>Een invoerveld</h2>
-<p class="sub">Met een input kan de bezoeker zelf iets intypen.</p>
+<p class="sub">Met een <code>&lt;input&gt;</code> kan de bezoeker zelf iets intypen.</p>
 <ol>
-<li><strong>type="number".</strong> Een input met type="number" is een vakje voor getallen, met pijltjes om hoger en lager te gaan.</li>
-<li><strong>min en max.</strong> min="1" en max="100" zijn het kleinste en het grootste getal voor de pijltjes.</li>
-<li><strong>placeholder.</strong> De placeholder is een grijze hulptekst in het lege vakje. Zodra je typt, verdwijnt hij.</li>
+<li><strong><code>type="number"</code>.</strong> Een <code>&lt;input&gt;</code> met <code>type="number"</code> is een vakje voor getallen, met pijltjes om hoger en lager te gaan.</li>
+<li><strong><code>min</code> en <code>max</code>.</strong> <code>min="1"</code> en <code>max="100"</code> zijn het kleinste en het grootste getal voor de pijltjes.</li>
+<li><strong><code>placeholder</code>.</strong> De <code>placeholder</code> is een grijze hulptekst in het lege vakje. Zodra je typt, verdwijnt hij.</li>
 </ol>
 <p class="bestandsnaam">spel.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">input</span> <span class="na">id</span><span class="o">=</span><span class="s">"gok"</span> <span class="na">type</span><span class="o">=</span><span class="s">"number"</span> <span class="na">min</span><span class="o">=</span><span class="s">"1"</span> <span class="na">max</span><span class="o">=</span><span class="s">"100"</span> <span class="na">placeholder</span><span class="o">=</span><span class="s">"1 - 100"</span> <span class="p">/&gt;</span>
@@ -70,14 +70,14 @@ small{color:#5b6075}
 &lt;div&gt;&lt;p class=&quot;label&quot;&gt;Ingevuld&lt;/p&gt;&lt;div class=&quot;rij&quot;&gt;&lt;input type=&quot;number&quot; value=&quot;50&quot;&gt;&lt;button&gt;Raad!&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
 <p class="admonition-title">Een input heeft geen sluittag</p>
-<p>Je schrijft alleen &lt;input ...&gt;. Er bestaat geen &lt;/input&gt;, net als bij een img.</p>
+<p>Je schrijft alleen <code>&lt;input ...&gt;</code>. Er bestaat geen <code>&lt;/input&gt;</code>, net als bij een <code>&lt;img&gt;</code>.</p>
 </div>
 <h2>Lezen wat er is ingevuld</h2>
-<p class="sub">Met .value lees je wat er in het vakje staat.</p>
+<p class="sub">Met <code>.value</code> lees je wat er in het vakje staat.</p>
 <ol>
-<li><strong>value is wat er staat.</strong> invoer.value is wat de bezoeker in het vakje heeft getypt.</li>
-<li><strong>Lees het in de function.</strong> Lees de value pas tussen de { } van je klik-functie. Doe je het erbuiten, dan lees je het vakje als de pagina laadt, en dan is het nog leeg.</li>
-<li><strong>Maak er een getal van.</strong> value is altijd tekst, ook bij type="number". Met Number(invoer.value) maak je er een getal van, zodat je kunt rekenen en vergelijken.</li>
+<li><strong><code>value</code> is wat er staat.</strong> <code>invoer.value</code> is wat de bezoeker in het vakje heeft getypt.</li>
+<li><strong>Lees het in de <code>function</code>.</strong> Lees de <code>value</code> pas tussen de <code>{ }</code> van je klik-functie. Doe je het erbuiten, dan lees je het vakje als de pagina laadt, en dan is het nog leeg.</li>
+<li><strong>Maak er een getal van.</strong> <code>value</code> is altijd tekst, ook bij <code>type="number"</code>. Met <code>Number(invoer.value)</code> maak je er een getal van, zodat je kunt rekenen en vergelijken.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">invoer</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#gok"</span><span class="p">);</span>
@@ -105,28 +105,28 @@ small{color:#5b6075}
 &lt;script&gt;const invoer = document.querySelector(&quot;#gok&quot;); document.querySelector(&quot;#raad&quot;).addEventListener(&quot;click&quot;, function () { const gok = Number(invoer.value); document.querySelector(&quot;#melding&quot;).textContent = &quot;Jij raadt &quot; + gok; });&lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">Vergeet Number() niet</p>
-<p>Zonder Number() is de invoer tekst. Typt iemand 50, dan wordt invoer.value + 1 niet 51 maar "501". Net als "5" + 5 in blok 2.</p>
+<p>Zonder <code>Number()</code> is de invoer tekst. Typt iemand 50, dan wordt <code>invoer.value + 1</code> niet <code>51</code> maar <code>"501"</code>. Net als <code>"5" + 5</code> in blok 2.</p>
 </div>
 <details class="check">
 <summary>Check: invoer lezen</summary>
-<p><strong>1. Welke regel leest wat er in &lt;input id="gok"&gt; is getypt? (invoer is dat element)</strong></p>
+<p><strong>1. Welke regel leest wat er in <code>&lt;input id="gok"&gt;</code> is getypt? (<code>invoer</code> is dat element)</strong></p>
 <ul>
 <li>A. <code>invoer.textContent</code></li>
 <li>B. <code>invoer.value</code></li>
 <li>C. <code>invoer.input</code></li>
 <li>D. <code>invoer.number</code></li>
 </ul>
-<p><strong>2. Iemand typt 8 in het vakje. Wat geeft invoer.value + 2?</strong></p>
+<p><strong>2. Iemand typt 8 in het vakje. Wat geeft <code>invoer.value + 2</code>?</strong></p>
 <ul>
-<li>A. 10</li>
-<li>B. 82</li>
-<li>C. 8</li>
+<li>A. <code>10</code></li>
+<li>B. <code>82</code></li>
+<li>C. <code>8</code></li>
 <li>D. Een rode fout</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>invoer.value</code>.</strong> Wat er in een invoerveld staat, is de value. textContent is de tekst tussen een openingstag en een sluittag, en die heeft een input niet. input en number bestaan niet: dan krijg je undefined.</p>
-<p><strong>2. B – 82.</strong> value is altijd tekst. Tekst + getal wordt tekst: 82. Voor 10 moet je eerst Number(invoer.value) gebruiken. Een fout krijg je niet, JavaScript plakt gewoon.</p>
+<p><strong>1. B – <code>invoer.value</code>.</strong> Wat er in een invoerveld staat, is de <code>value</code>. <code>textContent</code> is de tekst tussen een openingstag en een sluittag, en die heeft een <code>&lt;input&gt;</code> niet. <code>input</code> en <code>number</code> bestaan niet: dan krijg je <code>undefined</code>.</p>
+<p><strong>2. B – <code>82</code>.</strong> <code>value</code> is altijd tekst. Tekst + getal wordt tekst: <code>82</code>. Voor <code>10</code> moet je eerst <code>Number(invoer.value)</code> gebruiken. Een fout krijg je niet, JavaScript plakt gewoon.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -134,11 +134,11 @@ small{color:#5b6075}
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-6</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit opdracht-5 naar opdracht-6.</li>
-<li>Zet vóór je knop Raad! een invoerveld voor getallen van 1 tot 100, met een id en een placeholder.</li>
-<li>Zet het vakje en de knop met flexbox naast elkaar, met een gap.</li>
-<li>Zoek het invoerveld op in script.js en bewaar het in een const.</li>
-<li>Lees in de function van je knop de value. Maak er een getal van en bewaar dat in een const gok.</li>
-<li>Zet in je melding een zin met het getal, zoals Jij raadt 50. Zet ook console.log(gok + 1) in de function: komt er 51?</li>
+<li>Zet vóór je knop Raad! een invoerveld voor getallen van 1 tot 100, met een <code>id</code> en een <code>placeholder</code>.</li>
+<li>Zet het vakje en de knop met flexbox naast elkaar, met een <code>gap</code>.</li>
+<li>Zoek het invoerveld op in <code>script.js</code> en bewaar het in een <code>const</code>.</li>
+<li>Lees in de <code>function</code> van je knop de <code>value</code>. Maak er een getal van en bewaar dat in een <code>const</code> <code>gok</code>.</li>
+<li>Zet in je melding een zin met het getal, zoals Jij raadt 50. Zet ook <code>console.log(gok + 1)</code> in de <code>function</code>: komt er <code>51</code>?</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>

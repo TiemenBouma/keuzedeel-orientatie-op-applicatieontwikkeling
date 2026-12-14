@@ -77,7 +77,7 @@ Hier staan alle eisen voor opdracht 1, 2 en 3. Lever je iets in? Loop dan eerst 
 |---|---|
 | **Bestanden** | Je website opent zonder problemen met Live Server. Je hebt een eigen `style.css` en een eigen `script.js`. |
 | **HTML** | Minstens twee pagina's, met een menu dat op elke pagina werkt. Koppen, tekst en minstens één foto met alt-tekst. |
-| **CSS** | Eigen kleuren, een zelfgekozen lettertype (font-family) en ruimte (padding of margin). Minstens één keer elementen naast elkaar met `display: flex`. |
+| **CSS** | Eigen kleuren, een zelfgekozen lettertype (`font-family`) en ruimte (`padding` of `margin`). Minstens één keer elementen naast elkaar met `display: flex`. |
 | **JavaScript** | Een invoerveld en een knop. Na een klik leest je code wat er is ingevuld. Met `if` en `else` kiest je code tussen minstens twee meldingen. De melding komt op de pagina te staan. |
 | **Console** | Bij normaal gebruik staan er geen rode foutmeldingen in de Console. |
 | **Feedback** | Bij opdracht 3: de feedback van je opdrachtgever is verwerkt in je website. |

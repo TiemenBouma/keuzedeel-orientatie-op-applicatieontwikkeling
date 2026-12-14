@@ -47,8 +47,8 @@
 <li><strong>Open VS Code.</strong> Kijk in de balk helemaal links.</li>
 <li><strong>Klik op het blokjes-icoon.</strong> Dat is Extensions. Sneltoets: Ctrl + Shift + X.</li>
 <li><strong>Zoek op: Prettier.</strong> Kies <strong>Prettier - Code formatter</strong> van Prettier.</li>
-<li><strong>Controleer de naam en klik op Install.</strong> Controleer eerst dat onder de naam esbenp.prettier-vscode staat. Klik dan op Install.</li>
-<li><strong>Zet de instellingen erin.</strong> Druk Ctrl + Shift + P, typ <strong>settings json</strong> en kies <strong>Open User Settings (JSON)</strong>. Zet de regels hieronder tussen de accolades { }.</li>
+<li><strong>Controleer de naam en klik op Install.</strong> Controleer eerst dat onder de naam <code>esbenp.prettier-vscode</code> staat. Klik dan op Install.</li>
+<li><strong>Zet de instellingen erin.</strong> Druk Ctrl + Shift + P, typ <strong>settings json</strong> en kies <strong>Open User Settings (JSON)</strong>. Zet de regels hieronder tussen de accolades <code>{ }</code>.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">"editor.formatOnSave"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
@@ -62,14 +62,14 @@
 </div>
 <div class="admonition let-op">
 <p class="admonition-title">Staat er al iets in je settings?</p>
-<p>Staan er al regels tussen de accolades { }? Zet dan een komma achter de laatste regel en plak de drie nieuwe regels eronder. Er hoort maar één paar accolades { } in het bestand.</p>
+<p>Staan er al regels tussen de accolades <code>{ }</code>? Zet dan een komma achter de laatste regel en plak de drie nieuwe regels eronder. Er hoort maar één paar accolades <code>{ }</code> in het bestand.</p>
 </div>
 <h2>Waar waren we gebleven?</h2>
 <p class="sub">Elke pagina begint met hetzelfde skelet.</p>
 <ol>
-<li><strong>Typ ! en druk op Tab.</strong> In een leeg bestand dat op .html eindigt. VS Code typt het skelet voor je.</li>
-<li><strong>In de head zet je informatie.</strong> De <code>&lt;title&gt;</code> voor het tabblad, en de koppeling naar je CSS. style.css staat in dezelfde map.</li>
-<li><strong>In de body zet je de inhoud.</strong> Alles wat de bezoeker moet zien staat tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>.</li>
+<li><strong>Typ <code>!</code> en druk op Tab.</strong> In een leeg bestand dat op <code>.html</code> eindigt. VS Code typt het skelet voor je.</li>
+<li><strong>In de <code>&lt;head&gt;</code> zet je informatie.</strong> De <code>&lt;title&gt;</code> voor het tabblad, en de koppeling naar je CSS. <code>style.css</code> staat in dezelfde map.</li>
+<li><strong>In de <code>&lt;body&gt;</code> zet je de inhoud.</strong> Alles wat de bezoeker moet zien staat tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="cp">&lt;!DOCTYPE html&gt;</span>
 <span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">"nl"</span><span class="p">&gt;</span>
@@ -85,7 +85,7 @@
 </code></pre></div>
 <div class="admonition let-op">
 <p class="admonition-title">Let op die link-regel</p>
-<p>Zonder die regel in de head doet je style.css helemaal niets. Dit was in module 1 de fout die het vaakst gemaakt werd.</p>
+<p>Zonder die regel in de <code>&lt;head&gt;</code> doet je <code>style.css</code> helemaal niets. Dit was in module 1 de fout die het vaakst gemaakt werd.</p>
 </div>
 <h2>Tags en classes, kort herhaald</h2>
 <p class="bestandsnaam">index.html</p>
@@ -127,8 +127,8 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. A – <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.</strong> Die regel zet je in de head. rel zegt wat voor bestand het is, href zegt waar het staat.</p>
-<p><strong>2. B – <code>.kaart { }</code>.</strong> Een class herken je in CSS aan de punt ervoor. Zonder punt zoekt de browser naar een tag die kaart heet, en die bestaat niet.</p>
+<p><strong>1. A – <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.</strong> Die regel zet je in de <code>&lt;head&gt;</code>. <code>rel</code> zegt wat voor bestand het is, <code>href</code> zegt waar het staat.</p>
+<p><strong>2. B – <code>.kaart { }</code>.</strong> Een class herken je in CSS aan de punt ervoor. Zonder punt zoekt de browser naar een tag die <code>kaart</code> heet, en die bestaat niet.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -137,9 +137,9 @@
 <ol>
 <li>Maak in Documenten een map <code>module2-jouwnaam</code>. Maak daarin de mappen <code>opdracht-1</code> tot en met <code>opdracht-8</code> en de map <code>eindopdracht</code>.</li>
 <li>Open VS Code, kies File &gt; Open Folder en kies <code>module2-jouwnaam</code>.</li>
-<li>Maak in <code>opdracht-1</code> een bestand index.html. Typ ! en druk op Tab.</li>
+<li>Maak in <code>opdracht-1</code> een bestand <code>index.html</code>. Typ <code>!</code> en druk op Tab.</li>
 <li>Zet je naam in de <code>&lt;title&gt;</code>. Maak een <code>&lt;h1&gt;</code> en twee alinea's.</li>
-<li>Maak style.css, koppel hem in de head en geef de body een kleur.</li>
+<li>Maak <code>style.css</code>, koppel hem in de <code>&lt;head&gt;</code> en geef de <code>&lt;body&gt;</code> een kleur.</li>
 <li>Open met Live Server en kijk of je kleur er staat.</li>
 </ol>
 <details class="hint">

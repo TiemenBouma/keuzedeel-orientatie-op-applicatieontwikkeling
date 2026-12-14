@@ -44,8 +44,8 @@
     <h2>Dingen naast elkaar met flexbox</h2>
 <p class="sub">Met één regel CSS zet je blokken naast elkaar.</p>
 <ol>
-<li><strong>Een doos om je blokken.</strong> Zet een div om de elementen die naast elkaar moeten staan. Die div heet de container.</li>
-<li><strong>display: flex op de container.</strong> Niet op de kaarten zelf, maar op de doos eromheen.</li>
+<li><strong>Een doos om je blokken.</strong> Zet een <code>&lt;div&gt;</code> om de elementen die naast elkaar moeten staan. Die <code>&lt;div&gt;</code> heet de container.</li>
+<li><strong><code>display: flex</code> op de container.</strong> Niet op de kaarten zelf, maar op de doos eromheen.</li>
 <li><strong>De kinderen worden items.</strong> Alles wat direct in de container staat, heet een kind van de container. In flexbox noem je die kinderen items. Ze schuiven naast elkaar. De container zelf is de ouder.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaarten"</span><span class="p">&gt;</span>
@@ -71,7 +71,7 @@
 <p class="sub">Flexbox werkt op de items die direct in de container staan.</p>
 <ol>
 <li><strong>Direct erin = item.</strong> De kaarten staan direct in <code>.kaarten</code>. Zij zijn de items en staan naast elkaar.</li>
-<li><strong>Wat dieper staat, verandert niet.</strong> De h2 en de p in een kaart zijn geen items. Die staan nog gewoon onder elkaar.</li>
+<li><strong>Wat dieper staat, verandert niet.</strong> De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> in een kaart zijn geen items. Die staan nog gewoon onder elkaar.</li>
 <li><strong>Vanzelf even hoog.</strong> Items worden even hoog als het hoogste item. Handig voor kaarten met veel en weinig tekst.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">.kaarten is de container, de kaarten zijn de items. De h2 en p in een kaart doen niet mee.</div><iframe class="demo-frame" loading="lazy" title=".kaarten is de container, de kaarten zijn de items. De h2 en p in een kaart doen niet mee." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kaarten{display:flex;gap:10px;border:2px dashed #2965F1;padding:8px;border-radius:8px}.kaart{flex:1;background:#E8EAF6;border:2px solid #E44D26;padding:8px;border-radius:6px}h2{font-size:15px;margin:0 0 4px}p{margin:0;font-size:13px}&lt;/style&gt;
@@ -82,14 +82,14 @@
 </div>
 <details class="check">
 <summary>Check: display: flex</summary>
-<p><strong>1. Waar zet je display: flex?</strong></p>
+<p><strong>1. Waar zet je <code>display: flex</code>?</strong></p>
 <ul>
 <li>A. Op elke kaart</li>
 <li>B. Op de doos om de kaarten</li>
-<li>C. In de head</li>
-<li>D. Op de footer</li>
+<li>C. In de <code>&lt;head&gt;</code></li>
+<li>D. Op de <code>&lt;footer&gt;</code></li>
 </ul>
-<p><strong>2. In een kaart staan een h2 en een p. De doos om de kaarten heeft display: flex. Hoe staan de h2 en de p?</strong></p>
+<p><strong>2. In een kaart staan een <code>&lt;h2&gt;</code> en een <code>&lt;p&gt;</code>. De doos om de kaarten heeft <code>display: flex</code>. Hoe staan de <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code>?</strong></p>
 <ul>
 <li>A. Naast elkaar</li>
 <li>B. Onder elkaar</li>
@@ -99,7 +99,7 @@
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
 <p><strong>1. B – op de doos om de kaarten.</strong> Flex zet je op de ouder, de container. Die zet zijn kinderen naast elkaar. Zet je het op een kaart, dan komt de inhoud van díe kaart naast elkaar.</p>
-<p><strong>2. B – onder elkaar.</strong> Alleen de kaarten zijn items. De h2 en de p staan een laag dieper, dus daar verandert niets.</p>
+<p><strong>2. B – onder elkaar.</strong> Alleen de kaarten zijn items. De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> staan een laag dieper, dus daar verandert niets.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -107,11 +107,11 @@
 <p class="meta">Ongeveer 20 minuten · Je werkt in: <code>opdracht-2</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-1</code> naar <code>opdracht-2</code>.</li>
-<li>Maak op hobbys.html van je lijstje hobby's kaarten: per hobby een div met de class kaart, met daarin een h2 met de naam van de hobby en een p met een zin erover. Maak er minstens vier. Het lijstje mag daarna weg.</li>
-<li>Zet op contact.html je contactgegevens, bijvoorbeeld je mailadres en je stad, in één kaart.</li>
-<li>Zet op alle drie je pagina's een div met class <code>kaarten</code> om je kaarten heen.</li>
-<li>Geef <code>.kaarten</code> in style.css <code>display: flex</code>. Sla op en kijk: staan je kaarten naast elkaar?</li>
-<li>Klik in de DevTools op het label flex achter je div.</li>
+<li>Maak op <code>hobbys.html</code> van je lijstje hobby's kaarten: per hobby een <code>&lt;div&gt;</code> met de class <code>kaart</code>, met daarin een <code>&lt;h2&gt;</code> met de naam van de hobby en een <code>&lt;p&gt;</code> met een zin erover. Maak er minstens vier. Het lijstje mag daarna weg.</li>
+<li>Zet op <code>contact.html</code> je contactgegevens, bijvoorbeeld je mailadres en je stad, in één kaart.</li>
+<li>Zet op alle drie je pagina's een <code>&lt;div&gt;</code> met class <code>kaarten</code> om je kaarten heen.</li>
+<li>Geef <code>.kaarten</code> in <code>style.css</code> <code>display: flex</code>. Sla op en kijk: staan je kaarten naast elkaar?</li>
+<li>Klik in de DevTools op het label <code>flex</code> achter je <code>&lt;div&gt;</code>.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -127,7 +127,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op hobbys.html staan minstens vier hobbykaarten en op contact.html staat een kaart met je contactgegevens. Op alle drie je pagina's staan je kaarten in een div met de class kaarten, en ze staan naast elkaar. Ze plakken nog tegen elkaar aan. Dat los je op in opdracht 3.</p>
+<p>Op <code>hobbys.html</code> staan minstens vier hobbykaarten en op <code>contact.html</code> staat een kaart met je contactgegevens. Op alle drie je pagina's staan je kaarten in een <code>&lt;div&gt;</code> met de class <code>kaarten</code>, en ze staan naast elkaar. Ze plakken nog tegen elkaar aan. Dat los je op in opdracht 3.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Opfrissen</a><a class="volgende" href="blok-3.html">Blok 3 · gap en richting →</a></div>

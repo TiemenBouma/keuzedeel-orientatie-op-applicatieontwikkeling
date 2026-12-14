@@ -42,7 +42,7 @@
     <div class="bloklabel">BLOK 5</div>
     <h2 class="paginatitel">Een tweede pagina</h2>
     <h2>Een site is meer dan één bestand</h2>
-<p class="sub">Elke pagina van je site is een eigen .html-bestand.</p>
+<p class="sub">Elke pagina van je site is een eigen <code>.html</code>-bestand.</p>
 <div class="code"><pre><span></span><code>opdracht-5/
    index.html
    hobbys.html
@@ -50,21 +50,21 @@
    style.css
 </code></pre></div>
 <ol>
-<li><strong>index.html is je startpagina.</strong> Die naam is geen toeval: een browser opent index.html automatisch als eerste.</li>
-<li><strong>Elke pagina een eigen naam:</strong> hobbys.html, contact.html. Allemaal in dezelfde map als je index.html.</li>
-<li><strong>Kleine letters, geen spaties.</strong> Gebruik een streepje: mijn-hobbys.html. Geen accenten, geen hoofdletters en geen tekens als ' of &amp;.</li>
+<li><strong><code>index.html</code> is je startpagina.</strong> Die naam is geen toeval: een browser opent <code>index.html</code> automatisch als eerste.</li>
+<li><strong>Elke pagina een eigen naam:</strong> <code>hobbys.html</code>, <code>contact.html</code>. Allemaal in dezelfde map als je <code>index.html</code>.</li>
+<li><strong>Kleine letters, geen spaties.</strong> Gebruik een streepje: <code>mijn-hobbys.html</code>. Geen accenten, geen hoofdletters en geen tekens als ' of &amp;.</li>
 </ol>
 <div class="admonition tip">
 <p class="admonition-title">Waarom geen spaties?</p>
 <p>In een webadres mag geen spatie staan. De browser maakt van <code>mijn hobbys.html</code> dan <code>mijn%20hobbys.html</code>, en daardoor werken links naar die pagina vaak niet.</p>
 </div>
-<h2>Linken en één style.css</h2>
+<h2>Linken en één <code>style.css</code></h2>
 <p class="sub">Een link naar een pagina van je eigen site is korter dan een link naar een andere website.</p>
 <p class="bestandsnaam">Linken naar je eigen pagina, en naar een andere website</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"hobbys.html"</span><span class="p">&gt;</span>Mijn hobby's<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"https://nu.nl"</span><span class="p">&gt;</span>Het nieuws<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
 </code></pre></div>
-<p class="bestandsnaam">In de head van élke pagina</p>
+<p class="bestandsnaam">In de <code>&lt;head&gt;</code> van élke pagina</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">charset</span><span class="o">=</span><span class="s">"UTF-8"</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Hobby's<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
@@ -72,29 +72,29 @@
 <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
 </code></pre></div>
 <ol>
-<li><strong>Eigen bestand? Alleen de naam.</strong> Staat het bestand in dezelfde map, dan is de bestandsnaam genoeg. Geen https:// en geen www ervoor.</li>
-<li><strong>Wij werken met één style.css.</strong> In deze cursus koppel je één CSS-bestand aan al je pagina's. Verander je een kleur, dan verandert hij meteen op alle pagina's. Het is geen wet: bij een grote site, of als één pagina een heel eigen opmaak krijgt, kun je ook meerdere CSS-bestanden maken.</li>
+<li><strong>Eigen bestand? Alleen de naam.</strong> Staat het bestand in dezelfde map, dan is de bestandsnaam genoeg. Geen <code>https://</code> en geen <code>www</code> ervoor.</li>
+<li><strong>Wij werken met één <code>style.css</code>.</strong> In deze cursus koppel je één CSS-bestand aan al je pagina's. Verander je een kleur, dan verandert hij meteen op alle pagina's. Het is geen wet: bij een grote site, of als één pagina een heel eigen opmaak krijgt, kun je ook meerdere CSS-bestanden maken.</li>
 </ol>
 <details class="check">
 <summary>Check: een tweede pagina</summary>
-<p><strong>1. Hoe link je naar hobbys.html in dezelfde map?</strong></p>
+<p><strong>1. Hoe link je naar <code>hobbys.html</code> in dezelfde map?</strong></p>
 <ul>
 <li>A. <code>href="www.hobbys.html"</code></li>
 <li>B. <code>href="hobbys.html"</code></li>
 <li>C. <code>src="hobbys.html"</code></li>
 <li>D. <code>href="#hobbys"</code></li>
 </ul>
-<p><strong>2. Hoeveel style.css-bestanden heb je nodig voor drie pagina's?</strong></p>
+<p><strong>2. Hoeveel <code>style.css</code>-bestanden heb je nodig voor drie pagina's?</strong></p>
 <ul>
 <li>A. Drie, één per pagina</li>
-<li>B. Eén, gekoppeld in elke head</li>
+<li>B. Eén, gekoppeld in elke <code>&lt;head&gt;</code></li>
 <li>C. Geen enkele</li>
 <li>D. Eén per map</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>href="hobbys.html"</code>.</strong> Voor een bestand in dezelfde map is de naam genoeg. src gebruik je bij een plaatje, niet bij een link. Met een hekje blijf je op dezelfde pagina.</p>
-<p><strong>2. B – één, gekoppeld in elke head.</strong> Je maakt één style.css en zet in elke pagina dezelfde link-regel in de head. Zo zien al je pagina's er hetzelfde uit.</p>
+<p><strong>1. B – <code>href="hobbys.html"</code>.</strong> Voor een bestand in dezelfde map is de naam genoeg. <code>src</code> gebruik je bij een plaatje, niet bij een link. Met een hekje blijf je op dezelfde pagina.</p>
+<p><strong>2. B – één, gekoppeld in elke <code>&lt;head&gt;</code>.</strong> Je maakt één <code>style.css</code> en zet in elke pagina dezelfde link-regel in de <code>&lt;head&gt;</code>. Zo zien al je pagina's er hetzelfde uit.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -102,11 +102,11 @@
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-5</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-4</code> naar <code>opdracht-5</code>.</li>
-<li>Maak een nieuw bestand hobbys.html. Typ ! en druk op Tab.</li>
-<li>Koppel style.css in de head van hobbys.html.</li>
-<li>Zet op hobbys.html een <code>&lt;h1&gt;</code> en je lijstje met drie hobby's.</li>
-<li>Zet op index.html een link naar hobbys.html.</li>
-<li>Zet op hobbys.html een link terug naar index.html.</li>
+<li>Maak een nieuw bestand <code>hobbys.html</code>. Typ <code>!</code> en druk op Tab.</li>
+<li>Koppel <code>style.css</code> in de <code>&lt;head&gt;</code> van <code>hobbys.html</code>.</li>
+<li>Zet op <code>hobbys.html</code> een <code>&lt;h1&gt;</code> en je lijstje met drie hobby's.</li>
+<li>Zet op <code>index.html</code> een link naar <code>hobbys.html</code>.</li>
+<li>Zet op <code>hobbys.html</code> een link terug naar <code>index.html</code>.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -115,7 +115,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Je klikt heen en weer tussen je twee pagina's, en ze hebben allebei dezelfde achtergrondkleur. Is de tweede pagina wit? Dan mist de link-regel in de head.</p>
+<p>Je klikt heen en weer tussen je twee pagina's, en ze hebben allebei dezelfde achtergrondkleur. Is de tweede pagina wit? Dan mist de link-regel in de <code>&lt;head&gt;</code>.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · id en ankerlinks</a><a class="volgende" href="blok-6.html">Blok 6 · Paden →</a></div>

@@ -44,9 +44,9 @@
     <h2>Een foto als achtergrond</h2>
 <p class="sub">Met <code>background-image</code> zet je een plaatje achter je tekst.</p>
 <ol>
-<li><strong>background-image: url().</strong> Tussen de haakjes staat het pad naar je foto, tussen aanhalingstekens.</li>
-<li><strong>Het pad begint bij style.css.</strong> De browser zoekt vanaf je CSS-bestand. style.css staat naast images, dus: <code>images/header.jpg</code>.</li>
-<li><strong>Je tekst staat erbovenop.</strong> De foto ligt achter alles wat in het element staat. Je h1 staat er gewoon overheen.</li>
+<li><strong><code>background-image: url()</code>.</strong> Tussen de haakjes staat het pad naar je foto, tussen aanhalingstekens.</li>
+<li><strong>Het pad begint bij <code>style.css</code>.</strong> De browser zoekt vanaf je CSS-bestand. <code>style.css</code> staat naast <code>images</code>, dus: <code>images/header.jpg</code>.</li>
+<li><strong>Je tekst staat erbovenop.</strong> De foto ligt achter alles wat in het element staat. Je <code>&lt;h1&gt;</code> staat er gewoon overheen.</li>
 </ol>
 <div class="code"><pre><span></span><code>opdracht-5/
    index.html
@@ -104,7 +104,7 @@
 </div>
 <details class="check">
 <summary>Check: achtergrondfoto</summary>
-<p><strong>1. style.css en de map images staan naast elkaar. Wat is goed?</strong></p>
+<p><strong>1. <code>style.css</code> en de map <code>images</code> staan naast elkaar. Wat is goed?</strong></p>
 <ul>
 <li>A. <code>url("header.jpg")</code></li>
 <li>B. <code>url("images/header.jpg")</code></li>
@@ -120,8 +120,8 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>url("images/header.jpg")</code>.</strong> Het pad begint bij style.css. Vanaf daar ga je de map images in. src gebruik je bij <code>&lt;img&gt;</code>, niet in je CSS.</p>
-<p><strong>2. A – <code>background-size: cover;</code></strong> cover maakt de foto zo groot dat het hele vlak bedekt is. repeat zet hem juist als tegels naast elkaar, en cover is geen kleur.</p>
+<p><strong>1. B – <code>url("images/header.jpg")</code>.</strong> Het pad begint bij <code>style.css</code>. Vanaf daar ga je de map <code>images</code> in. <code>src</code> gebruik je bij <code>&lt;img&gt;</code>, niet in je CSS.</p>
+<p><strong>2. A – <code>background-size: cover;</code></strong> <code>cover</code> maakt de foto zo groot dat het hele vlak bedekt is. <code>repeat</code> zet hem juist als tegels naast elkaar, en <code>cover</code> is geen kleur.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -129,10 +129,10 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-5</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-4</code> naar <code>opdracht-5</code>.</li>
-<li>Zet een brede foto in images, bijvoorbeeld van unsplash.com. Noem hem header.jpg.</li>
-<li>Geef je header een background-image met het pad naar die foto.</li>
+<li>Zet een brede foto in <code>images</code>, bijvoorbeeld van unsplash.com. Noem hem <code>header.jpg</code>.</li>
+<li>Geef je <code>&lt;header&gt;</code> een <code>background-image</code> met het pad naar die foto.</li>
 <li>Voeg <code>background-size: cover</code> en <code>background-position: center</code> toe.</li>
-<li>Geef je header <code>padding: 60px 20px</code>, zodat de foto ruimte krijgt.</li>
+<li>Geef je <code>&lt;header&gt;</code> <code>padding: 60px 20px</code>, zodat de foto ruimte krijgt.</li>
 <li>Zie je geen foto? Kijk met F12 in de Console naar een rode 404.</li>
 </ol>
 <details class="hint">

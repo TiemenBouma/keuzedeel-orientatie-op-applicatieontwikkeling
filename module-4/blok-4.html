@@ -41,13 +41,13 @@
   <article>
     <div class="bloklabel">BLOK 4</div>
     <h2 class="paginatitel">justify-content</h2>
-    <h2>Items verdelen met justify-content</h2>
-<p class="sub">Met justify-content bepaal je waar de lege ruimte in de rij komt.</p>
+    <h2>Items verdelen met <code>justify-content</code></h2>
+<p class="sub">Met <code>justify-content</code> bepaal je waar de lege ruimte in de rij komt.</p>
 <ol>
-<li><strong>flex-start:</strong> alles links. Dit is de standaard.</li>
-<li><strong>center:</strong> alles in het midden.</li>
-<li><strong>flex-end:</strong> alles rechts.</li>
-<li><strong>space-between:</strong> eerste links, laatste rechts, de rest gelijk verdeeld ertussen.</li>
+<li><strong><code>flex-start</code>:</strong> alles links. Dit is de standaard.</li>
+<li><strong><code>center</code>:</strong> alles in het midden.</li>
+<li><strong><code>flex-end</code>:</strong> alles rechts.</li>
+<li><strong><code>space-between</code>:</strong> eerste links, laatste rechts, de rest gelijk verdeeld ertussen.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Dezelfde drie items met vier waarden van justify-content</div><iframe class="demo-frame" loading="lazy" title="Dezelfde drie items met vier waarden van justify-content" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:6px;background:#f6f7fc;border:1px dashed #b8bddc;border-radius:6px;padding:6px;margin-bottom:8px}.r div{background:#2965F1;color:#fff;width:34px;text-align:center;border-radius:4px;padding:3px 0}small{display:block;font-family:Consolas,monospace;font-size:12px;color:#5b6075;margin-bottom:2px}&lt;/style&gt;
 &lt;small&gt;flex-start&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;justify-content:flex-start&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;
@@ -58,11 +58,11 @@
 <p class="admonition-title">Alleen als er ruimte over is</p>
 <p>Vullen je items de hele rij al, dan valt er niets te verdelen. Dan zie je geen verschil.</p>
 </div>
-<h2>justify-content in je site</h2>
+<h2><code>justify-content</code> in je site</h2>
 <p class="sub">Twee waarden die je vaak ziet.</p>
 <ol>
-<li><strong>space-between.</strong> Het eerste item helemaal links, het laatste helemaal rechts. Goed voor een naam links en een menu rechts.</li>
-<li><strong>center.</strong> Alles in het midden. Bijvoorbeeld een rij knoppen of één kaart.</li>
+<li><strong><code>space-between</code>.</strong> Het eerste item helemaal links, het laatste helemaal rechts. Goed voor een naam links en een menu rechts.</li>
+<li><strong><code>center</code>.</strong> Alles in het midden. Bijvoorbeeld een rij knoppen of één kaart.</li>
 <li><strong>Op de container.</strong> Ook <code>justify-content</code> zet je op de doos met <code>display: flex</code>.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">footer</span><span class="w"> </span><span class="p">{</span>
@@ -74,27 +74,27 @@
 &lt;footer&gt;&lt;span&gt;sam@mail.nl&lt;/span&gt;&lt;span&gt;Utrecht&lt;/span&gt;&lt;span&gt;© 2026 Sam Jansen&lt;/span&gt;&lt;/footer&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Probeer het met de flex-knop</p>
-<p>Klik bij Styles op het icoontje naast <code>display: flex</code>. Klik op de knoppen bij justify-content en kijk wat er gebeurt.</p>
+<p>Klik bij Styles op het icoontje naast <code>display: flex</code>. Klik op de knoppen bij <code>justify-content</code> en kijk wat er gebeurt.</p>
 </div>
 <details class="check">
 <summary>Check: justify-content</summary>
 <p><strong>1. Je wilt je naam links en je menu rechts. Welke waarde kies je?</strong></p>
 <ul>
-<li>A. center</li>
-<li>B. flex-start</li>
-<li>C. space-between</li>
-<li>D. flex-end</li>
+<li>A. <code>center</code></li>
+<li>B. <code>flex-start</code></li>
+<li>C. <code>space-between</code></li>
+<li>D. <code>flex-end</code></li>
 </ul>
-<p><strong>2. Waar zet je justify-content?</strong></p>
+<p><strong>2. Waar zet je <code>justify-content</code>?</strong></p>
 <ul>
 <li>A. Op de container</li>
 <li>B. Op elk item</li>
 <li>C. In de HTML</li>
-<li>D. Bij :hover</li>
+<li>D. Bij <code>:hover</code></li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. C – space-between.</strong> De lege ruimte komt tussen de items. Het eerste gaat helemaal naar links, het laatste helemaal naar rechts. Bij flex-start staan ze allebei links, bij flex-end allebei rechts.</p>
+<p><strong>1. C – <code>space-between</code>.</strong> De lege ruimte komt tussen de items. Het eerste gaat helemaal naar links, het laatste helemaal naar rechts. Bij <code>flex-start</code> staan ze allebei links, bij <code>flex-end</code> allebei rechts.</p>
 <p><strong>2. A – op de container.</strong> Alles wat de rij regelt, zet je op de container: <code>display: flex</code>, <code>gap</code> en <code>justify-content</code>.</p>
 </details>
 </details>
@@ -103,11 +103,11 @@
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-4</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-3</code> naar <code>opdracht-4</code>.</li>
-<li>Probeer in de DevTools met de flex-knop alle waarden van justify-content op je footer.</li>
-<li>Kies de waarde die de drie onderdelen van je footer over de hele breedte verdeelt. Typ die over in style.css.</li>
+<li>Probeer in de DevTools met de flex-knop alle waarden van <code>justify-content</code> op je <code>&lt;footer&gt;</code>.</li>
+<li>Kies de waarde die de drie onderdelen van je <code>&lt;footer&gt;</code> over de hele breedte verdeelt. Typ die over in <code>style.css</code>.</li>
 <li>Zet de kaarten in <code>.kaarten</code> in het midden van de rij.</li>
-<li>Kijk op contact.html: je ene kaart staat nu in het midden.</li>
-<li>Kijk op index.html. Je kaarten zijn nog maar zo breed als hun tekst, dus er is ruimte over in de rij. Daarom schuiven ze ook hier naar het midden. In opdracht 6 maak je je kaarten breder.</li>
+<li>Kijk op <code>contact.html</code>: je ene kaart staat nu in het midden.</li>
+<li>Kijk op <code>index.html</code>. Je kaarten zijn nog maar zo breed als hun tekst, dus er is ruimte over in de rij. Daarom schuiven ze ook hier naar het midden. In opdracht 6 maak je je kaarten breder.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -119,7 +119,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>De drie onderdelen in je footer zijn verdeeld over de hele breedte. De kaart op je contactpagina staat in het midden.</p>
+<p>De drie onderdelen in je <code>&lt;footer&gt;</code> zijn verdeeld over de hele breedte. De kaart op je contactpagina staat in het midden.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · gap en richting</a><a class="volgende" href="blok-5.html">Blok 5 · align-items →</a></div>

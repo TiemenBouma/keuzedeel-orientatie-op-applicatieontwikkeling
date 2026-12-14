@@ -44,9 +44,9 @@
     <h2>Een element vinden</h2>
 <p class="sub">Eerst zoek je op je pagina het element dat je wilt veranderen.</p>
 <ol>
-<li><strong>Geef het element een id.</strong> In je HTML geef je het element een id, bijvoorbeeld &lt;p id="melding"&gt;. Een id mag maar één keer op een pagina staan.</li>
-<li><strong>Zoek het met querySelector.</strong> document.querySelector("#melding") zoekt op de pagina het element met die id. Je gebruikt dezelfde selector als in CSS: # voor een id.</li>
-<li><strong>Bewaar het in een const.</strong> Je zet het gevonden element in een const. Dan hoef je het maar één keer te zoeken en kun je de naam steeds gebruiken.</li>
+<li><strong>Geef het element een <code>id</code>.</strong> In je HTML geef je het element een <code>id</code>, bijvoorbeeld <code>&lt;p id="melding"&gt;</code>. Een <code>id</code> mag maar één keer op een pagina staan.</li>
+<li><strong>Zoek het met <code>querySelector</code>.</strong> <code>document.querySelector("#melding")</code> zoekt op de pagina het element met die <code>id</code>. Je gebruikt dezelfde selector als in CSS: <code>#</code> voor een <code>id</code>.</li>
+<li><strong>Bewaar het in een <code>const</code>.</strong> Je zet het gevonden element in een <code>const</code>. Dan hoef je het maar één keer te zoeken en kun je de naam steeds gebruiken.</li>
 </ol>
 <p class="bestandsnaam">spel.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">p</span> <span class="na">id</span><span class="o">=</span><span class="s">"melding"</span><span class="p">&gt;</span>Ik denk aan een getal.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
@@ -77,24 +77,24 @@ small{color:#5b6075}
 &lt;/style&gt;&lt;div class=&quot;cl&quot;&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#2965F1&quot;&gt;document&lt;/code&gt;&lt;span style=&quot;color:#2965F1&quot;&gt;de hele pagina&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#E44D26&quot;&gt;.querySelector&lt;/code&gt;&lt;span style=&quot;color:#E44D26&quot;&gt;zoek een element&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#1E8E4E&quot;&gt;(&quot;#melding&quot;)&lt;/code&gt;&lt;span style=&quot;color:#1E8E4E&quot;&gt;met deze selector&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Lees de regel van links naar rechts</p>
-<p>In gewone taal staat er: zoek in de pagina het element met de id melding.</p>
+<p>In gewone taal staat er: zoek in de pagina het element met de <code>id</code> <code>melding</code>.</p>
 <p><strong>Wat betekent de punt?</strong> De punt betekent: gebruik iets wat hierbij hoort. Links van de punt staat het ding. Rechts van de punt staat wat je van dat ding gebruikt.</p>
 <p><strong>Voorbeeld 1</strong></p>
 <div class="code"><pre><span></span><code><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#melding"</span><span class="p">);</span>
 </code></pre></div>
-<p>Links van de punt staat document, dus de pagina. Rechts van de punt staat querySelector. Dat is een functie die bij de pagina hoort. Samen betekent het: zoek in de pagina het element met de id melding.</p>
+<p>Links van de punt staat <code>document</code>, dus de pagina. Rechts van de punt staat <code>querySelector</code>. Dat is een functie die bij de pagina hoort. Samen betekent het: zoek in de pagina het element met de <code>id</code> <code>melding</code>.</p>
 <p><strong>Voorbeeld 2</strong></p>
 <div class="code"><pre><span></span><code><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">melding</span><span class="p">);</span>
 </code></pre></div>
-<p>Links van de punt staat console, dus de Console in je browser. Rechts van de punt staat log. Dat is een functie die bij de Console hoort. Samen betekent het: schrijf melding op in de Console.</p>
-<p>Je kunt de punt dus lezen als "van", maar dan van rechts naar links: console.log is de log van de Console.</p>
+<p>Links van de punt staat <code>console</code>, dus de Console in je browser. Rechts van de punt staat <code>log</code>. Dat is een functie die bij de Console hoort. Samen betekent het: schrijf <code>melding</code> op in de Console.</p>
+<p>Je kunt de punt dus lezen als "van", maar dan van rechts naar links: <code>console.log</code> is de <code>log</code> van de Console.</p>
 </div>
 <h2>De tekst veranderen</h2>
-<p class="sub">Met textContent zet je nieuwe tekst in een element.</p>
+<p class="sub">Met <code>textContent</code> zet je nieuwe tekst in een element.</p>
 <ol>
-<li><strong>textContent is de tekst.</strong> melding.textContent is de tekst die in het element staat.</li>
-<li><strong>Een nieuwe tekst met =.</strong> Met = geef je het element een nieuwe tekst. De oude tekst verdwijnt.</li>
-<li><strong>Je HTML-bestand verandert niet.</strong> JavaScript verandert de pagina in je browser. In spel.html in VS Code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel.</li>
+<li><strong><code>textContent</code> is de tekst.</strong> <code>melding.textContent</code> is de tekst die in het element staat.</li>
+<li><strong>Een nieuwe tekst met <code>=</code>.</strong> Met <code>=</code> geef je het element een nieuwe tekst. De oude tekst verdwijnt.</li>
+<li><strong>Je HTML-bestand verandert niet.</strong> JavaScript verandert de pagina in je browser. In <code>spel.html</code> in VS Code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">melding</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#melding"</span><span class="p">);</span>
@@ -118,40 +118,40 @@ small{color:#5b6075}
 &lt;div&gt;&lt;p class=&quot;label&quot;&gt;Met JavaScript&lt;/p&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;p&gt;&lt;b&gt;Raad maar!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">null in de Console?</p>
-<p>Staat er null of een rode fout met null erin? Dan heeft querySelector niets gevonden. Kijk of de id in je HTML precies hetzelfde is, en of je het hekje # niet bent vergeten.</p>
+<p>Staat er <code>null</code> of een rode fout met <code>null</code> erin? Dan heeft <code>querySelector</code> niets gevonden. Kijk of de <code>id</code> in je HTML precies hetzelfde is, en of je het hekje <code>#</code> niet bent vergeten.</p>
 </div>
 <details class="check">
 <summary>Check: vind en verander</summary>
-<p><strong>1. Welke regel vindt het element &lt;p id="uitslag"&gt;?</strong></p>
+<p><strong>1. Welke regel vindt het element <code>&lt;p id="uitslag"&gt;</code>?</strong></p>
 <ul>
 <li>A. <code>document.querySelector("uitslag");</code></li>
 <li>B. <code>document.querySelector("#uitslag");</code></li>
 <li>C. <code>document.querySelector(".uitslag");</code></li>
 <li>D. <code>document.find("#uitslag");</code></li>
 </ul>
-<p><strong>2. Wat doet melding.textContent = "Hoger!"; ?</strong></p>
+<p><strong>2. Wat doet <code>melding.textContent = "Hoger!";</code>?</strong></p>
 <ul>
 <li>A. Het schrijft Hoger! in de Console</li>
 <li>B. Het zet Hoger! in het element op de pagina</li>
-<li>C. Het past spel.html aan in VS Code</li>
-<li>D. Het maakt een nieuwe p</li>
+<li>C. Het past <code>spel.html</code> aan in VS Code</li>
+<li>D. Het maakt een nieuwe <code>&lt;p&gt;</code></li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>document.querySelector("#uitslag");</code>.</strong> Voor een id zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag uitslag, en met een punt naar een class. find bestaat niet: dan krijg je een rode fout.</p>
-<p><strong>2. B – Het zet Hoger! in het element op de pagina.</strong> textContent is de tekst in het element. Met = komt er Hoger! te staan, op de pagina in je browser. Je bestand in VS Code verandert niet. In de Console schrijf je met console.log, en er komt geen nieuw element bij.</p>
+<p><strong>1. B – <code>document.querySelector("#uitslag");</code>.</strong> Voor een id zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag <code>uitslag</code>, en met een punt naar een class. <code>find</code> bestaat niet: dan krijg je een rode fout.</p>
+<p><strong>2. B – Het zet Hoger! in het element op de pagina.</strong> <code>textContent</code> is de tekst in het element. Met <code>=</code> komt er Hoger! te staan, op de pagina in je browser. Je bestand in VS Code verandert niet. In de Console schrijf je met <code>console.log</code>, en er komt geen nieuw element bij.</p>
 </details>
 </details>
 <div class="admonition opdracht">
 <p class="admonition-title">3. Zet tekst op je pagina met JavaScript</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-3</code></p>
 <ol>
-<li>Kopieer alle bestanden en mappen uit opdracht-2 naar opdracht-3. Haal in script.js de oefenregels van opdracht 2 weg, behalve geheim en pogingen.</li>
-<li>Zet in de main van spel.html een div met de class kaart. Zet daar je h2 in, en een p met de tekst Ik denk aan een getal van 1 tot 100.</li>
-<li>Zet daaronder in de kaart een lege p met de id melding.</li>
-<li>Zoek in script.js dat element op en bewaar het in een const.</li>
-<li>Zet met textContent een tekst in je melding, bijvoorbeeld Succes!</li>
-<li>Kijk in de DevTools bij Elements: staat de tekst in je p? Kijk daarna in VS Code in spel.html: staat hij daar ook?</li>
+<li>Kopieer alle bestanden en mappen uit <code>opdracht-2</code> naar <code>opdracht-3</code>. Haal in <code>script.js</code> de oefenregels van opdracht 2 weg, behalve <code>geheim</code> en <code>pogingen</code>.</li>
+<li>Zet in de <code>&lt;main&gt;</code> van <code>spel.html</code> een <code>&lt;div&gt;</code> met de class <code>kaart</code>. Zet daar je <code>&lt;h2&gt;</code> in, en een <code>&lt;p&gt;</code> met de tekst Ik denk aan een getal van 1 tot 100.</li>
+<li>Zet daaronder in de kaart een lege <code>&lt;p&gt;</code> met de <code>id</code> <code>melding</code>.</li>
+<li>Zoek in <code>script.js</code> dat element op en bewaar het in een <code>const</code>.</li>
+<li>Zet met <code>textContent</code> een tekst in je melding, bijvoorbeeld Succes!</li>
+<li>Kijk in de DevTools bij Elements: staat de tekst in je <code>&lt;p&gt;</code>? Kijk daarna in VS Code in <code>spel.html</code>: staat hij daar ook?</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -161,7 +161,7 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op spel.html staat in je melding de tekst die je in script.js hebt gezet. In spel.html in VS Code is de p nog leeg. Er staan geen rode fouten in de Console.</p>
+<p>Op <code>spel.html</code> staat in je melding de tekst die je in <code>script.js</code> hebt gezet. In <code>spel.html</code> in VS Code is de <code>&lt;p&gt;</code> nog leeg. Er staan geen rode fouten in de Console.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · Variabelen</a><a class="volgende" href="blok-4.html">Blok 4 · Een knop die werkt →</a></div>

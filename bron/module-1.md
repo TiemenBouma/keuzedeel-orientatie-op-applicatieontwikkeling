@@ -36,14 +36,14 @@ Elk blok werkt hetzelfde: eerst de **uitleg**, dan een **check** om te kijken of
 | Blok | Onderwerp |
 |---|---|
 | 1 | Aan de slag: VS Code en Live Server installeren |
-| 2 | Tags: h1, h2, p |
-| 3 | Het skelet: head en body |
+| 2 | Tags: `<h1>`, `<h2>`, `<p>` |
+| 3 | Het skelet: `<head>` en `<body>` |
 | 4 | Koppen en lijstjes |
 | 5 | Links en plaatjes |
 | 6 | CSS koppelen |
 | 7 | Selectors: tagnaam en class |
 | 8 | Kleur en tekst |
-| 9 | Boxmodel: padding, border en margin |
+| 9 | Boxmodel: `padding`, `border` en `margin` |
 
 ### Eén map per opdracht
 
@@ -128,7 +128,7 @@ Hiermee zie je meteen wat je typt, zonder steeds te verversen.
 5. **Klik op Install.** Klaar. Je hoeft niets in te stellen.
 
 !!! onthoud "Zo start je Live Server"
-    Rechtsklik op je bestand index.html en kies **Open with Live Server**. Je pagina opent in je standaardbrowser en ververst zichzelf zodra je opslaat met Ctrl + S.
+    Rechtsklik op je bestand `index.html` en kies **Open with Live Server**. Je pagina opent in je standaardbrowser en ververst zichzelf zodra je opslaat met Ctrl + S.
 
 ## Stap 3: Een vaste plek voor je werk
 
@@ -184,8 +184,8 @@ Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op d
     2. Klik bovenin op **Nieuwe map**. Noem hem `module1-` met je eigen naam erachter en druk op Enter.
     3. Klik één keer op je nieuwe map en daarna op **Map selecteren**. Vraagt VS Code of je de makers vertrouwt? Klik op **Yes, I trust the authors**.
     4. Maak met New Folder de mappen `opdracht-1` tot en met `opdracht-9` en de map `eindopdracht`.
-    5. Klik op `opdracht-1` en maak met New File het bestand index.html. Typ de regel uit de codehint en sla op met Ctrl + S.
-    6. Rechtsklik op index.html > Open with Live Server.
+    5. Klik op `opdracht-1` en maak met New File het bestand `index.html`. Typ de regel uit de codehint en sla op met Ctrl + S.
+    6. Rechtsklik op `index.html` > Open with Live Server.
 
     ??? hint "Codehint"
         ```html
@@ -193,7 +193,7 @@ Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op d
         ```
 
     !!! klaar "Klaar als..."
-        Links in VS Code zie je `module1-jouwnaam` met 10 mappen erin, en index.html staat in `opdracht-1`. In je browser zie je de tekst 'Hallo, ik ben ...'. Verander de tekst, sla op, en kijk of de pagina meteen verandert.
+        Links in VS Code zie je `module1-jouwnaam` met 10 mappen erin, en `index.html` staat in `opdracht-1`. In je browser zie je de tekst 'Hallo, ik ben ...'. Verander de tekst, sla op, en kijk of de pagina meteen verandert.
 
 === blok-2 | Tags
 ## HTML werkt met tags
@@ -214,7 +214,7 @@ Met een tag vertel je de browser wat voor soort tekst het is, bijvoorbeeld een k
 | Tag | Wat is het? | Voorbeeld |
 |---|---|---|
 | `<h1>` | Een grote kop. Gebruik je één keer, voor je naam bovenaan. | `<h1>Sam Jansen</h1>` |
-| `<p>` | Een stukje tekst, een alinea. p staat voor paragraph. | `<p>Ik woon in Utrecht.</p>` |
+| `<p>` | Een stukje tekst, een alinea. `<p>` staat voor paragraph. | `<p>Ik woon in Utrecht.</p>` |
 | `<h2>` | Een kleinere kop, voor een kopje boven een stukje tekst. | `<h2>Mijn hobby's</h2>` |
 
 ```html
@@ -249,13 +249,13 @@ Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg
     ??? antwoord "Bekijk de antwoorden"
         **1. A – `</h1>`.** De sluittag is dezelfde tag als de openingstag, maar met een schuine streep erin.
 
-        **2. B – `<h2>`.** h1 is de grootste kop en gebruik je één keer, bovenaan. Daaronder gebruik je h2. h6 bestaat wel, maar is de kleinste. `<kop>` bestaat niet.
+        **2. B – `<h2>`.** `<h1>` is de grootste kop en gebruik je één keer, bovenaan. Daaronder gebruik je `<h2>`. `<h6>` bestaat wel, maar is de kleinste. `<kop>` bestaat niet.
 
 !!! opdracht "2. Je eerste tekst op de pagina"
     Ongeveer 5 minuten · Je werkt in: `opdracht-2`
     {: .meta}
 
-    1. Maak in je map `opdracht-2` een nieuw bestand index.html.
+    1. Maak in je map `opdracht-2` een nieuw bestand `index.html`.
     2. Maak een `<h1>` met je eigen naam erin.
     3. Zet daaronder een `<p>` met een zin over jezelf.
     4. Maak nog een `<p>` met je favoriete game of sport.
@@ -304,14 +304,14 @@ Deze onderdelen staan op elke website ter wereld.
 | `<body>` | Alles wat de bezoeker **wel** ziet. |
 
 !!! onthoud "Het skelet in één keer typen"
-    Typ in een leeg .html-bestand een uitroepteken (!) en druk op Tab. Het hele skelet verschijnt vanzelf.
+    Typ in een leeg `.html`-bestand een uitroepteken (`!`) en druk op Tab. Het hele skelet verschijnt vanzelf.
 
 ## Head of body: waar hoort het?
 
 Het verschil zie je meteen in de browser.
 {: .sub}
 
-| In de head | In de body |
+| In de `<head>` | In de `<body>` |
 |---|---|
 | De titel van het tabblad. In blok 6 zet je hier ook de koppeling naar je CSS-bestand. | Al je tekst, koppen, lijstjes, links en plaatjes. |
 | `<title>Sam Jansen</title>` | `<h1>Sam Jansen</h1>` |
@@ -325,31 +325,31 @@ Het verschil zie je meteen in de browser.
 ??? check "Check: het skelet"
     **1. Waar zet je de tekst die de bezoeker moet zien?**
 
-    - A. In de head
-    - B. In de body
-    - C. In de title
-    - D. In de meta
+    - A. In de `<head>`
+    - B. In de `<body>`
+    - C. In de `<title>`
+    - D. In de `<meta>`
 
     **2. Wat typ je voor het skelet in VS Code?**
 
-    - A. ? en Tab
-    - B. ! en Tab
-    - C. # en Tab
-    - D. * en Tab
+    - A. `?` en Tab
+    - B. `!` en Tab
+    - C. `#` en Tab
+    - D. `*` en Tab
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – in de body.** In de head staat alleen informatie over de pagina, zoals de titel van het tabblad.
+        **1. B – in de `<body>`.** In de `<head>` staat alleen informatie over de pagina, zoals de titel van het tabblad.
 
-        **2. B – ! en dan Tab.** Dit werkt alleen in een leeg bestand dat op .html eindigt.
+        **2. B – `!` en dan Tab.** Dit werkt alleen in een leeg bestand dat op `.html` eindigt.
 
 !!! opdracht "3. Zet je pagina netjes in het skelet"
     Ongeveer 5 minuten · Je werkt in: `opdracht-3`
     {: .meta}
 
-    1. Maak in je map `opdracht-3` een leeg bestand index.html.
+    1. Maak in je map `opdracht-3` een leeg bestand `index.html`.
     2. Typ een uitroepteken en druk op Tab.
     3. Zet tussen `<title>` en `</title>` jouw naam.
-    4. Open je index.html uit `opdracht-2`. Daar maakte je in blok 2 je `<h1>` en twee keer een `<p>`. Kopieer die regels.
+    4. Open je `index.html` uit `opdracht-2`. Daar maakte je in blok 2 je `<h1>` en twee keer een `<p>`. Kopieer die regels.
     5. Plak ze in je nieuwe bestand tussen `<body>` en `</body>`. Sla op met Ctrl + S.
     6. Open met Live Server en kijk naar het tabblad bovenin je browser.
 
@@ -381,8 +381,8 @@ Het verschil zie je meteen in de browser.
 Zo krijgt je pagina structuur.
 {: .sub}
 
-1. **Koppen: h1 tot en met h6.** h1 is de grootste, h6 de kleinste. Gebruik h1 voor de titel van je pagina en h2 voor de kopjes daaronder.
-2. **Lijstje: ul met li erin.** De `<ul>` is de lijst zelf. Elke `<li>` is één regel met een bolletje ervoor.
+1. **Koppen: `<h1>` tot en met `<h6>`.** `<h1>` is de grootste, `<h6>` de kleinste. Gebruik `<h1>` voor de titel van je pagina en `<h2>` voor de kopjes daaronder.
+2. **Lijstje: `<ul>` met `<li>` erin.** De `<ul>` is de lijst zelf. Elke `<li>` is één regel met een bolletje ervoor.
 3. **Nummers in plaats van bolletjes?** Gebruik dan `<ol>` in plaats van `<ul>`. De `<li>`-regels erin verander je niet.
 
 ```html
@@ -406,7 +406,7 @@ Zo krijgt je pagina structuur.
 ```
 
 !!! tip "Engelse woorden"
-    ul staat voor *unordered list* (lijst zonder volgorde), ol voor *ordered list* (lijst met volgorde), li voor *list item* (regel van de lijst).
+    `<ul>` staat voor *unordered list* (lijst zonder volgorde), `<ol>` voor *ordered list* (lijst met volgorde), `<li>` voor *list item* (regel van de lijst).
 
 ??? check "Check: koppen en lijstjes"
     **1. Welke tag maakt een lijstje met bolletjes?**
@@ -416,7 +416,7 @@ Zo krijgt je pagina structuur.
     - C. `<ul>`
     - D. `<list>`
 
-    **2. Onder je h1 wil je een kopje zetten. Welke tag gebruik je?**
+    **2. Onder je `<h1>` wil je een kopje zetten. Welke tag gebruik je?**
 
     - A. `<h0>`
     - B. `<h2>`
@@ -426,14 +426,14 @@ Zo krijgt je pagina structuur.
     ??? antwoord "Bekijk de antwoorden"
         **1. C – `<ul>`.** `<ul>` is de lijst met bolletjes. `<ol>` geeft nummers. `<li>` is één regel in de lijst, niet de lijst zelf. `<list>` bestaat niet.
 
-        **2. B – `<h2>`.** Onder de h1 komen de h2's. `<h0>` bestaat niet: de koppen gaan van h1 tot en met h6. `<head>` is het deel van je pagina dat je niet ziet. `<li>` is een regel in een lijstje.
+        **2. B – `<h2>`.** Onder de `<h1>` komen de `<h2>`'s. `<h0>` bestaat niet: de koppen gaan van `<h1>` tot en met `<h6>`. `<head>` is het deel van je pagina dat je niet ziet. `<li>` is een regel in een lijstje.
 
 !!! opdracht "4. Koppen en lijstjes"
     Ongeveer 5 minuten · Je werkt in: `opdracht-4`
     {: .meta}
 
-    1. Maak in je map `opdracht-4` een nieuw index.html: ! en dan Tab.
-    2. Kopieer uit je index.html in `opdracht-3` alles tussen `<body>` en `</body>`. Plak het in je nieuwe bestand tussen `<body>` en `</body>`.
+    1. Maak in je map `opdracht-4` een nieuw `index.html`: `!` en dan Tab.
+    2. Kopieer uit je `index.html` in `opdracht-3` alles tussen `<body>` en `</body>`. Plak het in je nieuwe bestand tussen `<body>` en `</body>`.
     3. Zet onder je alinea's een `<h2>` met Mijn hobby's.
     4. Zet daaronder een lijstje met bolletjes met drie hobby's.
     5. Zet er nog een `<h2>` onder met een eigen kopje, bijvoorbeeld Dit wil ik leren.
@@ -448,7 +448,7 @@ Zo krijgt je pagina structuur.
         ```
 
     !!! klaar "Klaar als..."
-        Je pagina heeft een h1, je tekst, een kopje met een lijstje met bolletjes en een kopje met een lijstje met nummers.
+        Je pagina heeft een `<h1>`, je tekst, een kopje met een lijstje met bolletjes en een kopje met een lijstje met nummers.
 
 === blok-5 | Links en plaatjes
 ## Links en plaatjes
@@ -471,7 +471,7 @@ Deze twee tags hebben extra informatie nodig. Die extra informatie heet een **at
 ```
 
 !!! let-op "Let op: dezelfde map"
-    Je foto moet in dezelfde map staan als je index.html. Staat hij ergens anders, dan blijft de plek op je pagina leeg.
+    Je foto moet in dezelfde map staan als je `index.html`. Staat hij ergens anders, dan blijft de plek op je pagina leeg.
 
 !!! tip "Waarom alt-tekst?"
     Blinde bezoekers laten de tekst voorlezen door hun computer. En als je foto kapot is, zie je de alt-tekst staan.
@@ -479,10 +479,10 @@ Deze twee tags hebben extra informatie nodig. Die extra informatie heet een **at
 ??? check "Check: links en plaatjes"
     **1. Wat hoort er bij `<img>` om het plaatje te vinden?**
 
-    - A. href
-    - B. src
-    - C. link
-    - D. file
+    - A. `href`
+    - B. `src`
+    - C. `link`
+    - D. `file`
 
     **2. Welke regel maakt een link die werkt?**
 
@@ -492,9 +492,9 @@ Deze twee tags hebben extra informatie nodig. Die extra informatie heet een **at
     - D. `<link href="https://nu.nl">Nieuws</link>`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – src.** src betekent source, oftewel bron. href gebruik je bij een link, niet bij een plaatje. link en file bestaan niet als attribuut van `<img>`.
+        **1. B – `src`.** `src` betekent source, oftewel bron. `href` gebruik je bij een link, niet bij een plaatje. `link` en `file` bestaan niet als attribuut van `<img>`.
 
-        **2. B.** Een link is een `<a>` met het adres in `href`. Bij A staat src: dat is voor plaatjes. Bij C mist href, dus de browser weet niet waar hij heen moet. D gebruikt `<link>`: dat is een andere tag, die zet je in blok 6 in de head om je CSS te koppelen.
+        **2. B.** Een link is een `<a>` met het adres in `href`. Bij A staat `src`: dat is voor plaatjes. Bij C mist `href`, dus de browser weet niet waar hij heen moet. D gebruikt `<link>`: dat is een andere tag, die zet je in blok 6 in de `<head>` om je CSS te koppelen.
 
 !!! opdracht "5. Een link en een foto"
     Ongeveer 10 minuten · Je werkt in: `opdracht-5`
@@ -545,8 +545,8 @@ HTML zegt **wat** er staat. CSS zegt **hoe** het eruitziet.
 Je CSS komt in een apart bestand naast je HTML.
 {: .sub}
 
-1. **Maak het bestand.** style.css hoort in dezelfde opdrachtmap als je index.html.
-2. **Koppel het aan je HTML.** De link-regel zet je in de `<head>` van index.html.
+1. **Maak het bestand.** `style.css` hoort in dezelfde opdrachtmap als je `index.html`.
+2. **Koppel het aan je HTML.** De link-regel zet je in de `<head>` van `index.html`.
 3. **Schrijf je regels.** Zo ziet een CSS-regel eruit: `h1 { color: blue; }`
 
 style.css
@@ -578,8 +578,8 @@ index.html, in de head
 ??? check "Check: CSS koppelen"
     **1. In welk deel van je HTML zet je de `<link>`?**
 
-    - A. In de body
-    - B. In de head
+    - A. In de `<body>`
+    - B. In de `<head>`
     - C. Onderaan
     - D. In de css
 
@@ -591,7 +591,7 @@ index.html, in de head
     - D. `{color blue}`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – in de head.** De browser leest eerst de head. Zo weet hij meteen welke opmaak hij moet gebruiken.
+        **1. B – in de `<head>`.** De browser leest eerst de `<head>`. Zo weet hij meteen welke opmaak hij moet gebruiken.
 
         **2. B – `color: blue;`** Een dubbele punt tussen eigenschap en waarde, en een puntkomma erachter.
 
@@ -599,10 +599,10 @@ index.html, in de head
     Ongeveer 5 minuten · Je werkt in: `opdracht-6`
     {: .meta}
 
-    1. Kopieer alle bestanden uit `opdracht-5` naar `opdracht-6`: je index.html en je foto.
-    2. Maak in `opdracht-6` een tweede bestand: style.css.
-    3. Zet de link-regel in de head van index.html.
-    4. Geef de body een achtergrondkleur met `background-color` en je h1 een andere tekstkleur met `color`.
+    1. Kopieer alle bestanden uit `opdracht-5` naar `opdracht-6`: je `index.html` en je foto.
+    2. Maak in `opdracht-6` een tweede bestand: `style.css`.
+    3. Zet de link-regel in de `<head>` van `index.html`.
+    4. Geef de `<body>` een achtergrondkleur met `background-color` en je `<h1>` een andere tekstkleur met `color`.
     5. Sla beide bestanden op met Ctrl + S.
 
     ??? hint "Codehint (niet het antwoord)"
@@ -662,7 +662,7 @@ p { color: gray; }
 ```
 
 !!! tip "Er komt er later nog één bij"
-    Naast de tagnaam en de class bestaat er ook nog een id. Die leer je in module 2. Voor module 1 heb je genoeg aan deze twee.
+    Naast de tagnaam en de class bestaat er ook nog een `id`. Die leer je in module 2. Voor module 1 heb je genoeg aan deze twee.
 
 ??? check "Check: selectors"
     **1. Je hebt `class="knop"`. Hoe schrijf je dat in je CSS?**
@@ -672,7 +672,7 @@ p { color: gray; }
     - C. `knop`
     - D. `*knop`
 
-    **2. Waar schrijf je de punt van .knop?**
+    **2. Waar schrijf je de punt van `.knop`?**
 
     - A. In je HTML
     - B. In je CSS
@@ -688,10 +688,10 @@ p { color: gray; }
     Ongeveer 5 minuten · Je werkt in: `opdracht-7`
     {: .meta}
 
-    1. Kopieer alle bestanden uit `opdracht-6` naar `opdracht-7`: index.html, style.css en je foto.
-    2. Geef je link in index.html de class knop.
-    3. Geef je h1 de class kop.
-    4. Maak in style.css een regel voor `.knop` met een kleur.
+    1. Kopieer alle bestanden uit `opdracht-6` naar `opdracht-7`: `index.html`, `style.css` en je foto.
+    2. Geef je link in `index.html` de class `knop`.
+    3. Geef je `<h1>` de class `kop`.
+    4. Maak in `style.css` een regel voor `.knop` met een kleur.
     5. Maak een regel voor `.kop` met een andere kleur.
 
     ??? hint "Codehint (niet het antwoord)"
@@ -752,32 +752,32 @@ Hiermee bepaal je hoe je tekst eruitziet.
 ??? check "Check: eigenschappen"
     **1. Waarmee geef je iets een achtergrondkleur?**
 
-    - A. color
-    - B. background-color
-    - C. bgcolor
-    - D. fill
+    - A. `color`
+    - B. `background-color`
+    - C. `bgcolor`
+    - D. `fill`
 
     **2. Waarmee haal je de streep onder een link weg?**
 
-    - A. font-size
-    - B. text-align
-    - C. text-decoration
-    - D. color
+    - A. `font-size`
+    - B. `text-align`
+    - C. `text-decoration`
+    - D. `color`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – background-color.** color is de kleur van de tekst zelf. background-color is de kleur van het vlak erachter.
+        **1. B – `background-color`.** `color` is de kleur van de tekst zelf. `background-color` is de kleur van het vlak erachter.
 
-        **2. C – text-decoration.** Met `text-decoration: none` verdwijnt de streep. Dat is de eerste stap om van een link een knop te maken.
+        **2. C – `text-decoration`.** Met `text-decoration: none` verdwijnt de streep. Dat is de eerste stap om van een link een knop te maken.
 
 !!! opdracht "8. Geef je pagina een eigen uitstraling"
     Ongeveer 5 minuten · Je werkt in: `opdracht-8`
     {: .meta}
 
-    1. Kopieer alle bestanden uit `opdracht-7` naar `opdracht-8`: index.html, style.css en je foto.
-    2. Geef de body een font-family, bijvoorbeeld Arial.
+    1. Kopieer alle bestanden uit `opdracht-7` naar `opdracht-8`: `index.html`, `style.css` en je foto.
+    2. Geef de `<body>` een `font-family`, bijvoorbeeld Arial.
     3. Geef `.kop` een achtergrondkleur, witte tekst en tekst in het midden.
     4. Geef `.knop` een achtergrondkleur met een hexcode.
-    5. Haal met text-decoration de streep onder je link weg.
+    5. Haal met `text-decoration` de streep onder je link weg.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -794,13 +794,13 @@ Hiermee bepaal je hoe je tekst eruitziet.
 === blok-9 | Boxmodel
 ## Ruimte maken: het boxmodel
 
-Elk element is een rechthoek. Om de inhoud heen zitten drie lagen: padding, border en margin.
+Elk element is een rechthoek. Om de inhoud heen zitten drie lagen: `padding`, `border` en `margin`.
 {: .sub}
 
 | Laag | Wat is het? |
 |---|---|
 | `padding` | Ruimte **binnen** de rand. Je knop wordt er groter van, want er komt meer ruimte om de tekst. |
-| `border` | De **lijn** om het element heen. Die zit tussen de padding en de margin. Verderop lees je hoe je hem maakt. |
+| `border` | De **lijn** om het element heen. Die zit tussen de `padding` en de `margin`. Verderop lees je hoe je hem maakt. |
 | `margin` | Ruimte **buiten** de rand, tussen dit element en de buren. |
 
 ```demo titel="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 > Computed."
@@ -813,7 +813,7 @@ Elk element is een rechthoek. Om de inhoud heen zitten drie lagen: padding, bord
 
 ## Hoeveel waarden schrijf je op?
 
-Bij padding en margin mag je één, twee of vier getallen geven.
+Bij `padding` en `margin` mag je één, twee of vier getallen geven.
 {: .sub}
 
 | Zo schrijf je het | Wat gebeurt er? |
@@ -851,14 +851,14 @@ Achter `border:` schrijf je drie dingen, met een spatie ertussen. In `border: 2p
 
 Met `border-radius` maak je de hoeken rond. Het getal zegt hoe rond: `8px` is een beetje rond, `30px` veel.
 
-## Een link als knop: display: inline-block
+## Een link als knop: `display: inline-block`
 
 Maak je van een link een knop, dan moet je op één ding letten.
 {: .sub}
 
 1. **Een link staat in de regel.** Een `<a>` staat in je pagina net als een woord in een zin. Hij is geen los blok.
-2. **Daardoor werkt niet alles.** margin aan de boven- en onderkant doet dan niets. padding aan de boven- en onderkant schuift over de tekst erboven en eronder heen.
-3. **`display: inline-block` lost het op.** Je link wordt dan een blokje. Nu werken padding en margin aan alle vier de kanten.
+2. **Daardoor werkt niet alles.** `margin` aan de boven- en onderkant doet dan niets. `padding` aan de boven- en onderkant schuift over de tekst erboven en eronder heen.
+3. **`display: inline-block` lost het op.** Je link wordt dan een blokje. Nu werken `padding` en `margin` aan alle vier de kanten.
 
 ```css
 .knop {
@@ -881,12 +881,12 @@ Maak je van een link een knop, dan moet je op één ding letten.
 ??? check "Check: het boxmodel"
     **1. Welke ruimte zit binnen de rand?**
 
-    - A. margin
-    - B. padding
-    - C. border
-    - D. radius
+    - A. `margin`
+    - B. `padding`
+    - C. `border`
+    - D. `radius`
 
-    **2. Bij `padding: 10px 30px;` wat doet die 30px?**
+    **2. Bij `padding: 10px 30px;` wat doet die `30px`?**
 
     - A. boven en onder
     - B. links en rechts
@@ -894,7 +894,7 @@ Maak je van een link een knop, dan moet je op één ding letten.
     - D. de rand
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – padding.** Padding zit tussen de rand en je tekst. De ruimte buiten de rand heet margin.
+        **1. B – `padding`.** Padding zit tussen de rand en je tekst. De ruimte buiten de rand heet `margin`.
 
         **2. B – links en rechts.** Bij twee getallen is het eerste boven en onder, het tweede links en rechts.
 
@@ -928,12 +928,12 @@ Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alle
     {: .meta}
 
     1. Kopieer alle bestanden uit `opdracht-8` naar `opdracht-9`.
-    2. Geef `.knop` `display: inline-block` en een padding van 12px 24px.
-    3. Geef `.knop` een border-radius van 8px en een margin van 20px.
+    2. Geef `.knop` `display: inline-block` en een `padding` van `12px 24px`.
+    3. Geef `.knop` een `border-radius` van `8px` en een `margin` van `20px`.
     4. Open je pagina in je browser en druk op F12. De DevTools openen. (Gebeurt er niets? Probeer Fn + F12.)
     5. Klik linksboven in de DevTools op het pijltje-icoon en klik daarna op je knop.
     6. Klik rechts op het tabblad Computed. **Je hoeft hier niets te veranderen.** Je kijkt alleen, zodat je weet waar het staat.
-    7. Zoek bovenaan de gekleurde tekening. Staat bij margin overal 20? Staat bij padding boven en onder 12 en links en rechts 24?
+    7. Zoek bovenaan de gekleurde tekening. Staat bij `margin` overal 20? Staat bij `padding` boven en onder 12 en links en rechts 24?
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -946,23 +946,23 @@ Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alle
         ```
 
     !!! klaar "Klaar als..."
-        Je knop heeft ronde hoeken en ruimte eromheen. En je kunt in de tekening bij Computed aanwijzen waar de margin (oranje) en de padding (groen) van je knop staan.
+        Je knop heeft ronde hoeken en ruimte eromheen. En je kunt in de tekening bij Computed aanwijzen waar de `margin` (oranje) en de `padding` (groen) van je knop staan.
 
 === eindopdracht | Eindopdracht
 !!! opdracht eind "Maak je profielpagina af"
-    Je werkt in je map `eindopdracht`, met index.html en style.css.
+    Je werkt in je map `eindopdracht`, met `index.html` en `style.css`.
     {: .meta}
 
     **Op je pagina staat:**
 
-    - Map `eindopdracht` met index.html, style.css en je foto
-    - Een compleet skelet met head en body
+    - Map `eindopdracht` met `index.html`, `style.css` en je foto
+    - Een compleet skelet met `<head>` en `<body>`
     - Een `<h1>` met je naam en een eigen class
     - Twee alinea's over jezelf
     - Een lijstje met drie hobby's
     - Een foto met alt-tekst
     - Een link als knop met een class
-    - Minstens één element met een border en een border-radius, en minstens drie verschillende kleuren
+    - Minstens één element met een `border` en een `border-radius`, en minstens drie verschillende kleuren
     {: .checklist}
 
     !!! tip "Al klaar?"
@@ -977,9 +977,9 @@ Zip de hele map `module1-jouwnaam`, met `opdracht-1` tot en met `opdracht-9` en 
 **Checklist: vink af voordat je inlevert**
 
 - Map `module1-jouwnaam` met `opdracht-1` tot en met `opdracht-9`
-- Map `eindopdracht` met index.html en style.css
+- Map `eindopdracht` met `index.html` en `style.css`
 - Je foto staat in dezelfde map als je HTML
-- Alle namen met kleine letters: index.html, style.css
+- Alle namen met kleine letters: `index.html`, `style.css`
 - Alles opgeslagen met Ctrl + S
 - De pagina opent goed met Live Server
 {: .checklist}
@@ -997,11 +997,11 @@ Werkt je pagina niet zoals je wilt? Bijna altijd komt het door een van deze zes 
 {: .sub}
 
 1. **Heb je opgeslagen?** Ctrl + S. Zonder opslaan verandert er niets in de browser.
-2. **Klopt de bestandsnaam?** style.css met kleine letters en zonder spaties. Op een echte website online is Style.CSS (met hoofdletters) een ander bestand dan style.css. Op je eigen laptop werkt het soms toch, maar zet je je site later online, dan gaat het mis. Gebruik daarom altijd kleine letters.
-3. **Staan de bestanden in dezelfde map?** index.html, style.css en je foto horen in dezelfde opdrachtmap.
+2. **Klopt de bestandsnaam?** `style.css` met kleine letters en zonder spaties. Op een echte website online is `Style.CSS` (met hoofdletters) een ander bestand dan `style.css`. Op je eigen laptop werkt het soms toch, maar zet je je site later online, dan gaat het mis. Gebruik daarom altijd kleine letters.
+3. **Staan de bestanden in dezelfde map?** `index.html`, `style.css` en je foto horen in dezelfde opdrachtmap.
 4. **Is de sluittag er?** Kijk of elke `<tag>` ook een `</tag>` heeft.
 5. **Puntkomma vergeten in je CSS?** Zet achter elke waarde een puntkomma, bijvoorbeeld `color: blue;`. Achter een selector zoals `h1 {` komt geen puntkomma.
-6. **Zie je je foto niet, maar alleen je alt-tekst?** Windows verbergt vaak het laatste stukje van een bestandsnaam: de extensie, zoals .jpg of .png. Je foto heet dan misschien foto.jpeg, foto.png of zelfs foto.jpg.jpg, terwijl je in je HTML foto.jpg hebt getypt. Zet de extensies aan in de Verkenner: in Windows 11 bij **Weergave > Weergeven > Bestandsnaamextensies**, in Windows 10 bij het tabblad **Beeld** en dan **Bestandsnaamextensies**. Dan zie je hoe je bestand echt heet.
+6. **Zie je je foto niet, maar alleen je alt-tekst?** Windows verbergt vaak het laatste stukje van een bestandsnaam: de extensie, zoals `.jpg` of `.png`. Je foto heet dan misschien `foto.jpeg`, `foto.png` of zelfs `foto.jpg.jpg`, terwijl je in je HTML `foto.jpg` hebt getypt. Zet de extensies aan in de Verkenner: in Windows 11 bij **Weergave > Weergeven > Bestandsnaamextensies**, in Windows 10 bij het tabblad **Beeld** en dan **Bestandsnaamextensies**. Dan zie je hoe je bestand echt heet.
 
 !!! tip "Nog steeds niet?"
     Vraag eerst een klasgenoot, daarna je docent. Werk je zelfstandig? Kijk bij de naslag.
@@ -1088,7 +1088,7 @@ body {
     `selector { eigenschap: waarde; }` Een dubbele punt tussen eigenschap en waarde, en een puntkomma erachter.
 
 !!! tip "Koppelen aan je HTML"
-    Zet `<link rel="stylesheet" href="style.css">` in de head, en houd beide bestanden in dezelfde map.
+    Zet `<link rel="stylesheet" href="style.css">` in de `<head>`, en houd beide bestanden in dezelfde map.
 
 === woordenlijst | Woordenlijst
 De Engelse woorden van module 1, met de Nederlandse vertaling en uitleg in gewone taal.
@@ -1101,34 +1101,34 @@ De Engelse woorden van module 1, met de Nederlandse vertaling en uitleg in gewon
 | **browser** | webbrowser | programma dat je pagina tekent, zoals Chrome of Edge |
 | **extension** | uitbreiding | extra onderdeel voor VS Code, zoals Live Server |
 | **folder** | map | plek waar je bestanden bewaart |
-| **file** | bestand | bijvoorbeeld index.html |
+| **file** | bestand | bijvoorbeeld `index.html` |
 | **save** | opslaan | Ctrl + S |
-| **tag** | label | stukje HTML tussen < en > |
+| **tag** | label | stukje HTML tussen `<` en `>` |
 | **element** | element | openingstag + inhoud + sluittag |
-| **attribute** | attribuut | extra informatie in een tag, zoals href |
+| **attribute** | attribuut | extra informatie in een tag, zoals `href` |
 | **head** | hoofd | informatie over de pagina, zie je niet |
 | **body** | lichaam | alles wat de bezoeker wel ziet |
 | **title** | titel | tekst in het tabblad |
-| **heading** (h1–h6) | kop | titel of kopje |
-| **paragraph** (p) | alinea | stukje tekst |
-| **unordered list** (ul) | ongenummerde lijst | lijst met bolletjes |
-| **ordered list** (ol) | genummerde lijst | lijst met nummers |
-| **list item** (li) | lijstregel | één regel in een lijst |
-| **anchor** (a) | anker | de tag voor een link |
+| **heading** (`<h1>`–`<h6>`) | kop | titel of kopje |
+| **paragraph** (`<p>`) | alinea | stukje tekst |
+| **unordered list** (`<ul>`) | ongenummerde lijst | lijst met bolletjes |
+| **ordered list** (`<ol>`) | genummerde lijst | lijst met nummers |
+| **list item** (`<li>`) | lijstregel | één regel in een lijst |
+| **anchor** (`<a>`) | anker | de tag voor een link |
 | **link** | koppeling | klikbare verwijzing |
 | **href** (hypertext reference) | adres | waar een link naartoe gaat |
-| **image** (img) | afbeelding | plaatje op je pagina |
+| **image** (`<img>`) | afbeelding | plaatje op je pagina |
 | **src** (source) | bron | bestandsnaam van het plaatje |
 | **alt** (alternative text) | vervangende tekst | beschrijving van het plaatje |
 | **style sheet** | opmaakblad | je CSS-bestand |
-| **selector** | aanwijzer | wat je aanpast: p of .knop |
-| **property** | eigenschap | wat je verandert: color |
+| **selector** | aanwijzer | wat je aanpast: `p` of `.knop` |
+| **property** | eigenschap | wat je verandert: `color` |
 | **value** | waarde | waarin je het verandert: blue |
 | **class** | klasse, label | naam die je aan elementen geeft; je mag hem bij meerdere elementen gebruiken |
 | **color** | kleur | kleur van de tekst |
 | **background** | achtergrond | vlak achter iets |
 | **font** | lettertype | hoe de letters eruitzien |
-| **size** | grootte | bijvoorbeeld font-size |
+| **size** | grootte | bijvoorbeeld `font-size` |
 | **align** | uitlijnen | links, midden of rechts |
 | **decoration** | versiering | zoals de streep onder een link |
 | **none** | geen | zet iets uit |
@@ -1139,4 +1139,4 @@ De Engelse woorden van module 1, met de Nederlandse vertaling en uitleg in gewon
 | **margin** | marge | ruimte buiten de rand |
 | **radius** | straal | hoe rond de hoeken zijn |
 | **solid** | doorgetrokken | een dichte lijn |
-| **box model** | boxmodel | padding, border en margin samen |
+| **box model** | boxmodel | `padding`, `border` en `margin` samen |

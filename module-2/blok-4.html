@@ -41,8 +41,8 @@
   <article>
     <div class="bloklabel">BLOK 4</div>
     <h2 class="paginatitel">id en ankerlinks</h2>
-    <h2>id: elke naam maar één keer per pagina</h2>
-<p class="sub">Naast de class is er nog een manier om iets aan te wijzen: het <strong>id</strong>.</p>
+    <h2><code>id</code>: elke naam maar één keer per pagina</h2>
+<p class="sub">Naast de class is er nog een manier om iets aan te wijzen: het <strong><code>id</code></strong>.</p>
 <table>
 <thead>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td>Hoe vaak?</td>
 <td>Zo vaak je wilt</td>
-<td>Elk id maar één keer per pagina</td>
+<td>Elk <code>id</code> maar één keer per pagina</td>
 </tr>
 <tr>
 <td>Gebruik je voor</td>
@@ -85,7 +85,7 @@
 <h2>Springen naar een plek op je pagina</h2>
 <p class="sub">Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op dezelfde pagina. Zo'n link heet een <strong>ankerlink</strong>.</p>
 <ol>
-<li><strong>Geef het doel een id.</strong> Bijvoorbeeld je footer: <code>&lt;footer id="contact"&gt;</code>. De naam verzin je zelf.</li>
+<li><strong>Geef het doel een <code>id</code>.</strong> Bijvoorbeeld je <code>&lt;footer&gt;</code>: <code>&lt;footer id="contact"&gt;</code>. De naam verzin je zelf.</li>
 <li><strong>Verwijs ernaar met een hekje.</strong> In de link schrijf je <code>href="#contact"</code>. Dat hekje zegt: blijf op deze pagina.</li>
 <li><strong>In <code>id="..."</code> zelf schrijf je geen hekje.</strong> In de HTML: <code>id="contact"</code>. In de link en in je CSS: <code>#contact</code>. Net als bij de punt van een class.</li>
 </ol>
@@ -119,8 +119,8 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>#contact { }</code>.</strong> Een id herken je in CSS aan het hekje. Met een punt zoekt de browser naar een class, en die heet hier anders.</p>
-<p><strong>2. B – springt naar het element met dat id.</strong> Een href zonder hekje gaat naar een ander bestand. Met een hekje blijf je op dezelfde pagina en scrollt de browser erheen.</p>
+<p><strong>1. B – <code>#contact { }</code>.</strong> Een <code>id</code> herken je in CSS aan het hekje. Met een punt zoekt de browser naar een class, en die heet hier anders.</p>
+<p><strong>2. B – springt naar het element met dat <code>id</code>.</strong> Een <code>href</code> zonder hekje gaat naar een ander bestand. Met een hekje blijf je op dezelfde pagina en scrollt de browser erheen.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -128,9 +128,9 @@
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-4</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-3</code> naar <code>opdracht-4</code>.</li>
-<li>Geef je <code>&lt;footer&gt;</code> het id contact.</li>
-<li>Zet in je header een link: <code>&lt;a href="#contact"&gt;Mail mij&lt;/a&gt;</code>.</li>
-<li>Maak in style.css een regel <code>#contact</code> met een eigen achtergrondkleur.</li>
+<li>Geef je <code>&lt;footer&gt;</code> het <code>id</code> <code>contact</code>.</li>
+<li>Zet in je <code>&lt;header&gt;</code> een link: <code>&lt;a href="#contact"&gt;Mail mij&lt;/a&gt;</code>.</li>
+<li>Maak in <code>style.css</code> een regel <code>#contact</code> met een eigen achtergrondkleur.</li>
 <li>Maak je pagina langer met een paar extra alinea's.</li>
 <li>Klik op de link en kijk of de pagina naar beneden springt.</li>
 </ol>
@@ -147,7 +147,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Je klikt bovenaan op Mail mij en je komt onderaan bij je footer uit. Gebeurt er niets? Dan past je hele pagina nog op één scherm.</p>
+<p>Je klikt bovenaan op Mail mij en je komt onderaan bij je <code>&lt;footer&gt;</code> uit. Gebeurt er niets? Dan past je hele pagina nog op één scherm.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Semantische tags</a><a class="volgende" href="blok-5.html">Blok 5 · Een tweede pagina →</a></div>

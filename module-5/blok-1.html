@@ -46,8 +46,8 @@
 <ol>
 <li><strong>Open de DevTools.</strong> Open je pagina met Live Server en druk op F12.</li>
 <li><strong>Klik op Console.</strong> Bovenin staan tabbladen. Console staat naast Elements. Zie je hem niet? Klik op &gt;&gt; om meer tabbladen te zien.</li>
-<li><strong>Lees je berichten.</strong> Wat je met console.log opschrijft, staat hier. Rechts staat in welk bestand en op welke regel.</li>
-<li><strong>Rood is een fout.</strong> Een rode regel betekent: hier stopt je JavaScript. Lees wat er staat en klik rechts op script.js:2. De browser laat dan de regel zien.</li>
+<li><strong>Lees je berichten.</strong> Wat je met <code>console.log</code> opschrijft, staat hier. Rechts staat in welk bestand en op welke regel.</li>
+<li><strong>Rood is een fout.</strong> Een rode regel betekent: hier stopt je JavaScript. Lees wat er staat en klik rechts op <code>script.js:2</code>. De browser laat dan de regel zien.</li>
 <li><strong>Maak hem leeg.</strong> Met het rondje met de streep erdoor, linksboven in de Console, haal je oude berichten weg.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Zo ziet de Console eruit: een bericht en een rode fout op regel 2</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de Console eruit: een bericht en een rode fout op regel 2" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
@@ -65,14 +65,14 @@
 </div>
 <div class="admonition let-op">
 <p class="admonition-title">Typfout = fout</p>
-<p>consol in plaats van console is al genoeg voor een rode melding. JavaScript let op elke letter, ook op hoofdletters.</p>
+<p><code>consol</code> in plaats van <code>console</code> is al genoeg voor een rode melding. JavaScript let op elke letter, ook op hoofdletters.</p>
 </div>
 <h2>Wat is JavaScript?</h2>
 <p class="sub">HTML en CSS maken je pagina. JavaScript laat hem reageren.</p>
 <ol>
 <li><strong>Vergelijk het met een huis.</strong> HTML zijn de muren, CSS is de verf en JavaScript is de elektriciteit. Pas met elektriciteit gaat er een lamp aan als je op de knop drukt.</li>
 <li><strong>Het werkt in de browser.</strong> De browser leest je JavaScript en voert het uit, regel voor regel, van boven naar beneden. Je hebt geen extra programma nodig.</li>
-<li><strong>Een eigen bestand.</strong> Je CSS staat in style.css. Je JavaScript zet je in een eigen bestand: script.js.</li>
+<li><strong>Een eigen bestand.</strong> Je CSS staat in <code>style.css</code>. Je JavaScript zet je in een eigen bestand: <code>script.js</code>.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Dezelfde knop met HTML, met CSS en met JavaScript. Klik maar op de derde.</div><iframe class="demo-frame" loading="lazy" title="Dezelfde knop met HTML, met CSS en met JavaScript. Klik maar op de derde." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
@@ -95,14 +95,14 @@ small{color:#5b6075}
 &lt;/div&gt;&lt;script&gt;document.querySelector(&quot;#k&quot;).addEventListener(&quot;click&quot;, function () { document.querySelector(&quot;#m&quot;).textContent = &quot;Je hebt geklikt!&quot;; });&lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
 <p class="admonition-title">Eerst bouwen, dan laten reageren</p>
-<p>Je JavaScript werkt altijd samen met je HTML. In je HTML zet je de knop. In script.js zeg je wat er gebeurt als iemand erop klikt.</p>
+<p>Je JavaScript werkt altijd samen met je HTML. In je HTML zet je de knop. In <code>script.js</code> zeg je wat er gebeurt als iemand erop klikt.</p>
 </div>
-<h2>script.js koppelen</h2>
-<p class="sub">Net als style.css koppel je script.js in de head.</p>
+<h2><code>script.js</code> koppelen</h2>
+<p class="sub">Net als <code>style.css</code> koppel je <code>script.js</code> in de <code>&lt;head&gt;</code>.</p>
 <ol>
-<li><strong>Maak script.js.</strong> Maak in dezelfde map als spel.html een nieuw bestand script.js.</li>
-<li><strong>Koppel het in de head.</strong> Zet in de head van spel.html een script-regel met src="script.js". Vergeet de sluittag &lt;/script&gt; niet.</li>
-<li><strong>defer betekent: wacht even.</strong> Met defer voert de browser je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn.</li>
+<li><strong>Maak <code>script.js</code>.</strong> Maak in dezelfde map als <code>spel.html</code> een nieuw bestand <code>script.js</code>.</li>
+<li><strong>Koppel het in de <code>&lt;head&gt;</code>.</strong> Zet in de <code>&lt;head&gt;</code> van <code>spel.html</code> een script-regel met <code>src="script.js"</code>. Vergeet de sluittag <code>&lt;/script&gt;</code> niet.</li>
+<li><strong><code>defer</code> betekent: wacht even.</strong> Met <code>defer</code> voert de browser je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn.</li>
 </ol>
 <p class="bestandsnaam">spel.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
@@ -124,40 +124,40 @@ small{color:#5b6075}
 &lt;/style&gt;&lt;div class=&quot;dt&quot;&gt;&lt;div class=&quot;tabs&quot;&gt;Elements &lt;b&gt;Console&lt;/b&gt; Sources&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;Hallo vanuit script.js!&lt;/span&gt;&lt;u&gt;script.js:1&lt;/u&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">console.log is je controle</p>
-<p>Met console.log("...") schrijf je een bericht in de Console. Zo kun je altijd even controleren of je script werkt. Bezoekers van je site zien dit niet.</p>
+<p>Met <code>console.log("...")</code> schrijf je een bericht in de Console. Zo kun je altijd even controleren of je script werkt. Bezoekers van je site zien dit niet.</p>
 </div>
 <details class="check">
 <summary>Check: kennismaken</summary>
-<p><strong>1. Waar zet je de regel &lt;script src="script.js" defer&gt;&lt;/script&gt;?</strong></p>
+<p><strong>1. Waar zet je de regel <code>&lt;script src="script.js" defer&gt;&lt;/script&gt;</code>?</strong></p>
 <ul>
-<li>A. In style.css</li>
-<li>B. In de head van spel.html</li>
-<li>C. In script.js zelf</li>
-<li>D. Achter de &lt;/html&gt;</li>
+<li>A. In <code>style.css</code></li>
+<li>B. In de <code>&lt;head&gt;</code> van <code>spel.html</code></li>
+<li>C. In <code>script.js</code> zelf</li>
+<li>D. Achter de <code>&lt;/html&gt;</code></li>
 </ul>
 <p><strong>2. In de Console staat een rode regel. Wat betekent dat?</strong></p>
 <ul>
 <li>A. Er zit een fout in je JavaScript</li>
-<li>B. Je bericht van console.log</li>
+<li>B. Je bericht van <code>console.log</code></li>
 <li>C. Je CSS is niet goed</li>
 <li>D. Je pagina is helemaal klaar</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>In de head van spel.html</code>.</strong> Net als de link naar style.css staat de script-regel in de head. Door defer wacht de browser tot de hele pagina klaar is. In style.css en script.js zelf hoort geen HTML, en achter &lt;/html&gt; mag niets meer staan.</p>
-<p><strong>2. A – Er zit een fout in je JavaScript.</strong> Rood betekent een fout: daar stopt je JavaScript. Een gewoon bericht van console.log is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).</p>
+<p><strong>1. B – In de <code>&lt;head&gt;</code> van <code>spel.html</code>.</strong> Net als de link naar <code>style.css</code> staat de script-regel in de <code>&lt;head&gt;</code>. Door <code>defer</code> wacht de browser tot de hele pagina klaar is. In <code>style.css</code> en <code>script.js</code> zelf hoort geen HTML, en achter <code>&lt;/html&gt;</code> mag niets meer staan.</p>
+<p><strong>2. A – Er zit een fout in je JavaScript.</strong> Rood betekent een fout: daar stopt je JavaScript. Een gewoon bericht van <code>console.log</code> is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).</p>
 </details>
 </details>
 <div class="admonition opdracht">
 <p class="admonition-title">1. Maak je spelpagina en koppel script.js</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-1</code></p>
 <ol>
-<li>Maak in Documenten een map module5-jouwnaam. Maak daarin de mappen opdracht-1 tot en met opdracht-8 en de map eindopdracht.</li>
-<li>Kopieer alle bestanden en mappen uit de map eindopdracht van module 4 naar opdracht-1.</li>
-<li>Maak een kopie van contact.html en noem die spel.html. Haal alles uit de main weg en zet er een h2 met de tekst Raad het getal in.</li>
-<li>Zet in het menu van al je pagina's een link Spel naar spel.html. Op spel.html krijgt die link de class actief.</li>
-<li>Maak een bestand script.js naast style.css. Koppel het in de head van spel.html, met defer.</li>
-<li>Zet in script.js een console.log met een eigen bericht. Open spel.html met Live Server, druk op F12 en kijk in de Console.</li>
+<li>Maak in Documenten een map <code>module5-jouwnaam</code>. Maak daarin de mappen <code>opdracht-1</code> tot en met <code>opdracht-8</code> en de map <code>eindopdracht</code>.</li>
+<li>Kopieer alle bestanden en mappen uit de map <code>eindopdracht</code> van module 4 naar <code>opdracht-1</code>.</li>
+<li>Maak een kopie van <code>contact.html</code> en noem die <code>spel.html</code>. Haal alles uit de <code>&lt;main&gt;</code> weg en zet er een <code>&lt;h2&gt;</code> met de tekst Raad het getal in.</li>
+<li>Zet in het menu van al je pagina's een link Spel naar <code>spel.html</code>. Op <code>spel.html</code> krijgt die link de class <code>actief</code>.</li>
+<li>Maak een bestand <code>script.js</code> naast <code>style.css</code>. Koppel het in de <code>&lt;head&gt;</code> van <code>spel.html</code>, met <code>defer</code>.</li>
+<li>Zet in <code>script.js</code> een <code>console.log</code> met een eigen bericht. Open <code>spel.html</code> met Live Server, druk op F12 en kijk in de Console.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -168,7 +168,7 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op elke pagina staat Spel in het menu. Op spel.html staat je kop, en in de Console staat jouw bericht. Er staan geen rode fouten.</p>
+<p>Op elke pagina staat Spel in het menu. Op <code>spel.html</code> staat je kop, en in de Console staat jouw bericht. Er staan geen rode fouten.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="index.html">← Start</a><a class="volgende" href="blok-2.html">Blok 2 · Variabelen →</a></div>

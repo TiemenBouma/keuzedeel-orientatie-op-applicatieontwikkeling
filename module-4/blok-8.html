@@ -44,9 +44,9 @@
     <h2>Je site op een telefoon</h2>
 <p class="sub">Drie kaarten naast elkaar passen niet op een smal scherm.</p>
 <ol>
-<li><strong>Een smal scherm.</strong> Een telefoon is zo'n 400px breed. Drie kaarten naast elkaar worden dan heel smal.</li>
+<li><strong>Een smal scherm.</strong> Een telefoon is zo'n <code>400px</code> breed. Drie kaarten naast elkaar worden dan heel smal.</li>
 <li><strong>Test met Ctrl + Shift + M.</strong> In de DevTools kies je bovenin een telefoon, zoals iPhone SE.</li>
-<li><strong>De viewport-regel.</strong> In je head staat <code>&lt;meta name="viewport" ...&gt;</code>. Die kwam er met ! + Tab. Zonder die regel doet een telefoon alsof hij een groot scherm is.</li>
+<li><strong>De viewport-regel.</strong> In je <code>&lt;head&gt;</code> staat <code>&lt;meta name="viewport" ...&gt;</code>. Die kwam er met <code>!</code> + Tab. Zonder die regel doet een telefoon alsof hij een groot scherm is.</li>
 </ol>
 <div class="naast">
 <figure class="demo"><div class="demo-titel">Laptop: past</div><iframe class="demo-frame" loading="lazy" title="Laptop: past" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{flex:1;background:#E8EAF6;padding:14px 6px;text-align:center;border-radius:6px}&lt;/style&gt;
@@ -61,9 +61,9 @@
 <h2>Andere CSS voor een smal scherm</h2>
 <p class="sub">Met een media query geef je regels die alleen op een smal scherm gelden.</p>
 <ol>
-<li><strong>@media (max-width: 600px).</strong> Alles tussen de accolades geldt alleen als het scherm 600px of smaller is.</li>
+<li><strong><code>@media (max-width: 600px)</code>.</strong> Alles tussen de accolades geldt alleen als het scherm <code>600px</code> of smaller is.</li>
 <li><strong>Twee paar accolades.</strong> Eén paar voor de media query. Daarbinnen staan je gewone regels, met hun eigen accolades.</li>
-<li><strong>Onderaan je style.css.</strong> Zet de media query helemaal onderaan. Dan wint hij van de regels erboven.</li>
+<li><strong>Onderaan je <code>style.css</code>.</strong> Zet de media query helemaal onderaan. Dan wint hij van de regels erboven.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">@</span><span class="k">media</span><span class="w"> </span><span class="o">(</span><span class="nt">max-width</span><span class="o">:</span><span class="w"> </span><span class="nt">600px</span><span class="o">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="p">.</span><span class="nc">kaarten</span><span class="w"> </span><span class="p">{</span>
@@ -83,23 +83,23 @@
 </div>
 <details class="check">
 <summary>Check: op je telefoon</summary>
-<p><strong>1. Wanneer geldt de CSS in @media (max-width: 600px)?</strong></p>
+<p><strong>1. Wanneer geldt de CSS in <code>@media (max-width: 600px)</code>?</strong></p>
 <ul>
 <li>A. Altijd</li>
-<li>B. Scherm 600px of smaller</li>
-<li>C. Scherm breder dan 600px</li>
+<li>B. Scherm <code>600px</code> of smaller</li>
+<li>C. Scherm breder dan <code>600px</code></li>
 <li>D. Alleen bij printen</li>
 </ul>
-<p><strong>2. Waar zet je je media query in style.css?</strong></p>
+<p><strong>2. Waar zet je je media query in <code>style.css</code>?</strong></p>
 <ul>
 <li>A. Helemaal bovenaan</li>
-<li>B. In de head</li>
+<li>B. In de <code>&lt;head&gt;</code></li>
 <li>C. Helemaal onderaan</li>
 <li>D. In een apart bestand</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – als het scherm 600px of smaller is.</strong> max-width betekent: tot en met deze breedte. Op een laptop geldt de regel dus niet.</p>
+<p><strong>1. B – als het scherm <code>600px</code> of smaller is.</strong> <code>max-width</code> betekent: tot en met deze breedte. Op een laptop geldt de regel dus niet.</p>
 <p><strong>2. C – helemaal onderaan.</strong> Zeggen twee regels iets anders over hetzelfde element, dan wint de onderste. Staat je media query bovenaan, dan wint de gewone regel eronder.</p>
 </details>
 </details>
@@ -109,9 +109,9 @@
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-7</code> naar <code>opdracht-8</code>.</li>
 <li>Druk in de DevTools op Ctrl + Shift + M en kies bovenin een telefoon.</li>
-<li>Zet onderaan style.css een media query voor schermen tot 600px.</li>
+<li>Zet onderaan <code>style.css</code> een media query voor schermen tot <code>600px</code>.</li>
 <li>Zet daarin je kaarten onder elkaar.</li>
-<li>Doe hetzelfde voor je header, je foto met tekst en je footer.</li>
+<li>Doe hetzelfde voor je <code>&lt;header&gt;</code>, je foto met tekst en je <code>&lt;footer&gt;</code>.</li>
 <li>Is je foto nu te klein? Maak hem in de media query weer breder.</li>
 </ol>
 <details class="hint">

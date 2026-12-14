@@ -50,7 +50,7 @@
 <li><strong>Klik op Get embed code.</strong> Je ziet nu stukjes code.</li>
 <li><strong>Kopieer de link-regels.</strong> Onder het kopje Web staan drie regels. Kopieer ze alle drie.</li>
 </ol>
-<p>Dat plak je in de head:</p>
+<p>Dat plak je in de <code>&lt;head&gt;</code>:</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Sam Jansen<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">"preconnect"</span> <span class="err">...</span><span class="p">&gt;</span>
@@ -70,9 +70,9 @@
 <h2>Het lettertype gebruiken</h2>
 <p class="sub">Na het koppelen gebruik je de naam gewoon in je CSS.</p>
 <ol>
-<li><strong>Google geeft je een voorbeeld.</strong> Onder de link-regels staat een stukje CSS met font-family. Dat mag je overnemen.</li>
+<li><strong>Google geeft je een voorbeeld.</strong> Onder de link-regels staat een stukje CSS met <code>font-family</code>. Dat mag je overnemen.</li>
 <li><strong>Spatie in de naam? Aanhalingstekens.</strong> <code>"Open Sans"</code> schrijf je tussen aanhalingstekens. Een naam van één woord mag zonder.</li>
-<li><strong>Op elke pagina koppelen.</strong> De link-regels van Google horen in de head van al je drie pagina's.</li>
+<li><strong>Op elke pagina koppelen.</strong> De link-regels van Google horen in de <code>&lt;head&gt;</code> van al je drie pagina's.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">body</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">font-family</span><span class="p">:</span><span class="w"> </span><span class="s2">"Open Sans"</span><span class="p">,</span><span class="w"> </span><span class="kc">sans-serif</span><span class="p">;</span>
@@ -89,10 +89,10 @@
 <summary>Check: Google Fonts</summary>
 <p><strong>1. Waar plak je de link-regels van Google Fonts?</strong></p>
 <ul>
-<li>A. In style.css</li>
-<li>B. In de body</li>
-<li>C. In de head</li>
-<li>D. In de footer</li>
+<li>A. In <code>style.css</code></li>
+<li>B. In de <code>&lt;body&gt;</code></li>
+<li>C. In de <code>&lt;head&gt;</code></li>
+<li>D. In de <code>&lt;footer&gt;</code></li>
 </ul>
 <p><strong>2. Welke regel is het best geschreven?</strong></p>
 <ul>
@@ -103,7 +103,7 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. C – in de head.</strong> Net als de koppeling naar je style.css. Zet ze daarboven, en doe het op elke pagina.</p>
+<p><strong>1. C – in de <code>&lt;head&gt;</code>.</strong> Net als de koppeling naar je <code>style.css</code>. Zet ze daarboven, en doe het op elke pagina.</p>
 <p><strong>2. A – <code>font-family: "Open Sans", sans-serif;</code></strong> Aanhalingstekens om een naam met een spatie, en een reserve erachter voor als het lettertype niet laadt. Bij B mist de reserve, C en D zijn geen goede CSS.</p>
 </details>
 </details>
@@ -114,8 +114,8 @@
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-2</code> naar <code>opdracht-3</code>.</li>
 <li>Kies op fonts.google.com een lettertype voor je koppen.</li>
 <li>Kopieer de link-regels via Get font en Get embed code.</li>
-<li>Plak ze in de head van alle drie je pagina's, boven style.css.</li>
-<li>Gebruik het lettertype in style.css voor h1 en h2.</li>
+<li>Plak ze in de <code>&lt;head&gt;</code> van alle drie je pagina's, boven <code>style.css</code>.</li>
+<li>Gebruik het lettertype in <code>style.css</code> voor <code>h1</code> en <code>h2</code>.</li>
 <li>Controleer met F12 bij Computed, helemaal onderaan bij <strong>Rendered Fonts</strong>, of het echt gebruikt wordt.</li>
 </ol>
 <details class="hint">

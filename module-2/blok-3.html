@@ -42,7 +42,7 @@
     <div class="bloklabel">BLOK 3</div>
     <h2 class="paginatitel">Semantische tags</h2>
     <h2>Divs met een naam</h2>
-<p class="sub">Deze vier tags werken net als een div, maar de naam zegt welk deel van de pagina het is.</p>
+<p class="sub">Deze vier tags werken net als een <code>&lt;div&gt;</code>, maar de naam zegt welk deel van de pagina het is.</p>
 <table>
 <thead>
 <tr>
@@ -65,7 +65,7 @@
 <tr>
 <td><code>&lt;main&gt;</code></td>
 <td>De hoofdinhoud</td>
-<td>Waar het op deze pagina echt om gaat. Eén keer per pagina, net als h1.</td>
+<td>Waar het op deze pagina echt om gaat. Eén keer per pagina, net als <code>&lt;h1&gt;</code>.</td>
 </tr>
 <tr>
 <td><code>&lt;footer&gt;</code></td>
@@ -78,7 +78,7 @@
 <p class="admonition-title">Waarom niet gewoon overal div?</p>
 <p>Omdat je dan in je code sneller ziet welk deel van de pagina waar staat. Google leest je pagina ook beter. En blinde bezoekers gebruiken een schermlezer die met deze tags meteen naar het menu of de hoofdinhoud kan springen. Dat heet <strong>semantiek</strong>: de tag zegt wat het is.</p>
 </div>
-<h2>Zo ziet je body er dan uit</h2>
+<h2>Zo ziet je <code>&lt;body&gt;</code> er dan uit</h2>
 <p class="sub">Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">header</span><span class="p">&gt;</span>
@@ -102,13 +102,13 @@
 &lt;div style=&quot;border-color:#1E8E4E;padding-bottom:30px&quot;&gt;main&lt;div style=&quot;border-color:#b8bddc;margin-top:6px&quot;&gt;section class=&quot;kaart&quot;&lt;/div&gt;&lt;/div&gt;
 &lt;div style=&quot;border-color:#1B1F3B&quot;&gt;footer&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <ol>
-<li><strong>Alles zit nog steeds in de body.</strong> Je verandert niets aan je tekst. Je zet er dozen omheen.</li>
+<li><strong>Alles zit nog steeds in de <code>&lt;body&gt;</code>.</strong> Je verandert niets aan je tekst. Je zet er dozen omheen.</li>
 <li><strong><code>&lt;section&gt;</code> is een stuk pagina.</strong> Een deel met een eigen kopje. Je mag er zoveel gebruiken als je wilt.</li>
 <li><strong>In CSS gebruik je ze net als elke andere tag.</strong> <code>header { }</code> en <code>footer { }</code> werken precies zoals <code>p { }</code> of <code>h1 { }</code>.</li>
 </ol>
 <div class="admonition let-op">
 <p class="admonition-title">Let op de volgorde</p>
-<p>De browser tekent de tags van boven naar beneden. Zet je de footer bovenaan in je body, dan staat hij ook bovenaan op je pagina.</p>
+<p>De browser tekent de tags van boven naar beneden. Zet je de <code>&lt;footer&gt;</code> bovenaan in je <code>&lt;body&gt;</code>, dan staat hij ook bovenaan op je pagina.</p>
 </div>
 <details class="check">
 <summary>Check: semantische tags</summary>
@@ -128,8 +128,8 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>&lt;nav&gt;</code>.</strong> nav komt van navigatie. <code>&lt;navigatie&gt;</code> en <code>&lt;menubalk&gt;</code> bestaan niet. <code>&lt;header&gt;</code> is de bovenkant van je pagina, en daar staat je nav vaak wel in.</p>
-<p><strong>2. C – de hoofdinhoud van de pagina.</strong> De titel van het tabblad en de link naar je CSS staan in de head. Die zie je niet op de pagina zelf.</p>
+<p><strong>1. B – <code>&lt;nav&gt;</code>.</strong> <code>&lt;nav&gt;</code> komt van navigatie. <code>&lt;navigatie&gt;</code> en <code>&lt;menubalk&gt;</code> bestaan niet. <code>&lt;header&gt;</code> is de bovenkant van je pagina, en daar staat je <code>&lt;nav&gt;</code> vaak wel in.</p>
+<p><strong>2. C – de hoofdinhoud van de pagina.</strong> De titel van het tabblad en de link naar je CSS staan in de <code>&lt;head&gt;</code>. Die zie je niet op de pagina zelf.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -140,7 +140,7 @@
 <li>Zet je <code>&lt;h1&gt;</code> in een <code>&lt;header&gt;</code>.</li>
 <li>Zet je kaarten samen in een <code>&lt;main&gt;</code>.</li>
 <li>Maak onderaan een <code>&lt;footer&gt;</code> met je mailadres erin.</li>
-<li>Geef header en footer in style.css een achtergrondkleur en padding.</li>
+<li>Geef <code>header</code> en <code>footer</code> in <code>style.css</code> een achtergrondkleur en <code>padding</code>.</li>
 <li>Controleer of alles goed is ingesprongen: Shift + Alt + F.</li>
 </ol>
 <details class="hint">

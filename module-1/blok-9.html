@@ -43,7 +43,7 @@
     <div class="bloklabel">BLOK 9</div>
     <h2 class="paginatitel">Boxmodel</h2>
     <h2>Ruimte maken: het boxmodel</h2>
-<p class="sub">Elk element is een rechthoek. Om de inhoud heen zitten drie lagen: padding, border en margin.</p>
+<p class="sub">Elk element is een rechthoek. Om de inhoud heen zitten drie lagen: <code>padding</code>, <code>border</code> en <code>margin</code>.</p>
 <table>
 <thead>
 <tr>
@@ -58,7 +58,7 @@
 </tr>
 <tr>
 <td><code>border</code></td>
-<td>De <strong>lijn</strong> om het element heen. Die zit tussen de padding en de margin. Verderop lees je hoe je hem maakt.</td>
+<td>De <strong>lijn</strong> om het element heen. Die zit tussen de <code>padding</code> en de <code>margin</code>. Verderop lees je hoe je hem maakt.</td>
 </tr>
 <tr>
 <td><code>margin</code></td>
@@ -73,7 +73,7 @@
 <p>Padding is de vulling in je jas. Margin is de afstand tot degene die naast je staat.</p>
 </div>
 <h2>Hoeveel waarden schrijf je op?</h2>
-<p class="sub">Bij padding en margin mag je één, twee of vier getallen geven.</p>
+<p class="sub">Bij <code>padding</code> en <code>margin</code> mag je één, twee of vier getallen geven.</p>
 <table>
 <thead>
 <tr>
@@ -133,12 +133,12 @@
 <figure class="demo"><div class="demo-titel">Drie soorten rand: solid, dashed en dotted</div><iframe class="demo-frame" loading="lazy" title="Drie soorten rand: solid, dashed en dotted" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{display:inline-block;padding:10px 16px;margin-right:10px}&lt;/style&gt;
 &lt;div style=&quot;border:3px solid #1B1F3B&quot;&gt;3px solid&lt;/div&gt;&lt;div style=&quot;border:3px dashed #2965F1&quot;&gt;3px dashed&lt;/div&gt;&lt;div style=&quot;border:3px dotted #E4572E&quot;&gt;3px dotted&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <p>Met <code>border-radius</code> maak je de hoeken rond. Het getal zegt hoe rond: <code>8px</code> is een beetje rond, <code>30px</code> veel.</p>
-<h2>Een link als knop: display: inline-block</h2>
+<h2>Een link als knop: <code>display: inline-block</code></h2>
 <p class="sub">Maak je van een link een knop, dan moet je op één ding letten.</p>
 <ol>
 <li><strong>Een link staat in de regel.</strong> Een <code>&lt;a&gt;</code> staat in je pagina net als een woord in een zin. Hij is geen los blok.</li>
-<li><strong>Daardoor werkt niet alles.</strong> margin aan de boven- en onderkant doet dan niets. padding aan de boven- en onderkant schuift over de tekst erboven en eronder heen.</li>
-<li><strong><code>display: inline-block</code> lost het op.</strong> Je link wordt dan een blokje. Nu werken padding en margin aan alle vier de kanten.</li>
+<li><strong>Daardoor werkt niet alles.</strong> <code>margin</code> aan de boven- en onderkant doet dan niets. <code>padding</code> aan de boven- en onderkant schuift over de tekst erboven en eronder heen.</li>
+<li><strong><code>display: inline-block</code> lost het op.</strong> Je link wordt dan een blokje. Nu werken <code>padding</code> en <code>margin</code> aan alle vier de kanten.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">knop</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">inline-block</span><span class="p">;</span>
@@ -152,12 +152,12 @@
 <summary>Check: het boxmodel</summary>
 <p><strong>1. Welke ruimte zit binnen de rand?</strong></p>
 <ul>
-<li>A. margin</li>
-<li>B. padding</li>
-<li>C. border</li>
-<li>D. radius</li>
+<li>A. <code>margin</code></li>
+<li>B. <code>padding</code></li>
+<li>C. <code>border</code></li>
+<li>D. <code>radius</code></li>
 </ul>
-<p><strong>2. Bij <code>padding: 10px 30px;</code> wat doet die 30px?</strong></p>
+<p><strong>2. Bij <code>padding: 10px 30px;</code> wat doet die <code>30px</code>?</strong></p>
 <ul>
 <li>A. boven en onder</li>
 <li>B. links en rechts</li>
@@ -166,7 +166,7 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – padding.</strong> Padding zit tussen de rand en je tekst. De ruimte buiten de rand heet margin.</p>
+<p><strong>1. B – <code>padding</code>.</strong> Padding zit tussen de rand en je tekst. De ruimte buiten de rand heet <code>margin</code>.</p>
 <p><strong>2. B – links en rechts.</strong> Bij twee getallen is het eerste boven en onder, het tweede links en rechts.</p>
 </details>
 </details>
@@ -196,12 +196,12 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-9</code></p>
 <ol>
 <li>Kopieer alle bestanden uit <code>opdracht-8</code> naar <code>opdracht-9</code>.</li>
-<li>Geef <code>.knop</code> <code>display: inline-block</code> en een padding van 12px 24px.</li>
-<li>Geef <code>.knop</code> een border-radius van 8px en een margin van 20px.</li>
+<li>Geef <code>.knop</code> <code>display: inline-block</code> en een <code>padding</code> van <code>12px 24px</code>.</li>
+<li>Geef <code>.knop</code> een <code>border-radius</code> van <code>8px</code> en een <code>margin</code> van <code>20px</code>.</li>
 <li>Open je pagina in je browser en druk op F12. De DevTools openen. (Gebeurt er niets? Probeer Fn + F12.)</li>
 <li>Klik linksboven in de DevTools op het pijltje-icoon en klik daarna op je knop.</li>
 <li>Klik rechts op het tabblad Computed. <strong>Je hoeft hier niets te veranderen.</strong> Je kijkt alleen, zodat je weet waar het staat.</li>
-<li>Zoek bovenaan de gekleurde tekening. Staat bij margin overal 20? Staat bij padding boven en onder 12 en links en rechts 24?</li>
+<li>Zoek bovenaan de gekleurde tekening. Staat bij <code>margin</code> overal 20? Staat bij <code>padding</code> boven en onder 12 en links en rechts 24?</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -215,7 +215,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Je knop heeft ronde hoeken en ruimte eromheen. En je kunt in de tekening bij Computed aanwijzen waar de margin (oranje) en de padding (groen) van je knop staan.</p>
+<p>Je knop heeft ronde hoeken en ruimte eromheen. En je kunt in de tekening bij Computed aanwijzen waar de <code>margin</code> (oranje) en de <code>padding</code> (groen) van je knop staan.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-8.html">← Blok 8 · Kleur en tekst</a><a class="volgende" href="eindopdracht.html">Eindopdracht →</a></div>

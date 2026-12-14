@@ -44,9 +44,9 @@
     <h2>Een geheim getal kiezen</h2>
 <p class="sub">De computer kiest het getal, zodat jij het ook niet weet.</p>
 <ol>
-<li><strong>Math.random().</strong> Math.random() geeft een willekeurig kommagetal van 0 tot 1, zoals 0.7312.</li>
-<li><strong>Keer 100 en naar beneden.</strong> * 100 maakt er een getal van 0 tot 100 van, zoals 73.12. Math.floor haalt alles na de komma weg: 73.</li>
-<li><strong>Plus 1.</strong> Math.floor kan ook 0 geven, en nooit 100. Met + 1 krijg je een getal van 1 tot en met 100.</li>
+<li><strong><code>Math.random()</code>.</strong> <code>Math.random()</code> geeft een willekeurig kommagetal van 0 tot 1, zoals <code>0.7312</code>.</li>
+<li><strong>Keer 100 en naar beneden.</strong> <code>* 100</code> maakt er een getal van 0 tot 100 van, zoals <code>73.12</code>. <code>Math.floor</code> haalt alles na de komma weg: <code>73</code>.</li>
+<li><strong>Plus 1.</strong> <code>Math.floor</code> kan ook <code>0</code> geven, en nooit <code>100</code>. Met <code>+ 1</code> krijg je een getal van 1 tot en met 100.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">let</span><span class="w"> </span><span class="nx">geheim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">floor</span><span class="p">(</span><span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">100</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
@@ -69,18 +69,18 @@ small{color:#5b6075}
 &lt;/style&gt;&lt;div style=&quot;display:flex;gap:6px&quot;&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;Math.random()&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;0.7312&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;* 100&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;73.12&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;Math.floor&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;73&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#e9f8ee;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;+ 1&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;74&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">Verander je oude regel, maak geen nieuwe</p>
-<p>Bovenaan je script.js staat al <code>const geheim = 42;</code> uit opdracht 2. Die regel verander je: maak van const een let, en zet de berekening met Math.random achter het =. Zet er geen tweede regel met geheim bij. Dan krijg je een rode fout: <em>Identifier 'geheim' has already been declared</em>. Dat betekent: deze naam bestaat al. Hetzelfde geldt voor <code>let pogingen = 0;</code>. Die regel heb je ook al sinds opdracht 2, dus die maak je niet opnieuw.</p>
+<p>Bovenaan je <code>script.js</code> staat al <code>const geheim = 42;</code> uit opdracht 2. Die regel verander je: maak van <code>const</code> een <code>let</code>, en zet de berekening met <code>Math.random</code> achter het <code>=</code>. Zet er geen tweede regel met <code>geheim</code> bij. Dan krijg je een rode fout: <em>Identifier 'geheim' has already been declared</em>. Dat betekent: deze naam bestaat al. Hetzelfde geldt voor <code>let pogingen = 0;</code>. Die regel heb je ook al sinds opdracht 2, dus die maak je niet opnieuw.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Spieken mag tijdens het testen</p>
-<p>Met console.log(geheim) zie je in de Console welk getal de computer heeft gekozen. Zo kun je testen of goed geraden werkt. Haal die regel weg als je spel af is.</p>
+<p>Met <code>console.log(geheim)</code> zie je in de Console welk getal de computer heeft gekozen. Zo kun je testen of goed geraden werkt. Haal die regel weg als je spel af is.</p>
 </div>
 <h2>Tellen en opnieuw beginnen</h2>
 <p class="sub">Een teller laat zien hoe vaak je hebt geraden.</p>
 <ol>
-<li><strong>De teller begint bij 0.</strong> De regel let pogingen = 0; heb je al sinds opdracht 2. Hij moet bovenaan je script staan, buiten de function. Het is let, want de waarde verandert.</li>
-<li><strong>Bij elke gok eentje erbij.</strong> pogingen = pogingen + 1; betekent: pogingen wordt wat hij was, plus 1. Een leeg vakje is geen gok: dan krijg je alleen de melding en telt het niet mee. Zet de regel daarom in de drie stukken van je if waar een getal is ingevuld: bij Lager!, bij Hoger! en bij Goed geraden!. Zet het getal daarna, onder je if, met textContent op de pagina.</li>
-<li><strong>Een knop Opnieuw.</strong> Een tweede knop zet alles terug: een nieuw geheim getal, de teller op 0, de melding leeg en het vakje leeg met invoer.value = "".</li>
+<li><strong>De teller begint bij 0.</strong> De regel <code>let pogingen = 0;</code> heb je al sinds opdracht 2. Hij moet bovenaan je script staan, buiten de <code>function</code>. Het is <code>let</code>, want de waarde verandert.</li>
+<li><strong>Bij elke gok eentje erbij.</strong> <code>pogingen = pogingen + 1;</code> betekent: <code>pogingen</code> wordt wat hij was, plus 1. Een leeg vakje is geen gok: dan krijg je alleen de melding en telt het niet mee. Zet de regel daarom in de drie stukken van je <code>if</code> waar een getal is ingevuld: bij Lager!, bij Hoger! en bij Goed geraden!. Zet het getal daarna, onder je <code>if</code>, met <code>textContent</code> op de pagina.</li>
+<li><strong>Een knop Opnieuw.</strong> Een tweede knop zet alles terug: een nieuw geheim getal, de teller op 0, de melding leeg en het vakje leeg met <code>invoer.value = ""</code>.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">let</span><span class="w"> </span><span class="nx">pogingen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
@@ -140,28 +140,28 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 &lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">let pogingen buiten de function</p>
-<p>Staat let pogingen = 0; binnen de function, dan begint de teller bij elke klik weer bij 0. Daarom staat hij erbuiten, bovenaan je script.</p>
+<p>Staat <code>let pogingen = 0;</code> binnen de <code>function</code>, dan begint de teller bij elke klik weer bij 0. Daarom staat hij erbuiten, bovenaan je script.</p>
 </div>
 <details class="check">
 <summary>Check: toeval, tellen en opnieuw</summary>
-<p><strong>1. Welke getallen kan Math.floor(Math.random() * 10) + 1 geven?</strong></p>
+<p><strong>1. Welke getallen kan <code>Math.floor(Math.random() * 10) + 1</code> geven?</strong></p>
 <ul>
 <li>A. 0 tot en met 10</li>
 <li>B. 1 tot en met 10</li>
 <li>C. 1 tot en met 11</li>
 <li>D. Altijd 10</li>
 </ul>
-<p><strong>2. Waarom staat let pogingen = 0; buiten de function?</strong></p>
+<p><strong>2. Waarom staat <code>let pogingen = 0;</code> buiten de <code>function</code>?</strong></p>
 <ul>
 <li>A. Anders begint de teller bij elke klik weer bij 0</li>
 <li>B. Dan staat het netter</li>
-<li>C. Binnen een function mag geen let</li>
-<li>D. Anders werkt Math.random niet</li>
+<li>C. Binnen een <code>function</code> mag geen <code>let</code></li>
+<li>D. Anders werkt <code>Math.random</code> niet</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – 1 tot en met 10.</strong> Math.random() * 10 geeft 0 tot 10, maar nooit precies 10. Math.floor maakt daar 0 tot en met 9 van. Met + 1 wordt het 1 tot en met 10.</p>
-<p><strong>2. A – Anders begint de teller bij elke klik weer bij 0.</strong> Alles tussen de { } wordt bij elke klik opnieuw uitgevoerd. Staat let pogingen = 0; daar, dan begint de teller steeds opnieuw. let mag wel in een function, en met Math.random heeft het niets te maken.</p>
+<p><strong>1. B – 1 tot en met 10.</strong> <code>Math.random() * 10</code> geeft 0 tot 10, maar nooit precies 10. <code>Math.floor</code> maakt daar 0 tot en met 9 van. Met <code>+ 1</code> wordt het 1 tot en met 10.</p>
+<p><strong>2. A – Anders begint de teller bij elke klik weer bij 0.</strong> Alles tussen de <code>{ }</code> wordt bij elke klik opnieuw uitgevoerd. Staat <code>let pogingen = 0;</code> daar, dan begint de teller steeds opnieuw. <code>let</code> mag wel in een <code>function</code>, en met <code>Math.random</code> heeft het niets te maken.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -169,11 +169,11 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-8</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit opdracht-7 naar opdracht-8.</li>
-<li>Verander bovenaan script.js je regel <code>const geheim = 42;</code>. Maak er een let van, want bij Opnieuw verandert het getal, en laat de computer een getal van 1 tot 100 kiezen. Zet er geen tweede regel met geheim bij. Zet het geheime getal met console.log in de Console.</li>
-<li>Zet in je kaart een regel Pogingen: met daarachter een span met een id en het getal 0.</li>
-<li>Tel in je klik-functie een poging, maar alleen als er een getal is ingevuld. Bij een leeg vakje komt alleen je melding en telt het niet mee. Zet daarna het aantal op de pagina. Gebruik daarvoor de variabele pogingen die je al hebt.</li>
+<li>Verander bovenaan <code>script.js</code> je regel <code>const geheim = 42;</code>. Maak er een <code>let</code> van, want bij Opnieuw verandert het getal, en laat de computer een getal van 1 tot 100 kiezen. Zet er geen tweede regel met <code>geheim</code> bij. Zet het geheime getal met <code>console.log</code> in de Console.</li>
+<li>Zet in je kaart een regel Pogingen: met daarachter een <code>&lt;span&gt;</code> met een <code>id</code> en het getal <code>0</code>.</li>
+<li>Tel in je klik-functie een poging, maar alleen als er een getal is ingevuld. Bij een leeg vakje komt alleen je melding en telt het niet mee. Zet daarna het aantal op de pagina. Gebruik daarvoor de variabele <code>pogingen</code> die je al hebt.</li>
 <li>Maak een knop Opnieuw die alles terugzet: een nieuw getal, de teller, de melding, de kleur en het vakje.</li>
-<li>Speel je spel een paar keer. Werkt alles? Haal dan console.log(geheim) weg.</li>
+<li>Speel je spel een paar keer. Werkt alles? Haal dan <code>console.log(geheim)</code> weg.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>

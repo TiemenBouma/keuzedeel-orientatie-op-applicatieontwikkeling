@@ -44,9 +44,9 @@
     <h2>Van lijstje naar balk</h2>
 <p class="sub">Met drie regels CSS wordt je lijstje met bolletjes een balk.</p>
 <ol>
-<li><strong><code>list-style: none</code></strong> haalt de bolletjes voor je li's weg.</li>
+<li><strong><code>list-style: none</code></strong> haalt de bolletjes voor je <code>&lt;li&gt;</code>'s weg.</li>
 <li><strong><code>padding: 0</code></strong> zet de inspringing uit. De browser springt een lijstje standaard in.</li>
-<li><strong><code>display: inline-block</code></strong> zet de li's naast elkaar in plaats van onder elkaar. Deze regel ken je van je knop in module 1.</li>
+<li><strong><code>display: inline-block</code></strong> zet de <code>&lt;li&gt;</code>'s naast elkaar in plaats van onder elkaar. Deze regel ken je van je knop in module 1.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">nav</span><span class="w"> </span><span class="nt">ul</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">list-style</span><span class="p">:</span><span class="w"> </span><span class="kc">none</span><span class="p">;</span>
@@ -60,14 +60,14 @@
 </code></pre></div>
 <div class="admonition let-op">
 <p class="admonition-title">Let op die spatie</p>
-<p><code>nav ul</code> betekent: elke ul die binnen een nav staat. Zo raak je je lijstje met hobby's niet aan. Schrijf je alleen <code>ul</code>, dan pak je álle lijstjes.</p>
+<p><code>nav ul</code> betekent: elke <code>&lt;ul&gt;</code> die binnen een <code>&lt;nav&gt;</code> staat. Zo raak je je lijstje met hobby's niet aan. Schrijf je alleen <code>ul</code>, dan pak je álle lijstjes.</p>
 </div>
 <h2>Kleur, hover en de actieve pagina</h2>
 <p class="sub">Nu maak je van de links echte knoppen in de balk.</p>
 <ol>
 <li><strong><code>text-decoration: none</code></strong> haalt de streep onder je links weg, net als bij de knop van module 1.</li>
-<li><strong>padding op de link zelf.</strong> Daardoor wordt het klikvlak groter en lijkt het een knop.</li>
-<li><strong><code>:hover</code> en <code>.actief</code>.</strong> hover is hoe het eruitziet als je muis erover gaat. <code>.actief</code> is de class op de link van de pagina die nu open is.</li>
+<li><strong><code>padding</code> op de link zelf.</strong> Daardoor wordt het klikvlak groter en lijkt het een knop.</li>
+<li><strong><code>:hover</code> en <code>.actief</code>.</strong> <code>hover</code> is hoe het eruitziet als je muis erover gaat. <code>.actief</code> is de class op de link van de pagina die nu open is.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">nav</span><span class="w"> </span><span class="nt">a</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">white</span><span class="p">;</span>
@@ -100,15 +100,15 @@
 </ul>
 <p><strong>2. Wat betekent de spatie in <code>nav a { }</code>?</strong></p>
 <ul>
-<li>A. nav én alle links</li>
-<li>B. Alle links binnen een nav</li>
-<li>C. Een link met class nav</li>
+<li>A. <code>&lt;nav&gt;</code> én alle links</li>
+<li>B. Alle links binnen een <code>&lt;nav&gt;</code></li>
+<li>C. Een link met class <code>nav</code></li>
 <li>D. Niets, dat is een typefout</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>list-style: none</code>.</strong> text-decoration haalt de streep onder een link weg. <code>display: none</code> laat het hele menu verdwijnen. <code>padding: 0</code> haalt alleen de inspringing weg.</p>
-<p><strong>2. B – alle links binnen een nav.</strong> Een spatie tussen twee selectors betekent binnen. <code>nav a</code> pakt dus wel je menulinks, maar niet de links in je footer.</p>
+<p><strong>1. B – <code>list-style: none</code>.</strong> <code>text-decoration</code> haalt de streep onder een link weg. <code>display: none</code> laat het hele menu verdwijnen. <code>padding: 0</code> haalt alleen de inspringing weg.</p>
+<p><strong>2. B – alle links binnen een <code>&lt;nav&gt;</code>.</strong> Een spatie tussen twee selectors betekent binnen. <code>nav a</code> pakt dus wel je menulinks, maar niet de links in je <code>&lt;footer&gt;</code>.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -116,9 +116,9 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-8</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-7</code> naar <code>opdracht-8</code>.</li>
-<li>Geef nav een achtergrondkleur en <code>padding: 10px</code>.</li>
-<li>Haal met list-style en padding de bolletjes en de inspringing weg.</li>
-<li>Zet de li's naast elkaar met <code>display: inline-block</code>.</li>
+<li>Geef <code>nav</code> een achtergrondkleur en <code>padding: 10px</code>.</li>
+<li>Haal met <code>list-style</code> en <code>padding</code> de bolletjes en de inspringing weg.</li>
+<li>Zet de <code>&lt;li&gt;</code>'s naast elkaar met <code>display: inline-block</code>.</li>
 <li>Haal de streep onder de links weg en geef ze een kleur.</li>
 <li>Maak een regel <code>nav a:hover</code> en een regel <code>.actief</code> met een eigen kleur.</li>
 </ol>

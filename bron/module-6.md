@@ -55,7 +55,7 @@ Je docent beoordeelt opdracht 3. Is opdracht 3 goed? Dan is module 6 goedgekeurd
 Je mag hulp vragen aan anderen en AI gebruiken, bijvoorbeeld ChatGPT. Dit zijn de regels:
 
 - Je schrijft in je rapport (opdracht 3) welke hulp je hebt gehad en waarvoor.
-- Je moet alles op je website zelf kunnen uitleggen. Kun je iets niet uitleggen, dan krijg je bij dat onderdeel van het gesprek punten aftrek.
+- AI mag, als je snapt wat het voor je heeft gemaakt. Je moet alles op je website zelf kunnen uitleggen. Kun je iets niet uitleggen, dan krijg je voor dat onderdeel van het gesprek een onvoldoende.
 
 === website | De eisen
 ## Alle eisen op een rij
@@ -129,8 +129,8 @@ Je praat 20 minuten met twee beoordelaars over je eigen website. Je website, je 
 ## Waar letten de beoordelaars op?
 
 1. **Je HTML en CSS uitleggen.** Je legt aangewezen stukken van je eigen code in je eigen woorden uit.
-2. **Je JavaScript uitleggen.** Stap voor stap: wat gebeurt er van de klik tot de melding? *Dit onderdeel moet voldoende zijn.*
-3. **Voorspellen en testen.** Je zegt wat een kleine wijziging in je code doet, probeert het uit en legt de uitkomst uit. *Dit onderdeel moet voldoende zijn.*
+2. **Je JavaScript uitleggen.** Stap voor stap: wat gebeurt er van de klik tot de melding?
+3. **Voorspellen en testen.** Je zegt wat een kleine wijziging in je code doet, probeert het uit en legt de uitkomst uit.
 4. **Eisen.** Je laat zien hoe de eisen van je opdrachtgever in je website zitten.
 5. **Testen.** Je legt met je testrapport uit wat je hebt getest, wat je verwachtte en wat er gebeurde.
 6. **Een fout.** Je vertelt over een fout uit je eigen werk: wat ging er mis, wat was de oorzaak en hoe heb je het opgelost?

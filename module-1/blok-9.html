@@ -66,7 +66,7 @@
 </tr>
 </tbody>
 </table>
-<figure class="demo"><div class="demo-titel">Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in Chrome bij F12 &gt; Computed.</div><iframe class="demo-frame" loading="lazy" title="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in Chrome bij F12 &gt; Computed." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.m{background:#f9cc9d;padding:16px;display:inline-block}.b{border:4px solid #1B1F3B}.p{background:#c3d08b;padding:16px}.t{background:#8cb6c0;padding:6px 14px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 &gt; Computed.</div><iframe class="demo-frame" loading="lazy" title="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 &gt; Computed." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.m{background:#f9cc9d;padding:16px;display:inline-block}.b{border:4px solid #1B1F3B}.p{background:#c3d08b;padding:16px}.t{background:#8cb6c0;padding:6px 14px}&lt;/style&gt;
 &lt;div class=&quot;m&quot;&gt;&lt;div class=&quot;b&quot;&gt;&lt;div class=&quot;p&quot;&gt;&lt;div class=&quot;t&quot;&gt;jouw tekst&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
 <p class="admonition-title">Ezelsbruggetje</p>
@@ -133,6 +133,21 @@
 <figure class="demo"><div class="demo-titel">Drie soorten rand: solid, dashed en dotted</div><iframe class="demo-frame" loading="lazy" title="Drie soorten rand: solid, dashed en dotted" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{display:inline-block;padding:10px 16px;margin-right:10px}&lt;/style&gt;
 &lt;div style=&quot;border:3px solid #1B1F3B&quot;&gt;3px solid&lt;/div&gt;&lt;div style=&quot;border:3px dashed #2965F1&quot;&gt;3px dashed&lt;/div&gt;&lt;div style=&quot;border:3px dotted #E4572E&quot;&gt;3px dotted&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <p>Met <code>border-radius</code> maak je de hoeken rond. Het getal zegt hoe rond: <code>8px</code> is een beetje rond, <code>30px</code> veel.</p>
+<h2>Een link als knop: display: inline-block</h2>
+<p class="sub">Maak je van een link een knop, dan moet je op één ding letten.</p>
+<ol>
+<li><strong>Een link staat in de regel.</strong> Een <code>&lt;a&gt;</code> staat in je pagina net als een woord in een zin. Hij is geen los blok.</li>
+<li><strong>Daardoor werkt niet alles.</strong> margin aan de boven- en onderkant doet dan niets. padding aan de boven- en onderkant schuift over de tekst erboven en eronder heen.</li>
+<li><strong><code>display: inline-block</code> lost het op.</strong> Je link wordt dan een blokje. Nu werken padding en margin aan alle vier de kanten.</li>
+</ol>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">knop</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">inline-block</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="naast">
+<figure class="demo"><div class="demo-titel">Zonder display: inline-block</div><iframe class="demo-frame" loading="lazy" title="Zonder display: inline-block" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;margin:0&quot;&gt;Regel erboven&lt;br&gt;&lt;a href=&quot;#&quot; style=&quot;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px;opacity:.9&quot;&gt;Mail mij&lt;/a&gt;&lt;br&gt;Regel eronder&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Met display: inline-block</div><iframe class="demo-frame" loading="lazy" title="Met display: inline-block" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;margin:0&quot;&gt;Regel erboven&lt;br&gt;&lt;a href=&quot;#&quot; style=&quot;display:inline-block;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px&quot;&gt;Mail mij&lt;/a&gt;&lt;br&gt;Regel eronder&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+</div>
 <details class="check">
 <summary>Check: het boxmodel</summary>
 <p><strong>1. Welke ruimte zit binnen de rand?</strong></p>
@@ -156,10 +171,10 @@
 </details>
 </details>
 <h2>Kijken in de browser: de DevTools</h2>
-<p class="sub">In Chrome zit een extra venster waarin je kunt zien hoe de browser jouw pagina opbouwt. Dat venster heet de DevTools.</p>
+<p class="sub">In je browser zit een extra venster waarin je kunt zien hoe de browser jouw pagina opbouwt. Dat venster heet de DevTools.</p>
 <p>Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alleen om te <strong>kijken</strong>. Zo werkt het:</p>
 <ol>
-<li><strong>Open je pagina in Chrome.</strong> Bijvoorbeeld met Live Server.</li>
+<li><strong>Open je pagina in je browser.</strong> Bijvoorbeeld met Live Server.</li>
 <li><strong>Druk op F12.</strong> Er opent een venster vol code, rechts of onderaan je scherm. Dat zijn de DevTools. Je kunt ook rechtsklikken op je pagina en <em>Inspecteren</em> kiezen.</li>
 <li><strong>Kijk naar de linkerkant.</strong> Bovenaan staat het tabblad <em>Elements</em>. Daaronder zie je de HTML van je pagina.</li>
 <li><strong>Klik op het pijltje.</strong> Linksboven in de DevTools staat een icoontje van een pijltje in een vierkantje. Klik erop en klik daarna op iets op je pagina, bijvoorbeeld je knop. Dat element wordt nu blauw gemarkeerd.</li>
@@ -181,9 +196,9 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-9</code></p>
 <ol>
 <li>Kopieer alle bestanden uit <code>opdracht-8</code> naar <code>opdracht-9</code>.</li>
-<li>Geef <code>.knop</code> een padding van 12px 24px.</li>
+<li>Geef <code>.knop</code> <code>display: inline-block</code> en een padding van 12px 24px.</li>
 <li>Geef <code>.knop</code> een border-radius van 8px en een margin van 20px.</li>
-<li>Open je pagina in Chrome en druk op F12. De DevTools openen. (Gebeurt er niets? Probeer Fn + F12.)</li>
+<li>Open je pagina in je browser en druk op F12. De DevTools openen. (Gebeurt er niets? Probeer Fn + F12.)</li>
 <li>Klik linksboven in de DevTools op het pijltje-icoon en klik daarna op je knop.</li>
 <li>Klik rechts op het tabblad Computed. <strong>Je hoeft hier niets te veranderen.</strong> Je kijkt alleen, zodat je weet waar het staat.</li>
 <li>Zoek bovenaan de gekleurde tekening. Staat bij margin overal 20? Staat bij padding boven en onder 12 en links en rechts 24?</li>
@@ -191,6 +206,7 @@
 <details class="hint">
 <summary>Codehint</summary>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">knop</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">inline-block</span><span class="p">;</span>
 <span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span><span class="kt">px</span><span class="w"> </span><span class="mi">24</span><span class="kt">px</span><span class="p">;</span>
 <span class="w">  </span><span class="k">border-radius</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="kt">px</span><span class="p">;</span>
 <span class="w">  </span><span class="k">margin</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="kt">px</span><span class="p">;</span>

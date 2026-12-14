@@ -102,7 +102,7 @@ Hier zie je wat je JavaScript doet, en wat er misgaat.
 1. **Open de DevTools.** Open je pagina met Live Server en druk op F12.
 2. **Klik op Console.** Bovenin staan tabbladen. Console staat naast Elements. Zie je hem niet? Klik op &gt;&gt; om meer tabbladen te zien.
 3. **Lees je berichten.** Wat je met console.log opschrijft, staat hier. Rechts staat in welk bestand en op welke regel.
-4. **Rood is een fout.** Een rode regel betekent: hier stopt je JavaScript. Lees wat er staat en klik rechts op script.js:2. Chrome laat dan de regel zien.
+4. **Rood is een fout.** Een rode regel betekent: hier stopt je JavaScript. Lees wat er staat en klik rechts op script.js:2. De browser laat dan de regel zien.
 5. **Maak hem leeg.** Met het rondje met de streep erdoor, linksboven in de Console, haal je oude berichten weg.
 
 ```demo titel="Zo ziet de Console eruit: een bericht en een rode fout op regel 2"
@@ -129,7 +129,7 @@ HTML en CSS maken je pagina. JavaScript laat hem reageren..
 {: .sub}
 
 1. **Vergelijk het met een huis.** HTML zijn de muren, CSS is de verf en JavaScript is de elektriciteit. Pas met elektriciteit gaat er een lamp aan als je op de knop drukt.
-2. **Het werkt in de browser.** Chrome leest je JavaScript en voert het uit, regel voor regel, van boven naar beneden. Je hebt geen extra programma nodig.
+2. **Het werkt in de browser.** De browser leest je JavaScript en voert het uit, regel voor regel, van boven naar beneden. Je hebt geen extra programma nodig.
 3. **Een eigen bestand.** Je CSS staat in style.css. Je JavaScript zet je in een eigen bestand: script.js.
 
 ```demo titel="Dezelfde knop met HTML, met CSS en met JavaScript. Klik maar op de derde."
@@ -164,7 +164,7 @@ Net als style.css koppel je script.js in de head.
 
 1. **Maak script.js.** Maak in dezelfde map als spel.html een nieuw bestand script.js.
 2. **Koppel het in de head.** Zet in de head van spel.html een script-regel met src="script.js". Vergeet de sluittag &lt;/script&gt; niet.
-3. **defer betekent: wacht even.** Met defer voert Chrome je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn.
+3. **defer betekent: wacht even.** Met defer voert de browser je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn.
 
 spel.html
 {: .bestandsnaam}
@@ -214,7 +214,7 @@ console.log("Hallo vanuit script.js!");
     - D. Je pagina is helemaal klaar
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – `In de head van spel.html`.** Net als de link naar style.css staat de script-regel in de head. Door defer wacht Chrome tot de hele pagina klaar is. In style.css en script.js zelf hoort geen HTML, en achter &lt;/html&gt; mag niets meer staan.
+        **1. B – `In de head van spel.html`.** Net als de link naar style.css staat de script-regel in de head. Door defer wacht de browser tot de hele pagina klaar is. In style.css en script.js zelf hoort geen HTML, en achter &lt;/html&gt; mag niets meer staan.
 
         **2. A – Er zit een fout in je JavaScript.** Rood betekent een fout: daar stopt je JavaScript. Een gewoon bericht van console.log is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).
 
@@ -443,7 +443,7 @@ small{color:#5b6075}
     console.log(melding);
     ```
 
-    Links van de punt staat console, dus de Console in Chrome. Rechts van de punt staat log. Dat is een functie die bij de Console hoort. Samen betekent het: schrijf melding op in de Console.
+    Links van de punt staat console, dus de Console in je browser. Rechts van de punt staat log. Dat is een functie die bij de Console hoort. Samen betekent het: schrijf melding op in de Console.
 
     Je kunt de punt dus lezen als "van", maar dan van rechts naar links: console.log is de log van de Console.
 
@@ -454,7 +454,7 @@ Met textContent zet je nieuwe tekst in een element.
 
 1. **textContent is de tekst.** melding.textContent is de tekst die in het element staat.
 2. **Een nieuwe tekst met =.** Met = geef je het element een nieuwe tekst. De oude tekst verdwijnt.
-3. **Je HTML-bestand verandert niet.** JavaScript verandert de pagina in Chrome. In spel.html in VS Code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel.
+3. **Je HTML-bestand verandert niet.** JavaScript verandert de pagina in je browser. In spel.html in VS Code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel.
 
 script.js
 {: .bestandsnaam}
@@ -504,7 +504,7 @@ small{color:#5b6075}
     ??? antwoord "Bekijk de antwoorden"
         **1. B – `document.querySelector("#uitslag");`.** Voor een id zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag uitslag, en met een punt naar een class. find bestaat niet: dan krijg je een rode fout.
 
-        **2. B – Het zet Hoger! in het element op de pagina.** textContent is de tekst in het element. Met = komt er Hoger! te staan, op de pagina in Chrome. Je bestand in VS Code verandert niet. In de Console schrijf je met console.log, en er komt geen nieuw element bij.
+        **2. B – Het zet Hoger! in het element op de pagina.** textContent is de tekst in het element. Met = komt er Hoger! te staan, op de pagina in je browser. Je bestand in VS Code verandert niet. In de Console schrijf je met console.log, en er komt geen nieuw element bij.
 
 !!! opdracht "3. Zet tekst op je pagina met JavaScript"
     Ongeveer 10 minuten · Je werkt in: `opdracht-3`
@@ -595,6 +595,7 @@ script.js
 ```js
 // 1. vind
 const knop = document.querySelector("#raad");
+const melding = document.querySelector("#melding");
 
 // 2. wacht
 knop.addEventListener("click", function () {
@@ -658,7 +659,7 @@ small{color:#5b6075}
     3. Zoek de knop op in script.js en bewaar hem in een const.
     4. Laat de knop luisteren naar een klik.
     5. Zet na de klik een tekst in je melding, zoals Je hebt geklikt! Zet ook een console.log in de function.
-    6. Klik een paar keer. Kijk in de Console: achter je bericht staat een getal. Dat telt hoe vaak het bericht kwam.
+    6. Klik een paar keer en kijk in de Console. Komt hetzelfde bericht nog een keer, dan zet de browser het niet op een nieuwe regel. Er komt een getal naast je bericht te staan. Dat getal telt hoe vaak het bericht kwam.
 
     ??? hint "Codehint (niet het antwoord)"
         ```js
@@ -669,7 +670,7 @@ small{color:#5b6075}
         ```
 
     !!! klaar "Klaar als..."
-        Als je op Raad! klikt, verschijnt je tekst onder de knop. In de Console komt bij elke klik je bericht erbij.
+        Als je op Raad! klikt, verschijnt je tekst onder de knop. In de Console staat je bericht, en het getal ernaast wordt bij elke klik één hoger.
 
 === blok-5 | Classes aan en uit
 
@@ -1135,6 +1136,9 @@ small{color:#5b6075}
 </style><div style="display:flex;gap:6px"><div style="flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px"><b style="font-size:16px">Math.random()</b><div style="font-size:14px;margin-top:4px"><code>0.7312</code></div></div><div style="font-size:26px;color:#2965F1;align-self:center">&#10140;</div><div style="flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px"><b style="font-size:16px">* 100</b><div style="font-size:14px;margin-top:4px"><code>73.12</code></div></div><div style="font-size:26px;color:#2965F1;align-self:center">&#10140;</div><div style="flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px"><b style="font-size:16px">Math.floor</b><div style="font-size:14px;margin-top:4px"><code>73</code></div></div><div style="font-size:26px;color:#2965F1;align-self:center">&#10140;</div><div style="flex:1;background:#e9f8ee;border-radius:10px;padding:10px 12px"><b style="font-size:16px">+ 1</b><div style="font-size:14px;margin-top:4px"><code>74</code></div></div></div>
 ```
 
+!!! let-op "Verander je oude regel, maak geen nieuwe"
+    Bovenaan je script.js staat al `const geheim = 42;` uit opdracht 2. Die regel verander je: maak van const een let, en zet de berekening met Math.random achter het =. Zet er geen tweede regel met geheim bij. Dan krijg je een rode fout: *Identifier 'geheim' has already been declared*. Dat betekent: deze naam bestaat al. Hetzelfde geldt voor `let pogingen = 0;`. Die regel heb je ook al sinds opdracht 2, dus die maak je niet opnieuw.
+
 !!! tip "Spieken mag tijdens het testen"
     Met console.log(geheim) zie je in de Console welk getal de computer heeft gekozen. Zo kun je testen of goed geraden werkt. Haal die regel weg als je spel af is.
 
@@ -1143,7 +1147,7 @@ small{color:#5b6075}
 Een teller laat zien hoe vaak je hebt geraden.
 {: .sub}
 
-1. **De teller begint bij 0.** Zet let pogingen = 0; bovenaan je script, buiten de function. Het is let, want de waarde verandert.
+1. **De teller begint bij 0.** De regel let pogingen = 0; heb je al sinds opdracht 2. Hij moet bovenaan je script staan, buiten de function. Het is let, want de waarde verandert.
 2. **Bij elke klik eentje erbij.** pogingen = pogingen + 1; betekent: pogingen wordt wat hij was, plus 1. Zet het getal daarna met textContent op de pagina.
 3. **Een knop Opnieuw.** Een tweede knop zet alles terug: een nieuw geheim getal, de teller op 0, de melding leeg en het vakje leeg met invoer.value = "".
 
@@ -1239,9 +1243,9 @@ document.querySelector("#opnieuw").addEventListener("click", function () {
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit opdracht-7 naar opdracht-8.
-    2. Laat de computer een geheim getal van 1 tot 100 kiezen. Gebruik let, want bij Opnieuw verandert het. Zet het met console.log in de Console.
+    2. Verander bovenaan script.js je regel `const geheim = 42;`. Maak er een let van, want bij Opnieuw verandert het getal, en laat de computer een getal van 1 tot 100 kiezen. Zet er geen tweede regel met geheim bij. Zet het geheime getal met console.log in de Console.
     3. Zet in je kaart een regel Pogingen: met daarachter een span met een id en het getal 0.
-    4. Tel in je klik-functie de pogingen en zet het aantal op de pagina.
+    4. Tel in je klik-functie de pogingen en zet het aantal op de pagina. Gebruik daarvoor de variabele pogingen die je al hebt.
     5. Maak een knop Opnieuw die alles terugzet: een nieuw getal, de teller, de melding, de kleur en het vakje.
     6. Speel je spel een paar keer. Werkt alles? Haal dan console.log(geheim) weg.
 
@@ -1300,7 +1304,7 @@ Zip de hele map module5-jouwnaam. Daarin zitten opdracht-1 tot en met opdracht-8
     Rechtsklik op de map module5-jouwnaam en kies Comprimeren naar &gt; ZIP-bestand. Op oudere Windows: Kopiëren naar &gt; Gecomprimeerde map.
 
 !!! tip "Werk je thuis?"
-    Je hebt VS Code en Chrome nodig. Kom je er niet uit? Schrijf je vraag op, met de rode fout uit de Console, en neem hem mee.
+    Je hebt VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit? Schrijf je vraag op, met de rode fout uit de Console, en neem hem mee.
 
 Twijfel je of iets af is? Kijk bij Klaar als... bij die opdracht.
 
@@ -1314,6 +1318,7 @@ Open de Console. Daar staat meestal precies wat er misgaat.
 4. **is not defined?** Je gebruikt een naam die niet bestaat. Vaak is het een typfout of een hoofdletter: Melding is iets anders dan melding.
 5. **Unexpected end of input?** Er mist een } of een ). Kijk of elke function eindigt met });. Prettier zet alles netjes ingesprongen, dan zie je het sneller.
 6. **Hoger en lager kloppen niet?** Ben je Number() vergeten? Of staan &gt; en &lt; verkeerd om? Zet console.log(gok, geheim) in je function en kijk wat er echt in staat.
+7. **has already been declared?** Je hebt dezelfde naam twee keer gemaakt met let of const, bijvoorbeeld twee regels met geheim. Zoek die naam in script.js en houd één regel over.
 
 !!! tip "Nog steeds niet?"
     Vraag eerst een klasgenoot, daarna je docent. Laat de Console openstaan, dan zoeken jullie samen.

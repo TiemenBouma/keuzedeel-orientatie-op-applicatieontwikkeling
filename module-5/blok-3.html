@@ -86,7 +86,7 @@ small{color:#5b6075}
 <p><strong>Voorbeeld 2</strong></p>
 <div class="code"><pre><span></span><code><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">melding</span><span class="p">);</span>
 </code></pre></div>
-<p>Links van de punt staat console, dus de Console in Chrome. Rechts van de punt staat log. Dat is een functie die bij de Console hoort. Samen betekent het: schrijf melding op in de Console.</p>
+<p>Links van de punt staat console, dus de Console in je browser. Rechts van de punt staat log. Dat is een functie die bij de Console hoort. Samen betekent het: schrijf melding op in de Console.</p>
 <p>Je kunt de punt dus lezen als "van", maar dan van rechts naar links: console.log is de log van de Console.</p>
 </div>
 <h2>De tekst veranderen</h2>
@@ -94,7 +94,7 @@ small{color:#5b6075}
 <ol>
 <li><strong>textContent is de tekst.</strong> melding.textContent is de tekst die in het element staat.</li>
 <li><strong>Een nieuwe tekst met =.</strong> Met = geef je het element een nieuwe tekst. De oude tekst verdwijnt.</li>
-<li><strong>Je HTML-bestand verandert niet.</strong> JavaScript verandert de pagina in Chrome. In spel.html in VS Code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel.</li>
+<li><strong>Je HTML-bestand verandert niet.</strong> JavaScript verandert de pagina in je browser. In spel.html in VS Code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">melding</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#melding"</span><span class="p">);</span>
@@ -139,7 +139,7 @@ small{color:#5b6075}
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
 <p><strong>1. B – <code>document.querySelector("#uitslag");</code>.</strong> Voor een id zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag uitslag, en met een punt naar een class. find bestaat niet: dan krijg je een rode fout.</p>
-<p><strong>2. B – Het zet Hoger! in het element op de pagina.</strong> textContent is de tekst in het element. Met = komt er Hoger! te staan, op de pagina in Chrome. Je bestand in VS Code verandert niet. In de Console schrijf je met console.log, en er komt geen nieuw element bij.</p>
+<p><strong>2. B – Het zet Hoger! in het element op de pagina.</strong> textContent is de tekst in het element. Met = komt er Hoger! te staan, op de pagina in je browser. Je bestand in VS Code verandert niet. In de Console schrijf je met console.log, en er komt geen nieuw element bij.</p>
 </details>
 </details>
 <div class="admonition opdracht">

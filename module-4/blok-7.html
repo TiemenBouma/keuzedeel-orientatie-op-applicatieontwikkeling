@@ -69,6 +69,21 @@
 </div>
 <h2>Naam links, menu rechts</h2>
 <p class="sub">Het bekendste patroon van het web: een header met flex.</p>
+<div class="admonition let-op">
+<p class="admonition-title">Eerst: zet je nav in je header</p>
+<p>In module 2 zette je je <code>&lt;nav&gt;</code> onder je <code>&lt;header&gt;</code>. Nu moet je nav <strong>in</strong> je header staan, direct onder je h1. Alleen wat direct in de header staat, is een item. Staat je nav erbuiten, dan doet hij niet mee en blijft hij onder je header staan. Verplaats je nav op alle drie je pagina's.</p>
+<p>Staat de link Mail mij uit module 2 nog in je header? Zet die dan in je main, bijvoorbeeld in een kaart. Blijft hij in je header staan, dan wordt hij een derde item en komt hij tussen je naam en je menu in.</p>
+<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">header</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Sam Jansen<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">nav</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
+      <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"index.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"actief"</span><span class="p">&gt;</span>Home<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+      ...
+    <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
+  <span class="p">&lt;/</span><span class="nt">nav</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">header</span><span class="p">&gt;</span>
+</code></pre></div>
+</div>
 <ol>
 <li><strong>De header is de container.</strong> De h1 en de nav zijn de items.</li>
 <li><strong>space-between.</strong> Je naam gaat naar links, je menu naar rechts.</li>
@@ -113,8 +128,8 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-7</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-6</code> naar <code>opdracht-7</code>.</li>
-<li>Zet je menu met flexbox naast elkaar, met een gap.</li>
-<li>Haal de oude regels bij <code>nav li</code> weg.</li>
+<li>Verplaats op alle drie je pagina's je <code>&lt;nav&gt;</code> naar binnen je <code>&lt;header&gt;</code>, direct onder je h1. Staat de link Mail mij nog in je header? Zet die dan in je main.</li>
+<li>Zet je menu met flexbox naast elkaar, met een gap. Haal de oude regels bij <code>nav li</code> weg.</li>
 <li>Zet in je header je naam links en je menu rechts.</li>
 <li>Zet je naam en je menu in de hoogte netjes in het midden.</li>
 <li>Haal <code>text-align: center</code> en overbodige margins weg als dat nodig is.</li>

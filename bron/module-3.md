@@ -51,10 +51,10 @@ In opdracht 1 maak je in Documenten de map `module3-jouwnaam`, met daarin de map
 === blok-1 | Opfrissen
 ## Je nieuwe gereedschap: de DevTools
 
-In Chrome zit een venster waarmee je in de CSS van elke pagina kunt kijken.
+In je browser zit een venster waarmee je in de CSS van elke pagina kunt kijken.
 {: .sub}
 
-1. **Open je pagina.** Met Live Server. Chrome opent vanzelf.
+1. **Open je pagina.** Met Live Server. Je browser opent vanzelf.
 2. **Druk op F12.** Of rechtsklik op je pagina en kies Inspecteren.
 3. **Tabblad Elements.** Links zie je je HTML, rechts je CSS.
 4. **Klik op het pijltje.** Sneltoets: Ctrl + Shift + C. Klik daarna op iets op je pagina.
@@ -117,7 +117,7 @@ Vier dingen die je in deze module steeds tegenkomt.
     Wat je in de DevTools verandert, is weg zodra je de pagina ververst. Werkt het? Typ het dan over in je style.css en sla op met Ctrl + S.
 
 ??? check "Check: opfrissen en DevTools"
-    **1. Hoe open je de DevTools in Chrome?**
+    **1. Hoe open je de DevTools in je browser?**
 
     - A. F5
     - B. Ctrl + P
@@ -264,7 +264,7 @@ footer p {
 Op Google Fonts kies je uit honderden gratis lettertypes.
 {: .sub}
 
-1. **Ga naar fonts.google.com.** Typ het adres in Chrome.
+1. **Ga naar fonts.google.com.** Typ het adres in je browser.
 2. **Klik op een lettertype.** Bijvoorbeeld Poppins of Roboto.
 3. **Klik op Get font.** De knop staat rechtsboven.
 4. **Klik op Get embed code.** Je ziet nu stukjes code.
@@ -418,7 +418,7 @@ Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (
     - D. Rode tekst op groen
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. D – de kleur wordt half doorzichtig.** De eerste drie getallen zijn rood, groen en blauw. Het vierde getal is hoe doorzichtig: 0.5 is half.
+        **1. D – de kleur wordt half doorzichtig.** De eerste drie getallen zijn rood, groen en blauw. Het vierde getal is hoe dekkend de kleur is: 1 is helemaal dekkend en 0 is helemaal doorzichtig. 0.5 zit precies in het midden, dus de kleur is half doorzichtig.
 
         **2. C – donkerblauwe tekst op wit.** Donker op licht geeft veel contrast. Lichtgrijs en geel op wit zijn slecht te lezen. Rood en groen kunnen sommige mensen niet goed uit elkaar houden.
 
@@ -743,7 +743,7 @@ img {
     2. Geef main een max-width van 800px.
     3. Zet main in het midden met `margin: 0 auto`.
     4. Geef img een max-width van 100%.
-    5. Maak je Chrome-venster smaller en kijk wat er gebeurt.
+    5. Maak je browservenster smaller en kijk wat er gebeurt.
     6. Druk in de DevTools op Ctrl + Shift + M en kies bovenin een telefoon.
 
     ??? hint "Codehint"
@@ -904,7 +904,7 @@ Zip de hele map `module3-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
     Rechtsklik op de map `module3-jouwnaam` en kies **Comprimeren naar > ZIP-bestand**. Op oudere Windows: **Kopiëren naar > Gecomprimeerde map**.
 
 !!! tip "Werk je thuis?"
-    Je hebt VS Code, Chrome en internet nodig. Zonder internet laadt je Google Font niet. Kom je er niet uit? Schrijf je vraag op en neem hem mee.
+    Je hebt VS Code, een browser (Chrome of Edge) en internet nodig. Zonder internet laadt je Google Font niet. Kom je er niet uit? Schrijf je vraag op en neem hem mee.
 
 Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
 
@@ -1006,7 +1006,7 @@ De Engelse woorden van module 3, met de Nederlandse vertaling en uitleg in gewon
 
 | Engels | Nederlands | Uitleg |
 |---|---|---|
-| **DevTools** (developer tools) | ontwikkelaarsgereedschap | venster in Chrome, F12 |
+| **DevTools** (developer tools) | ontwikkelaarsgereedschap | venster in je browser, F12 |
 | **inspect** | inspecteren | bekijken hoe een pagina gemaakt is |
 | **styles** | stijlen | de CSS van een element |
 | **computed** | berekend | wat de browser uiteindelijk gebruikt |

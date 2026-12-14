@@ -50,13 +50,13 @@ Alles in deze module bouwt verder op wat je al gemaakt hebt.
 
 ## Zo werk je
 
-In opdracht 1 maak je in Documenten de map `module4-jouwnaam`, met daarin de mappen `opdracht-1` tot en met `opdracht-8` en `eindopdracht`. In `opdracht-1` zet je een kopie van je eindopdracht van module 3. Bij elke volgende opdracht kopieer je alle bestanden en mappen uit de vorige opdrachtmap naar de volgende. In je HTML verander je weinig: een div om je kaarten, twee extra alinea's in je footer en een div om je foto en tekst. De rest doe je in style.css.
+In opdracht 1 maak je in Documenten de map `module4-jouwnaam`, met daarin de mappen `opdracht-1` tot en met `opdracht-8` en `eindopdracht`. In `opdracht-1` zet je een kopie van je eindopdracht van module 3. Bij elke volgende opdracht kopieer je alle bestanden en mappen uit de vorige opdrachtmap naar de volgende. In je HTML verander je een paar dingen: je maakt op hobbys.html van je hobby's kaarten, je zet een div om je kaarten, je zet twee extra alinea's in je footer, je zet een div om je foto en tekst, en je verplaatst je menu naar binnen je header. De rest doe je in style.css.
 
 Elk blok werkt hetzelfde: eerst de **uitleg**, dan een **check** om te kijken of je het snapt, en daarna een **mini-opdracht** die je meteen in VS Code maakt.
 
 | Blok | Onderwerp |
 |---|---|
-| 1 | Opfrissen: block en inline, de flex-knoppen in Chrome |
+| 1 | Opfrissen: block en inline, de flex-knoppen in de DevTools |
 | 2 | display: flex |
 | 3 | gap en richting |
 | 4 | justify-content |
@@ -68,7 +68,7 @@ Elk blok werkt hetzelfde: eerst de **uitleg**, dan een **check** om te kijken of
 === blok-1 | Opfrissen
 ## Je nieuwe gereedschap: de flex-knoppen
 
-Chrome laat je precies zien wat flexbox doet.
+De DevTools van je browser laten je precies zien wat flexbox doet.
 {: .sub}
 
 1. **Open je pagina.** Met Live Server. Druk daarna op F12.
@@ -250,14 +250,14 @@ Flexbox werkt op de items die direct in de container staan.
         **2. B – onder elkaar.** Alleen de kaarten zijn items. De h2 en de p staan een laag dieper, dus daar verandert niets.
 
 !!! opdracht "2. Zet je kaarten naast elkaar"
-    Ongeveer 15 minuten · Je werkt in: `opdracht-2`
+    Ongeveer 20 minuten · Je werkt in: `opdracht-2`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-1` naar `opdracht-2`.
-    2. Zet in index.html een div met class `kaarten` om je kaarten heen.
-    3. Doe hetzelfde op hobbys.html en contact.html.
-    4. Geef `.kaarten` in style.css `display: flex`.
-    5. Sla op en kijk: staan je kaarten naast elkaar?
+    2. Maak op hobbys.html van je lijstje hobby's kaarten: per hobby een div met de class kaart, met daarin een h2 met de naam van de hobby en een p met een zin erover. Maak er minstens vier. Het lijstje mag daarna weg.
+    3. Zet op contact.html je contactgegevens, bijvoorbeeld je mailadres en je stad, in één kaart.
+    4. Zet op alle drie je pagina's een div met class `kaarten` om je kaarten heen.
+    5. Geef `.kaarten` in style.css `display: flex`. Sla op en kijk: staan je kaarten naast elkaar?
     6. Klik in de DevTools op het label flex achter je div.
 
     ??? hint "Codehint (niet het antwoord)"
@@ -274,7 +274,7 @@ Flexbox werkt op de items die direct in de container staan.
         ```
 
     !!! klaar "Klaar als..."
-        Op alle drie je pagina's staan je kaarten naast elkaar. Ze plakken nog tegen elkaar aan. Dat los je op in opdracht 3.
+        Op hobbys.html staan minstens vier hobbykaarten en op contact.html staat een kaart met je contactgegevens. Op alle drie je pagina's staan je kaarten in een div met de class kaarten, en ze staan naast elkaar. Ze plakken nog tegen elkaar aan. Dat los je op in opdracht 3.
 
 === blok-3 | gap en richting
 ## Ruimte ertussen met gap
@@ -460,7 +460,7 @@ footer {
     3. Kies de waarde die de drie onderdelen van je footer over de hele breedte verdeelt. Typ die over in style.css.
     4. Zet de kaarten in `.kaarten` in het midden van de rij.
     5. Kijk op contact.html: je ene kaart staat nu in het midden.
-    6. Kijk op index.html: verandert er iets aan je kaarten? Waarom niet?
+    6. Kijk op index.html. Je kaarten zijn nog maar zo breed als hun tekst, dus er is ruimte over in de rij. Daarom schuiven ze ook hier naar het midden. In opdracht 6 maak je je kaarten breder.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -608,7 +608,7 @@ Met `flex-wrap` schuiven items door naar de volgende regel.
 </div>
 
 !!! tip "Maak je venster smaller"
-    Pas bij een smal venster zie je wrap aan het werk. Sleep je Chrome-venster smaller en kijk hoe de kaarten doorschuiven.
+    Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de kaarten doorschuiven.
 
 ## Even breed met flex: 1
 
@@ -664,7 +664,7 @@ Laat de items de ruimte eerlijk verdelen.
     3. Laat de kaarten in `.kaarten` doorschuiven naar een nieuwe regel.
     4. Geef `.kaart` `flex: 1` en een min-width.
     5. Rijen te ver uit elkaar? Haal margin-top en margin-bottom weg bij `.kaart`. Geef `.kaarten` `margin: 20px 0`.
-    6. Maak je Chrome-venster smaller en kijk op hobbys.html hoe de kaarten doorschuiven.
+    6. Maak je browservenster smaller en kijk op hobbys.html hoe de kaarten doorschuiven.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -718,6 +718,23 @@ nav ul {
 Het bekendste patroon van het web: een header met flex.
 {: .sub}
 
+!!! let-op "Eerst: zet je nav in je header"
+    In module 2 zette je je `<nav>` onder je `<header>`. Nu moet je nav **in** je header staan, direct onder je h1. Alleen wat direct in de header staat, is een item. Staat je nav erbuiten, dan doet hij niet mee en blijft hij onder je header staan. Verplaats je nav op alle drie je pagina's.
+
+    Staat de link Mail mij uit module 2 nog in je header? Zet die dan in je main, bijvoorbeeld in een kaart. Blijft hij in je header staan, dan wordt hij een derde item en komt hij tussen je naam en je menu in.
+
+    ```html
+    <header>
+      <h1>Sam Jansen</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="actief">Home</a></li>
+          ...
+        </ul>
+      </nav>
+    </header>
+    ```
+
 1. **De header is de container.** De h1 en de nav zijn de items.
 2. **space-between.** Je naam gaat naar links, je menu naar rechts.
 3. **align-items: center.** Naam en menu staan even hoog, in het midden van de balk.
@@ -763,8 +780,8 @@ header {
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-6` naar `opdracht-7`.
-    2. Zet je menu met flexbox naast elkaar, met een gap.
-    3. Haal de oude regels bij `nav li` weg.
+    2. Verplaats op alle drie je pagina's je `<nav>` naar binnen je `<header>`, direct onder je h1. Staat de link Mail mij nog in je header? Zet die dan in je main.
+    3. Zet je menu met flexbox naast elkaar, met een gap. Haal de oude regels bij `nav li` weg.
     4. Zet in je header je naam links en je menu rechts.
     5. Zet je naam en je menu in de hoogte netjes in het midden.
     6. Haal `text-align: center` en overbodige margins weg als dat nodig is.
@@ -927,7 +944,7 @@ Zip de hele map `module4-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
     Rechtsklik op de map `module4-jouwnaam` en kies **Comprimeren naar > ZIP-bestand**. Op oudere Windows: **Kopiëren naar > Gecomprimeerde map**.
 
 !!! tip "Werk je thuis?"
-    Je hebt VS Code en Chrome nodig. De telefoonweergave zit in Chrome zelf, je hebt geen echte telefoon nodig. Kom je er niet uit? Schrijf je vraag op en neem hem mee.
+    Je hebt VS Code en een browser nodig, zoals Chrome of Edge. De telefoonweergave zit in de DevTools van je browser, je hebt geen echte telefoon nodig. Kom je er niet uit? Schrijf je vraag op en neem hem mee.
 
 Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
 

@@ -47,7 +47,7 @@
 <li><strong>Open de DevTools.</strong> Open je pagina met Live Server en druk op F12.</li>
 <li><strong>Klik op Console.</strong> Bovenin staan tabbladen. Console staat naast Elements. Zie je hem niet? Klik op &gt;&gt; om meer tabbladen te zien.</li>
 <li><strong>Lees je berichten.</strong> Wat je met console.log opschrijft, staat hier. Rechts staat in welk bestand en op welke regel.</li>
-<li><strong>Rood is een fout.</strong> Een rode regel betekent: hier stopt je JavaScript. Lees wat er staat en klik rechts op script.js:2. Chrome laat dan de regel zien.</li>
+<li><strong>Rood is een fout.</strong> Een rode regel betekent: hier stopt je JavaScript. Lees wat er staat en klik rechts op script.js:2. De browser laat dan de regel zien.</li>
 <li><strong>Maak hem leeg.</strong> Met het rondje met de streep erdoor, linksboven in de Console, haal je oude berichten weg.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Zo ziet de Console eruit: een bericht en een rode fout op regel 2</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de Console eruit: een bericht en een rode fout op regel 2" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
@@ -71,7 +71,7 @@
 <p class="sub">HTML en CSS maken je pagina. JavaScript laat hem reageren..</p>
 <ol>
 <li><strong>Vergelijk het met een huis.</strong> HTML zijn de muren, CSS is de verf en JavaScript is de elektriciteit. Pas met elektriciteit gaat er een lamp aan als je op de knop drukt.</li>
-<li><strong>Het werkt in de browser.</strong> Chrome leest je JavaScript en voert het uit, regel voor regel, van boven naar beneden. Je hebt geen extra programma nodig.</li>
+<li><strong>Het werkt in de browser.</strong> De browser leest je JavaScript en voert het uit, regel voor regel, van boven naar beneden. Je hebt geen extra programma nodig.</li>
 <li><strong>Een eigen bestand.</strong> Je CSS staat in style.css. Je JavaScript zet je in een eigen bestand: script.js.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Dezelfde knop met HTML, met CSS en met JavaScript. Klik maar op de derde.</div><iframe class="demo-frame" loading="lazy" title="Dezelfde knop met HTML, met CSS en met JavaScript. Klik maar op de derde." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
@@ -102,7 +102,7 @@ small{color:#5b6075}
 <ol>
 <li><strong>Maak script.js.</strong> Maak in dezelfde map als spel.html een nieuw bestand script.js.</li>
 <li><strong>Koppel het in de head.</strong> Zet in de head van spel.html een script-regel met src="script.js". Vergeet de sluittag &lt;/script&gt; niet.</li>
-<li><strong>defer betekent: wacht even.</strong> Met defer voert Chrome je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn.</li>
+<li><strong>defer betekent: wacht even.</strong> Met defer voert de browser je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn.</li>
 </ol>
 <p class="bestandsnaam">spel.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
@@ -144,7 +144,7 @@ small{color:#5b6075}
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>In de head van spel.html</code>.</strong> Net als de link naar style.css staat de script-regel in de head. Door defer wacht Chrome tot de hele pagina klaar is. In style.css en script.js zelf hoort geen HTML, en achter &lt;/html&gt; mag niets meer staan.</p>
+<p><strong>1. B – <code>In de head van spel.html</code>.</strong> Net als de link naar style.css staat de script-regel in de head. Door defer wacht de browser tot de hele pagina klaar is. In style.css en script.js zelf hoort geen HTML, en achter &lt;/html&gt; mag niets meer staan.</p>
 <p><strong>2. A – Er zit een fout in je JavaScript.</strong> Rood betekent een fout: daar stopt je JavaScript. Een gewoon bericht van console.log is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).</p>
 </details>
 </details>

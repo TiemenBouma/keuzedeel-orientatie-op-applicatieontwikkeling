@@ -590,17 +590,17 @@ opdracht-6/
 
 ## Waarom je plaatje niet laadt
 
-Er zijn zes bekende oorzaken. Bij alle zes zie je hetzelfde: in plaats van je foto staat alleen je alt-tekst.
+Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je foto staat alleen je alt-tekst.
 {: .sub}
 
 | # | Oorzaak | Oplossing |
 |---|---|---|
-| 1 | Een hoofdletter te veel | `Foto.JPG` is voor de browser iets anders dan `foto.jpg`. |
+| 1 | Een hoofdletter te veel | Online is `Foto.JPG` iets anders dan `foto.jpg`. Op je eigen laptop werkt het soms toch, maar zet je je site online, dan gaat het mis. Gebruik altijd kleine letters. |
 | 2 | Een spatie in de naam | `mijn foto.jpg` werkt niet. Maak er `mijn-foto.jpg` van. |
 | 3 | De map vergeten | `src="foto.jpg"` terwijl hij in images staat. Het moet `images/foto.jpg` zijn. |
 | 4 | De streep de verkeerde kant op | `images\foto.jpg` werkt niet. Het is `images/foto.jpg`. |
 | 5 | Het bestand staat er niet | Hij staat nog in je map Downloads. Sleep hem eerst naar je opdrachtmap. |
-| 6 | De extensie klopt niet: je foto heet bijvoorbeeld foto.png of foto.jpeg en niet foto.jpg | Windows verbergt het stukje achter de punt soms. Zet het aan in de Verkenner bij Beeld > Bestandsnaamextensies. Dan zie je hoe je bestand echt heet. |
+| 6 | De extensie klopt niet: je foto heet bijvoorbeeld foto.png of foto.jpeg en niet foto.jpg | Windows verbergt het stukje achter de punt vaak. Zet de extensies aan in de Verkenner: in Windows 11 bij **Weergave > Weergeven > Bestandsnaamextensies**, in Windows 10 bij het tabblad **Beeld** en dan **Bestandsnaamextensies**. Dan zie je hoe je bestand echt heet. |
 
 !!! tip "Laat VS Code het voor je typen"
     Typ `src="` en druk daarna op Ctrl + Spatie. VS Code laat zien welke bestanden en mappen er echt zijn. Kies je er een, dan is het pad altijd goed.
@@ -759,7 +759,7 @@ Met drie regels CSS wordt je lijstje met bolletjes een balk.
 
 1. **`list-style: none`** haalt de bolletjes voor je li's weg.
 2. **`padding: 0`** zet de inspringing uit. De browser springt een lijstje standaard in.
-3. **`display: inline-block`** zet de li's naast elkaar in plaats van onder elkaar.
+3. **`display: inline-block`** zet de li's naast elkaar in plaats van onder elkaar. Deze regel ken je van je knop in module 1.
 
 ```css
 nav ul {
@@ -896,7 +896,7 @@ Zip de hele map `module2-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
     Rechtsklik op de map `module2-jouwnaam` en kies **Comprimeren naar > ZIP-bestand**. Op oudere Windows: **Kopiëren naar > Gecomprimeerde map**.
 
 !!! tip "Werk je thuis?"
-    Je hebt alleen VS Code en Chrome nodig. Kom je er niet uit, schrijf je vraag op en neem hem mee naar de les.
+    Je hebt alleen VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit, schrijf je vraag op en neem hem mee naar de les.
 
 Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
 
@@ -905,7 +905,7 @@ Met meerdere bestanden gaat het vaker mis op dezelfde zes plekken.
 {: .sub}
 
 1. **Heb je alles opgeslagen?** Ctrl + S slaat alleen het bestand op dat je nu open hebt. Heb je in meer bestanden iets veranderd? Sla ze allemaal op, of druk Ctrl + K en daarna S om alles in één keer op te slaan.
-2. **Klopt de bestandsnaam precies?** hobbys.html is iets anders dan Hobbys.html.
+2. **Klopt de bestandsnaam precies?** Online is hobbys.html iets anders dan Hobbys.html. Op je eigen laptop werkt het soms toch, maar online niet. Gebruik daarom altijd kleine letters.
 3. **Staat style.css in elke head?** Is je pagina wit, zonder je eigen kleuren? Dan mist bijna altijd de link-regel naar style.css in de head van die pagina.
 4. **Klopt het pad naar je foto?** `images/foto.jpg`, met een schuine streep vooruit.
 5. **Is elke tag gesloten en genest?** Kijk of elke `<tag>` ook een `</tag>` heeft. Shift + Alt + F helpt.

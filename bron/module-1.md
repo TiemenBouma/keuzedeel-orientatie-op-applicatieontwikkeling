@@ -83,17 +83,31 @@ Drie dingen werken samen om een webpagina op je scherm te krijgen.
 |---|---|---|
 | **HTML** | De structuur: wat staat er op de pagina? | Koppen, tekst, plaatjes |
 | **CSS** | De opmaak: hoe ziet het eruit? | Kleuren, ruimte, lettertype |
-| **Browser** | Laat het zien: leest jouw code en tekent de pagina | Chrome |
+| **Browser** | Laat het zien: leest jouw code en tekent de pagina | Chrome, Edge of Firefox |
 
 !!! onthoud "Vergelijk het met een huis"
     HTML zijn de muren. CSS is de verf en de inrichting. Zonder CSS staat je huis er wel, maar ziet het er kaal uit.
+
+??? info "Welke browser gebruik je?"
+    Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden:
+
+    - **Microsoft Edge.** Die staat al op elke Windows-laptop.
+    - **Google Chrome.** De meest gebruikte browser ter wereld.
+    - **Mozilla Firefox.** Een gratis browser van een organisatie die niet op winst uit is.
+    - **Safari.** De browser op een iPhone, iPad en Mac.
+
+    In deze cursus gebruik je **Chrome of Edge**. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg.
+
+    **Waarom moet je als webdeveloper meerdere browsers kennen?** Niet al je bezoekers gebruiken dezelfde browser. Elke browser tekent je pagina op zijn eigen manier, en soms ziet een pagina er in de ene browser net iets anders uit dan in de andere. Daarom test een webdeveloper zijn site altijd in meer dan één browser. Bekijk je eigen pagina dus af en toe ook in een andere browser.
+
+    **Live Server en je browser.** Live Server opent je pagina in je standaardbrowser. Dat is de browser die Windows altijd gebruikt als je een link opent. Wil je je pagina in een andere browser bekijken? Kopieer dan het adres bovenin, bijvoorbeeld `http://127.0.0.1:5500/opdracht-1/index.html`, en plak het in die andere browser.
 
 ## Stap 1: VS Code installeren
 
 Dit is het programma waarin je je code typt.
 {: .sub}
 
-1. **Ga naar code.visualstudio.com.** Typ dit adres in Chrome. Geen www ervoor nodig.
+1. **Ga naar code.visualstudio.com.** Typ dit adres in je browser. Geen www ervoor nodig.
 2. **Klik op de grote blauwe knop.** Je krijgt vanzelf de versie voor Windows.
 3. **Open het gedownloade bestand.** Klik onderin of rechtsboven in je browser op het bestand dat je net downloadde.
 4. **Klik steeds op Volgende.** Accepteer de voorwaarden. De standaardinstellingen zijn prima.
@@ -114,7 +128,7 @@ Hiermee zie je meteen wat je typt, zonder steeds te verversen.
 5. **Klik op Install.** Klaar. Je hoeft niets in te stellen.
 
 !!! onthoud "Zo start je Live Server"
-    Rechtsklik op je bestand index.html en kies **Open with Live Server**. Je pagina opent in Chrome en ververst zichzelf zodra je opslaat met Ctrl + S.
+    Rechtsklik op je bestand index.html en kies **Open with Live Server**. Je pagina opent in je standaardbrowser en ververst zichzelf zodra je opslaat met Ctrl + S.
 
 ## Stap 3: Een vaste plek voor je werk
 
@@ -179,7 +193,7 @@ Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op d
         ```
 
     !!! klaar "Klaar als..."
-        Links in VS Code zie je `module1-jouwnaam` met 10 mappen erin, en index.html staat in `opdracht-1`. In Chrome zie je de tekst 'Hallo, ik ben ...'. Verander de tekst, sla op, en kijk of de pagina meteen verandert.
+        Links in VS Code zie je `module1-jouwnaam` met 10 mappen erin, en index.html staat in `opdracht-1`. In je browser zie je de tekst 'Hallo, ik ben ...'. Verander de tekst, sla op, en kijk of de pagina meteen verandert.
 
 === blok-2 | Tags
 ## HTML werkt met tags
@@ -209,7 +223,7 @@ Met een tag vertel je de browser wat voor soort tekst het is, bijvoorbeeld een k
 <h2>Mijn hobby's</h2>
 ```
 
-```demo titel="Zo ziet de code hierboven eruit in Chrome"
+```demo titel="Zo ziet de code hierboven eruit in je browser"
 <h1>Sam Jansen</h1>
 <p>Ik woon in Utrecht.</p>
 <h2>Mijn hobby's</h2>
@@ -337,7 +351,7 @@ Het verschil zie je meteen in de browser.
     3. Zet tussen `<title>` en `</title>` jouw naam.
     4. Open je index.html uit `opdracht-2`. Daar maakte je in blok 2 je `<h1>` en twee keer een `<p>`. Kopieer die regels.
     5. Plak ze in je nieuwe bestand tussen `<body>` en `</body>`. Sla op met Ctrl + S.
-    6. Open met Live Server en kijk naar het tabblad bovenin Chrome.
+    6. Open met Live Server en kijk naar het tabblad bovenin je browser.
 
     ??? hint "Codehint (niet het antwoord)"
         <div class="naast" markdown>
@@ -359,7 +373,7 @@ Het verschil zie je meteen in de browser.
         </div>
 
     !!! klaar "Klaar als..."
-        In het tabblad van Chrome staat jouw naam. Op de pagina zelf staat je tekst.
+        In het tabblad van je browser staat jouw naam. Op de pagina zelf staat je tekst.
 
 === blok-4 | Koppen en lijstjes
 ## Koppen en lijstjes
@@ -491,7 +505,7 @@ Deze twee tags hebben extra informatie nodig. Die extra informatie heet een **at
     3. Zoek een foto, van jezelf of van een hobby, en zet hem in de map `opdracht-5`.
     4. Laat de foto op je pagina zien met `<img>`.
     5. Geef de foto een alt-tekst die zegt wat erop staat.
-    6. Klik in Chrome op je link. Kom je op de goede site?
+    6. Klik in je browser op je link. Kom je op de goede site?
 
     ??? hint "Codehint (niet het antwoord)"
         ```html
@@ -620,7 +634,7 @@ Met een selector wijs je aan wat je wilt aanpassen. Je kent er nu twee.
 
 ## Allebei in één voorbeeld
 
-Links de HTML, rechts de CSS die erbij hoort.
+Eerst de HTML, daaronder de CSS die erbij hoort.
 {: .sub}
 
 index.html
@@ -791,7 +805,7 @@ Elk element is een rechthoek. Om de inhoud heen zitten drie lagen: padding, bord
 | `border` | De **lijn** om het element heen. Die zit tussen de padding en de margin. Verderop lees je hoe je hem maakt. |
 | `margin` | Ruimte **buiten** de rand, tussen dit element en de buren. |
 
-```demo titel="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in Chrome bij F12 > Computed."
+```demo titel="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 > Computed."
 <style>.m{background:#f9cc9d;padding:16px;display:inline-block}.b{border:4px solid #1B1F3B}.p{background:#c3d08b;padding:16px}.t{background:#8cb6c0;padding:6px 14px}</style>
 <div class="m"><div class="b"><div class="p"><div class="t">jouw tekst</div></div></div></div>
 ```
@@ -839,6 +853,33 @@ Achter `border:` schrijf je drie dingen, met een spatie ertussen. In `border: 2p
 
 Met `border-radius` maak je de hoeken rond. Het getal zegt hoe rond: `8px` is een beetje rond, `30px` veel.
 
+## Een link als knop: display: inline-block
+
+Maak je van een link een knop, dan moet je op één ding letten.
+{: .sub}
+
+1. **Een link staat in de regel.** Een `<a>` staat in je pagina net als een woord in een zin. Hij is geen los blok.
+2. **Daardoor werkt niet alles.** margin aan de boven- en onderkant doet dan niets. padding aan de boven- en onderkant schuift over de tekst erboven en eronder heen.
+3. **`display: inline-block` lost het op.** Je link wordt dan een blokje. Nu werken padding en margin aan alle vier de kanten.
+
+```css
+.knop {
+  display: inline-block;
+}
+```
+
+<div class="naast" markdown>
+
+```demo titel="Zonder display: inline-block"
+<p style="margin:0">Regel erboven<br><a href="#" style="background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px;opacity:.9">Mail mij</a><br>Regel eronder</p>
+```
+
+```demo titel="Met display: inline-block"
+<p style="margin:0">Regel erboven<br><a href="#" style="display:inline-block;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px">Mail mij</a><br>Regel eronder</p>
+```
+
+</div>
+
 ??? check "Check: het boxmodel"
     **1. Welke ruimte zit binnen de rand?**
 
@@ -861,12 +902,12 @@ Met `border-radius` maak je de hoeken rond. Het getal zegt hoe rond: `8px` is ee
 
 ## Kijken in de browser: de DevTools
 
-In Chrome zit een extra venster waarin je kunt zien hoe de browser jouw pagina opbouwt. Dat venster heet de DevTools.
+In je browser zit een extra venster waarin je kunt zien hoe de browser jouw pagina opbouwt. Dat venster heet de DevTools.
 {: .sub}
 
 Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alleen om te **kijken**. Zo werkt het:
 
-1. **Open je pagina in Chrome.** Bijvoorbeeld met Live Server.
+1. **Open je pagina in je browser.** Bijvoorbeeld met Live Server.
 2. **Druk op F12.** Er opent een venster vol code, rechts of onderaan je scherm. Dat zijn de DevTools. Je kunt ook rechtsklikken op je pagina en *Inspecteren* kiezen.
 3. **Kijk naar de linkerkant.** Bovenaan staat het tabblad *Elements*. Daaronder zie je de HTML van je pagina.
 4. **Klik op het pijltje.** Linksboven in de DevTools staat een icoontje van een pijltje in een vierkantje. Klik erop en klik daarna op iets op je pagina, bijvoorbeeld je knop. Dat element wordt nu blauw gemarkeerd.
@@ -889,9 +930,9 @@ Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alle
     {: .meta}
 
     1. Kopieer alle bestanden uit `opdracht-8` naar `opdracht-9`.
-    2. Geef `.knop` een padding van 12px 24px.
+    2. Geef `.knop` `display: inline-block` en een padding van 12px 24px.
     3. Geef `.knop` een border-radius van 8px en een margin van 20px.
-    4. Open je pagina in Chrome en druk op F12. De DevTools openen. (Gebeurt er niets? Probeer Fn + F12.)
+    4. Open je pagina in je browser en druk op F12. De DevTools openen. (Gebeurt er niets? Probeer Fn + F12.)
     5. Klik linksboven in de DevTools op het pijltje-icoon en klik daarna op je knop.
     6. Klik rechts op het tabblad Computed. **Je hoeft hier niets te veranderen.** Je kijkt alleen, zodat je weet waar het staat.
     7. Zoek bovenaan de gekleurde tekening. Staat bij margin overal 20? Staat bij padding boven en onder 12 en links en rechts 24?
@@ -899,6 +940,7 @@ Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alle
     ??? hint "Codehint"
         ```css
         .knop {
+          display: inline-block;
           padding: 12px 24px;
           border-radius: 8px;
           margin: 20px;
@@ -948,19 +990,20 @@ Zip de hele map `module1-jouwnaam`, met `opdracht-1` tot en met `opdracht-9` en 
     Rechtsklik op de map `module1-jouwnaam` en kies **Comprimeren naar > ZIP-bestand**.
 
 !!! tip "Werk je thuis?"
-    Je hebt alleen VS Code en Chrome nodig. Kom je er niet uit, schrijf je vraag op en neem hem mee naar de les.
+    Je hebt alleen VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit, schrijf je vraag op en neem hem mee naar de les.
 
 Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
 
 === werkt-het-niet | Werkt het niet?
-Werkt je pagina niet zoals je wilt? Bijna altijd komt het door een van deze vijf fouten.
+Werkt je pagina niet zoals je wilt? Bijna altijd komt het door een van deze zes fouten.
 {: .sub}
 
 1. **Heb je opgeslagen?** Ctrl + S. Zonder opslaan verandert er niets in de browser.
-2. **Klopt de bestandsnaam?** style.css met kleine letters. Style.CSS (met hoofdletters) ziet de browser als een ander bestand dan style.css. En geen spaties.
+2. **Klopt de bestandsnaam?** style.css met kleine letters en zonder spaties. Op een echte website online is Style.CSS (met hoofdletters) een ander bestand dan style.css. Op je eigen laptop werkt het soms toch, maar zet je je site later online, dan gaat het mis. Gebruik daarom altijd kleine letters.
 3. **Staan de bestanden in dezelfde map?** index.html, style.css en je foto horen in dezelfde opdrachtmap.
 4. **Is de sluittag er?** Kijk of elke `<tag>` ook een `</tag>` heeft.
 5. **Puntkomma vergeten in je CSS?** Zet achter elke waarde een puntkomma, bijvoorbeeld `color: blue;`. Achter een selector zoals `h1 {` komt geen puntkomma.
+6. **Zie je je foto niet, maar alleen je alt-tekst?** Windows verbergt vaak het laatste stukje van een bestandsnaam: de extensie, zoals .jpg of .png. Je foto heet dan misschien foto.jpeg, foto.png of zelfs foto.jpg.jpg, terwijl je in je HTML foto.jpg hebt getypt. Zet de extensies aan in de Verkenner: in Windows 11 bij **Weergave > Weergeven > Bestandsnaamextensies**, in Windows 10 bij het tabblad **Beeld** en dan **Bestandsnaamextensies**. Dan zie je hoe je bestand echt heet.
 
 !!! tip "Nog steeds niet?"
     Vraag eerst een klasgenoot, daarna je docent. Werk je zelfstandig? Kijk bij de naslag.
@@ -1017,6 +1060,7 @@ font-family: Arial;
 font-size: 20px;
 text-align: center;
 text-decoration: none;
+display: inline-block;
 padding: 12px 24px;
 margin: 20px;
 border: 2px solid black;
@@ -1036,6 +1080,7 @@ body {
   text-align: center;
 }
 .knop {
+  display: inline-block;
   padding: 12px 24px;
   border-radius: 8px;
 }
@@ -1055,7 +1100,7 @@ De Engelse woorden van module 1, met de Nederlandse vertaling en uitleg in gewon
 |---|---|---|
 | **HTML** (HyperText Markup Language) | opmaaktaal voor webpagina's | zegt wát er op de pagina staat |
 | **CSS** (Cascading Style Sheets) | opmaakbladen | zegt hoe de pagina eruitziet |
-| **browser** | webbrowser | programma dat je pagina tekent, zoals Chrome |
+| **browser** | webbrowser | programma dat je pagina tekent, zoals Chrome of Edge |
 | **extension** | uitbreiding | extra onderdeel voor VS Code, zoals Live Server |
 | **folder** | map | plek waar je bestanden bewaart |
 | **file** | bestand | bijvoorbeeld index.html |

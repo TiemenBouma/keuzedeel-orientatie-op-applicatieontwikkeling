@@ -801,11 +801,11 @@ small{color:#5b6075}
     - C. `melding.class = goed;`
     - D. `melding.classList.remove("goed");`
 
-    **2. Een p heeft de class verborgen. Je voert regels.classList.toggle("verborgen"); uit. Wat gebeurt er?**
+    **2. Een `<p>` heeft de class verborgen. Je voert regels.classList.toggle("verborgen"); uit. Wat gebeurt er?**
 
     - A. De class gaat weg en je ziet de tekst
     - B. De class komt er nog een keer bij
-    - C. De p wordt uit de pagina gehaald
+    - C. De `<p>` wordt uit de pagina gehaald
     - D. Je krijgt een rode fout
 
     ??? antwoord "Bekijk de antwoorden"

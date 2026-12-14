@@ -97,10 +97,24 @@ ul.checklist li::before { content: ""; position: absolute; left: 0; top: 4px; wi
 
 /* uitklapvelden */
 details { border: 1px solid var(--lijn); border-radius: 10px; margin: 14px 0; background: #fbfbfe; }
-details > summary { cursor: pointer; padding: 11px 16px; font-weight: 600; list-style: none; display: flex; align-items: center; gap: 10px; }
+details > summary { cursor: pointer; padding: 11px 16px; font-weight: 600; list-style: none; display: flex; align-items: center; gap: 12px; border-radius: 9px; transition: background-color .15s, color .15s; }
+details[open] > summary { border-radius: 9px 9px 0 0; }
 details > summary::-webkit-details-marker { display: none; }
-details > summary::before { content: "+"; flex: 0 0 22px; height: 22px; border-radius: 6px; background: var(--licht); color: var(--blauw); display: grid; place-items: center; font-weight: 700; }
-details[open] > summary::before { content: "–"; }
+/* plus/min-knop: getekend met twee balkjes, zodat hij altijd precies in het midden van het vierkant staat */
+details > summary::before {
+  content: ""; flex: 0 0 24px; width: 24px; height: 24px; border-radius: 6px;
+  background-color: var(--blauw);
+  background-image: linear-gradient(#fff, #fff), linear-gradient(#fff, #fff);
+  background-size: 12px 2px, 2px 12px; background-position: center; background-repeat: no-repeat;
+  box-shadow: 0 1px 2px rgba(27, 31, 59, .25);
+  transition: background-color .15s, transform .15s;
+}
+details[open] > summary::before { background-size: 12px 2px, 0 0; }
+details:not(.inhoudsopgave) { transition: border-color .15s; }
+details:not(.inhoudsopgave):hover { border-color: var(--blauw); }
+details:not(.inhoudsopgave) > summary:hover { background-color: var(--licht); color: var(--blauw); }
+details:not(.inhoudsopgave) > summary:hover::before { background-color: #1a4fd0; transform: scale(1.08); }
+details > summary:focus-visible { outline: 3px solid var(--blauw); outline-offset: 2px; }
 details > :not(summary) { margin-left: 16px; margin-right: 16px; }
 details > :last-child { margin-bottom: 14px; }
 details.check { border-color: var(--blauw); }

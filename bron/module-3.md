@@ -246,12 +246,9 @@ footer p {
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        body {
-          font-family: Verdana, sans-serif;
-          line-height: 1.5;
-        }
-        h1 {
-          font-family: Georgia, serif;
+        footer {
+          font-family: "Courier New", monospace;
+          line-height: 2;
         }
         ```
 
@@ -342,11 +339,8 @@ h1 {
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        h1 {
-          font-family: Poppins, sans-serif;
-        }
-        h2 {
-          font-family: Poppins, sans-serif;
+        nav a {
+          font-family: Roboto, sans-serif;
         }
         ```
 
@@ -533,11 +527,9 @@ header {
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        header {
-          background-image: url("images/header.jpg");
-          background-size: cover;
-          background-position: center;
-          padding: 60px 20px;
+        .kaart {
+          background-image: url("images/patroon.png");
+          background-size: ...;
         }
         ```
 
@@ -657,11 +649,11 @@ Houd het rustig: een lichte, vage schaduw ziet er netter uit dan een harde zwart
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        nav {
-          background-image: linear-gradient(to right, #2965F1, #1B1F3B);
+        footer {
+          background-image: linear-gradient(to bottom, #E8EAF6, #FFFFFF);
         }
-        .kaart {
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        img {
+          box-shadow: 0 2px 6px gray;
         }
         ```
 
@@ -746,15 +738,11 @@ img {
     5. Maak je browservenster smaller en kijk wat er gebeurt.
     6. Druk in de DevTools op Ctrl + Shift + M en kies bovenin een telefoon.
 
-    ??? hint "Codehint"
+    ??? hint "Codehint (niet het antwoord)"
         ```css
-        main {
-          max-width: 800px;
+        footer p {
+          max-width: 400px;
           margin: 0 auto;
-        }
-
-        img {
-          max-width: 100%;
         }
         ```
 
@@ -850,12 +838,11 @@ nav a {
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        .kaart {
-          transition: all 0.3s;
+        img {
+          transition: all 0.5s;
         }
-        .kaart:hover {
-          transform: translateY(-4px);
-          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        img:hover {
+          transform: scale(1.05);
         }
         ```
 

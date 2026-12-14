@@ -265,11 +265,11 @@ Zo maak je de doos zichtbaar. Zonder CSS zie je een div niet.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        .kaart {
-          background-color: white;
-          padding: 20px;
-          border-radius: 8px;
-          margin-bottom: 20px;
+        h2 {
+          background-color: #FFE0D6;
+          padding: 10px;
+          border-radius: 4px;
+          margin-bottom: 10px;
         }
         ```
 
@@ -364,9 +364,8 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
     ??? hint "Codehint (niet het antwoord)"
         ```css
         header {
-          background-color: #1B1F3B;
-          color: white;
-          padding: 20px;
+          background-color: ...;
+          padding: ...;
         }
         ```
 
@@ -461,14 +460,14 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
 
     ??? hint "Codehint (niet het antwoord)"
         ```html
-        <a href="#contact">Mail mij</a>
+        <a href="#hobbys">Naar mijn hobby's</a>
 
-        <footer id="contact">
+        <section id="hobbys">
           ...
-        </footer>
+        </section>
         ```
         ```css
-        #contact { padding: 30px; }
+        #hobbys { padding: 30px; }
         ```
 
     !!! klaar "Klaar als..."
@@ -555,9 +554,7 @@ In de head van élke pagina
 
     ??? hint "Codehint (niet het antwoord)"
         ```html
-        <a href="hobbys.html">Mijn hobby's</a>
-
-        <a href="index.html">Terug</a>
+        <a href="over-mij.html">Over mij</a>
         ```
 
     !!! klaar "Klaar als..."
@@ -640,11 +637,11 @@ Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je fot
 
     ??? hint "Codehint (niet het antwoord)"
         ```html
-        <img src="images/foto.jpg" alt="Foto van Sam">
+        <img src="plaatjes/kat.png" alt="Mijn kat op de bank">
         ```
         ```css
         img {
-          border-radius: 8px;
+          border: 2px solid navy;
         }
         ```
 
@@ -844,12 +841,11 @@ nav a:hover {
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        nav ul {
-          list-style: none;
-          padding: 0;
+        footer ul {
+          list-style: ...;
         }
-        nav li {
-          display: inline-block;
+        footer li {
+          display: ...;
         }
         ```
 

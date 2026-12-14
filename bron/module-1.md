@@ -607,11 +607,11 @@ index.html, in de head
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        body {
-          background-color: lightblue;
+        h2 {
+          background-color: yellow;
         }
-        h1 {
-          color: darkblue;
+        p {
+          color: green;
         }
         ```
 
@@ -696,12 +696,10 @@ p { color: gray; }
 
     ??? hint "Codehint (niet het antwoord)"
         ```html
-        <a class="knop">
-        <h1 class="kop">
+        <p class="intro">Ik woon in Utrecht.</p>
         ```
         ```css
-        .knop { color: red; }
-        .kop { color: navy; }
+        .intro { color: green; }
         ```
 
     !!! klaar "Klaar als..."
@@ -783,10 +781,10 @@ Hiermee bepaal je hoe je tekst eruitziet.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        .kop {
-          background-color: #2965F1;
-          color: white;
-          text-align: center;
+        .intro {
+          background-color: #FFE0D6;
+          color: #1B1F3B;
+          text-align: right;
         }
         ```
 
@@ -937,13 +935,13 @@ Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alle
     6. Klik rechts op het tabblad Computed. **Je hoeft hier niets te veranderen.** Je kijkt alleen, zodat je weet waar het staat.
     7. Zoek bovenaan de gekleurde tekening. Staat bij margin overal 20? Staat bij padding boven en onder 12 en links en rechts 24?
 
-    ??? hint "Codehint"
+    ??? hint "Codehint (niet het antwoord)"
         ```css
         .knop {
-          display: inline-block;
-          padding: 12px 24px;
-          border-radius: 8px;
-          margin: 20px;
+          display: ...;
+          padding: ... ...;
+          border-radius: ...;
+          margin: ...;
         }
         ```
 

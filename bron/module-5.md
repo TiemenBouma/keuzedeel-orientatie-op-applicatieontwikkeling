@@ -43,14 +43,13 @@ let geheim = Math.floor(Math.random() * 100) + 1;
 let pogingen = 0;
 document.querySelector("#raad").addEventListener("click", function () {
   const gok = Number(invoer.value);
-  pogingen = pogingen + 1;
-  teller.textContent = pogingen;
   melding.classList.remove("goed");
   melding.classList.remove("fout");
   if (invoer.value === "") { melding.textContent = "Vul eerst een getal in."; }
-  else if (gok > geheim) { melding.textContent = "Lager!"; melding.classList.add("fout"); }
-  else if (gok < geheim) { melding.textContent = "Hoger!"; melding.classList.add("fout"); }
-  else { melding.textContent = "Goed geraden!"; melding.classList.add("goed"); }
+  else if (gok > geheim) { melding.textContent = "Lager!"; melding.classList.add("fout"); pogingen = pogingen + 1; }
+  else if (gok < geheim) { melding.textContent = "Hoger!"; melding.classList.add("fout"); pogingen = pogingen + 1; }
+  else { melding.textContent = "Goed geraden!"; melding.classList.add("goed"); pogingen = pogingen + 1; }
+  teller.textContent = pogingen;
 });
 document.querySelector("#opnieuw").addEventListener("click", function () {
   geheim = Math.floor(Math.random() * 100) + 1;
@@ -1147,7 +1146,7 @@ Een teller laat zien hoe vaak je hebt geraden.
 {: .sub}
 
 1. **De teller begint bij 0.** De regel let pogingen = 0; heb je al sinds opdracht 2. Hij moet bovenaan je script staan, buiten de function. Het is let, want de waarde verandert.
-2. **Bij elke klik eentje erbij.** pogingen = pogingen + 1; betekent: pogingen wordt wat hij was, plus 1. Zet het getal daarna met textContent op de pagina.
+2. **Bij elke gok eentje erbij.** pogingen = pogingen + 1; betekent: pogingen wordt wat hij was, plus 1. Een leeg vakje is geen gok: dan krijg je alleen de melding en telt het niet mee. Zet de regel daarom in de drie stukken van je if waar een getal is ingevuld: bij Lager!, bij Hoger! en bij Goed geraden!. Zet het getal daarna, onder je if, met textContent op de pagina.
 3. **Een knop Opnieuw.** Een tweede knop zet alles terug: een nieuw geheim getal, de teller op 0, de melding leeg en het vakje leeg met invoer.value = "".
 
 script.js
@@ -1157,9 +1156,9 @@ script.js
 let pogingen = 0;
 
 knop.addEventListener("click", function () {
-  pogingen = pogingen + 1;
+  // ... je if van blok 7, met in elk stuk met een getal:
+  // pogingen = pogingen + 1;
   teller.textContent = pogingen;
-  // ... je if van blok 7
 });
 
 opnieuwKnop.addEventListener("click", function () {
@@ -1196,14 +1195,13 @@ let geheim = Math.floor(Math.random() * 100) + 1;
 let pogingen = 0;
 document.querySelector("#raad").addEventListener("click", function () {
   const gok = Number(invoer.value);
-  pogingen = pogingen + 1;
-  teller.textContent = pogingen;
   melding.classList.remove("goed");
   melding.classList.remove("fout");
   if (invoer.value === "") { melding.textContent = "Vul eerst een getal in."; }
-  else if (gok > geheim) { melding.textContent = "Lager!"; melding.classList.add("fout"); }
-  else if (gok < geheim) { melding.textContent = "Hoger!"; melding.classList.add("fout"); }
-  else { melding.textContent = "Goed geraden!"; melding.classList.add("goed"); }
+  else if (gok > geheim) { melding.textContent = "Lager!"; melding.classList.add("fout"); pogingen = pogingen + 1; }
+  else if (gok < geheim) { melding.textContent = "Hoger!"; melding.classList.add("fout"); pogingen = pogingen + 1; }
+  else { melding.textContent = "Goed geraden!"; melding.classList.add("goed"); pogingen = pogingen + 1; }
+  teller.textContent = pogingen;
 });
 document.querySelector("#opnieuw").addEventListener("click", function () {
   geheim = Math.floor(Math.random() * 100) + 1;
@@ -1244,7 +1242,7 @@ document.querySelector("#opnieuw").addEventListener("click", function () {
     1. Kopieer alle bestanden en mappen uit opdracht-7 naar opdracht-8.
     2. Verander bovenaan script.js je regel `const geheim = 42;`. Maak er een let van, want bij Opnieuw verandert het getal, en laat de computer een getal van 1 tot 100 kiezen. Zet er geen tweede regel met geheim bij. Zet het geheime getal met console.log in de Console.
     3. Zet in je kaart een regel Pogingen: met daarachter een span met een id en het getal 0.
-    4. Tel in je klik-functie de pogingen en zet het aantal op de pagina. Gebruik daarvoor de variabele pogingen die je al hebt.
+    4. Tel in je klik-functie een poging, maar alleen als er een getal is ingevuld. Bij een leeg vakje komt alleen je melding en telt het niet mee. Zet daarna het aantal op de pagina. Gebruik daarvoor de variabele pogingen die je al hebt.
     5. Maak een knop Opnieuw die alles terugzet: een nieuw getal, de teller, de melding, de kleur en het vakje.
     6. Speel je spel een paar keer. Werkt alles? Haal dan console.log(geheim) weg.
 
@@ -1257,7 +1255,7 @@ document.querySelector("#opnieuw").addEventListener("click", function () {
         ```
 
     !!! klaar "Klaar als..."
-        De computer kiest steeds een ander getal. De teller loopt op bij elke gok. Na Opnieuw staat alles weer zoals aan het begin.
+        De computer kiest steeds een ander getal. De teller gaat bij elke ingevulde gok één omhoog. Klik je met een leeg vakje, dan krijg je een melding en blijft de teller staan. Na Opnieuw staat alles weer zoals aan het begin.
 
 === eindopdracht | Eindopdracht
 !!! opdracht eind "Bouw je spel Raad het getal"
@@ -1271,7 +1269,7 @@ document.querySelector("#opnieuw").addEventListener("click", function () {
     - Een vakje voor een getal van 1 tot 100 en een knop Raad!
     - Een geheim getal dat de computer zelf kiest
     - Een melding op de pagina: hoger, lager of goed geraden, en een melding bij een leeg vakje
-    - Een teller met het aantal pogingen
+    - Een teller met het aantal pogingen. Een leeg vakje telt niet mee.
     - Groen bij goed geraden, en een andere kleur bij hoger en lager
     - Een knop Opnieuw die alles terugzet
     - Een knop die met toggle iets open- en dichtklapt, zoals je spelregels

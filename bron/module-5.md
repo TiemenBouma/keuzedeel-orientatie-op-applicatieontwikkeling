@@ -680,6 +680,11 @@ Met classList verander je de opmaak van een element.
 2. **classList.add zet hem aan.** melding.classList.add("goed") geeft het element de class goed. Dan krijgt het meteen de opmaak uit je CSS.
 3. **classList.remove haalt hem weg.** melding.classList.remove("goed") haalt de class weer weg. De opmaak verdwijnt dan ook.
 
+<div class="naast" markdown>
+<div markdown>
+
+**Goed geraden**
+
 style.css
 {: .bestandsnaam}
 
@@ -687,6 +692,30 @@ style.css
 .goed {
   color: #1e8e4e;
 }
+```
+
+script.js
+{: .bestandsnaam}
+
+```js
+melding.textContent = "Goed geraden!";
+melding.classList.add("goed");
+```
+
+```demo titel="Resultaat"
+<style>.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}.kaart p{margin:0}.goed{color:#1E8E4E}.fout{color:#E44D26}</style>
+<div class="kaart"><p class="goed"><b>Goed geraden!</b></p></div>
+```
+
+</div>
+<div markdown>
+
+**Te hoog gegokt**
+
+style.css
+{: .bestandsnaam}
+
+```css
 .fout {
   color: #e44d26;
 }
@@ -696,28 +725,17 @@ script.js
 {: .bestandsnaam}
 
 ```js
-melding.classList.add("goed");
+melding.textContent = "Lager!";
+melding.classList.add("fout");
 ```
 
-```demo titel="Dezelfde melding zonder class, met goed en met fout"
-<style>
-body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
-button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
-button.donkerknop{background:#1B1F3B}
-input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-#melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
-small{color:#5b6075}
-.label{font-size:12px;color:#5b6075;margin:0 0 4px}
-.twee{display:flex;gap:14px}.twee>div{flex:1}
-</style><div class="twee"><div><p class="label">Zonder class</p><div class="kaart"><p><b>Goed geraden!</b></p></div></div>
-<div><p class="label">class goed</p><div class="kaart"><p class="goed"><b>Goed geraden!</b></p></div></div>
-<div><p class="label">class fout</p><div class="kaart"><p class="fout"><b>Lager!</b></p></div></div></div>
+```demo titel="Resultaat"
+<style>.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}.kaart p{margin:0}.goed{color:#1E8E4E}.fout{color:#E44D26}</style>
+<div class="kaart"><p class="fout"><b>Lager!</b></p></div>
 ```
+
+</div>
+</div>
 
 !!! let-op "Geen punt in classList"
     In CSS schrijf je .goed met een punt. In classList schrijf je "goed" zonder punt. JavaScript weet al dat het om een class gaat.

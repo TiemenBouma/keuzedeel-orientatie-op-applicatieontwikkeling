@@ -48,34 +48,36 @@
 <li><strong>classList.add zet hem aan.</strong> melding.classList.add("goed") geeft het element de class goed. Dan krijgt het meteen de opmaak uit je CSS.</li>
 <li><strong>classList.remove haalt hem weg.</strong> melding.classList.remove("goed") haalt de class weer weg. De opmaak verdwijnt dan ook.</li>
 </ol>
+<div class="naast">
+<div>
+<p><strong>Goed geraden</strong></p>
 <p class="bestandsnaam">style.css</p>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">goed</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="mh">#1e8e4e</span><span class="p">;</span>
 <span class="p">}</span>
-<span class="p">.</span><span class="nc">fout</span><span class="w"> </span><span class="p">{</span>
+</code></pre></div>
+<p class="bestandsnaam">script.js</p>
+<div class="code"><pre><span></span><code><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Goed geraden!"</span><span class="p">;</span>
+<span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"goed"</span><span class="p">);</span>
+</code></pre></div>
+<figure class="demo"><div class="demo-titel">Resultaat</div><iframe class="demo-frame" loading="lazy" title="Resultaat" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}.kaart p{margin:0}.goed{color:#1E8E4E}.fout{color:#E44D26}&lt;/style&gt;
+&lt;div class=&quot;kaart&quot;&gt;&lt;p class=&quot;goed&quot;&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+</div>
+<div>
+<p><strong>Te hoog gegokt</strong></p>
+<p class="bestandsnaam">style.css</p>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">fout</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="mh">#e44d26</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
 <p class="bestandsnaam">script.js</p>
-<div class="code"><pre><span></span><code><span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"goed"</span><span class="p">);</span>
+<div class="code"><pre><span></span><code><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Lager!"</span><span class="p">;</span>
+<span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"fout"</span><span class="p">);</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Dezelfde melding zonder class, met goed en met fout</div><iframe class="demo-frame" loading="lazy" title="Dezelfde melding zonder class, met goed en met fout" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
-body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
-button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
-button.donkerknop{background:#1B1F3B}
-input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-#melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
-small{color:#5b6075}
-.label{font-size:12px;color:#5b6075;margin:0 0 4px}
-.twee{display:flex;gap:14px}.twee&gt;div{flex:1}
-&lt;/style&gt;&lt;div class=&quot;twee&quot;&gt;&lt;div&gt;&lt;p class=&quot;label&quot;&gt;Zonder class&lt;/p&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;p&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;div&gt;&lt;p class=&quot;label&quot;&gt;class goed&lt;/p&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;p class=&quot;goed&quot;&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;div&gt;&lt;p class=&quot;label&quot;&gt;class fout&lt;/p&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;p class=&quot;fout&quot;&gt;&lt;b&gt;Lager!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Resultaat</div><iframe class="demo-frame" loading="lazy" title="Resultaat" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}.kaart p{margin:0}.goed{color:#1E8E4E}.fout{color:#E44D26}&lt;/style&gt;
+&lt;div class=&quot;kaart&quot;&gt;&lt;p class=&quot;fout&quot;&gt;&lt;b&gt;Lager!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+</div>
+</div>
 <div class="admonition let-op">
 <p class="admonition-title">Geen punt in classList</p>
 <p>In CSS schrijf je .goed met een punt. In classList schrijf je "goed" zonder punt. JavaScript weet al dat het om een class gaat.</p>

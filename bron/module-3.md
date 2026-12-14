@@ -31,7 +31,7 @@ Aan het eind van deze module ziet je mini-site eruit als een echte website.
 - **Site:** drie pagina's met één style.css, een menubalk en paden naar je map images.
 
 !!! tip "Iets kwijt?"
-    De naslag van module 1 en 2 mag je er de hele tijd bij houden. Blok 1 herhaalt kort wat je in module 1 en 2 hebt geleerd, en je leert één nieuw stuk gereedschap: de DevTools.
+    De naslag van module 1 en 2 mag je er de hele tijd bij houden. Blok 1 herhaalt kort wat je in module 1 en 2 hebt geleerd. Je leert ook meer over de DevTools, die je in module 1 al gebruikte om naar het boxmodel te kijken.
 
 ## Zo werk je
 
@@ -49,9 +49,9 @@ In opdracht 1 maak je in Documenten de map `module3-jouwnaam`, met daarin de map
 | 8 | Hover en overgang |
 
 === blok-1 | Opfrissen
-## Je nieuwe gereedschap: de DevTools
+## De DevTools: kijken in je CSS
 
-In je browser zit een venster waarmee je in de CSS van elke pagina kunt kijken.
+In module 1 keek je met F12 al naar het boxmodel van je knop. In hetzelfde venster kun je ook de CSS van elke pagina bekijken.
 {: .sub}
 
 1. **Open je pagina.** Met Live Server. Je browser opent vanzelf.

@@ -987,7 +987,7 @@ Zip de hele map `module1-jouwnaam`, met `opdracht-1` tot en met `opdracht-9` en 
 {: .checklist}
 
 !!! tip "Zo maak je een zip"
-    Rechtsklik op de map `module1-jouwnaam` en kies **Comprimeren naar > ZIP-bestand**.
+    Rechtsklik op de map `module1-jouwnaam` en kies **Comprimeren naar > ZIP-bestand**. Op oudere Windows: **Kopiëren naar > Gecomprimeerde map**.
 
 !!! tip "Werk je thuis?"
     Je hebt alleen VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit, schrijf je vraag op en neem hem mee naar de les.
@@ -1046,7 +1046,7 @@ Een complete pagina
 ```
 
 !!! onthoud "Onthoud"
-    Openen en sluiten hoort bij elkaar: `<p> ... </p>`. Alleen `<img>` en `<link>` sluit je niet. Die hebben geen sluittag. Typ het skelet met ! en dan Tab.
+    Openen en sluiten hoort bij elkaar: `<p> ... </p>`. Een paar tags sluit je niet, want ze hebben geen sluittag: `<img>`, `<link>` en `<meta>`. Typ het skelet met ! en dan Tab.
 
 ## CSS
 

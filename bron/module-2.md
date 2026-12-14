@@ -577,13 +577,15 @@ opdracht-6/
    images/
       foto.jpg
       logo.png
+   extra/
+      oud.html
 ```
 
 | Locatie van bestand | Zo schrijf je het pad | Uitleg |
 |---|---|---|
-| In dezelfde map | `href="style.css"` | Alleen de naam, want style.css staat ernaast. |
-| Een map naar beneden | `src="images/foto.jpg"` | Eerst de mapnaam, dan een schuine streep, dan het bestand. |
-| Een map naar boven | `src="../logo.png"` | Twee puntjes en een streep: ga één map omhoog. Die heb je pas nodig als je bestanden in verschillende mappen staan. |
+| In dezelfde map | In index.html: `href="style.css"` | Alleen de naam, want style.css staat ernaast. |
+| Een map naar beneden | In index.html: `src="images/foto.jpg"` | Eerst de mapnaam, dan een schuine streep, dan het bestand. |
+| Een map naar boven | In oud.html: `src="../images/logo.png"` | Twee puntjes en een streep: ga één map omhoog. oud.html staat in de map extra. Met `../` ga je terug naar `opdracht-6`, en daarna de map images in. Die heb je pas nodig als je bestanden in verschillende mappen staan. |
 
 !!! let-op "Let op de richting"
     Het is een schuine streep vooruit: `/` en niet `\`. Op je toetsenbord zit die naast de rechter Shift.

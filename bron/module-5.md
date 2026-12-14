@@ -89,14 +89,11 @@ Elk blok werkt hetzelfde: eerst de **uitleg**, dan een **check** om te kijken of
 | 7    | Hoger of lager: if, else if en else                            |
 | 8    | Toeval, tellen en opnieuw: Math.random en een teller           |
 
-!!! onthoud "Vergelijk het met een huis"
-    HTML zijn de muren, CSS is de verf en JavaScript is de elektriciteit: daarmee gaat er iets gebeuren als je op een knop drukt.
-
 === blok-1 | Kennismaken
 
-## Je nieuwe gereedschap: de Console
+## De Console: hier zie je wat je JavaScript doet
 
-Hier zie je wat je JavaScript doet, en wat er misgaat.
+De Console ken je al uit module 3: daar zag je een rode 404 als een foto niet gevonden werd. Nu gebruik je de Console voor je JavaScript. Hier zie je wat je JavaScript doet, en wat er misgaat.
 {: .sub}
 
 1. **Open de DevTools.** Open je pagina met Live Server en druk op F12.
@@ -125,7 +122,7 @@ Hier zie je wat je JavaScript doet, en wat er misgaat.
 
 ## Wat is JavaScript?
 
-HTML en CSS maken je pagina. JavaScript laat hem reageren..
+HTML en CSS maken je pagina. JavaScript laat hem reageren.
 {: .sub}
 
 1. **Vergelijk het met een huis.** HTML zijn de muren, CSS is de verf en JavaScript is de elektriciteit. Pas met elektriciteit gaat er een lamp aan als je op de knop drukt.
@@ -230,9 +227,10 @@ console.log("Hallo vanuit script.js!");
     6. Zet in script.js een console.log met een eigen bericht. Open spel.html met Live Server, druk op F12 en kijk in de Console.
 
     ??? hint "Codehint (niet het antwoord)"
-        ```js
+        ```html
         <script src="..." defer></script>
-
+        ```
+        ```js
         console.log("...");
         ```
 
@@ -810,12 +808,13 @@ small{color:#5b6075}
     6. Klik op je knoppen en kijk in Elements hoe de classes erbij komen en weggaan.
 
     ??? hint "Codehint (niet het antwoord)"
-        ```js
-        foto.classList.toggle("...");
-
+        ```css
         .groot {
           width: 300px;
         }
+        ```
+        ```js
+        foto.classList.toggle("...");
         ```
 
     !!! klaar "Klaar als..."

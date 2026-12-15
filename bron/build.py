@@ -146,6 +146,32 @@ def pagina_html(titel, inhoud, diepte, extra_head=""):
 """
 
 
+def tag_html(tag):
+    """Maakt een label op een modulekaart. Begint het met html, css of js, dan krijgt de code kleur."""
+    from pygments.formatters import HtmlFormatter
+    from pygments.lexers import get_lexer_by_name
+
+    taal, _, code = tag.partition(" ")
+    if taal not in ("html", "css", "js") or not code:
+        return f"<span>{html.escape(tag)}</span>"
+    # Een los stukje code krijgt er tijdelijk iets omheen, anders herkent Pygments het niet.
+    voor, na = "", ""
+    if taal == "html" and not code.startswith("<"):
+        voor, na = "<a ", ">"
+    elif taal == "css" and "{" not in code:
+        voor, na = ("a{" if ":" in code else "a{background:"), "}"
+    start, eind = len(voor), len(voor) + len(code)
+    stukjes = [
+        (soort, tekst)
+        for plek, soort, tekst in get_lexer_by_name(taal).get_tokens_unprocessed(voor + code + na)
+        if start <= plek < eind
+    ]
+    assert "".join(t for _, t in stukjes) == code, f"Label niet goed gelezen: {tag}"
+    delen = []
+    HtmlFormatter(nowrap=True).format(stukjes, type("Uit", (), {"write": staticmethod(delen.append)}))
+    return f'<code class="code">{"".join(delen).strip()}</code>'
+
+
 def bouw_home(modules):
     kaarten = []
     for m in modules:
@@ -154,7 +180,7 @@ def bouw_home(modules):
         if m.get("status") == "binnenkort":
             klasse += " binnenkort"
         label = f"Module {m['nr']}" + (" · Examen" if examen else "")
-        tags = "".join(f"<span>{html.escape(t)}</span>" for t in m["tags"])
+        tags = "".join(tag_html(t) for t in m["tags"])
         kaarten.append(
             f'<a class="{klasse}" href="{m["map"]}/index.html">'
             f'<div class="nr">{label}</div><h2>{html.escape(m["titel"])}</h2>'

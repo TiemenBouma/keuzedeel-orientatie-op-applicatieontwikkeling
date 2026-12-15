@@ -21,6 +21,7 @@ De HTML-pagina's in de mappen `module-1` t/m `module-6` worden daaruit gemaakt. 
 ## Zo werkt een modulebestand
 
 - Bovenaan staan de gegevens van de module (`nr`, `titel`, `kort`, `tags`).
+- De `tags` zijn de labels op de startpagina, gescheiden door ` | `. Zet er `html`, `css` of `js` voor om de code kleur te geven, bijvoorbeeld `css padding: 12px;`. Zonder taal ervoor wordt het een gewoon label.
 - Een nieuwe pagina begint met een regel als `=== blok-2 | display: flex`.
 - Kaders: `!!! tip "Titel"`, `!!! onthoud`, `!!! let-op`, `!!! klaar`, `!!! opdracht`.
 - Uitklapvelden: `??? check "Titel"`, `??? antwoord`, `??? hint`.

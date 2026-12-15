@@ -2,7 +2,7 @@
 nr: 4
 titel: Layout met flexbox
 kort: Kaarten in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.
-tags: display: flex | gap | justify-content | @media
+tags: css display: flex; | css gap: 20px; | css justify-content: space-between; | css @media (max-width: 600px) { }
 ---
 
 === start | Start

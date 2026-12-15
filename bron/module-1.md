@@ -2,7 +2,7 @@
 nr: 1
 titel: HTML & CSS basis
 kort: Je bouwt je eerste eigen webpagina: een profielpagina met HTML, opgemaakt met CSS.
-tags: h1 | img | class | padding
+tags: html <h1> | html <img> | html class="knop" | css padding: 12px;
 ---
 
 === start | Start

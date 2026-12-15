@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Boxmodel · Module 1 · Webdevelopment</title>
+<title>Box model · Module 1 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -25,25 +25,69 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
-<a href="blok-3.html"><small>3</small>Het skelet</a>
-<a href="blok-4.html"><small>4</small>Koppen en lijstjes</a>
-<a href="blok-5.html"><small>5</small>Links en plaatjes</a>
+<a href="blok-3.html"><small>3</small>De boilerplate</a>
+<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
 <a href="blok-8.html"><small>8</small>Kleur en tekst</a>
-<a href="blok-9.html" class="actief"><small>9</small>Boxmodel</a>
+<a href="blok-9.html" class="actief"><small>9</small>Box model</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 9</div>
-    <h2 class="paginatitel">Boxmodel</h2>
-    <h2>Ruimte maken: het boxmodel</h2>
-<p class="sub">Elk element is een rechthoek. Om de inhoud heen zitten drie lagen: <code>padding</code>, <code>border</code> en <code>margin</code>.</p>
+    <h2 class="paginatitel">Box model</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>box model</strong></td>
+<td>doosmodel</td>
+<td>De lagen om de inhoud van elk element: <code>padding</code>, <code>border</code> en <code>margin</code>.</td>
+</tr>
+<tr>
+<td><strong>box</strong></td>
+<td>doos, vak</td>
+<td>Elk element op je pagina is een rechthoek. Zo'n rechthoek heet een box.</td>
+</tr>
+<tr>
+<td><strong>padding</strong></td>
+<td>opvulling</td>
+<td>De ruimte binnen de rand, om de inhoud heen.</td>
+</tr>
+<tr>
+<td><strong>border</strong></td>
+<td>rand</td>
+<td>De lijn om een element heen.</td>
+</tr>
+<tr>
+<td><strong>margin</strong></td>
+<td>marge</td>
+<td>De ruimte buiten de rand, tussen een element en de elementen ernaast.</td>
+</tr>
+<tr>
+<td><strong>DevTools</strong> (developer tools)</td>
+<td>gereedschap voor ontwikkelaars</td>
+<td>Het venster in je browser waarin je ziet hoe een pagina gemaakt is. Je opent het met F12.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Ruimte maken: het box model</h2>
+<p class="sub">Elk element is een box: een rechthoek. Om de inhoud heen zitten drie lagen: <code>padding</code>, <code>border</code> en <code>margin</code>.</p>
 <table>
 <thead>
 <tr>
@@ -72,7 +116,7 @@
 <p class="admonition-title">Ezelsbruggetje</p>
 <p>Padding is de vulling in je jas. Margin is de afstand tot degene die naast je staat.</p>
 </div>
-<h2>Hoeveel waarden schrijf je op?</h2>
+<h2>Hoeveel values schrijf je op?</h2>
 <p class="sub">Bij <code>padding</code> en <code>margin</code> mag je één, twee of vier getallen geven.</p>
 <table>
 <thead>
@@ -136,11 +180,11 @@
 <h2>Een link als knop: <code>display: inline-block</code></h2>
 <p class="sub">Maak je van een link een knop, dan moet je op één ding letten.</p>
 <ol>
-<li><strong>Een link staat in de regel.</strong> Een <code>&lt;a&gt;</code> staat in je pagina net als een woord in een zin. Hij is geen los blok.</li>
+<li><strong>Een link staat in de regel.</strong> Een <code>&lt;a&gt;</code> staat in je pagina net als een woord in een zin. Hij is geen los vak.</li>
 <li><strong>Daardoor werkt niet alles.</strong> <code>margin</code> aan de boven- en onderkant doet dan niets. <code>padding</code> aan de boven- en onderkant schuift over de tekst erboven en eronder heen.</li>
-<li><strong><code>display: inline-block</code> lost het op.</strong> Je link wordt dan een blokje. Nu werken <code>padding</code> en <code>margin</code> aan alle vier de kanten.</li>
+<li><strong><code>display: inline-block</code> lost het op.</strong> Je link blijft in de regel staan, maar gedraagt zich als een los vak. Nu werken <code>padding</code> en <code>margin</code> aan alle vier de kanten.</li>
 </ol>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">knop</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">button</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">inline-block</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
@@ -149,7 +193,7 @@
 <figure class="demo"><div class="demo-titel">Met display: inline-block</div><iframe class="demo-frame" loading="lazy" title="Met display: inline-block" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;margin:0&quot;&gt;Regel erboven&lt;br&gt;&lt;a href=&quot;#&quot; style=&quot;display:inline-block;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px&quot;&gt;Mail mij&lt;/a&gt;&lt;br&gt;Regel eronder&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <details class="check">
-<summary>Check: het boxmodel</summary>
+<summary>Check: het box model</summary>
 <p><strong>1. Een element heeft een rand (<code>border</code>). Hoe heet de ruimte tussen de rand en de inhoud, dus binnen de rand?</strong></p>
 <ul>
 <li>A. <code>margin</code></li>
@@ -179,7 +223,7 @@
 <li><strong>Kijk naar de linkerkant.</strong> Bovenaan staat het tabblad <em>Elements</em>. Daaronder zie je de HTML van je pagina.</li>
 <li><strong>Klik op het pijltje.</strong> Linksboven in de DevTools staat een icoontje van een pijltje in een vierkantje. Klik erop en klik daarna op iets op je pagina, bijvoorbeeld je knop. Dat element wordt nu blauw gemarkeerd.</li>
 <li><strong>Kijk naar de rechterkant.</strong> Daar staan tabbladen: <em>Styles</em>, <em>Computed</em>, <em>Layout</em> en meer. Klik op <em>Computed</em>.</li>
-<li><strong>Bovenaan bij Computed staat een tekening.</strong> Dat is het boxmodel van het element dat je aanklikte, met de getallen erbij.</li>
+<li><strong>Bovenaan bij Computed staat een tekening.</strong> Dat is het box model van het element dat je aanklikte, met de getallen erbij.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Zo ziet de tekening bij Computed eruit voor je knop (padding 12px 24px, margin 20px)</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de tekening bij Computed eruit voor je knop (padding 12px 24px, margin 20px)" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.bx{font:12px Arial,sans-serif;color:#1B1F3B;position:relative;text-align:center;padding:4px 30px;display:block}.bx&gt;.l{position:absolute;left:6px;top:3px}.bx&gt;.t{display:block;margin-bottom:3px}.bx&gt;.o{display:block;margin-top:3px}.bx&gt;.zij{display:flex;align-items:center;gap:10px}.bx&gt;.zij&gt;.bx{flex:1}.mar{background:#f9cc9d;border:1px dashed #333;max-width:420px}.brd{background:#fddd9b;border:2px solid #1B1F3B}.pad{background:#c3d08b;border:1px dashed #333}.cnt{background:#8cb6c0;border:1px solid #555;padding:8px;flex:1}&lt;/style&gt;
 &lt;div class=&quot;bx mar&quot;&gt;&lt;span class=&quot;l&quot;&gt;margin&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;20&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;20&lt;/span&gt;&lt;div class=&quot;bx brd&quot;&gt;&lt;span class=&quot;l&quot;&gt;border&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;0&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;0&lt;/span&gt;&lt;div class=&quot;bx pad&quot;&gt;&lt;span class=&quot;l&quot;&gt;padding&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;12&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;24&lt;/span&gt;&lt;div class=&quot;cnt&quot;&gt;je knop&lt;/div&gt;&lt;span&gt;24&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;12&lt;/span&gt;&lt;/div&gt;&lt;span&gt;0&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;0&lt;/span&gt;&lt;/div&gt;&lt;span&gt;20&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;20&lt;/span&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
@@ -196,8 +240,8 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-9</code></p>
 <ol>
 <li>Kopieer alle bestanden uit <code>opdracht-8</code> naar <code>opdracht-9</code>.</li>
-<li>Geef <code>.knop</code> <code>display: inline-block</code> en een <code>padding</code> van <code>12px 24px</code>.</li>
-<li>Geef <code>.knop</code> een <code>border-radius</code> van <code>8px</code> en een <code>margin</code> van <code>20px</code>.</li>
+<li>Geef <code>.button</code> <code>display: inline-block</code> en een <code>padding</code> van <code>12px 24px</code>.</li>
+<li>Geef <code>.button</code> een <code>border-radius</code> van <code>8px</code> en een <code>margin</code> van <code>20px</code>.</li>
 <li>Open je pagina in je browser en druk op F12. De DevTools openen. (Gebeurt er niets? Probeer Fn + F12.)</li>
 <li>Klik linksboven in de DevTools op het pijltje-icoon en klik daarna op je knop.</li>
 <li>Klik rechts op het tabblad Computed. <strong>Je hoeft hier niets te veranderen.</strong> Je kijkt alleen, zodat je weet waar het staat.</li>
@@ -205,7 +249,7 @@
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">knop</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">button</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
 <span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
 <span class="w">  </span><span class="k">border-radius</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>

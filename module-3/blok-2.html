@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lettertypes · Module 3 · Webdevelopment</title>
+<title>Fonts · Module 3 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,33 +17,72 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 3</div>
-<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: lettertypes, kleuren, achtergronden en beweging.</p></div>
+<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: fonts, kleuren, achtergronden en beweging.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
-<a href="blok-2.html" class="actief"><small>2</small>Lettertypes</a>
+<a href="blok-2.html" class="actief"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
-<a href="blok-5.html"><small>5</small>Achtergrondfoto</a>
-<a href="blok-6.html"><small>6</small>Verloop en schaduw</a>
+<a href="blok-5.html"><small>5</small>Background image</a>
+<a href="blok-6.html"><small>6</small>Gradient en shadow</a>
 <a href="blok-7.html"><small>7</small>Breedte en centreren</a>
-<a href="blok-8.html"><small>8</small>Hover en overgang</a>
+<a href="blok-8.html"><small>8</small>Hover en transition</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 2</div>
-    <h2 class="paginatitel">Lettertypes</h2>
-    <h2>Een lettertype kiezen</h2>
-<p class="sub">Met <code>font-family</code> bepaal je welk lettertype de browser gebruikt.</p>
-<figure class="demo"><div class="demo-titel">Vier lettertypes die op elke Windows-laptop staan</div><iframe class="demo-frame" loading="lazy" title="Vier lettertypes die op elke Windows-laptop staan" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:10px;flex-wrap:wrap}.r div{flex:1;min-width:130px;background:#f6f7fc;border-radius:8px;padding:10px}.n{font-size:20px;margin-bottom:4px}small{color:#5b6075;font-family:Arial;font-size:12px}&lt;/style&gt;
+    <h2 class="paginatitel">Fonts</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>fallback</strong></td>
+<td>reserve</td>
+<td>Wat de browser gebruikt als het eerste font niet werkt.</td>
+</tr>
+<tr>
+<td><strong>sans-serif</strong></td>
+<td>zonder schreef</td>
+<td>Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif.</td>
+</tr>
+<tr>
+<td><strong>weight</strong></td>
+<td>gewicht, dikte</td>
+<td>Hoe dik de letters zijn, met <code>font-weight</code>.</td>
+</tr>
+<tr>
+<td><strong>italic</strong></td>
+<td>cursief, schuin</td>
+<td>Schuine letters, met <code>font-style: italic</code>.</td>
+</tr>
+<tr>
+<td><strong>line-height</strong></td>
+<td>regelhoogte</td>
+<td>De ruimte tussen de regels van je tekst.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Een font kiezen</h2>
+<p class="sub">Met <code>font-family</code> bepaal je welk font de browser gebruikt.</p>
+<figure class="demo"><div class="demo-titel">Vier fonts die op elke Windows-laptop staan</div><iframe class="demo-frame" loading="lazy" title="Vier fonts die op elke Windows-laptop staan" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:10px;flex-wrap:wrap}.r div{flex:1;min-width:130px;background:#f6f7fc;border-radius:8px;padding:10px}.n{font-size:20px;margin-bottom:4px}small{color:#5b6075;font-family:Arial;font-size:12px}&lt;/style&gt;
 &lt;div class=&quot;r&quot;&gt;
 &lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:Arial&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Arial&lt;/b&gt; · zonder schreef. Strak en rustig.&lt;/small&gt;&lt;/div&gt;
 &lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:Verdana&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Verdana&lt;/b&gt; · extra breed. Makkelijk te lezen.&lt;/small&gt;&lt;/div&gt;
@@ -51,11 +90,11 @@
 &lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:&#x27;Courier New&#x27;&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Courier New&lt;/b&gt; · allemaal even breed, zoals code.&lt;/small&gt;&lt;/div&gt;
 &lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">Zet er altijd een reserve achter</p>
-<p><code>font-family: Verdana, sans-serif;</code> De komma betekent: lukt het eerste lettertype niet, gebruik dan het volgende. Heeft een computer Verdana niet, dan pakt de browser een ander lettertype zonder schreef (zonder de kleine voetjes onderaan de letters).</p>
+<p class="admonition-title">Zet er altijd een fallback achter</p>
+<p><code>font-family: Verdana, sans-serif;</code> De komma betekent: lukt het eerste font niet, gebruik dan het volgende. Heeft een computer Verdana niet, dan pakt de browser een ander font zonder schreef (zonder de kleine voetjes onderaan de letters).</p>
 </div>
-<h2>Dikte, schuin en regelafstand</h2>
-<p class="sub">Drie eigenschappen die je tekst beter leesbaar maken.</p>
+<h2>Weight, italic en line-height</h2>
+<p class="sub">Drie properties die je tekst beter leesbaar maken.</p>
 <ol>
 <li><strong><code>font-weight</code>.</strong> Hoe dik de letters zijn. <code>bold</code> is dik, <code>normal</code> is gewoon.</li>
 <li><strong><code>font-style</code>.</strong> <code>italic</code> maakt je tekst schuin. <code>normal</code> zet het weer recht.</li>
@@ -81,7 +120,7 @@
 <p>Klik op een alinea en verander <code>line-height</code> van <code>1</code> naar <code>2</code>. Zie je de regels uit elkaar schuiven?</p>
 </div>
 <details class="check">
-<summary>Check: lettertypes</summary>
+<summary>Check: fonts</summary>
 <p><strong>1. Wat betekent de komma in <code>font-family: Verdana, sans-serif;</code>?</strong></p>
 <ul>
 <li>A. <code>Verdana</code>, en anders <code>sans-serif</code></li>
@@ -89,7 +128,7 @@
 <li>C. <code>Verdana</code> wordt schuin</li>
 <li>D. Het is een typefout</li>
 </ul>
-<p><strong>2. Welke eigenschap zet meer ruimte tussen de regels?</strong></p>
+<p><strong>2. Welke property zet meer ruimte tussen de regels?</strong></p>
 <ul>
 <li>A. <code>font-size</code></li>
 <li>B. <code>font-weight</code></li>
@@ -98,20 +137,20 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. A – <code>Verdana</code>, en anders <code>sans-serif</code>.</strong> De browser probeert eerst het eerste lettertype. Heeft de computer dat niet, dan pakt hij het volgende uit het rijtje.</p>
+<p><strong>1. A – <code>Verdana</code>, en anders <code>sans-serif</code>.</strong> De browser probeert eerst het eerste font. Heeft de computer dat niet, dan pakt hij het volgende uit het rijtje.</p>
 <p><strong>2. C – <code>line-height</code>.</strong> <code>font-size</code> maakt de letters zelf groter. <code>padding</code> maakt ruimte binnen de rand van een element, niet tussen de regels.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">2. Geef je site een eigen lettertype</p>
+<p class="admonition-title">2. Geef je site een eigen font</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-2</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-1</code> naar <code>opdracht-2</code>.</li>
-<li>Geef <code>body</code> een <code>font-family</code> en een reserve <code>font-family</code>.</li>
-<li>Kies een ander lettertype voor je <code>&lt;h1&gt;</code>.</li>
+<li>Geef <code>body</code> een <code>font-family</code> met een fallback.</li>
+<li>Kies een ander font voor je <code>&lt;h1&gt;</code>.</li>
 <li>Geef <code>body</code> een <code>line-height</code> van <code>1.5</code>.</li>
 <li>Maak de tekst in je <code>&lt;footer&gt;</code> schuin met <code>font-style</code>.</li>
-<li>Druk op F12 en klik met het pijltje op een alinea. Kijk rechts bij het tabblad Computed. Helemaal onderaan, bij <strong>Rendered Fonts</strong>, staat welk lettertype de browser echt gebruikt.</li>
+<li>Druk op F12 en klik met het pijltje op een alinea. Kijk rechts bij het tabblad Computed. Helemaal onderaan, bij <strong>Rendered Fonts</strong>, staat welk font de browser echt gebruikt.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -123,7 +162,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Je kop heeft een ander lettertype dan je gewone tekst, je regels staan wat verder uit elkaar en je <code>&lt;footer&gt;</code> is schuin gedrukt.</p>
+<p>Je heading heeft een ander font dan je gewone tekst, je regels staan wat verder uit elkaar en je <code>&lt;footer&gt;</code> is schuin gedrukt.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Opfrissen</a><a class="volgende" href="blok-3.html">Blok 3 · Google Fonts →</a></div>

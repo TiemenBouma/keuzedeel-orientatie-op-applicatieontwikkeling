@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 4</div>
-<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Kaarten in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
+<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Cards in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,17 +25,17 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
-<a href="blok-3.html"><small>3</small>gap en richting</a>
+<a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
-<a href="blok-6.html"><small>6</small>Kaarten in een rij</a>
+<a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html" class="actief"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
@@ -46,9 +46,9 @@
 <ol>
 <li><strong><code>display: flex</code> op de <code>&lt;ul&gt;</code>.</strong> De <code>&lt;ul&gt;</code> is de container, de <code>&lt;li&gt;</code>'s zijn de items. Ze komen vanzelf naast elkaar.</li>
 <li><strong><code>gap</code> in plaats van <code>margin</code>.</strong> Geen <code>margin-right</code> meer op elke <code>&lt;li&gt;</code>, maar één <code>gap</code> op de <code>&lt;ul&gt;</code>.</li>
-<li><strong>Haal de oude regels weg.</strong> <code>display: inline-block</code> en <code>margin-right</code> bij <code>nav li</code> heb je niet meer nodig.</li>
+<li><strong>Haal de oude declarations weg.</strong> <code>display: inline-block</code> en <code>margin-right</code> bij <code>nav li</code> heb je niet meer nodig.</li>
 </ol>
-<p class="bestandsnaam">Zo was het (module 2). Deze regels mogen weg:</p>
+<p class="bestandsnaam">Zo was het (module 2). Deze rule mag weg:</p>
 <div class="code"><pre><span></span><code><span class="nt">nav</span><span class="w"> </span><span class="nt">li</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">inline-block</span><span class="p">;</span>
 <span class="w">  </span><span class="k">margin-right</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span><span class="kt">px</span><span class="p">;</span>
@@ -72,12 +72,12 @@
 <div class="admonition let-op">
 <p class="admonition-title">Eerst: zet je nav in je header</p>
 <p>In module 2 zette je je <code>&lt;nav&gt;</code> onder je <code>&lt;header&gt;</code>. Nu moet je <code>&lt;nav&gt;</code> <strong>in</strong> je <code>&lt;header&gt;</code> staan, direct onder je <code>&lt;h1&gt;</code>. Alleen wat direct in de <code>&lt;header&gt;</code> staat, is een item. Staat je <code>&lt;nav&gt;</code> erbuiten, dan doet hij niet mee en blijft hij onder je <code>&lt;header&gt;</code> staan. Verplaats je <code>&lt;nav&gt;</code> op alle drie je pagina's.</p>
-<p>Staat de link Mail mij uit module 2 nog in je <code>&lt;header&gt;</code>? Zet die dan in je <code>&lt;main&gt;</code>, bijvoorbeeld in een kaart. Blijft hij in je <code>&lt;header&gt;</code> staan, dan wordt hij een derde item en komt hij tussen je naam en je menu in.</p>
+<p>Staat de link Mail mij uit module 2 nog in je <code>&lt;header&gt;</code>? Zet die dan in je <code>&lt;main&gt;</code>, bijvoorbeeld in een card. Blijft hij in je <code>&lt;header&gt;</code> staan, dan wordt hij een derde item en komt hij tussen je naam en je menu in.</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">header</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Sam Jansen<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">nav</span><span class="p">&gt;</span>
     <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
-      <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"index.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"actief"</span><span class="p">&gt;</span>Home<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+      <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"index.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"active"</span><span class="p">&gt;</span>Home<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
       ...
     <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
   <span class="p">&lt;/</span><span class="nt">nav</span><span class="p">&gt;</span>
@@ -95,22 +95,22 @@
 <span class="w">  </span><span class="k">align-items</span><span class="p">:</span><span class="w"> </span><span class="kc">center</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Zo ziet je header eruit</div><iframe class="demo-frame" loading="lazy" title="Zo ziet je header eruit" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;header{display:flex;justify-content:space-between;align-items:center;background:#1B1F3B;color:#fff;padding:12px 16px;border-radius:8px}h1{margin:0;font-size:20px}ul{list-style:none;padding:0;margin:0;display:flex;gap:10px}a{color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px}a.actief{background:#E44D26}&lt;/style&gt;
-&lt;header&gt;&lt;h1&gt;Sam Jansen&lt;/h1&gt;&lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a class=&quot;actief&quot; href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hobby&#x27;s&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;&lt;/header&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Zo ziet je header eruit</div><iframe class="demo-frame" loading="lazy" title="Zo ziet je header eruit" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;header{display:flex;justify-content:space-between;align-items:center;background:#1B1F3B;color:#fff;padding:12px 16px;border-radius:8px}h1{margin:0;font-size:20px}ul{list-style:none;padding:0;margin:0;display:flex;gap:10px}a{color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px}a.active{background:#E44D26}&lt;/style&gt;
+&lt;header&gt;&lt;h1&gt;Sam Jansen&lt;/h1&gt;&lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a class=&quot;active&quot; href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hobby&#x27;s&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;&lt;/header&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">text-align: center mag weg</p>
 <p>Stond je <code>&lt;header&gt;</code> in het midden met <code>text-align: center</code>? Flex regelt nu waar alles staat. Geef je <code>&lt;h1&gt;</code> ook <code>margin: 0</code>.</p>
 </div>
 <details class="check">
 <summary>Check: header en menu</summary>
-<p><strong>1. Je menu-items (de <code>&lt;li&gt;</code>'s) stonden naast elkaar met <code>display: inline-block</code>. Nu zet je <code>display: flex</code> op <code>nav ul</code>, zodat flex de <code>&lt;li&gt;</code>'s naast elkaar zet. Welke regel mag nu weg?</strong></p>
+<p><strong>1. Je menu-items (de <code>&lt;li&gt;</code>'s) stonden naast elkaar met <code>display: inline-block</code>. Nu zet je <code>display: flex</code> op <code>nav ul</code>, zodat flex de <code>&lt;li&gt;</code>'s naast elkaar zet. Welke declaration mag nu weg?</strong></p>
 <ul>
 <li>A. <code>display: flex</code> bij <code>nav ul</code></li>
 <li>B. <code>display: inline-block</code> bij <code>nav li</code></li>
 <li>C. <code>list-style: none</code></li>
 <li>D. <code>color</code> bij <code>nav a</code></li>
 </ul>
-<p><strong>2. Je header heeft <code>display: flex</code>. Je naam en je menu staan naast elkaar, maar niet op dezelfde hoogte. Welke regel zet je op de header?</strong></p>
+<p><strong>2. Je header heeft <code>display: flex</code>. Je naam en je menu staan naast elkaar, maar niet op dezelfde hoogte. Welke declaration zet je op de header?</strong></p>
 <ul>
 <li>A. <code>align-items: center;</code></li>
 <li>B. <code>justify-content: center;</code></li>
@@ -129,7 +129,7 @@
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-6</code> naar <code>opdracht-7</code>.</li>
 <li>Verplaats op alle drie je pagina's je <code>&lt;nav&gt;</code> naar binnen je <code>&lt;header&gt;</code>, direct onder je <code>&lt;h1&gt;</code>. Staat de link Mail mij nog in je <code>&lt;header&gt;</code>? Zet die dan in je <code>&lt;main&gt;</code>.</li>
-<li>Zet je menu met flexbox naast elkaar, met een gap. Haal de oude regels bij <code>nav li</code> weg.</li>
+<li>Zet je menu met flexbox naast elkaar, met een gap. Haal de oude rule bij <code>nav li</code> weg.</li>
 <li>Zet in je <code>&lt;header&gt;</code> je naam links en je menu rechts.</li>
 <li>Zet je naam en je menu in de hoogte netjes in het midden.</li>
 <li>Haal <code>text-align: center</code> en overbodige margins weg als dat nodig is.</li>
@@ -148,7 +148,7 @@
 <p>Op alle drie je pagina's staat je naam links en je menu rechts, op dezelfde hoogte. Bij <code>nav li</code> staat geen <code>inline-block</code> meer.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Kaarten in een rij</a><a class="volgende" href="blok-8.html">Blok 8 · Op je telefoon →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Cards in een rij</a><a class="volgende" href="blok-8.html">Blok 8 · Responsive: op je telefoon →</a></div>
   </article>
 </div>
 <script>

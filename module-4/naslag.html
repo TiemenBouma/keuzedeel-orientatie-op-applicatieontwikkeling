@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 4</div>
-<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Kaarten in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
+<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Cards in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,17 +25,17 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
-<a href="blok-3.html"><small>3</small>gap en richting</a>
+<a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
-<a href="blok-6.html"><small>6</small>Kaarten in een rij</a>
+<a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html" class="actief">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
@@ -44,7 +44,7 @@
     <h2>flexbox</h2>
 <p class="sub">Alles van blok 1 t/m 6 bij elkaar. Kijk hier eerst als je iets kwijt bent.</p>
 <p class="bestandsnaam">Op de container</p>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kaarten</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="w">  </span><span class="k">flex-direction</span><span class="p">:</span><span class="w"> </span><span class="kc">row</span><span class="p">;</span>
 <span class="w">  </span><span class="k">gap</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="kt">px</span><span class="p">;</span>
@@ -54,21 +54,21 @@
 <span class="p">}</span>
 </code></pre></div>
 <p class="bestandsnaam">Op de items</p>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kaart</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">flex</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <span class="w">  </span><span class="k">min-width</span><span class="p">:</span><span class="w"> </span><span class="mi">200</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
 
-<span class="p">.</span><span class="nc">breed</span><span class="w"> </span><span class="p">{</span>
+<span class="p">.</span><span class="nc">wide</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">flex</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition onthoud">
 <p class="admonition-title">Container en items</p>
-<p>De container is de doos met <code>display: flex</code>. Alleen wat er direct in staat, zijn items.</p>
+<p>De container is het element met <code>display: flex</code>. Alleen wat er direct in staat, zijn items.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">De waarden op een rij</p>
+<p class="admonition-title">De values op een rij</p>
 <p><strong><code>justify-content</code>:</strong> <code>flex-start</code>, <code>center</code>, <code>flex-end</code>, <code>space-between</code>.<br>
 <strong><code>align-items</code>:</strong> <code>stretch</code>, <code>flex-start</code>, <code>center</code>, <code>flex-end</code>.</p>
 </div>
@@ -89,7 +89,7 @@
 <p class="bestandsnaam">Media query</p>
 <div class="code"><pre><span></span><code><span class="p">@</span><span class="k">media</span><span class="w"> </span><span class="o">(</span><span class="nt">max-width</span><span class="o">:</span><span class="w"> </span><span class="nt">600px</span><span class="o">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="nt">header</span><span class="o">,</span>
-<span class="w">  </span><span class="p">.</span><span class="nc">kaarten</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="k">flex-direction</span><span class="p">:</span><span class="w"> </span><span class="kc">column</span><span class="p">;</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
@@ -100,9 +100,9 @@
 </div>
 <div class="admonition onthoud">
 <p class="admonition-title">Onthoud</p>
-<p>Flex zet je op de ouder. De media query staat helemaal onderaan je <code>style.css</code>.</p>
+<p>Flex zet je op de parent. De media query staat helemaal onderaan je <code>style.css</code>.</p>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Werkt het niet?</a><a class="volgende" href="woordenlijst.html">Woordenlijst →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Debugging: werkt het niet?</a><a class="volgende" href="vaktermen.html">Vaktermen →</a></div>
   </article>
 </div>
 <script>

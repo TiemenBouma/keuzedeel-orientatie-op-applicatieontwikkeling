@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>id en ankerlinks · Module 2 · Webdevelopment</title>
+<title>id en anchor links · Module 2 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 2</div>
-<div class="module-kop"><h1>Module 2 · Van pagina naar site</h1><p>Je pagina wordt een echte website: drie pagina&#x27;s met een menubalk die naar elkaar linken.</p></div>
+<div class="module-kop"><h1>Module 2 · Van pagina naar site</h1><p>Je pagina wordt een echte website: drie pagina&#x27;s met een navbar die naar elkaar linken.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,23 +25,47 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>Groeperen met div</a>
-<a href="blok-3.html"><small>3</small>Semantische tags</a>
-<a href="blok-4.html" class="actief"><small>4</small>id en ankerlinks</a>
+<a href="blok-3.html"><small>3</small>Semantic HTML</a>
+<a href="blok-4.html" class="actief"><small>4</small>id en anchor links</a>
 <a href="blok-5.html"><small>5</small>Een tweede pagina</a>
-<a href="blok-6.html"><small>6</small>Paden</a>
-<a href="blok-7.html"><small>7</small>De menubalk</a>
-<a href="blok-8.html"><small>8</small>Menu opmaken</a>
+<a href="blok-6.html"><small>6</small>Paths</a>
+<a href="blok-7.html"><small>7</small>De navbar</a>
+<a href="blok-8.html"><small>8</small>Navbar stylen</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 4</div>
-    <h2 class="paginatitel">id en ankerlinks</h2>
-    <h2><code>id</code>: elke naam maar één keer per pagina</h2>
+    <h2 class="paginatitel">id en anchor links</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>id</strong> (identifier)</td>
+<td>uniek kenmerk</td>
+<td>Een naam voor precies één element. Elk <code>id</code> mag maar één keer op een pagina staan.</td>
+</tr>
+<tr>
+<td><strong>anchor link</strong></td>
+<td>ankerlink</td>
+<td>Een link die naar een plek op dezelfde pagina springt.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2><code>id</code>: elke naam maar één keer per pagina</h2>
 <p class="sub">Naast de class is er nog een manier om iets aan te wijzen: het <strong><code>id</code></strong>.</p>
 <table>
 <thead>
@@ -54,7 +78,7 @@
 <tbody>
 <tr>
 <td>Teken in CSS</td>
-<td>punt: <code>.kaart</code></td>
+<td>punt: <code>.card</code></td>
 <td>hekje: <code>#contact</code></td>
 </tr>
 <tr>
@@ -64,18 +88,18 @@
 </tr>
 <tr>
 <td>Gebruik je voor</td>
-<td>Opmaak van alles wat vaker terugkomt: kaarten, knoppen, kopjes. Dat is verreweg het meest.</td>
+<td>Styling van alles wat vaker terugkomt: cards, knoppen, headings. Dat is verreweg het meest.</td>
 <td>Precies één plek op de pagina aanwijzen. Vooral handig om ergens naartoe te springen.</td>
 </tr>
 </tbody>
 </table>
 <p class="bestandsnaam">HTML</p>
-<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaart"</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
-<span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaart"</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">footer</span> <span class="na">id</span><span class="o">=</span><span class="s">"contact"</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">footer</span><span class="p">&gt;</span>
 </code></pre></div>
 <p class="bestandsnaam">CSS</p>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kaart</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
 <span class="p">#</span><span class="nn">contact</span><span class="w"> </span><span class="p">{</span>
@@ -83,7 +107,7 @@
 <span class="p">}</span>
 </code></pre></div>
 <h2>Springen naar een plek op je pagina</h2>
-<p class="sub">Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op dezelfde pagina. Zo'n link heet een <strong>ankerlink</strong>.</p>
+<p class="sub">Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op dezelfde pagina. Zo'n link heet een <strong>anchor link</strong>.</p>
 <ol>
 <li><strong>Geef het doel een <code>id</code>.</strong> Bijvoorbeeld je <code>&lt;footer&gt;</code>: <code>&lt;footer id="contact"&gt;</code>. De naam verzin je zelf.</li>
 <li><strong>Verwijs ernaar met een hekje.</strong> In de link schrijf je <code>href="#contact"</code>. Dat hekje zegt: blijf op deze pagina.</li>
@@ -102,8 +126,8 @@
 <p>Springen kan alleen als je pagina langer is dan je scherm. Zet er tijdelijk wat extra alinea's in en probeer het opnieuw.</p>
 </div>
 <details class="check">
-<summary>Check: id en ankerlinks</summary>
-<p><strong>1. Hoe schrijf je in CSS een regel voor <code>id="contact"</code>?</strong></p>
+<summary>Check: id en anchor links</summary>
+<p><strong>1. Hoe schrijf je in CSS een rule voor <code>id="contact"</code>?</strong></p>
 <ul>
 <li>A. <code>.contact { }</code></li>
 <li>B. <code>#contact { }</code></li>
@@ -130,7 +154,7 @@
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-3</code> naar <code>opdracht-4</code>.</li>
 <li>Geef je <code>&lt;footer&gt;</code> het <code>id</code> <code>contact</code>.</li>
 <li>Zet in je <code>&lt;header&gt;</code> een link: <code>&lt;a href="#contact"&gt;Mail mij&lt;/a&gt;</code>.</li>
-<li>Maak in <code>style.css</code> een regel <code>#contact</code> met een eigen achtergrondkleur.</li>
+<li>Maak in <code>style.css</code> een rule <code>#contact</code> met een eigen achtergrondkleur.</li>
 <li>Maak je pagina langer met een paar extra alinea's.</li>
 <li>Klik op de link en kijk of de pagina naar beneden springt.</li>
 </ol>
@@ -150,7 +174,7 @@
 <p>Je klikt bovenaan op Mail mij en je komt onderaan bij je <code>&lt;footer&gt;</code> uit. Gebeurt er niets? Dan past je hele pagina nog op één scherm.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Semantische tags</a><a class="volgende" href="blok-5.html">Blok 5 · Een tweede pagina →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Semantic HTML</a><a class="volgende" href="blok-5.html">Blok 5 · Een tweede pagina →</a></div>
   </article>
 </div>
 <script>

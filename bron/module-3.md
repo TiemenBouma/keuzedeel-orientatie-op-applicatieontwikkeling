@@ -1,7 +1,7 @@
 ---
 nr: 3
 titel: Meer CSS
-kort: Je mini-site gaat eruitzien als een echte website: lettertypes, kleuren, achtergronden en beweging.
+kort: Je mini-site gaat eruitzien als een echte website: fonts, kleuren, achtergronden en beweging.
 tags: css font-family: | css linear-gradient() | css box-shadow: | css :hover
 ---
 
@@ -12,26 +12,26 @@ Aan het eind van deze module ziet je mini-site eruit als een echte website.
 
 | Wat zie je? | Hoe doe je dat? |
 |---|---|
-| Een eigen lettertype van Google | een `<link>` en `font-family` |
+| Een eigen font van Google | een `<link>` en `font-family` |
 | Een foto achter je naam | `background-image` |
-| Kaarten die zweven | `box-shadow` en `:hover` |
+| Cards die zweven | `box-shadow` en `:hover` |
 | Alles netjes in het midden | `max-width` en `margin` |
 
-```demo titel="Zo kan je site eruitzien. Ga met je muis over een kaart."
-<style>body{background:#E8EAF6;padding:0;font-family:Verdana,sans-serif}header{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),linear-gradient(135deg,#5b7bd5,#e48a5a);color:#fff;padding:28px 16px;text-align:center}h1{margin:0;font-family:Georgia,serif;text-shadow:1px 1px 3px #000}header p{margin:4px 0 0;font-size:14px}nav{background:linear-gradient(to right,#2965F1,#1B1F3B);padding:6px 10px}nav a{color:#fff;text-decoration:none;padding:6px 12px;font-size:14px}nav a.actief{background:#E44D26}main{max-width:420px;margin:0 auto;padding:12px}.kaart{background:#fff;padding:12px 14px;border-radius:8px;margin-bottom:10px;box-shadow:0 4px 12px rgba(0,0,0,.15);transition:all .3s}.kaart:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}.kaart h2{margin:0 0 2px;font-size:16px}.kaart p{margin:0;font-size:13px}</style>
+```demo titel="Zo kan je site eruitzien. Ga met je muis over een card."
+<style>body{background:#E8EAF6;padding:0;font-family:Verdana,sans-serif}header{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),linear-gradient(135deg,#5b7bd5,#e48a5a);color:#fff;padding:28px 16px;text-align:center}h1{margin:0;font-family:Georgia,serif;text-shadow:1px 1px 3px #000}header p{margin:4px 0 0;font-size:14px}nav{background:linear-gradient(to right,#2965F1,#1B1F3B);padding:6px 10px}nav a{color:#fff;text-decoration:none;padding:6px 12px;font-size:14px}nav a.active{background:#E44D26}main{max-width:420px;margin:0 auto;padding:12px}.card{background:#fff;padding:12px 14px;border-radius:8px;margin-bottom:10px;box-shadow:0 4px 12px rgba(0,0,0,.15);transition:all .3s}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}.card h2{margin:0 0 2px;font-size:16px}.card p{margin:0;font-size:13px}</style>
 <header><h1>Sam Jansen</h1><p>Student ICT in Utrecht</p></header>
-<nav><a class="actief" href="#">Home</a><a href="#">Hobby's</a><a href="#">Contact</a></nav>
-<main><div class="kaart"><h2>Mijn hobby's</h2><p>Gamen en fietsen</p></div><div class="kaart"><h2>Over mij</h2><p>Ik woon in Utrecht</p></div></main>
+<nav><a class="active" href="#">Home</a><a href="#">Hobby's</a><a href="#">Contact</a></nav>
+<main><div class="card"><h2>Mijn hobby's</h2><p>Gamen en fietsen</p></div><div class="card"><h2>Over mij</h2><p>Ik woon in Utrecht</p></div></main>
 ```
 
 ## Dit kun je al
 
-- **HTML:** `<header>`, `<nav>`, `<main>`, `<footer>` en `<section>`. Een `<div>` als doos, en nesten met inspringen.
+- **HTML:** `<header>`, `<nav>`, `<main>`, `<footer>` en `<section>`. Een `<div>` als container, en nesting met goede indentation.
 - **CSS:** een tag, een `.class` en een `#id`. Een spatie betekent binnen: `nav a` pakt alleen je menulinks.
-- **Site:** drie pagina's met één `style.css`, een menubalk en paden naar je map `images`.
+- **Site:** drie pagina's met één `style.css`, een navbar en paths naar je map `images`.
 
 !!! tip "Iets kwijt?"
-    De naslag van module 1 en 2 mag je er de hele tijd bij houden. Blok 1 herhaalt kort wat je in module 1 en 2 hebt geleerd. Je leert ook meer over de DevTools, die je in module 1 al gebruikte om naar het boxmodel te kijken.
+    De naslag van module 1 en 2 mag je er de hele tijd bij houden. Blok 1 herhaalt kort wat je in module 1 en 2 hebt geleerd. Je leert ook meer over de DevTools, die je in module 1 al gebruikte om naar het box model te kijken.
 
 ## Zo werk je
 
@@ -40,18 +40,26 @@ In opdracht 1 maak je in Documenten de map `module3-jouwnaam`, met daarin de map
 | Blok | Onderwerp |
 |---|---|
 | 1 | Opfrissen en de DevTools |
-| 2 | Lettertypes |
+| 2 | Fonts |
 | 3 | Google Fonts |
 | 4 | Kleuren |
-| 5 | Achtergrondfoto |
-| 6 | Verloop en schaduw |
+| 5 | Background image |
+| 6 | Gradient en shadow |
 | 7 | Breedte en centreren |
-| 8 | Hover en overgang |
+| 8 | Hover en transition |
 
 === blok-1 | Opfrissen
+!!! vakterm "Nieuwe vaktermen"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **override** | overschrijven, voorgaan | Een declaration gaat voor op een andere declaration voor dezelfde property. |
+    | **Console** | berichtenvenster | Het tabblad in de DevTools met meldingen en fouten. |
+    | **404** (not found) | niet gevonden | De browser kan een bestand niet vinden. |
+    | **inspect** | inspecteren, bekijken | Met de DevTools kijken hoe een element gemaakt is. |
+
 ## De DevTools: kijken in je CSS
 
-In module 1 keek je met F12 al naar het boxmodel van je knop. In hetzelfde venster kun je ook de CSS van elke pagina bekijken.
+In module 1 keek je met F12 al naar het box model van je knop. In hetzelfde venster kun je ook de CSS van elke pagina bekijken.
 {: .sub}
 
 1. **Open je pagina.** Met Live Server. Je browser opent vanzelf.
@@ -65,7 +73,7 @@ Zo ziet het stukje Styles eruit:
 ```css
 element.style {
 }
-.kaart {
+.card {
   background-color: white;
   padding: 20px;
   border-radius: 8px;
@@ -73,7 +81,7 @@ element.style {
 ```
 
 !!! tip "Wat heb je eraan?"
-    Je ziet precies welke CSS de browser gebruikt, en uit welke regel die komt.
+    Je ziet precies welke CSS de browser gebruikt, en uit welke rule die komt.
 
 !!! let-op "Gebeurt er niets bij F12?"
     Op veel laptops moet je Fn ingedrukt houden: Fn + F12.
@@ -83,16 +91,16 @@ element.style {
 Je mini-site van module 2 is het startpunt.
 {: .sub}
 
-1. **Drie pagina's, één `style.css`.** `index.html`, `hobbys.html` en `contact.html` gebruiken allemaal dezelfde opmaak.
+1. **Drie pagina's, één `style.css`.** `index.html`, `hobbys.html` en `contact.html` gebruiken allemaal dezelfde styling.
 2. **Een `<nav>` op elke pagina.** Een `<ul>` met links, naast elkaar gezet met `display: inline-block`.
-3. **Tag, punt of hekje.** `nav` is een tag, `.kaart` een class en `#contact` een id. Een spatie betekent binnen.
+3. **Tag, punt of hekje.** `nav` is een tag, `.card` een class en `#contact` een id. Een spatie betekent binnen.
 
 ```css
 nav a {
   color: white;
   text-decoration: none;
 }
-.kaart {
+.card {
   background-color: white;
   padding: 20px;
 }
@@ -108,9 +116,9 @@ Vier dingen die je in deze module steeds tegenkomt.
 
 | Wat zie je? | Wat betekent het? |
 |---|---|
-| **Streep erdoor** | Een andere regel wint. Er is nog een CSS-regel voor dezelfde eigenschap. De browser gebruikt die andere regel en slaat deze over. |
-| **Geel driehoekje** | Een typefout. Deze eigenschap of waarde bestaat niet, bijvoorbeeld `colr` in plaats van `color`. |
-| **Vinkje** | Hiermee zet je een regel tijdelijk uit en weer aan. Haal het vinkje voor een regel weg en kijk wat er verandert. Zet het daarna weer aan. |
+| **Streep erdoor** | Een override: een andere declaration gaat voor. Er staat nog een declaration voor dezelfde property. De browser gebruikt die andere en slaat deze over. |
+| **Geel driehoekje** | Een typefout. Deze property of value bestaat niet, bijvoorbeeld `colr` in plaats van `color`. |
+| **Vinkje** | Hiermee zet je een declaration tijdelijk uit en weer aan. Haal het vinkje voor een declaration weg en kijk wat er verandert. Zet het daarna weer aan. |
 | **Console: 404** | De browser kan een bestand (bijvoorbeeld een foto) niet vinden. Het staat niet op de plek die in je code staat. De Console is een tabblad bovenin de DevTools. |
 
 !!! let-op "Let op: niets wordt opgeslagen"
@@ -124,17 +132,17 @@ Vier dingen die je in deze module steeds tegenkomt.
     - C. Ctrl + S
     - D. F12
 
-    **2. Je kijkt in de DevTools bij Styles. Daar staat een CSS-regel met een streep erdoor. Wat betekent dat?**
+    **2. Je kijkt in de DevTools bij Styles. Daar staat een declaration met een streep erdoor. Wat betekent dat?**
 
     - A. Er zit een typefout in
-    - B. Een andere regel wint
-    - C. De regel is opgeslagen
+    - B. Een andere declaration gaat voor
+    - C. De declaration is opgeslagen
     - D. Het bestand is kwijt
 
     ??? antwoord "Bekijk de antwoorden"
         **1. D – F12.** Je kunt ook rechtsklikken op je pagina en Inspecteren kiezen. F5 ververst alleen de pagina.
 
-        **2. B – een andere regel wint.** De browser gebruikt voor die eigenschap een andere regel. Een typefout herken je juist aan het gele driehoekje.
+        **2. B – een andere declaration gaat voor.** Dat heet een override. De browser gebruikt voor die property een andere declaration. Een typefout herken je juist aan het gele driehoekje.
 
 !!! opdracht "1. Zet je werkmap klaar en kijk rond"
     Ongeveer 10 minuten · Je werkt in: `opdracht-1`
@@ -143,27 +151,36 @@ Vier dingen die je in deze module steeds tegenkomt.
     1. Maak in Documenten een map `module3-jouwnaam`. Maak daarin de mappen `opdracht-1` tot en met `opdracht-8` en de map `eindopdracht`.
     2. Kopieer alle bestanden en mappen uit de map `eindopdracht` van module 2 naar `opdracht-1`.
     3. Open `module3-jouwnaam` in VS Code en start Live Server op `index.html`.
-    4. Druk op F12, klik op het pijltje en klik daarna op een kaart.
-    5. Verander bij Styles de achtergrondkleur van `.kaart`.
+    4. Druk op F12, klik op het pijltje en klik daarna op een card.
+    5. Verander bij Styles de achtergrondkleur van `.card`.
     6. Typ die nieuwe kleur over in `style.css` en sla op met Ctrl + S.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        .kaart {
+        .card {
           background-color: #FFF3E0;
         }
         ```
 
     !!! klaar "Klaar als..."
-        Je kaarten hebben een nieuwe kleur, en die kleur blijft staan als je de pagina ververst met F5.
+        Je cards hebben een nieuwe kleur, en die kleur blijft staan als je de pagina ververst met F5.
 
-=== blok-2 | Lettertypes
-## Een lettertype kiezen
+=== blok-2 | Fonts
+!!! vakterm "Nieuwe vaktermen"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **fallback** | reserve | Wat de browser gebruikt als het eerste font niet werkt. |
+    | **sans-serif** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
+    | **weight** | gewicht, dikte | Hoe dik de letters zijn, met `font-weight`. |
+    | **italic** | cursief, schuin | Schuine letters, met `font-style: italic`. |
+    | **line-height** | regelhoogte | De ruimte tussen de regels van je tekst. |
 
-Met `font-family` bepaal je welk lettertype de browser gebruikt.
+## Een font kiezen
+
+Met `font-family` bepaal je welk font de browser gebruikt.
 {: .sub}
 
-```demo titel="Vier lettertypes die op elke Windows-laptop staan"
+```demo titel="Vier fonts die op elke Windows-laptop staan"
 <style>.r{display:flex;gap:10px;flex-wrap:wrap}.r div{flex:1;min-width:130px;background:#f6f7fc;border-radius:8px;padding:10px}.n{font-size:20px;margin-bottom:4px}small{color:#5b6075;font-family:Arial;font-size:12px}</style>
 <div class="r">
 <div><div class="n" style="font-family:Arial">Sam Jansen</div><small><b>Arial</b> · zonder schreef. Strak en rustig.</small></div>
@@ -173,12 +190,12 @@ Met `font-family` bepaal je welk lettertype de browser gebruikt.
 </div>
 ```
 
-!!! onthoud "Zet er altijd een reserve achter"
-    `font-family: Verdana, sans-serif;` De komma betekent: lukt het eerste lettertype niet, gebruik dan het volgende. Heeft een computer Verdana niet, dan pakt de browser een ander lettertype zonder schreef (zonder de kleine voetjes onderaan de letters).
+!!! onthoud "Zet er altijd een fallback achter"
+    `font-family: Verdana, sans-serif;` De komma betekent: lukt het eerste font niet, gebruik dan het volgende. Heeft een computer Verdana niet, dan pakt de browser een ander font zonder schreef (zonder de kleine voetjes onderaan de letters).
 
-## Dikte, schuin en regelafstand
+## Weight, italic en line-height
 
-Drie eigenschappen die je tekst beter leesbaar maken.
+Drie properties die je tekst beter leesbaar maken.
 {: .sub}
 
 1. **`font-weight`.** Hoe dik de letters zijn. `bold` is dik, `normal` is gewoon.
@@ -213,7 +230,7 @@ footer p {
 !!! tip "Probeer het in de DevTools"
     Klik op een alinea en verander `line-height` van `1` naar `2`. Zie je de regels uit elkaar schuiven?
 
-??? check "Check: lettertypes"
+??? check "Check: fonts"
     **1. Wat betekent de komma in `font-family: Verdana, sans-serif;`?**
 
     - A. `Verdana`, en anders `sans-serif`
@@ -221,7 +238,7 @@ footer p {
     - C. `Verdana` wordt schuin
     - D. Het is een typefout
 
-    **2. Welke eigenschap zet meer ruimte tussen de regels?**
+    **2. Welke property zet meer ruimte tussen de regels?**
 
     - A. `font-size`
     - B. `font-weight`
@@ -229,20 +246,20 @@ footer p {
     - D. `padding`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. A – `Verdana`, en anders `sans-serif`.** De browser probeert eerst het eerste lettertype. Heeft de computer dat niet, dan pakt hij het volgende uit het rijtje.
+        **1. A – `Verdana`, en anders `sans-serif`.** De browser probeert eerst het eerste font. Heeft de computer dat niet, dan pakt hij het volgende uit het rijtje.
 
         **2. C – `line-height`.** `font-size` maakt de letters zelf groter. `padding` maakt ruimte binnen de rand van een element, niet tussen de regels.
 
-!!! opdracht "2. Geef je site een eigen lettertype"
+!!! opdracht "2. Geef je site een eigen font"
     Ongeveer 10 minuten · Je werkt in: `opdracht-2`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-1` naar `opdracht-2`.
-    2. Geef `body` een `font-family` en een reserve `font-family`.
-    3. Kies een ander lettertype voor je `<h1>`.
+    2. Geef `body` een `font-family` met een fallback.
+    3. Kies een ander font voor je `<h1>`.
     4. Geef `body` een `line-height` van `1.5`.
     5. Maak de tekst in je `<footer>` schuin met `font-style`.
-    6. Druk op F12 en klik met het pijltje op een alinea. Kijk rechts bij het tabblad Computed. Helemaal onderaan, bij **Rendered Fonts**, staat welk lettertype de browser echt gebruikt.
+    6. Druk op F12 en klik met het pijltje op een alinea. Kijk rechts bij het tabblad Computed. Helemaal onderaan, bij **Rendered Fonts**, staat welk font de browser echt gebruikt.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -253,19 +270,24 @@ footer p {
         ```
 
     !!! klaar "Klaar als..."
-        Je kop heeft een ander lettertype dan je gewone tekst, je regels staan wat verder uit elkaar en je `<footer>` is schuin gedrukt.
+        Je heading heeft een ander font dan je gewone tekst, je regels staan wat verder uit elkaar en je `<footer>` is schuin gedrukt.
 
 === blok-3 | Google Fonts
-## Lettertypes van internet
+!!! vakterm "Nieuwe vakterm"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **embed code** | insluitcode | Code die je kopieert om iets van een andere site te gebruiken, zoals een Google Font. |
 
-Op Google Fonts kies je uit honderden gratis lettertypes.
+## Fonts van internet
+
+Op Google Fonts kies je uit honderden gratis fonts.
 {: .sub}
 
 1. **Ga naar fonts.google.com.** Typ het adres in je browser.
-2. **Klik op een lettertype.** Bijvoorbeeld Poppins of Roboto.
+2. **Klik op een font.** Bijvoorbeeld Poppins of Roboto.
 3. **Klik op Get font.** De knop staat rechtsboven.
 4. **Klik op Get embed code.** Je ziet nu stukjes code.
-5. **Kopieer de link-regels.** Onder het kopje Web staan drie regels. Kopieer ze alle drie.
+5. **Kopieer de link-tags.** Onder het kopje Web staan drie regels. Kopieer ze alle drie.
 
 Dat plak je in de `<head>`:
 
@@ -280,19 +302,19 @@ Dat plak je in de `<head>`:
 ```
 
 !!! tip "Waarom boven style.css?"
-    Dan kent de browser het lettertype al als hij je CSS gaat lezen.
+    Dan kent de browser het font al als hij je CSS gaat lezen.
 
 !!! onthoud "Kies er hooguit twee"
-    Eén voor koppen, één voor tekst. Meer maakt je site onrustig en traag.
+    Eén voor headings, één voor tekst. Meer maakt je site onrustig en traag.
 
-## Het lettertype gebruiken
+## Het font gebruiken
 
 Na het koppelen gebruik je de naam gewoon in je CSS.
 {: .sub}
 
-1. **Google geeft je een voorbeeld.** Onder de link-regels staat een stukje CSS met `font-family`. Dat mag je overnemen.
+1. **Google geeft je een voorbeeld.** Onder de link-tags staat een stukje CSS met `font-family`. Dat mag je overnemen.
 2. **Spatie in de naam? Aanhalingstekens.** `"Open Sans"` schrijf je tussen aanhalingstekens. Een naam van één woord mag zonder.
-3. **Op elke pagina koppelen.** De link-regels van Google horen in de `<head>` van al je drie pagina's.
+3. **Op elke pagina koppelen.** De link-tags van Google horen in de `<head>` van al je drie pagina's.
 
 ```css
 body {
@@ -304,17 +326,17 @@ h1 {
 ```
 
 !!! let-op "Verandert er niets?"
-    Kijk of de naam precies zo gespeld is als op Google Fonts, met precies dezelfde hoofdletters. Zonder internet laadt het lettertype niet.
+    Kijk of de naam precies zo gespeld is als op Google Fonts, met precies dezelfde hoofdletters. Zonder internet laadt het font niet.
 
 ??? check "Check: Google Fonts"
-    **1. Google Fonts geeft je een paar `<link>`-regels om te kopiëren. Waar in je HTML plak je die?**
+    **1. Google Fonts geeft je een paar `<link>`-tags om te kopiëren. Waar in je HTML plak je die?**
 
     - A. In `style.css`
     - B. In de `<body>`
     - C. In de `<head>`
     - D. In de `<footer>`
 
-    **2. Je wilt het lettertype Open Sans gebruiken. Welke CSS-regel is het best geschreven?**
+    **2. Je wilt het font Open Sans gebruiken. Welke declaration is het best geschreven?**
 
     - A. `font-family: "Open Sans", sans-serif;`
     - B. `font-family: Open Sans;`
@@ -324,17 +346,17 @@ h1 {
     ??? antwoord "Bekijk de antwoorden"
         **1. C – in de `<head>`.** Net als de koppeling naar je `style.css`. Zet ze daarboven, en doe het op elke pagina.
 
-        **2. A – `font-family: "Open Sans", sans-serif;`** Aanhalingstekens om een naam met een spatie, en een reserve erachter voor als het lettertype niet laadt. Bij B mist de reserve, C en D zijn geen goede CSS.
+        **2. A – `font-family: "Open Sans", sans-serif;`** Aanhalingstekens om een naam met een spatie, en een fallback erachter voor als het font niet laadt. Bij B mist de fallback, C en D zijn geen goede CSS.
 
-!!! opdracht "3. Haal een lettertype van Google"
+!!! opdracht "3. Haal een font van Google"
     Ongeveer 15 minuten · Je werkt in: `opdracht-3`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-2` naar `opdracht-3`.
-    2. Kies op fonts.google.com een lettertype voor je koppen.
-    3. Kopieer de link-regels via Get font en Get embed code.
+    2. Kies op fonts.google.com een font voor je headings.
+    3. Kopieer de link-tags via Get font en Get embed code.
     4. Plak ze in de `<head>` van alle drie je pagina's, boven `style.css`.
-    5. Gebruik het lettertype in `style.css` voor `h1` en `h2`.
+    5. Gebruik het font in `style.css` voor `h1` en `h2`.
     6. Controleer met F12 bij Computed, helemaal onderaan bij **Rendered Fonts**, of het echt gebruikt wordt.
 
     ??? hint "Codehint (niet het antwoord)"
@@ -345,32 +367,40 @@ h1 {
         ```
 
     !!! klaar "Klaar als..."
-        Je koppen staan in het lettertype van Google, op alle drie je pagina's. Bij Computed in de DevTools zie je de naam van dat lettertype staan.
+        Je headings staan in het font van Google, op alle drie je pagina's. Bij Computed in de DevTools zie je de naam van dat font staan.
 
 === blok-4 | Kleuren
+!!! vakterm "Nieuwe vaktermen"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **color palette** | kleurenpalet | De vaste kleuren van je site. |
+    | **contrast** | verschil | Het verschil tussen de tekstkleur en de achtergrond. Veel contrast is goed leesbaar. |
+    | **opacity** | dekking | Hoe dekkend een kleur is: `0` is onzichtbaar en `1` is helemaal dekkend. |
+    | **comment** | opmerking | Tekst in je code die de browser overslaat. In CSS zet je die tussen `/*` en `*/`. |
+
 ## Kleuren die bij elkaar passen
 
-Een palet is een vast rijtje kleuren voor je hele site. Kies het voordat je begint, en gebruik daarna alleen die kleuren.
+Een color palette is een vast rijtje kleuren voor je hele site. Kies het voordat je begint, en gebruik daarna alleen die kleuren.
 {: .sub}
 
 1. **Kies drie of vier kleuren.** Een donkere, een lichte en één opvallende. Meer heb je niet nodig.
-2. **Gebruik een palet-site.** Op coolors.co druk je op de spatiebalk voor een nieuw palet. Met het slotje houd je een kleur vast.
+2. **Gebruik een palette-site.** Op coolors.co druk je op de spatiebalk voor een nieuw palette. Met het slotje houd je een kleur vast.
 3. **Verdeel ze 60 · 30 · 10.** 60% licht voor de achtergrond, 30% donker voor tekst en balken, 10% opvallend voor knoppen.
 
-```demo titel="Voorbeeld van een palet"
+```demo titel="Voorbeeld van een palette"
 <style>.r{display:flex;gap:8px}.r div{flex:1;border-radius:8px;padding:30px 8px 8px;font-size:12px;border:1px solid #b8bddc}b{display:block;font-size:13px}</style>
 <div class="r">
 <div style="background:#E8EAF6"><b>Licht</b>#E8EAF6<br>achtergrond</div>
-<div style="background:#FFFFFF"><b>Wit</b>#FFFFFF<br>kaarten</div>
+<div style="background:#FFFFFF"><b>Wit</b>#FFFFFF<br>cards</div>
 <div style="background:#1B1F3B;color:#fff"><b>Donker</b>#1B1F3B<br>tekst en balken</div>
-<div style="background:#E44D26;color:#fff"><b>Opvallend</b>#E44D26<br>knoppen en actief</div>
+<div style="background:#E44D26;color:#fff"><b>Opvallend</b>#E44D26<br>knoppen en active</div>
 </div>
 ```
 
 !!! tip "Twijfel je?"
     Kijk hoe een site die je vaak gebruikt het doet. Ook daar zie je meestal maar een paar kleuren terugkomen.
 
-## Leesbaar en doorzichtig
+## Contrast en opacity
 
 Een mooie kleur is pas goed als je de tekst ook kunt lezen.
 {: .sub}
@@ -385,16 +415,16 @@ Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (
 **`rgba`: een kleur die doorzichtig is**
 
 ```css
-.kaart {
+.card {
   background-color: rgba(255, 255, 255, 0.8);
 }
 ```
 
 1. **`255, 255, 255`** is rood, groen, blauw: elk van 0 tot 255. Dit is wit.
-2. **`0.8`** is hoe dekkend de kleur is. `0` = helemaal doorzichtig (je ziet niets), `1` = helemaal niet doorzichtig.
+2. **`0.8`** is de opacity: hoe dekkend de kleur is. `0` = helemaal doorzichtig (je ziet niets), `1` = helemaal niet doorzichtig.
 
 !!! tip "Waar heb je dit in blok 5 en 6 voor nodig?"
-    In blok 5 zet je een foto achter je `<header>`. Met `rgba` leg je er een kaart of een donker laagje overheen, waar de foto nog een beetje doorheen schijnt.
+    In blok 5 zet je een foto achter je `<header>`. Met `rgba` leg je er een card of een donkere overlay overheen, waar de foto nog een beetje doorheen schijnt.
 
 ??? check "Check: kleuren"
     **1. Wat doet de 0.5 in `rgba(0, 0, 0, 0.5)`?**
@@ -412,24 +442,24 @@ Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (
     - D. Rode tekst op groen
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. D – de kleur wordt half doorzichtig.** De eerste drie getallen zijn rood, groen en blauw. Het vierde getal is hoe dekkend de kleur is: 1 is helemaal dekkend en 0 is helemaal doorzichtig. 0.5 zit precies in het midden, dus de kleur is half doorzichtig.
+        **1. D – de kleur wordt half doorzichtig.** De eerste drie getallen zijn rood, groen en blauw. Het vierde getal is de opacity, dus hoe dekkend de kleur is: 1 is helemaal dekkend en 0 is helemaal doorzichtig. 0.5 zit precies in het midden, dus de kleur is half doorzichtig.
 
         **2. C – donkerblauwe tekst op wit.** Donker op licht geeft veel contrast. Lichtgrijs en geel op wit zijn slecht te lezen. Rood en groen kunnen sommige mensen niet goed uit elkaar houden.
 
-!!! opdracht "4. Kies je eigen palet"
+!!! opdracht "4. Kies je eigen palette"
     Ongeveer 15 minuten · Je werkt in: `opdracht-4`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-3` naar `opdracht-4`.
-    2. Maak op coolors.co een palet en kies drie of vier kleuren.
-    3. Schrijf de hexcodes bovenaan in `style.css` tussen `/*` en `*/`. Zo'n stukje heet een opmerking: de browser slaat het over.
-    4. Pas de kleuren van `body`, `header`, `nav` en `footer` aan je palet aan.
-    5. Geef `.actief` en de hover van je menu je opvallende kleur.
+    2. Maak op coolors.co een palette en kies drie of vier kleuren.
+    3. Schrijf de hexcodes bovenaan in `style.css` tussen `/*` en `*/`. Zo'n stukje heet een comment: de browser slaat het over.
+    4. Pas de kleuren van `body`, `header`, `nav` en `footer` aan je palette aan.
+    5. Geef `.active` en de hover van je menu je opvallende kleur.
     6. Controleer met de DevTools het contrast van je tekst.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        /* mijn palet
+        /* mijn palette
            #E8EAF6 licht
            #1B1F3B donker
            #E44D26 opvallend */
@@ -440,16 +470,23 @@ Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (
         ```
 
     !!! klaar "Klaar als..."
-        Je hele site gebruikt alleen de kleuren uit je palet, en in de DevTools staat een vinkje bij het contrast van je tekst.
+        Je hele site gebruikt alleen de kleuren uit je palette, en in de DevTools staat een vinkje bij het contrast van je tekst.
 
-=== blok-5 | Achtergrondfoto
+=== blok-5 | Background image
+!!! vakterm "Nieuwe vaktermen"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **background image** | achtergrondafbeelding | Een foto achter de inhoud van een element. |
+    | **cover** | bedekken | De foto vult het hele vlak. |
+    | **repeat** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
+
 ## Een foto als achtergrond
 
-Met `background-image` zet je een plaatje achter je tekst.
+Met `background-image` zet je een image achter je tekst.
 {: .sub}
 
-1. **`background-image: url()`.** Tussen de haakjes staat het pad naar je foto, tussen aanhalingstekens.
-2. **Het pad begint bij `style.css`.** De browser zoekt vanaf je CSS-bestand. `style.css` staat naast `images`, dus: `images/header.jpg`.
+1. **`background-image: url()`.** Tussen de haakjes staat het path naar je foto, tussen aanhalingstekens.
+2. **Het path begint bij `style.css`.** De browser zoekt vanaf je CSS-bestand. `style.css` staat naast `images`, dus: `images/header.jpg`.
 3. **Je tekst staat erbovenop.** De foto ligt achter alles wat in het element staat. Je `<h1>` staat er gewoon overheen.
 
 ```text
@@ -471,15 +508,15 @@ header {
 
 ## De foto netjes laten passen
 
-Zonder extra regels herhaalt de foto zich als tegels, of zie je maar een stukje.
+Zonder extra declarations herhaalt de foto zich als tegels, of zie je maar een stukje.
 {: .sub}
 
-| Regel | Wat doet het? |
+| Declaration | Wat doet het? |
 |---|---|
 | `background-size: cover` | Vult het hele vlak. Geen lege plekken. Past de foto niet precies, dan wordt er een stukje van de rand afgesneden. |
 | `background-position: center` | Het midden van de foto blijft altijd zichtbaar. Wordt er iets afgesneden, dan gebeurt dat aan de randen. |
-| `background-repeat: no-repeat` | Zonder deze regel herhaalt de browser een foto die kleiner is dan het vlak, als tegels naast en onder elkaar. |
-| `background-color` | Kleur als reserve. Laadt de foto niet, dan zie je deze kleur. Kies er een die past. |
+| `background-repeat: no-repeat` | Zonder deze declaration herhaalt de browser een foto die kleiner is dan het vlak, als tegels naast en onder elkaar. |
+| `background-color` | Kleur als fallback. Laadt de foto niet, dan zie je deze kleur. Kies er een die past. |
 
 ```css
 header {
@@ -492,9 +529,9 @@ header {
 ```
 
 !!! tip "Is je tekst slecht te lezen?"
-    Kies een rustige foto en maak je tekst wit. In blok 6 leer je een donker laagje over de foto te leggen.
+    Kies een rustige foto en maak je tekst wit. In blok 6 leer je een donkere overlay over de foto te leggen.
 
-??? check "Check: achtergrondfoto"
+??? check "Check: background image"
     **1. Je wilt in `style.css` de foto `header.jpg` als achtergrond gebruiken. De foto staat in de map `images`, en die map staat naast `style.css`. Welke code is goed?**
 
     - A. `url("header.jpg")`
@@ -502,7 +539,7 @@ header {
     - C. `url("../header.jpg")`
     - D. `src("images/header.jpg")`
 
-    **2. Een element heeft een achtergrondfoto. Met welke regel vult de foto het hele vlak, zonder lege plekken?**
+    **2. Een element heeft een background image. Met welke declaration vult de foto het hele vlak, zonder lege plekken?**
 
     - A. `background-size: cover;`
     - B. `background-repeat: repeat;`
@@ -510,7 +547,7 @@ header {
     - D. `width: 100%;`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – `url("images/header.jpg")`.** Het pad begint bij `style.css`. Vanaf daar ga je de map `images` in. `src` gebruik je bij `<img>`, niet in je CSS.
+        **1. B – `url("images/header.jpg")`.** Het path begint bij `style.css`. Vanaf daar ga je de map `images` in. `src` gebruik je bij `<img>`, niet in je CSS.
 
         **2. A – `background-size: cover;`** `cover` maakt de foto zo groot dat het hele vlak bedekt is. `repeat` zet hem juist als tegels naast elkaar, en `cover` is geen kleur.
 
@@ -520,14 +557,14 @@ header {
 
     1. Kopieer alle bestanden en mappen uit `opdracht-4` naar `opdracht-5`.
     2. Zet een brede foto in `images`, bijvoorbeeld van unsplash.com. Noem hem `header.jpg`.
-    3. Geef je `<header>` een `background-image` met het pad naar die foto.
+    3. Geef je `<header>` een `background-image` met het path naar die foto.
     4. Voeg `background-size: cover` en `background-position: center` toe.
     5. Geef je `<header>` `padding: 60px 20px`, zodat de foto ruimte krijgt.
     6. Zie je geen foto? Kijk met F12 in de Console naar een rode 404.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
-        .kaart {
+        .card {
           background-image: url("images/patroon.png");
           background-size: ...;
         }
@@ -536,15 +573,23 @@ header {
     !!! klaar "Klaar als..."
         Achter je naam bovenaan staat een foto die het hele vlak vult, op alle drie je pagina's.
 
-=== blok-6 | Verloop en schaduw
-## Een kleurverloop
+=== blok-6 | Gradient en shadow
+!!! vakterm "Nieuwe vaktermen"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **gradient** | kleurverloop | De ene kleur loopt langzaam over in de andere. |
+    | **overlay** | laag eroverheen | Een doorzichtige laag over een foto, zodat je de tekst beter kunt lezen. |
+    | **shadow** | schaduw | Een schaduw achter een element of achter letters. |
+    | **blur** | vervaging | Hoe vaag de rand van de shadow is. |
+
+## Een gradient
 
 Met `linear-gradient` loopt de ene kleur langzaam over in de andere.
 {: .sub}
 
-1. **Een verloop is een plaatje.** Daarom schrijf je het bij `background-image`, niet bij `background-color`.
+1. **Een gradient is een image.** Daarom schrijf je hem bij `background-image`, niet bij `background-color`.
 2. **Eerst de richting, dan de kleuren.** `to right` loopt van links naar rechts. Zonder richting gaat het van boven naar beneden.
-3. **Ook voor een donker laagje.** Een verloop kan ook bovenop je foto liggen. Hoe dat werkt, zie je hieronder.
+3. **Ook voor een donkere overlay.** Een gradient kan ook bovenop je foto liggen. Hoe dat werkt, zie je hieronder.
 
 ```css
 nav {
@@ -556,14 +601,14 @@ nav {
 <div style="height:50px;border-radius:8px;background-image:linear-gradient(to right,#2965F1,#1B1F3B)"></div>
 ```
 
-## Een donker laagje over je foto
+## Een donkere overlay over je foto
 
 Je foto wordt donkerder, zodat witte tekst er goed op te lezen is.
 {: .sub}
 
 1. **Wat is het?** Een doorzichtige zwarte laag over je foto. Net een zonnebril: je ziet de foto nog, maar donkerder.
-2. **Waarom een verloop?** `background-color` ligt altijd ónder je foto. Een verloop is een plaatje, en dat mag erbovenop.
-3. **Twee keer dezelfde kleur.** Zwart naar hetzelfde zwart: geen verloop, maar één egale laag. `0.5` is half doorzichtig.
+2. **Waarom een gradient?** `background-color` ligt altijd ónder je foto. Een gradient is een image, en die mag erbovenop.
+3. **Twee keer dezelfde kleur.** Je gaat van zwart naar hetzelfde zwart. Daardoor zie je geen gradient, maar één egale laag. Een opacity van `0.5` is half doorzichtig.
 
 ```css
 header {
@@ -576,48 +621,48 @@ header {
 
 <div class="naast" markdown>
 
-```demo titel="Zonder laagje"
+```demo titel="Zonder overlay"
 <div style="padding:26px;color:#fff;text-align:center;font-size:20px;font-weight:bold;background:linear-gradient(135deg,#bcd3f5,#f5d7a8)">Sam Jansen</div>
 ```
 
-```demo titel="Met donker laagje"
+```demo titel="Met donkere overlay"
 <div style="padding:26px;color:#fff;text-align:center;font-size:20px;font-weight:bold;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),linear-gradient(135deg,#bcd3f5,#f5d7a8)">Sam Jansen</div>
 ```
 
 </div>
 
 !!! let-op "Eén background-image, met een komma"
-    Zet het laagje vóór je `url()`, in dezelfde regel. Wat je als eerste noemt, ligt bovenop. Typ je een tweede `background-image` eronder, dan wint die en is je foto weg.
+    Zet de overlay vóór je `url()`, in dezelfde declaration. Wat je als eerste noemt, ligt bovenop. Typ je een tweede `background-image` eronder, dan gaat die voor (override) en is je foto weg.
 
-## Schaduw geven
+## Shadow geven
 
-Een schaduw laat je kaart een beetje boven de pagina zweven.
+Een shadow laat je card een beetje boven de pagina zweven.
 {: .sub}
 
 ```css
 box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-/*          opzij omlaag vaagheid  kleur      */
+/*          opzij omlaag blur  kleur          */
 ```
 
 <div class="naast" markdown>
 
-```demo titel="Zonder schaduw"
+```demo titel="Zonder shadow"
 <style>body{background:#E8EAF6}</style><div style="background:#fff;padding:16px;border-radius:8px">Plakt plat op de pagina</div>
 ```
 
-```demo titel="Met schaduw"
+```demo titel="Met shadow"
 <style>body{background:#E8EAF6}</style><div style="background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15)">Lijkt los van de pagina</div>
 ```
 
 </div>
 
-Houd het rustig: een lichte, vage schaduw ziet er netter uit dan een harde zwarte rand.
+Houd het rustig: een lichte, vage shadow ziet er netter uit dan een harde zwarte rand.
 
 !!! tip "text-shadow werkt net zo"
-    Alleen om de letters, niet om een blok. Handig voor witte tekst op een foto. De vier waarden betekenen hetzelfde als bij `box-shadow`: opzij, omlaag, hoe vaag en de kleur. `h1 { text-shadow: 1px 1px 3px black; }`
+    Alleen om de letters, niet om het hele element. Handig voor witte tekst op een foto. De vier values betekenen hetzelfde als bij `box-shadow`: opzij, omlaag, blur (hoe vaag) en de kleur. `h1 { text-shadow: 1px 1px 3px black; }`
 
-??? check "Check: verloop en schaduw"
-    **1. Je wilt een verloop van twee kleuren als achtergrond maken met `linear-gradient`. Bij welke CSS-eigenschap schrijf je dat?**
+??? check "Check: gradient en shadow"
+    **1. Je wilt een gradient van twee kleuren als achtergrond maken met `linear-gradient`. Bij welke CSS-property schrijf je dat?**
 
     - A. `color`
     - B. `background-image`
@@ -626,26 +671,26 @@ Houd het rustig: een lichte, vage schaduw ziet er netter uit dan een harde zwart
 
     **2. Wat doet de `12px` in `box-shadow: 0 4px 12px gray;`?**
 
-    - A. Schaduw `12px` naar rechts
-    - B. Schaduw `12px` omlaag
+    - A. Shadow `12px` naar rechts
+    - B. Shadow `12px` omlaag
     - C. Hoe dik de rand is
-    - D. Hoe vaag de schaduw is
+    - D. Blur: hoe vaag de shadow is
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – `background-image`.** Voor de browser is een verloop een plaatje. Daarom hoort het bij `background-image`, net als een foto.
+        **1. B – `background-image`.** Voor de browser is een gradient een image. Daarom hoort hij bij `background-image`, net als een foto.
 
-        **2. D – hoe vaag de schaduw is.** Het eerste getal is opzij, het tweede omlaag en het derde hoe vaag. Hoe groter dat getal, hoe zachter de schaduw.
+        **2. D – blur: hoe vaag de shadow is.** Het eerste getal is opzij, het tweede omlaag en het derde de blur. Hoe groter dat getal, hoe zachter de shadow.
 
-!!! opdracht "6. Verloop en schaduw"
+!!! opdracht "6. Gradient en shadow"
     Ongeveer 15 minuten · Je werkt in: `opdracht-6`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-5` naar `opdracht-6`.
-    2. Geef je `<nav>` een verloop met twee kleuren uit je palet.
-    3. Leg een donker laagje over de foto in je `<header>`. Hoe? Zie 'Een donker laagje over je foto' hierboven.
+    2. Geef je `<nav>` een gradient met twee kleuren uit je palette.
+    3. Leg een donkere overlay over de foto in je `<header>`. Hoe? Zie 'Een donkere overlay over je foto' hierboven.
     4. Geef je `<h1>` witte tekst en een `text-shadow`.
-    5. Geef `.kaart` een `box-shadow`.
-    6. Verander in de DevTools de getallen van je schaduw tot je hem mooi vindt.
+    5. Geef `.card` een `box-shadow`.
+    6. Verander in de DevTools de getallen van je shadow tot je hem mooi vindt.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -658,17 +703,24 @@ Houd het rustig: een lichte, vage schaduw ziet er netter uit dan een harde zwart
         ```
 
     !!! klaar "Klaar als..."
-        Je menubalk loopt van de ene kleur in de andere, je naam is goed te lezen op de foto, en je kaarten zweven een beetje.
+        Je navbar loopt van de ene kleur in de andere, je naam is goed te lezen op de foto, en je cards zweven een beetje.
 
 === blok-7 | Breedte en centreren
-## Hoe breed is een blok?
+!!! vakterm "Nieuwe vaktermen"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **max-width** | maximale breedte | Een element wordt nooit breder dan deze maat. |
+    | **width** | breedte | Hoe breed een element is. |
+    | **center** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
 
-Uit zichzelf is een blok net zo breed als het scherm.
+## Hoe breed is een element?
+
+Uit zichzelf is een element zoals `<div>` of `<main>` net zo breed als het scherm.
 {: .sub}
 
 1. **`width`.** Een vaste breedte, zoals `width: 300px`. Op een klein scherm past dat soms niet. In deze module gebruik je `width` niet.
 2. **`max-width`.** Nooit breder dan dit, bijvoorbeeld `max-width: 800px`. Op een klein scherm wordt hij smaller. In deze module gebruik je alleen `max-width`.
-3. **Procenten.** `width: 50%` is de helft van het blok waar hij in staat.
+3. **Procenten.** `width: 50%` is de helft van de container waar het element in staat.
 
 ```demo titel="Boven: zo breed als het scherm. Onder: max-width, de rest blijft leeg."
 <style>div{background:#E8EAF6;border-radius:6px;padding:8px;margin-bottom:8px;font-size:13px}</style>
@@ -679,14 +731,14 @@ Uit zichzelf is een blok net zo breed als het scherm.
 !!! tip "Lange regels lezen lastig"
     Bij heel lange regels raak je de draad kwijt. Daarom maken sites hun tekst meestal niet breder dan zo'n `800px`.
 
-## Een blok in het midden zetten
+## Een element in het midden zetten
 
 Met `margin: 0 auto` verdeelt de browser de lege ruimte eerlijk.
 {: .sub}
 
 1. **`margin: 0 auto`.** `0` is boven en onder. `auto` is links en rechts: de browser verdeelt de lege ruimte gelijk.
-2. **Werkt alleen met een breedte.** Zonder `max-width` is het blok al zo breed als het scherm. Dan valt er niets te verdelen.
-3. **Plaatjes die meekrimpen.** `img` met `max-width: 100%` wordt nooit breder dan het blok waar hij in staat.
+2. **Werkt alleen met een breedte.** Zonder `max-width` is het element al zo breed als het scherm. Dan valt er niets te verdelen.
+3. **Images die meekrimpen.** `img` met `max-width: 100%` wordt nooit breder dan de container waar hij in staat.
 
 ```css
 main {
@@ -705,27 +757,27 @@ img {
 ```
 
 !!! onthoud "Niet hetzelfde als text-align"
-    `text-align: center` zet de tekst in het midden. `margin: 0 auto` zet het hele blok in het midden.
+    `text-align: center` zet de tekst in het midden. `margin: 0 auto` zet het hele element in het midden.
 
 ??? check "Check: breedte en centreren"
-    **1. Een blok heeft `max-width: 800px` en staat links op de pagina. Welke regel zet het blok in het midden?**
+    **1. Een element heeft `max-width: 800px` en staat links op de pagina. Welke declaration zet het element in het midden?**
 
     - A. `margin: 0 auto;`
     - B. `text-align: center;`
     - C. `padding: auto;`
     - D. `align: middle;`
 
-    **2. Een blok heeft `max-width: 800px`. Wat gebeurt er met dat blok op een telefoon met een scherm van `400px` breed?**
+    **2. Een element heeft `max-width: 800px`. Wat gebeurt er met dat element op een telefoon met een scherm van `400px` breed?**
 
-    - A. Het blok steekt uit het scherm
+    - A. Het element steekt uit het scherm
     - B. De letters worden kleiner
-    - C. Het blok verdwijnt
-    - D. Het blok wordt smaller
+    - C. Het element verdwijnt
+    - D. Het element wordt smaller
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. A – `margin: 0 auto;`** `auto` verdeelt de lege ruimte links en rechts gelijk. `text-align: center` zet alleen de tekst in het midden, niet het blok.
+        **1. A – `margin: 0 auto;`** `auto` verdeelt de lege ruimte links en rechts gelijk. `text-align: center` zet alleen de tekst in het midden, niet het element.
 
-        **2. D – het blok wordt smaller.** `max-width` is een grens, geen vaste maat. Is het scherm smaller, dan wordt het blok gewoon mee smaller. Met `width: 800px` zou het wel uitsteken.
+        **2. D – het element wordt smaller.** `max-width` is een grens, geen vaste maat. Is het scherm smaller, dan wordt het element gewoon mee smaller. Met `width: 800px` zou het wel uitsteken.
 
 !!! opdracht "7. Zet je inhoud in het midden"
     Ongeveer 10 minuten · Je werkt in: `opdracht-7`
@@ -747,20 +799,26 @@ img {
         ```
 
     !!! klaar "Klaar als..."
-        Op een breed scherm staan je kaarten netjes in het midden. Op een telefoon steekt er niets uit, ook je foto niet.
+        Op een breed scherm staan je cards netjes in het midden. Op een telefoon steekt er niets uit, ook je foto niet.
 
-=== blok-8 | Hover en overgang
+=== blok-8 | Hover en transition
+!!! vakterm "Nieuwe vaktermen"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **transition** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
+    | **transform** | vervormen | De property waarmee je een element verschuift of groter maakt. |
+
 ## Reageren op je muis
 
 `:hover` kende je al van je menu. Het werkt op elk element.
 {: .sub}
 
-1. **`:hover` op een kaart.** `.kaart:hover` geldt alleen zolang je muis op de kaart staat.
-2. **Geen spatie voor de dubbele punt.** `.kaart:hover` werkt. `.kaart :hover` niet, want een spatie betekent binnen.
+1. **`:hover` op een card.** `.card:hover` geldt alleen zolang je muis op de card staat.
+2. **Geen spatie voor de dubbele punt.** `.card:hover` werkt. `.card :hover` niet, want een spatie betekent binnen.
 3. **`transform`.** `translateY(-4px)` schuift iets 4 pixels omhoog. `scale(1.05)` maakt het een beetje groter.
 
 ```css
-.kaart:hover {
+.card:hover {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
   transform: translateY(-4px);
 }
@@ -774,7 +832,7 @@ img {
 Zonder `transition` springt een kleur in één keer om. Met `transition` glijdt hij.
 {: .sub}
 
-1. **Zet `transition` in de gewone regel.** Dus in `.kaart`, niet in `.kaart:hover`. Dan gaat het heen én terug soepel.
+1. **Zet `transition` in de gewone rule.** Dus in `.card`, niet in `.card:hover`. Dan gaat het heen én terug soepel.
 2. **Eerst schrijf je wát er verandert, dan hoe lang het duurt.** `transition: background-color 0.3s;` `0.3s` is drie tiende van een seconde.
 3. **`all` voor alles tegelijk.** `transition: all 0.3s;` Handig als er meerdere dingen veranderen.
 
@@ -783,7 +841,7 @@ nav a {
   transition: background-color 0.3s;
 }
 
-.kaart {
+.card {
   transition: all 0.3s;
 }
 ```
@@ -791,13 +849,13 @@ nav a {
 <div class="naast" markdown>
 
 ```demo titel="Zonder transition: ga met je muis erover"
-<style>body{background:#E8EAF6}.kaart{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px}.kaart:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}</style>
-<div class="kaart">Springt in één keer</div>
+<style>body{background:#E8EAF6}.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}</style>
+<div class="card">Springt in één keer</div>
 ```
 
 ```demo titel="Met transition: all 0.3s"
-<style>body{background:#E8EAF6}.kaart{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px;transition:all .3s}.kaart:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}</style>
-<div class="kaart">Glijdt rustig omhoog</div>
+<style>body{background:#E8EAF6}.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px;transition:all .3s}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}</style>
+<div class="card">Glijdt rustig omhoog</div>
 ```
 
 </div>
@@ -805,34 +863,34 @@ nav a {
 !!! tip "Houd het kort"
     Tussen `0.2s` en `0.5s` voelt goed. Duurt het langer, dan zit je bezoeker te wachten.
 
-??? check "Check: hover en overgang"
-    **1. Een element met de class `kaart` krijgt bij `.kaart:hover` een andere kleur. Je wilt dat die kleur rustig verandert, met `transition`. Waar zet je `transition`?**
+??? check "Check: hover en transition"
+    **1. Een element met de class `card` krijgt bij `.card:hover` een andere kleur. Je wilt dat die kleur rustig verandert, met `transition`. Waar zet je `transition`?**
 
     - A. Alleen bij `:hover`
     - B. In je HTML
-    - C. Bij de gewone regel, zoals `.kaart`
+    - C. Bij de gewone rule, zoals `.card`
     - D. In de `<head>`
 
-    **2. Een element met de class `kaart` moet veranderen als je muis erop staat. Welke selector is goed geschreven?**
+    **2. Een element met de class `card` moet veranderen als je muis erop staat. Welke selector is goed geschreven?**
 
-    - A. `.kaart :hover`
-    - B. `.kaart:hover`
-    - C. `.kaart.hover`
-    - D. `kaart:hover`
+    - A. `.card :hover`
+    - B. `.card:hover`
+    - C. `.card.hover`
+    - D. `card:hover`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. C – bij de gewone regel, zoals `.kaart`.** Dan werkt de overgang als je muis erop gaat én als je muis weggaat. Staat hij alleen bij `:hover`, dan springt het terug.
+        **1. C – bij de gewone rule, zoals `.card`.** Dan werkt de transition als je muis erop gaat én als je muis weggaat. Staat hij alleen bij `:hover`, dan springt het terug.
 
-        **2. B – `.kaart:hover`.** Geen spatie, en een dubbele punt. Met een spatie zoekt de browser binnen de kaart. Met een punt zoekt hij een class `hover`, en zonder punt een tag `kaart`.
+        **2. B – `.card:hover`.** Geen spatie, en een dubbele punt. Met een spatie zoekt de browser binnen de card. Met een punt zoekt hij een class `hover`, en zonder punt een tag `card`.
 
 !!! opdracht "8. Laat je site reageren"
     Ongeveer 15 minuten · Je werkt in: `opdracht-8`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-7` naar `opdracht-8`.
-    2. Maak een regel `.kaart:hover` met een grotere schaduw.
-    3. Laat de kaart bij hover `4px` omhoog schuiven met `transform`.
-    4. Geef `.kaart` een `transition: all 0.3s`.
+    2. Maak een rule `.card:hover` met een grotere shadow.
+    3. Laat de card bij hover `4px` omhoog schuiven met `transform`.
+    4. Geef `.card` een `transition: all 0.3s`.
     5. Geef ook `nav a` een `transition` op `background-color`.
     6. Test je hover met het knopje `:hov` in de DevTools.
 
@@ -847,7 +905,7 @@ nav a {
         ```
 
     !!! klaar "Klaar als..."
-        Gaat je muis over een kaart, dan komt die soepel een stukje omhoog. De knoppen in je menu veranderen rustig van kleur.
+        Gaat je muis over een card, dan komt die soepel een stukje omhoog. De knoppen in je menu veranderen rustig van kleur.
 
 === eindopdracht | Eindopdracht
 !!! opdracht eind "Maak je site echt mooi"
@@ -857,12 +915,12 @@ nav a {
     **Op je site staat:**
 
     - Map `eindopdracht` met je drie pagina's, `style.css` en de map `images`
-    - Je palet als opmerking bovenin `style.css`, en je site gebruikt alleen die kleuren
+    - Je palette als comment bovenin `style.css`, en je site gebruikt alleen die kleuren
     - Een Google Font, gekoppeld in de `<head>` van elke pagina
-    - Een `font-family` met reserve en een `line-height` voor je tekst
-    - Een foto achter je `<header>`, met `cover` en een donker laagje
-    - Een verloop op je `<nav>` of je `<footer>`
-    - Kaarten met een schaduw die bij hover soepel omhoog komen
+    - Een `font-family` met fallback en een `line-height` voor je tekst
+    - Een foto achter je `<header>`, met `cover` en een donkere overlay
+    - Een gradient op je `<nav>` of je `<footer>`
+    - Cards met een shadow die bij hover soepel omhoog komen
     - `<main>` met een `max-width`, netjes in het midden
     {: .checklist}
 
@@ -879,7 +937,7 @@ Zip de hele map `module3-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
 
 - Map `module3-jouwnaam` met `opdracht-1` tot en met `opdracht-8`
 - Map `eindopdracht` met drie html-bestanden en `style.css`
-- De Google Fonts-regels in de `<head>` van elke pagina
+- De `<link>`-tags van Google Fonts in de `<head>` van elke pagina
 - Je foto's in de map `images`
 - Geen gele driehoekjes meer in de DevTools
 - Alle map- en bestandsnamen met kleine letters
@@ -895,16 +953,16 @@ Zip de hele map `module3-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
 
 Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
 
-=== werkt-het-niet | Werkt het niet?
+=== werkt-het-niet | Debugging: werkt het niet?
 Met de DevTools vind je de fout meestal binnen een minuut.
 {: .sub}
 
 1. **Heb je alles opgeslagen?** Een witte stip op een tabblad in VS Code betekent: nog niet opgeslagen.
-2. **Streep erdoor in de DevTools?** Een andere regel wint. Kijk welke regel wel geldt, zonder streep.
-3. **Geel driehoekje?** Typefout in de eigenschap of waarde. Controleer letter voor letter.
-4. **Google Font doet niets?** Staan de link-regels in de `<head>` van déze pagina? Klopt de naam precies?
-5. **Achtergrondfoto zie je niet?** Kijk in de Console naar een rode 404. Het pad begint bij `style.css`.
-6. **`margin: 0 auto` werkt niet?** Heeft het blok een `max-width`? Zonder breedte valt er niets te verdelen.
+2. **Streep erdoor in de DevTools?** Dat is een override: een andere declaration gaat voor. Kijk welke declaration wel geldt, zonder streep.
+3. **Geel driehoekje?** Typefout in de property of value. Controleer letter voor letter.
+4. **Google Font doet niets?** Staan de link-tags in de `<head>` van déze pagina? Klopt de naam precies?
+5. **Background image zie je niet?** Kijk in de Console naar een rode 404. Het path begint bij `style.css`.
+6. **`margin: 0 auto` werkt niet?** Heeft het element een `max-width`? Zonder breedte valt er niets te verdelen.
 
 !!! tip "Nog steeds niet?"
     Vraag eerst een klasgenoot, daarna je docent. Laat de DevTools openstaan, dan zoeken jullie samen.
@@ -915,7 +973,7 @@ Met de DevTools vind je de fout meestal binnen een minuut.
 Alles van blok 1 t/m 5 bij elkaar. Kijk hier eerst als je iets kwijt bent.
 {: .sub}
 
-Lettertypes en kleur
+Fonts en kleur
 {: .bestandsnaam}
 
 ```css
@@ -929,7 +987,7 @@ color: #1B1F3B;
 background-color: rgba(0, 0, 0, 0.5);
 ```
 
-Achtergrondfoto
+Background image
 {: .bestandsnaam}
 
 ```css
@@ -943,17 +1001,17 @@ header {
 ```
 
 !!! tip "Google Fonts in het kort"
-    fonts.google.com, Get font, Get embed code. Plak de link-regels in de `<head>`, boven `style.css`, op elke pagina.
+    fonts.google.com, Get font, Get embed code. Plak de link-tags in de `<head>`, boven `style.css`, op elke pagina.
 
-!!! onthoud "Paden in CSS"
-    Een pad in `url()` begint bij `style.css`, niet bij je HTML-bestand. Rode 404 in de Console? Dan klopt het pad niet.
+!!! onthoud "Paths in CSS"
+    Een path in `url()` begint bij `style.css`, niet bij je HTML-bestand. Rode 404 in de Console? Dan klopt het path niet.
 
-## Schaduw, breedte en hover
+## Shadow, breedte en hover
 
 Alles van blok 6 t/m 8, en de sneltoetsen van de DevTools.
 {: .sub}
 
-Verloop, schaduw en breedte
+Gradient, shadow en breedte
 {: .bestandsnaam}
 
 ```css
@@ -968,60 +1026,74 @@ main {
 img { max-width: 100%; }
 ```
 
-Hover en overgang
+Hover en transition
 {: .bestandsnaam}
 
 ```css
-.kaart {
+.card {
   transition: all 0.3s;
 }
-.kaart:hover {
+.card:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 ```
 
 !!! tip "DevTools"
-    F12 opent ze. Ctrl + Shift + C wijst iets aan. Ctrl + Shift + M toont een telefoon. Streep erdoor: andere regel wint. Geel driehoekje: typefout.
+    F12 opent ze. Ctrl + Shift + C wijst iets aan. Ctrl + Shift + M toont een telefoon. Streep erdoor: override. Geel driehoekje: typefout.
 
 !!! onthoud "Onthoud"
     Wat je in de DevTools verandert, is weg na verversen. Typ het over in `style.css` en sla op met Ctrl + S.
 
-=== woordenlijst | Woordenlijst
-De Engelse woorden van module 3, met de Nederlandse vertaling en uitleg in gewone taal. De woorden van module 1 en 2 staan in de woordenlijst van die modules.
+=== vaktermen | Vaktermen
+Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 tot en met 2 staan op de pagina Vaktermen van die modules.
 {: .sub}
 
-| Engels | Nederlands | Uitleg |
+!!! vakterm "De belangrijkste vaktermen van module 3"
+    | Vakterm | Vertaling | Uitleg |
+    |---|---|---|
+    | **override** | overschrijven, voorgaan | Een declaration gaat voor op een andere declaration voor dezelfde property. |
+    | **Console** | berichtenvenster | Het tabblad in de DevTools met meldingen en fouten. |
+    | **fallback** | reserve | Wat de browser gebruikt als het eerste font niet werkt. |
+    | **color palette** | kleurenpalet | De vaste kleuren van je site. |
+    | **contrast** | verschil | Het verschil tussen de tekstkleur en de achtergrond. Veel contrast is goed leesbaar. |
+    | **opacity** | dekking | Hoe dekkend een kleur is: `0` is onzichtbaar en `1` is helemaal dekkend. |
+    | **comment** | opmerking | Tekst in je code die de browser overslaat. In CSS zet je die tussen `/*` en `*/`. |
+    | **background image** | achtergrondafbeelding | Een foto achter de inhoud van een element. |
+    | **gradient** | kleurverloop | De ene kleur loopt langzaam over in de andere. |
+    | **overlay** | laag eroverheen | Een doorzichtige laag over een foto, zodat je de tekst beter kunt lezen. |
+    | **shadow** | schaduw | Een schaduw achter een element of achter letters. |
+    | **max-width** | maximale breedte | Een element wordt nooit breder dan deze maat. |
+    | **transition** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
+
+## Andere vaktermen in deze module
+
+Deze termen kom je in module 3 ook tegen. Je hoeft ze niet uit je hoofd te leren, maar je kunt ze hier opzoeken.
+{: .sub}
+
+| Vakterm | Vertaling | Uitleg |
 |---|---|---|
-| **DevTools** (developer tools) | ontwikkelaarsgereedschap | venster in je browser, F12 |
-| **inspect** | inspecteren | bekijken hoe een pagina gemaakt is |
-| **styles** | stijlen | de CSS van een element |
-| **computed** | berekend | wat de browser uiteindelijk gebruikt |
-| **console** | console | venster met meldingen en fouten |
-| **404 not found** | niet gevonden | bestand staat niet waar jij zegt |
-| **font-family** | lettertypefamilie | welk lettertype je gebruikt |
-| **fallback** | reserve | lettertype als het eerste ontbreekt |
-| **serif / sans-serif** | met schreef / zonder schreef | met of zonder voetjes aan de letters |
-| **weight** | dikte | `font-weight: bold` |
-| **italic** | cursief, schuin | `font-style: italic` |
-| **line-height** | regelhoogte | ruimte tussen de regels |
-| **embed** | insluiten | code om iets van een andere site te gebruiken |
-| **palette** | palet | de vaste kleuren van je site |
-| **contrast ratio** | contrastverhouding | hoe goed tekst te lezen is op de achtergrond |
-| **rgba** (red, green, blue, alpha) | rood, groen, blauw, doorzichtigheid | kleur die doorzichtig kan zijn |
-| **background-image** | achtergrondafbeelding | plaatje achter een element |
-| **url** (uniform resource locator) | webadres, pad | waar het plaatje staat |
-| **cover** | bedekken | foto vult het hele vlak |
-| **position** | positie | welk deel van de foto zichtbaar blijft |
-| **repeat** | herhalen | foto als tegels naast elkaar |
-| **gradient** | verloop | de ene kleur loopt in de andere |
-| **linear** | in een rechte lijn | verloop in één richting |
-| **blur** | vervaging | hoe vaag een schaduw is |
-| **width** | breedte | hoe breed een blok is |
-| **max-width** | maximale breedte | nooit breder dan dit |
-| **auto** | automatisch | de browser verdeelt de ruimte |
-| **center** | midden | in het midden |
-| **transform** | vervormen | verschuiven of vergroten |
-| **translate** | verschuiven | `translateY(-4px)` schuift omhoog |
-| **scale** | schalen | groter of kleiner maken |
-| **transition** | overgang | rustig veranderen in plaats van springen |
+| **404** (not found) | niet gevonden | De browser kan een bestand niet vinden. |
+| **inspect** | inspecteren, bekijken | Met de DevTools kijken hoe een element gemaakt is. |
+| **sans-serif** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
+| **weight** | gewicht, dikte | Hoe dik de letters zijn, met `font-weight`. |
+| **italic** | cursief, schuin | Schuine letters, met `font-style: italic`. |
+| **line-height** | regelhoogte | De ruimte tussen de regels van je tekst. |
+| **embed code** | insluitcode | Code die je kopieert om iets van een andere site te gebruiken, zoals een Google Font. |
+| **cover** | bedekken | De foto vult het hele vlak. |
+| **repeat** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
+| **blur** | vervaging | Hoe vaag de rand van de shadow is. |
+| **width** | breedte | Hoe breed een element is. |
+| **center** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
+| **transform** | vervormen | De property waarmee je een element verschuift of groter maakt. |
+| **styles** | stijlen | Het tabblad in de DevTools met de CSS van een element. |
+| **computed** | berekend | Het tabblad in de DevTools met de values die de browser echt gebruikt. |
+| **font-family** | lettertypefamilie | De property waarmee je een font kiest. |
+| **contrast ratio** | contrastverhouding | Het getal in de DevTools dat zegt hoe goed je tekst te lezen is. |
+| **rgba** (red, green, blue, alpha) | rood, groen, blauw, dekking | Een kleur met een eigen opacity. |
+| **url** (uniform resource locator) | webadres, path | Geeft in CSS aan waar je foto staat. |
+| **position** | positie, plek | Komt voor in `background-position`: welk deel van de foto zichtbaar blijft. |
+| **linear** | in een rechte lijn | Komt voor in `linear-gradient`: een gradient in één richting. |
+| **auto** | automatisch | De browser verdeelt de lege ruimte zelf. |
+| **translate** | verplaatsen | Komt voor in `translateY(-4px)`: het element schuift omhoog. |
+| **scale** | schalen | Een element groter of kleiner maken. |

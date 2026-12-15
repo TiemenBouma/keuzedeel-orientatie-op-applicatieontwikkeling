@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaktermen · Module 5 · Webdevelopment</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="merk" href="../index.html"><span>&lt;/&gt;</span> Webdevelopment</a>
+    <nav><a href="../index.html">Alle modules</a></nav>
+  </div>
+</header>
+<div class="kruimel"><a href="../index.html">Modules</a> › Module 5</div>
+<div class="module-kop"><h1>Module 5 · JavaScript: je pagina reageert</h1><p>Je bouwt het spel Raad het getal op een nieuwe pagina in je eigen site.</p></div>
+<div class="layout">
+  <aside>
+    <details class="inhoudsopgave" open>
+      <summary>In deze module</summary>
+      <nav><a href="index.html">Start</a>
+<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-2.html"><small>2</small>Variabelen</a>
+<a href="blok-3.html"><small>3</small>Vind en verander</a>
+<a href="blok-4.html"><small>4</small>Een knop die werkt</a>
+<a href="blok-5.html"><small>5</small>Classes aan en uit</a>
+<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-7.html"><small>7</small>Hoger of lager</a>
+<a href="blok-8.html"><small>8</small>Random, counter en reset</a>
+<hr>
+<a href="eindopdracht.html">Eindopdracht</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
+<a href="naslag.html">Naslag</a>
+<a href="vaktermen.html" class="actief">Vaktermen</a></nav>
+    </details>
+  </aside>
+  <article>
+    
+    <h2 class="paginatitel">Vaktermen</h2>
+    <p class="sub">Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 tot en met 4 staan op de pagina Vaktermen van die modules.</p>
+<div class="admonition vakterm">
+<p class="admonition-title">De belangrijkste vaktermen van module 5</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>JavaScript</strong></td>
+<td>programmeertaal voor websites</td>
+<td>De taal waarmee je pagina reageert op de bezoeker.</td>
+</tr>
+<tr>
+<td><strong>script</strong></td>
+<td>programmaatje</td>
+<td>Een bestand met JavaScript, zoals <code>script.js</code>.</td>
+</tr>
+<tr>
+<td><strong>error</strong></td>
+<td>fout, foutmelding</td>
+<td>Een rode melding in de Console. Je JavaScript stopt daar.</td>
+</tr>
+<tr>
+<td><strong>variable</strong></td>
+<td>variabele</td>
+<td>Een naam voor een waarde die je later weer gebruikt.</td>
+</tr>
+<tr>
+<td><strong>const</strong> (constant)</td>
+<td>vast</td>
+<td>Een variabele waarvan de waarde hetzelfde blijft.</td>
+</tr>
+<tr>
+<td><strong>let</strong></td>
+<td>laten</td>
+<td>Een variabele waarvan de waarde mag veranderen.</td>
+</tr>
+<tr>
+<td><strong>string</strong></td>
+<td>tekst</td>
+<td>Tekst tussen aanhalingstekens, zoals <code>"Sam"</code>.</td>
+</tr>
+<tr>
+<td><strong>number</strong></td>
+<td>getal</td>
+<td>Een getal waarmee je kunt rekenen, zoals <code>42</code>.</td>
+</tr>
+<tr>
+<td><strong>function</strong></td>
+<td>functie</td>
+<td>Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt.</td>
+</tr>
+<tr>
+<td><strong>event</strong></td>
+<td>gebeurtenis</td>
+<td>Iets wat op je pagina gebeurt, zoals een klik.</td>
+</tr>
+<tr>
+<td><strong>event listener</strong></td>
+<td>luisteraar</td>
+<td>Code die wacht op een event en daarna iets doet.</td>
+</tr>
+<tr>
+<td><strong>toggle</strong></td>
+<td>wisselen, aan en uit</td>
+<td>Zet een class aan als hij uit staat, en uit als hij aan staat.</td>
+</tr>
+<tr>
+<td><strong>input</strong></td>
+<td>invoerveld, invoer</td>
+<td>Een veld waarin de bezoeker iets typt.</td>
+</tr>
+<tr>
+<td><strong>if / else</strong></td>
+<td>als / anders</td>
+<td>Hiermee kiest je code wat er gebeurt.</td>
+</tr>
+<tr>
+<td><strong>condition</strong></td>
+<td>voorwaarde</td>
+<td>Wat tussen de haakjes van <code>if</code> staat. Het is waar of niet waar.</td>
+</tr>
+<tr>
+<td><strong>validation</strong></td>
+<td>controle van de invoer</td>
+<td>Controleren of de bezoeker iets goeds heeft ingevuld.</td>
+</tr>
+<tr>
+<td><strong>counter</strong></td>
+<td>teller</td>
+<td>Een variabele die telt hoe vaak iets gebeurt.</td>
+</tr>
+<tr>
+<td><strong>reset</strong></td>
+<td>terugzetten</td>
+<td>Alles terug naar het begin zetten.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Andere vaktermen in deze module</h2>
+<p class="sub">Deze termen kom je in module 5 ook tegen. Je hoeft ze niet uit je hoofd te leren, maar je kunt ze hier opzoeken.</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>log</strong></td>
+<td>opschrijven</td>
+<td>Komt voor in <code>console.log</code>: een bericht in de Console zetten.</td>
+</tr>
+<tr>
+<td><strong>defer</strong></td>
+<td>uitstellen</td>
+<td>De browser voert je script pas uit als de hele pagina geladen is.</td>
+</tr>
+<tr>
+<td><strong>camelCase</strong></td>
+<td>kameelschrift</td>
+<td>Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter: <code>raadKnop</code>.</td>
+</tr>
+<tr>
+<td><strong>document</strong></td>
+<td>document</td>
+<td>De hele pagina, zoals JavaScript hem ziet.</td>
+</tr>
+<tr>
+<td><strong>querySelector</strong></td>
+<td>zoeken met een selector</td>
+<td>Zoekt een element op je pagina.</td>
+</tr>
+<tr>
+<td><strong>textContent</strong></td>
+<td>tekstinhoud</td>
+<td>De tekst die in een element staat.</td>
+</tr>
+<tr>
+<td><strong>null</strong></td>
+<td>niets</td>
+<td>Dit krijg je als <code>querySelector</code> niets heeft gevonden.</td>
+</tr>
+<tr>
+<td><strong>click event</strong></td>
+<td>klik</td>
+<td>Het event als iemand op een element klikt.</td>
+</tr>
+<tr>
+<td><strong>button</strong></td>
+<td>knop</td>
+<td>Een element waar de bezoeker op klikt.</td>
+</tr>
+<tr>
+<td><strong>classList</strong></td>
+<td>lijst met classes</td>
+<td>Hiermee zet je met JavaScript een class aan of uit.</td>
+</tr>
+<tr>
+<td><strong>hidden</strong></td>
+<td>verborgen</td>
+<td>De naam van de class waarmee je een element verbergt.</td>
+</tr>
+<tr>
+<td><strong>dark mode</strong></td>
+<td>donkere modus</td>
+<td>Een donkere versie van je pagina.</td>
+</tr>
+<tr>
+<td><strong>value</strong></td>
+<td>waarde</td>
+<td>Bij een input: wat de bezoeker heeft ingevuld.</td>
+</tr>
+<tr>
+<td><strong>placeholder</strong></td>
+<td>tijdelijke hulptekst</td>
+<td>De grijze tekst in een lege input.</td>
+</tr>
+<tr>
+<td><strong>true / false</strong></td>
+<td>waar / niet waar</td>
+<td>De uitkomst van een condition.</td>
+</tr>
+<tr>
+<td><strong>random</strong></td>
+<td>willekeurig</td>
+<td>Een getal dat de computer zomaar kiest, met <code>Math.random</code>.</td>
+</tr>
+<tr>
+<td><strong>floor</strong></td>
+<td>vloer, naar beneden</td>
+<td>Komt voor in <code>Math.floor</code>: haalt alles na de komma weg.</td>
+</tr>
+<tr>
+<td><strong>click</strong></td>
+<td>klik</td>
+<td>De naam van het event in <code>addEventListener("click", ...)</code>.</td>
+</tr>
+<tr>
+<td><strong>undefined</strong></td>
+<td>niet bepaald</td>
+<td>Iets zonder waarde, of iets wat niet bestaat.</td>
+</tr>
+</tbody>
+</table>
+    <div class="vorige-volgende"><a class="vorige" href="naslag.html">← Naslag</a><span></span></div>
+  </article>
+</div>
+<script>
+  (function () {
+    var d = document.querySelector('.inhoudsopgave');
+    if (!d) return;
+    var smal = window.matchMedia('(max-width: 860px)');
+    if (smal.matches) d.removeAttribute('open');
+    d.querySelector('summary').addEventListener('click', function (e) { if (!smal.matches) e.preventDefault(); });
+  })();
+</script>
+<footer class="site">Keuzedeel Oriëntatie op applicatieontwikkeling · ROC Midden Nederland</footer>
+</body>
+</html>

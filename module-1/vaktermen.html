@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaktermen · Module 1 · Webdevelopment</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="merk" href="../index.html"><span>&lt;/&gt;</span> Webdevelopment</a>
+    <nav><a href="../index.html">Alle modules</a></nav>
+  </div>
+</header>
+<div class="kruimel"><a href="../index.html">Modules</a> › Module 1</div>
+<div class="module-kop"><h1>Module 1 · HTML &amp; CSS basis</h1><p>Je bouwt je eerste eigen webpagina: een profielpagina met HTML, opgemaakt met CSS.</p></div>
+<div class="layout">
+  <aside>
+    <details class="inhoudsopgave" open>
+      <summary>In deze module</summary>
+      <nav><a href="index.html">Start</a>
+<a href="blok-1.html"><small>1</small>Aan de slag</a>
+<a href="blok-2.html"><small>2</small>Tags</a>
+<a href="blok-3.html"><small>3</small>De boilerplate</a>
+<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-5.html"><small>5</small>Links en images</a>
+<a href="blok-6.html"><small>6</small>CSS koppelen</a>
+<a href="blok-7.html"><small>7</small>Selectors</a>
+<a href="blok-8.html"><small>8</small>Kleur en tekst</a>
+<a href="blok-9.html"><small>9</small>Box model</a>
+<hr>
+<a href="eindopdracht.html">Eindopdracht</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
+<a href="naslag.html">Naslag</a>
+<a href="vaktermen.html" class="actief">Vaktermen</a></nav>
+    </details>
+  </aside>
+  <article>
+    
+    <h2 class="paginatitel">Vaktermen</h2>
+    <p class="sub">Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm.</p>
+<div class="admonition vakterm">
+<p class="admonition-title">De belangrijkste vaktermen van module 1</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HTML</strong> (HyperText Markup Language)</td>
+<td>opmaaktaal voor webpagina's</td>
+<td>De code die zegt wat er op je pagina staat.</td>
+</tr>
+<tr>
+<td><strong>CSS</strong> (Cascading Style Sheets)</td>
+<td>opmaakbladen</td>
+<td>De code die zegt hoe je pagina eruitziet.</td>
+</tr>
+<tr>
+<td><strong>styling</strong></td>
+<td>opmaak, vormgeving</td>
+<td>Hoe je pagina eruitziet, bijvoorbeeld de kleuren en de ruimte. Dat maak je met CSS.</td>
+</tr>
+<tr>
+<td><strong>tag</strong></td>
+<td>label</td>
+<td>Een stukje HTML tussen <code>&lt;</code> en <code>&gt;</code>, zoals <code>&lt;h1&gt;</code>.</td>
+</tr>
+<tr>
+<td><strong>element</strong></td>
+<td>onderdeel</td>
+<td>Een opening tag, de inhoud en een closing tag samen.</td>
+</tr>
+<tr>
+<td><strong>heading</strong> (<code>&lt;h1&gt;</code> tot en met <code>&lt;h6&gt;</code>)</td>
+<td>kop, titel</td>
+<td>Een titel boven je pagina of boven een stukje tekst.</td>
+</tr>
+<tr>
+<td><strong>head</strong></td>
+<td>hoofd</td>
+<td>Het deel met informatie over de pagina. De bezoeker ziet dit niet.</td>
+</tr>
+<tr>
+<td><strong>body</strong></td>
+<td>lichaam</td>
+<td>Het deel met alles wat de bezoeker wel ziet.</td>
+</tr>
+<tr>
+<td><strong>attribute</strong></td>
+<td>kenmerk, extra informatie</td>
+<td>Extra informatie in een opening tag, zoals <code>href</code> of <code>src</code>.</td>
+</tr>
+<tr>
+<td><strong>link</strong> (<code>&lt;a&gt;</code>)</td>
+<td>koppeling</td>
+<td>Een tekst of knop waarmee je naar een andere pagina gaat.</td>
+</tr>
+<tr>
+<td><strong>image</strong> (<code>&lt;img&gt;</code>)</td>
+<td>afbeelding, plaatje</td>
+<td>Een foto of tekening op je pagina.</td>
+</tr>
+<tr>
+<td><strong>rule</strong></td>
+<td>regel met opmaak</td>
+<td>Een selector met alles wat erachter tussen <code>{ }</code> staat.</td>
+</tr>
+<tr>
+<td><strong>selector</strong></td>
+<td>aanwijzer</td>
+<td>Wat je aanpast, zoals <code>h1</code>.</td>
+</tr>
+<tr>
+<td><strong>property</strong></td>
+<td>eigenschap</td>
+<td>Wat je verandert, zoals <code>color</code>.</td>
+</tr>
+<tr>
+<td><strong>value</strong></td>
+<td>waarde</td>
+<td>Wat je invult bij de property, zoals <code>blue</code>.</td>
+</tr>
+<tr>
+<td><strong>class</strong></td>
+<td>klasse, groepsnaam</td>
+<td>Een naam die je aan elementen geeft, zodat je ze in CSS kunt aanwijzen. Je mag dezelfde class bij meer elementen gebruiken.</td>
+</tr>
+<tr>
+<td><strong>font</strong></td>
+<td>lettertype</td>
+<td>Hoe de letters eruitzien, bijvoorbeeld Arial.</td>
+</tr>
+<tr>
+<td><strong>box model</strong></td>
+<td>doosmodel</td>
+<td>De lagen om de inhoud van elk element: <code>padding</code>, <code>border</code> en <code>margin</code>.</td>
+</tr>
+<tr>
+<td><strong>padding</strong></td>
+<td>opvulling</td>
+<td>De ruimte binnen de rand, om de inhoud heen.</td>
+</tr>
+<tr>
+<td><strong>border</strong></td>
+<td>rand</td>
+<td>De lijn om een element heen.</td>
+</tr>
+<tr>
+<td><strong>margin</strong></td>
+<td>marge</td>
+<td>De ruimte buiten de rand, tussen een element en de elementen ernaast.</td>
+</tr>
+<tr>
+<td><strong>debugging</strong></td>
+<td>fouten zoeken en oplossen</td>
+<td>Uitzoeken waarom je code niet werkt en de fout oplossen.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Andere vaktermen in deze module</h2>
+<p class="sub">Deze termen kom je in module 1 ook tegen. Je hoeft ze niet uit je hoofd te leren, maar je kunt ze hier opzoeken.</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>browser</strong></td>
+<td>webbrowser</td>
+<td>Het programma dat je code leest en je pagina laat zien, zoals Chrome of Edge.</td>
+</tr>
+<tr>
+<td><strong>extension</strong></td>
+<td>uitbreiding</td>
+<td>Een extra onderdeel dat je aan VS Code toevoegt, zoals Live Server.</td>
+</tr>
+<tr>
+<td><strong>file</strong></td>
+<td>bestand</td>
+<td>Bijvoorbeeld <code>index.html</code>. In VS Code maak je er een met New File.</td>
+</tr>
+<tr>
+<td><strong>folder</strong></td>
+<td>map</td>
+<td>Een plek waar je bestanden bewaart. In VS Code maak je er een met New Folder.</td>
+</tr>
+<tr>
+<td><strong>opening tag</strong></td>
+<td>openingslabel, begin</td>
+<td>De tag waarmee een element begint, zoals <code>&lt;h1&gt;</code>.</td>
+</tr>
+<tr>
+<td><strong>closing tag</strong></td>
+<td>sluitlabel, einde</td>
+<td>De tag waarmee een element eindigt, met een <code>/</code> erin, zoals <code>&lt;/h1&gt;</code>.</td>
+</tr>
+<tr>
+<td><strong>paragraph</strong> (<code>&lt;p&gt;</code>)</td>
+<td>alinea</td>
+<td>Een stukje gewone tekst.</td>
+</tr>
+<tr>
+<td><strong>boilerplate</strong></td>
+<td>vaste basiscode</td>
+<td>De standaardcode waarmee elke HTML-pagina begint.</td>
+</tr>
+<tr>
+<td><strong>title</strong></td>
+<td>titel</td>
+<td>De tekst in het tabblad van je browser.</td>
+</tr>
+<tr>
+<td><strong>unordered list</strong> (<code>&lt;ul&gt;</code>)</td>
+<td>lijst zonder volgorde</td>
+<td>Een lijst met bolletjes.</td>
+</tr>
+<tr>
+<td><strong>ordered list</strong> (<code>&lt;ol&gt;</code>)</td>
+<td>lijst met volgorde</td>
+<td>Een lijst met nummers.</td>
+</tr>
+<tr>
+<td><strong>list item</strong> (<code>&lt;li&gt;</code>)</td>
+<td>regel van de lijst</td>
+<td>Eén onderdeel van een lijst.</td>
+</tr>
+<tr>
+<td><strong>href</strong> (hypertext reference)</td>
+<td>adres van de link</td>
+<td>Het attribute dat zegt waar een link naartoe gaat.</td>
+</tr>
+<tr>
+<td><strong>src</strong> (source)</td>
+<td>bron</td>
+<td>Het attribute dat zegt waar je image staat.</td>
+</tr>
+<tr>
+<td><strong>alt</strong> (alternative text)</td>
+<td>vervangende tekst</td>
+<td>Het attribute met een beschrijving van je image.</td>
+</tr>
+<tr>
+<td><strong>style sheet</strong></td>
+<td>opmaakblad</td>
+<td>Je CSS-bestand, bijvoorbeeld <code>style.css</code>.</td>
+</tr>
+<tr>
+<td><strong>declaration</strong></td>
+<td>opdracht in CSS</td>
+<td>Een property met een value, zoals <code>color: blue;</code>.</td>
+</tr>
+<tr>
+<td><strong>background</strong></td>
+<td>achtergrond</td>
+<td>Het vlak achter de tekst, zoals bij <code>background-color</code>.</td>
+</tr>
+<tr>
+<td><strong>hex code</strong></td>
+<td>hexcode, kleurcode</td>
+<td>Een kleur als code, zoals <code>#2965F1</code>.</td>
+</tr>
+<tr>
+<td><strong>pixel</strong> (<code>px</code>)</td>
+<td>beeldpunt</td>
+<td>Een puntje op je scherm. Je geeft er een maat mee aan.</td>
+</tr>
+<tr>
+<td><strong>box</strong></td>
+<td>doos, vak</td>
+<td>Elk element op je pagina is een rechthoek. Zo'n rechthoek heet een box.</td>
+</tr>
+<tr>
+<td><strong>DevTools</strong> (developer tools)</td>
+<td>gereedschap voor ontwikkelaars</td>
+<td>Het venster in je browser waarin je ziet hoe een pagina gemaakt is. Je opent het met F12.</td>
+</tr>
+<tr>
+<td><strong>save</strong></td>
+<td>opslaan</td>
+<td>Dat doe je met Ctrl + S.</td>
+</tr>
+<tr>
+<td><strong>anchor</strong> (<code>&lt;a&gt;</code>)</td>
+<td>anker</td>
+<td>De officiële naam van de tag voor een link.</td>
+</tr>
+<tr>
+<td><strong>color</strong></td>
+<td>kleur</td>
+<td>De property voor de kleur van de tekst.</td>
+</tr>
+<tr>
+<td><strong>size</strong></td>
+<td>grootte</td>
+<td>Komt voor in <code>font-size</code>: de grootte van de letters.</td>
+</tr>
+<tr>
+<td><strong>align</strong></td>
+<td>uitlijnen</td>
+<td>Komt voor in <code>text-align</code>: tekst links, in het midden of rechts zetten.</td>
+</tr>
+<tr>
+<td><strong>decoration</strong></td>
+<td>versiering</td>
+<td>Komt voor in <code>text-decoration</code>, zoals de streep onder een link.</td>
+</tr>
+<tr>
+<td><strong>none</strong></td>
+<td>geen</td>
+<td>Een value waarmee je iets uitzet.</td>
+</tr>
+<tr>
+<td><strong>radius</strong></td>
+<td>straal</td>
+<td>Komt voor in <code>border-radius</code>: hoe rond de hoeken zijn.</td>
+</tr>
+<tr>
+<td><strong>solid</strong></td>
+<td>doorgetrokken</td>
+<td>Een soort <code>border</code>: een dichte lijn.</td>
+</tr>
+</tbody>
+</table>
+    <div class="vorige-volgende"><a class="vorige" href="naslag.html">← Naslag</a><span></span></div>
+  </article>
+</div>
+<script>
+  (function () {
+    var d = document.querySelector('.inhoudsopgave');
+    if (!d) return;
+    var smal = window.matchMedia('(max-width: 860px)');
+    if (smal.matches) d.removeAttribute('open');
+    d.querySelector('summary').addEventListener('click', function (e) { if (!smal.matches) e.preventDefault(); });
+  })();
+</script>
+<footer class="site">Keuzedeel Oriëntatie op applicatieontwikkeling · ROC Midden Nederland</footer>
+</body>
+</html>

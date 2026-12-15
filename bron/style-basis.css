@@ -86,6 +86,12 @@ article :not(pre) > code { background: var(--licht); padding: 1px 6px; border-ra
 .admonition-title { font-weight: 700; margin: 0 0 2px !important; }
 .admonition.onthoud { border-color: var(--oranje); background: #fff1ec; }
 .admonition.let-op { border-color: #c98a00; background: #fff7e0; }
+.admonition.vakterm { border-color: #6b3fc9; background: #f4effd; }
+.admonition.vakterm > .admonition-title { color: #55309f; }
+.admonition.vakterm table { font-size: 15px; margin: 8px 0 4px; display: table; }
+.admonition.vakterm table, .admonition.vakterm td { background: var(--wit); }
+.admonition.vakterm th { background: #e3d8f8; }
+.admonition.vakterm th, .admonition.vakterm td { border-color: #cdbcf0; }
 .admonition.klaar { border-color: var(--groen); background: #e9f8ee; }
 .admonition.opdracht { border: 2px solid var(--oranje); background: var(--wit); border-radius: 14px; padding: 18px 24px; margin-top: 34px; }
 .admonition.opdracht > .admonition-title { font-size: 20px; }
@@ -153,6 +159,13 @@ pre.boom { background: var(--zacht); color: var(--donker); border: 1px solid var
   article { padding: 22px 18px; }
   .naast { grid-template-columns: 1fr; }
   .naast.omgekeerd > :first-child { order: 2; }
+  /* vaktermen op een telefoon: vertaling en uitleg onder de term */
+  .admonition.vakterm table, .admonition.vakterm tbody, .admonition.vakterm tr, .admonition.vakterm td { display: block; }
+  .admonition.vakterm thead { display: none; }
+  .admonition.vakterm table { background: none; }
+  .admonition.vakterm tr { border: 1px solid #cdbcf0; border-radius: 8px; margin-bottom: 8px; background: var(--wit); padding: 8px 12px; }
+  .admonition.vakterm td { border: 0; padding: 0; background: none; }
+  .admonition.vakterm td:nth-child(2) { font-style: italic; color: var(--grijs); }
   .module-kop h1 { font-size: 25px; }
   .intro h1 { font-size: 28px; }
 }

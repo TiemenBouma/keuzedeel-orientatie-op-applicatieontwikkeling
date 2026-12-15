@@ -28,14 +28,14 @@
 <a href="blok-3.html"><small>3</small>Vind en verander</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
 <a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Invoer lezen</a>
+<a href="blok-6.html"><small>6</small>Input lezen</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
-<a href="blok-8.html"><small>8</small>Toeval, tellen en opnieuw</a>
+<a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
@@ -52,7 +52,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Een vakje en een knop</td>
+<td>Een input en een knop</td>
 <td>een <code>&lt;input&gt;</code> en <code>addEventListener</code></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <td><code>if</code>, <code>else if</code> en <code>else</code></td>
 </tr>
 <tr>
-<td>Een geheim getal en een teller</td>
+<td>Een geheim getal en een counter</td>
 <td><code>Math.random</code> en <code>let</code></td>
 </tr>
 <tr>
@@ -71,20 +71,20 @@
 </table>
 <figure class="demo"><div class="demo-titel">Zo kan je spel eruitzien. Probeer het maar.</div><iframe class="demo-frame" loading="lazy" title="Zo kan je spel eruitzien. Probeer het maar." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
+.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
 button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
 button.donkerknop{background:#1B1F3B}
 input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
+.correct{color:#1E8E4E}.wrong{color:#E44D26}
+.hidden{display:none}
 small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
-&lt;/style&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;h2&gt;Raad het getal&lt;/h2&gt;&lt;p&gt;Ik denk aan een getal van 1 tot 100.&lt;/p&gt;
-&lt;div class=&quot;rij&quot;&gt;&lt;input id=&quot;gok&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;100&quot; placeholder=&quot;1 - 100&quot;&gt;&lt;button id=&quot;raad&quot;&gt;Raad!&lt;/button&gt;&lt;button id=&quot;opnieuw&quot; class=&quot;donkerknop&quot;&gt;Opnieuw&lt;/button&gt;&lt;/div&gt;
+&lt;/style&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Raad het getal&lt;/h2&gt;&lt;p&gt;Ik denk aan een getal van 1 tot 100.&lt;/p&gt;
+&lt;div class=&quot;row&quot;&gt;&lt;input id=&quot;gok&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;100&quot; placeholder=&quot;1 - 100&quot;&gt;&lt;button id=&quot;raad&quot;&gt;Raad!&lt;/button&gt;&lt;button id=&quot;opnieuw&quot; class=&quot;donkerknop&quot;&gt;Opnieuw&lt;/button&gt;&lt;/div&gt;
 &lt;p id=&quot;melding&quot;&gt;&lt;/p&gt;&lt;small&gt;Pogingen: &lt;span id=&quot;teller&quot;&gt;0&lt;/span&gt;&lt;/small&gt;&lt;/div&gt;&lt;script&gt;
 const invoer = document.querySelector(&quot;#gok&quot;);
 const melding = document.querySelector(&quot;#melding&quot;);
@@ -93,26 +93,26 @@ let geheim = Math.floor(Math.random() * 100) + 1;
 let pogingen = 0;
 document.querySelector(&quot;#raad&quot;).addEventListener(&quot;click&quot;, function () {
   const gok = Number(invoer.value);
-  melding.classList.remove(&quot;goed&quot;);
-  melding.classList.remove(&quot;fout&quot;);
+  melding.classList.remove(&quot;correct&quot;);
+  melding.classList.remove(&quot;wrong&quot;);
   if (invoer.value === &quot;&quot;) { melding.textContent = &quot;Vul eerst een getal in.&quot;; }
-  else if (gok &gt; geheim) { melding.textContent = &quot;Lager!&quot;; melding.classList.add(&quot;fout&quot;); pogingen = pogingen + 1; }
-  else if (gok &lt; geheim) { melding.textContent = &quot;Hoger!&quot;; melding.classList.add(&quot;fout&quot;); pogingen = pogingen + 1; }
-  else { melding.textContent = &quot;Goed geraden!&quot;; melding.classList.add(&quot;goed&quot;); pogingen = pogingen + 1; }
+  else if (gok &gt; geheim) { melding.textContent = &quot;Lager!&quot;; melding.classList.add(&quot;wrong&quot;); pogingen = pogingen + 1; }
+  else if (gok &lt; geheim) { melding.textContent = &quot;Hoger!&quot;; melding.classList.add(&quot;wrong&quot;); pogingen = pogingen + 1; }
+  else { melding.textContent = &quot;Goed geraden!&quot;; melding.classList.add(&quot;correct&quot;); pogingen = pogingen + 1; }
   teller.textContent = pogingen;
 });
 document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;, function () {
   geheim = Math.floor(Math.random() * 100) + 1;
   pogingen = 0; teller.textContent = pogingen;
   melding.textContent = &quot;&quot;; invoer.value = &quot;&quot;;
-  melding.classList.remove(&quot;goed&quot;); melding.classList.remove(&quot;fout&quot;);
+  melding.classList.remove(&quot;correct&quot;); melding.classList.remove(&quot;wrong&quot;);
 });
 &lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <h2>Dit kun je al</h2>
 <p>Alles in deze module bouwt verder op wat je al gemaakt hebt.</p>
 <ul>
-<li><strong>HTML:</strong> Drie pagina's (index, hobbys en contact) met een menu, een <code>&lt;header&gt;</code>, kaarten en een <code>&lt;footer&gt;</code>. Je weet wat een <code>id</code> en een class zijn.</li>
-<li><strong>CSS:</strong> Kleuren, een lettertype, schaduw en <code>:hover</code>. Met <code>display: flex</code> en <code>gap</code> zet je dingen naast elkaar.</li>
+<li><strong>HTML:</strong> Drie pagina's (index, hobbys en contact) met een menu, een <code>&lt;header&gt;</code>, cards en een <code>&lt;footer&gt;</code>. Je weet wat een <code>id</code> en een class zijn.</li>
+<li><strong>CSS:</strong> Kleuren, een font, shadow en <code>:hover</code>. Met <code>display: flex</code> en <code>gap</code> zet je elementen naast elkaar.</li>
 <li><strong>DevTools:</strong> Met Elements en Styles kijk je hoe je pagina gemaakt is. Het tabblad Console heb je al een keer gezien.</li>
 </ul>
 <div class="admonition tip">
@@ -136,7 +136,7 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 </tr>
 <tr>
 <td>2</td>
-<td>Variabelen: <code>const</code> en <code>let</code>, tekst en getallen</td>
+<td>Variabelen: <code>const</code> en <code>let</code>, string en number</td>
 </tr>
 <tr>
 <td>3</td>
@@ -152,7 +152,7 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 </tr>
 <tr>
 <td>6</td>
-<td>Invoer lezen: een invoerveld, <code>value</code> en <code>Number()</code></td>
+<td>Input lezen: <code>&lt;input&gt;</code>, <code>value</code> en <code>Number()</code></td>
 </tr>
 <tr>
 <td>7</td>
@@ -160,7 +160,7 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 </tr>
 <tr>
 <td>8</td>
-<td>Toeval, tellen en opnieuw: <code>Math.random</code> en een teller</td>
+<td>Random, counter en reset: <code>Math.random</code> en <code>let</code></td>
 </tr>
 </tbody>
 </table>

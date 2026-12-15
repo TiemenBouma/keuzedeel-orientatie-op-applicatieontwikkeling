@@ -28,20 +28,59 @@
 <a href="blok-3.html" class="actief"><small>3</small>Vind en verander</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
 <a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Invoer lezen</a>
+<a href="blok-6.html"><small>6</small>Input lezen</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
-<a href="blok-8.html"><small>8</small>Toeval, tellen en opnieuw</a>
+<a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 3</div>
     <h2 class="paginatitel">Vind en verander</h2>
-    <h2>Een element vinden</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>function</strong></td>
+<td>functie</td>
+<td>Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt.</td>
+</tr>
+<tr>
+<td><strong>document</strong></td>
+<td>document</td>
+<td>De hele pagina, zoals JavaScript hem ziet.</td>
+</tr>
+<tr>
+<td><strong>querySelector</strong></td>
+<td>zoeken met een selector</td>
+<td>Zoekt een element op je pagina.</td>
+</tr>
+<tr>
+<td><strong>textContent</strong></td>
+<td>tekstinhoud</td>
+<td>De tekst die in een element staat.</td>
+</tr>
+<tr>
+<td><strong>null</strong></td>
+<td>niets</td>
+<td>Dit krijg je als <code>querySelector</code> niets heeft gevonden.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Een element vinden</h2>
 <p class="sub">Eerst zoek je op je pagina het element dat je wilt veranderen.</p>
 <ol>
 <li><strong>Geef het element een <code>id</code>.</strong> In je HTML geef je het element een <code>id</code>, bijvoorbeeld <code>&lt;p id="melding"&gt;</code>. Een <code>id</code> mag maar één keer op een pagina staan.</li>
@@ -57,15 +96,15 @@
 </code></pre></div>
 <figure class="demo"><div class="demo-titel">De zoekregel in stukjes</div><iframe class="demo-frame" loading="lazy" title="De zoekregel in stukjes" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
+.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
 button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
 button.donkerknop{background:#1B1F3B}
 input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
+.correct{color:#1E8E4E}.wrong{color:#E44D26}
+.hidden{display:none}
 small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
@@ -102,23 +141,23 @@ small{color:#5b6075}
 </code></pre></div>
 <figure class="demo"><div class="demo-titel">Zonder en met deze twee regels JavaScript</div><iframe class="demo-frame" loading="lazy" title="Zonder en met deze twee regels JavaScript" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
+.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
 button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
 button.donkerknop{background:#1B1F3B}
 input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
+.correct{color:#1E8E4E}.wrong{color:#E44D26}
+.hidden{display:none}
 small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
-&lt;/style&gt;&lt;div class=&quot;twee&quot;&gt;&lt;div&gt;&lt;p class=&quot;label&quot;&gt;Zonder JavaScript&lt;/p&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;p id=&quot;a&quot;&gt;Ik denk aan een getal.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;div&gt;&lt;p class=&quot;label&quot;&gt;Met JavaScript&lt;/p&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;p&gt;&lt;b&gt;Raad maar!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;/style&gt;&lt;div class=&quot;twee&quot;&gt;&lt;div&gt;&lt;p class=&quot;label&quot;&gt;Zonder JavaScript&lt;/p&gt;&lt;div class=&quot;card&quot;&gt;&lt;p id=&quot;a&quot;&gt;Ik denk aan een getal.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;p class=&quot;label&quot;&gt;Met JavaScript&lt;/p&gt;&lt;div class=&quot;card&quot;&gt;&lt;p&gt;&lt;b&gt;Raad maar!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">null in de Console?</p>
-<p>Staat er <code>null</code> of een rode fout met <code>null</code> erin? Dan heeft <code>querySelector</code> niets gevonden. Kijk of de <code>id</code> in je HTML precies hetzelfde is, en of je het hekje <code>#</code> niet bent vergeten.</p>
+<p>Staat er <code>null</code> of een rode error met <code>null</code> erin? Dan heeft <code>querySelector</code> niets gevonden. Kijk of de <code>id</code> in je HTML precies hetzelfde is, en of je het hekje <code>#</code> niet bent vergeten.</p>
 </div>
 <details class="check">
 <summary>Check: vind en verander</summary>
@@ -138,7 +177,7 @@ small{color:#5b6075}
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>document.querySelector("#uitslag");</code>.</strong> Voor een id zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag <code>uitslag</code>, en met een punt naar een class. <code>find</code> bestaat niet: dan krijg je een rode fout.</p>
+<p><strong>1. B – <code>document.querySelector("#uitslag");</code>.</strong> Voor een id zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag <code>uitslag</code>, en met een punt naar een class. <code>find</code> bestaat niet: dan krijg je een rode error.</p>
 <p><strong>2. B – Het zet Hoger! in het element op de pagina.</strong> <code>textContent</code> is de tekst in het element. Met <code>=</code> komt er Hoger! te staan, op de pagina in je browser. Je bestand in VS Code verandert niet. In de Console schrijf je met <code>console.log</code>, en er komt geen nieuw element bij.</p>
 </details>
 </details>
@@ -147,8 +186,8 @@ small{color:#5b6075}
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-3</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-2</code> naar <code>opdracht-3</code>. Haal in <code>script.js</code> de oefenregels van opdracht 2 weg, behalve <code>geheim</code> en <code>pogingen</code>.</li>
-<li>Zet in de <code>&lt;main&gt;</code> van <code>spel.html</code> een <code>&lt;div&gt;</code> met de class <code>kaart</code>. Zet daar je <code>&lt;h2&gt;</code> in, en een <code>&lt;p&gt;</code> met de tekst Ik denk aan een getal van 1 tot 100.</li>
-<li>Zet daaronder in de kaart een lege <code>&lt;p&gt;</code> met de <code>id</code> <code>melding</code>.</li>
+<li>Zet in de <code>&lt;main&gt;</code> van <code>spel.html</code> een <code>&lt;div&gt;</code> met de class <code>card</code>. Zet daar je <code>&lt;h2&gt;</code> in, en een <code>&lt;p&gt;</code> met de tekst Ik denk aan een getal van 1 tot 100.</li>
+<li>Zet daaronder in de card een lege <code>&lt;p&gt;</code> met de <code>id</code> <code>melding</code>.</li>
 <li>Zoek in <code>script.js</code> dat element op en bewaar het in een <code>const</code>.</li>
 <li>Zet met <code>textContent</code> een tekst in je melding, bijvoorbeeld Succes!</li>
 <li>Kijk in de DevTools bij Elements: staat de tekst in je <code>&lt;p&gt;</code>? Kijk daarna in VS Code in <code>spel.html</code>: staat hij daar ook?</li>
@@ -161,7 +200,7 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op <code>spel.html</code> staat in je melding de tekst die je in <code>script.js</code> hebt gezet. In <code>spel.html</code> in VS Code is de <code>&lt;p&gt;</code> nog leeg. Er staan geen rode fouten in de Console.</p>
+<p>Op <code>spel.html</code> staat in je melding de tekst die je in <code>script.js</code> hebt gezet. In <code>spel.html</code> in VS Code is de <code>&lt;p&gt;</code> nog leeg. Er staan geen rode errors in de Console.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · Variabelen</a><a class="volgende" href="blok-4.html">Blok 4 · Een knop die werkt →</a></div>

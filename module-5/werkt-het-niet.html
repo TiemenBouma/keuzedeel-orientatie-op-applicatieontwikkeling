@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Werkt het niet? · Module 5 · Webdevelopment</title>
+<title>Debugging: werkt het niet? · Module 5 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -28,26 +28,26 @@
 <a href="blok-3.html"><small>3</small>Vind en verander</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
 <a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Invoer lezen</a>
+<a href="blok-6.html"><small>6</small>Input lezen</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
-<a href="blok-8.html"><small>8</small>Toeval, tellen en opnieuw</a>
+<a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html" class="actief">Werkt het niet?</a>
+<a href="werkt-het-niet.html" class="actief">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     
-    <h2 class="paginatitel">Werkt het niet?</h2>
+    <h2 class="paginatitel">Debugging: werkt het niet?</h2>
     <p class="sub">Open de Console. Daar staat meestal precies wat er misgaat.</p>
 <ol>
 <li><strong>Heb je alles opgeslagen?</strong> Een witte stip op een tabblad in VS Code betekent: nog niet opgeslagen. Sla op met Ctrl + S.</li>
-<li><strong>Er gebeurt helemaal niets?</strong> Kijk of de script-regel in de <code>&lt;head&gt;</code> van <code>spel.html</code> staat, met <code>defer</code> en de goede bestandsnaam. Zet een <code>console.log</code> bovenaan je script: zie je hem in de Console?</li>
-<li><strong>Rode fout met <code>null</code>?</strong> <code>querySelector</code> heeft niets gevonden. Klopt de <code>id</code> in je HTML precies? Staat het hekje <code>#</code> ervoor?</li>
+<li><strong>Er gebeurt helemaal niets?</strong> Kijk of de script-tag in de <code>&lt;head&gt;</code> van <code>spel.html</code> staat, met <code>defer</code> en de goede bestandsnaam. Zet een <code>console.log</code> bovenaan je script: zie je hem in de Console?</li>
+<li><strong>Rode error met <code>null</code>?</strong> <code>querySelector</code> heeft niets gevonden. Klopt de <code>id</code> in je HTML precies? Staat het hekje <code>#</code> ervoor?</li>
 <li><strong>is not defined?</strong> Je gebruikt een naam die niet bestaat. Vaak is het een typfout of een hoofdletter: <code>Melding</code> is iets anders dan <code>melding</code>.</li>
-<li><strong>Unexpected end of input?</strong> Er mist een <code>}</code> of een <code>)</code>. Kijk of elke <code>function</code> eindigt met <code>});</code>. Prettier zet alles netjes ingesprongen, dan zie je het sneller.</li>
+<li><strong>Unexpected end of input?</strong> Er mist een <code>}</code> of een <code>)</code>. Kijk of elke <code>function</code> eindigt met <code>});</code>. Prettier zorgt voor goede indentation, dan zie je het sneller.</li>
 <li><strong>Hoger en lager kloppen niet?</strong> Ben je <code>Number()</code> vergeten? Of staan <code>&gt;</code> en <code>&lt;</code> verkeerd om? Zet <code>console.log(gok, geheim)</code> in je <code>function</code> en kijk wat er echt in staat.</li>
 <li><strong>has already been declared?</strong> Je hebt dezelfde naam twee keer gemaakt met <code>let</code> of <code>const</code>, bijvoorbeeld twee regels met <code>geheim</code>. Zoek die naam in <code>script.js</code> en houd één regel over.</li>
 </ol>

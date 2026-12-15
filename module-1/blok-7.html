@@ -25,24 +25,43 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
-<a href="blok-3.html"><small>3</small>Het skelet</a>
-<a href="blok-4.html"><small>4</small>Koppen en lijstjes</a>
-<a href="blok-5.html"><small>5</small>Links en plaatjes</a>
+<a href="blok-3.html"><small>3</small>De boilerplate</a>
+<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html" class="actief"><small>7</small>Selectors</a>
 <a href="blok-8.html"><small>8</small>Kleur en tekst</a>
-<a href="blok-9.html"><small>9</small>Boxmodel</a>
+<a href="blok-9.html"><small>9</small>Box model</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 7</div>
     <h2 class="paginatitel">Selectors</h2>
-    <h2>Wie krijgt de opmaak?</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vakterm</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>class</strong></td>
+<td>klasse, groepsnaam</td>
+<td>Een naam die je aan elementen geeft, zodat je ze in CSS kunt aanwijzen. Je mag dezelfde class bij meer elementen gebruiken.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Wie krijgt de styling?</h2>
 <p class="sub">Met een selector wijs je aan wat je wilt aanpassen. Je kent er nu twee.</p>
 <table>
 <thead>
@@ -60,44 +79,44 @@
 </tr>
 <tr>
 <td>Class</td>
-<td><code>.knop { }</code> (punt ervoor)</td>
-<td>Alles met <code>class="knop"</code>. Je mag dezelfde class aan zoveel elementen geven als je wilt.</td>
+<td><code>.button { }</code> (punt ervoor)</td>
+<td>Alles met <code>class="button"</code>. Je mag dezelfde class aan zoveel elementen geven als je wilt.</td>
 </tr>
 </tbody>
 </table>
 <div class="admonition let-op">
 <p class="admonition-title">Let op: de punt staat alleen in je CSS</p>
-<p>In je HTML schrijf je <code>class="knop"</code>, zonder punt. In je CSS wordt dat <code>.knop { }</code>.</p>
+<p>In je HTML schrijf je <code>class="button"</code>, zonder punt. In je CSS wordt dat <code>.button { }</code>.</p>
 </div>
 <h2>Allebei in één voorbeeld</h2>
 <p class="sub">Eerst de HTML, daaronder de CSS die erbij hoort.</p>
 <p class="bestandsnaam">index.html</p>
-<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span> <span class="na">class</span><span class="o">=</span><span class="s">"kop"</span><span class="p">&gt;</span>Sam<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span> <span class="na">class</span><span class="o">=</span><span class="s">"heading"</span><span class="p">&gt;</span>Sam<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Ik woon in Utrecht.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Ik game graag.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
-<span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"#"</span> <span class="na">class</span><span class="o">=</span><span class="s">"knop"</span><span class="p">&gt;</span>Mail<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"#"</span> <span class="na">class</span><span class="o">=</span><span class="s">"button"</span><span class="p">&gt;</span>Mail<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
 </code></pre></div>
 <p class="bestandsnaam">style.css</p>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kop</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">navy</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">heading</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">navy</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
 <span class="nt">p</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">gray</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
-<span class="p">.</span><span class="nc">knop</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">red</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="p">.</span><span class="nc">button</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">red</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Beide alinea&#x27;s worden grijs, want p pakt ze allebei. De h1 en de link hebben elk hun eigen class.</div><iframe class="demo-frame" loading="lazy" title="Beide alinea&#x27;s worden grijs, want p pakt ze allebei. De h1 en de link hebben elk hun eigen class." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kop{color:navy}p{color:gray}.knop{color:red}&lt;/style&gt;
-&lt;h1 class=&quot;kop&quot;&gt;Sam&lt;/h1&gt;&lt;p&gt;Ik woon in Utrecht.&lt;/p&gt;&lt;p&gt;Ik game graag.&lt;/p&gt;&lt;a href=&quot;#&quot; class=&quot;knop&quot;&gt;Mail&lt;/a&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Beide alinea&#x27;s worden grijs, want p pakt ze allebei. De h1 en de link hebben elk hun eigen class.</div><iframe class="demo-frame" loading="lazy" title="Beide alinea&#x27;s worden grijs, want p pakt ze allebei. De h1 en de link hebben elk hun eigen class." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.heading{color:navy}p{color:gray}.button{color:red}&lt;/style&gt;
+&lt;h1 class=&quot;heading&quot;&gt;Sam&lt;/h1&gt;&lt;p&gt;Ik woon in Utrecht.&lt;/p&gt;&lt;p&gt;Ik game graag.&lt;/p&gt;&lt;a href=&quot;#&quot; class=&quot;button&quot;&gt;Mail&lt;/a&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Er komt er later nog één bij</p>
 <p>Naast de tagnaam en de class bestaat er ook nog een <code>id</code>. Die leer je in module 2. Voor module 1 heb je genoeg aan deze twee.</p>
 </div>
 <details class="check">
 <summary>Check: selectors</summary>
-<p><strong>1. Je hebt <code>class="knop"</code>. Hoe schrijf je dat in je CSS?</strong></p>
+<p><strong>1. Je hebt <code>class="button"</code>. Hoe schrijf je dat in je CSS?</strong></p>
 <ul>
-<li>A. <code>#knop</code></li>
-<li>B. <code>.knop</code></li>
-<li>C. <code>knop</code></li>
-<li>D. <code>*knop</code></li>
+<li>A. <code>#button</code></li>
+<li>B. <code>.button</code></li>
+<li>C. <code>button</code></li>
+<li>D. <code>*button</code></li>
 </ul>
-<p><strong>2. Je geeft een element de class <code>knop</code> en maakt daar een CSS-regel voor. Waar schrijf je de punt voor <code>knop</code>?</strong></p>
+<p><strong>2. Je geeft een element de class <code>button</code> en maakt daar een CSS-rule voor. Waar schrijf je de punt voor <code>button</code>?</strong></p>
 <ul>
 <li>A. In je HTML</li>
 <li>B. In je CSS</li>
@@ -106,8 +125,8 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>.knop</code>.</strong> Een class herken je in CSS aan de punt ervoor. Zonder punt zoekt de browser naar een tag.</p>
-<p><strong>2. B – in je CSS.</strong> In je HTML staat <code>class="knop"</code> zonder punt. In je CSS schrijf je <code>.knop { }</code>. Die punt zegt tegen de browser: zoek naar een class.</p>
+<p><strong>1. B – <code>.button</code>.</strong> Een class herken je in CSS aan de punt ervoor. Zonder punt zoekt de browser naar een tag.</p>
+<p><strong>2. B – in je CSS.</strong> In je HTML staat <code>class="button"</code> zonder punt. In je CSS schrijf je <code>.button { }</code>. Die punt zegt tegen de browser: zoek naar een class.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -115,10 +134,10 @@
 <p class="meta">Ongeveer 5 minuten · Je werkt in: <code>opdracht-7</code></p>
 <ol>
 <li>Kopieer alle bestanden uit <code>opdracht-6</code> naar <code>opdracht-7</code>: <code>index.html</code>, <code>style.css</code> en je foto.</li>
-<li>Geef je link in <code>index.html</code> de class <code>knop</code>.</li>
-<li>Geef je <code>&lt;h1&gt;</code> de class <code>kop</code>.</li>
-<li>Maak in <code>style.css</code> een regel voor <code>.knop</code> met een kleur.</li>
-<li>Maak een regel voor <code>.kop</code> met een andere kleur.</li>
+<li>Geef je link in <code>index.html</code> de class <code>button</code>.</li>
+<li>Geef je <code>&lt;h1&gt;</code> de class <code>heading</code>.</li>
+<li>Maak in <code>style.css</code> een rule voor <code>.button</code> met een kleur.</li>
+<li>Maak een rule voor <code>.heading</code> met een andere kleur.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -129,7 +148,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Je link en je kop hebben allebei hun eigen kleur, terwijl je alinea's onveranderd blijven.</p>
+<p>Je link en je heading hebben allebei hun eigen kleur, terwijl je alinea's onveranderd blijven.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · CSS koppelen</a><a class="volgende" href="blok-8.html">Blok 8 · Kleur en tekst →</a></div>

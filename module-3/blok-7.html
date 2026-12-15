@@ -17,36 +17,65 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 3</div>
-<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: lettertypes, kleuren, achtergronden en beweging.</p></div>
+<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: fonts, kleuren, achtergronden en beweging.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
-<a href="blok-2.html"><small>2</small>Lettertypes</a>
+<a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
-<a href="blok-5.html"><small>5</small>Achtergrondfoto</a>
-<a href="blok-6.html"><small>6</small>Verloop en schaduw</a>
+<a href="blok-5.html"><small>5</small>Background image</a>
+<a href="blok-6.html"><small>6</small>Gradient en shadow</a>
 <a href="blok-7.html" class="actief"><small>7</small>Breedte en centreren</a>
-<a href="blok-8.html"><small>8</small>Hover en overgang</a>
+<a href="blok-8.html"><small>8</small>Hover en transition</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 7</div>
     <h2 class="paginatitel">Breedte en centreren</h2>
-    <h2>Hoe breed is een blok?</h2>
-<p class="sub">Uit zichzelf is een blok net zo breed als het scherm.</p>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>max-width</strong></td>
+<td>maximale breedte</td>
+<td>Een element wordt nooit breder dan deze maat.</td>
+</tr>
+<tr>
+<td><strong>width</strong></td>
+<td>breedte</td>
+<td>Hoe breed een element is.</td>
+</tr>
+<tr>
+<td><strong>center</strong></td>
+<td>midden</td>
+<td>Iets in het midden zetten. In het Nederlands zeg je ook wel centreren.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Hoe breed is een element?</h2>
+<p class="sub">Uit zichzelf is een element zoals <code>&lt;div&gt;</code> of <code>&lt;main&gt;</code> net zo breed als het scherm.</p>
 <ol>
 <li><strong><code>width</code>.</strong> Een vaste breedte, zoals <code>width: 300px</code>. Op een klein scherm past dat soms niet. In deze module gebruik je <code>width</code> niet.</li>
 <li><strong><code>max-width</code>.</strong> Nooit breder dan dit, bijvoorbeeld <code>max-width: 800px</code>. Op een klein scherm wordt hij smaller. In deze module gebruik je alleen <code>max-width</code>.</li>
-<li><strong>Procenten.</strong> <code>width: 50%</code> is de helft van het blok waar hij in staat.</li>
+<li><strong>Procenten.</strong> <code>width: 50%</code> is de helft van de container waar het element in staat.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Boven: zo breed als het scherm. Onder: max-width, de rest blijft leeg.</div><iframe class="demo-frame" loading="lazy" title="Boven: zo breed als het scherm. Onder: max-width, de rest blijft leeg." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{background:#E8EAF6;border-radius:6px;padding:8px;margin-bottom:8px;font-size:13px}&lt;/style&gt;
 &lt;div&gt;Zonder max-width: zo breed als het scherm&lt;/div&gt;
@@ -55,12 +84,12 @@
 <p class="admonition-title">Lange regels lezen lastig</p>
 <p>Bij heel lange regels raak je de draad kwijt. Daarom maken sites hun tekst meestal niet breder dan zo'n <code>800px</code>.</p>
 </div>
-<h2>Een blok in het midden zetten</h2>
+<h2>Een element in het midden zetten</h2>
 <p class="sub">Met <code>margin: 0 auto</code> verdeelt de browser de lege ruimte eerlijk.</p>
 <ol>
 <li><strong><code>margin: 0 auto</code>.</strong> <code>0</code> is boven en onder. <code>auto</code> is links en rechts: de browser verdeelt de lege ruimte gelijk.</li>
-<li><strong>Werkt alleen met een breedte.</strong> Zonder <code>max-width</code> is het blok al zo breed als het scherm. Dan valt er niets te verdelen.</li>
-<li><strong>Plaatjes die meekrimpen.</strong> <code>img</code> met <code>max-width: 100%</code> wordt nooit breder dan het blok waar hij in staat.</li>
+<li><strong>Werkt alleen met een breedte.</strong> Zonder <code>max-width</code> is het element al zo breed als het scherm. Dan valt er niets te verdelen.</li>
+<li><strong>Images die meekrimpen.</strong> <code>img</code> met <code>max-width: 100%</code> wordt nooit breder dan de container waar hij in staat.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">main</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">max-width</span><span class="p">:</span><span class="w"> </span><span class="mi">800</span><span class="kt">px</span><span class="p">;</span>
@@ -75,28 +104,28 @@
 &lt;main&gt;main staat in het midden&lt;/main&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
 <p class="admonition-title">Niet hetzelfde als text-align</p>
-<p><code>text-align: center</code> zet de tekst in het midden. <code>margin: 0 auto</code> zet het hele blok in het midden.</p>
+<p><code>text-align: center</code> zet de tekst in het midden. <code>margin: 0 auto</code> zet het hele element in het midden.</p>
 </div>
 <details class="check">
 <summary>Check: breedte en centreren</summary>
-<p><strong>1. Een blok heeft <code>max-width: 800px</code> en staat links op de pagina. Welke regel zet het blok in het midden?</strong></p>
+<p><strong>1. Een element heeft <code>max-width: 800px</code> en staat links op de pagina. Welke declaration zet het element in het midden?</strong></p>
 <ul>
 <li>A. <code>margin: 0 auto;</code></li>
 <li>B. <code>text-align: center;</code></li>
 <li>C. <code>padding: auto;</code></li>
 <li>D. <code>align: middle;</code></li>
 </ul>
-<p><strong>2. Een blok heeft <code>max-width: 800px</code>. Wat gebeurt er met dat blok op een telefoon met een scherm van <code>400px</code> breed?</strong></p>
+<p><strong>2. Een element heeft <code>max-width: 800px</code>. Wat gebeurt er met dat element op een telefoon met een scherm van <code>400px</code> breed?</strong></p>
 <ul>
-<li>A. Het blok steekt uit het scherm</li>
+<li>A. Het element steekt uit het scherm</li>
 <li>B. De letters worden kleiner</li>
-<li>C. Het blok verdwijnt</li>
-<li>D. Het blok wordt smaller</li>
+<li>C. Het element verdwijnt</li>
+<li>D. Het element wordt smaller</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. A – <code>margin: 0 auto;</code></strong> <code>auto</code> verdeelt de lege ruimte links en rechts gelijk. <code>text-align: center</code> zet alleen de tekst in het midden, niet het blok.</p>
-<p><strong>2. D – het blok wordt smaller.</strong> <code>max-width</code> is een grens, geen vaste maat. Is het scherm smaller, dan wordt het blok gewoon mee smaller. Met <code>width: 800px</code> zou het wel uitsteken.</p>
+<p><strong>1. A – <code>margin: 0 auto;</code></strong> <code>auto</code> verdeelt de lege ruimte links en rechts gelijk. <code>text-align: center</code> zet alleen de tekst in het midden, niet het element.</p>
+<p><strong>2. D – het element wordt smaller.</strong> <code>max-width</code> is een grens, geen vaste maat. Is het scherm smaller, dan wordt het element gewoon mee smaller. Met <code>width: 800px</code> zou het wel uitsteken.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -120,10 +149,10 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op een breed scherm staan je kaarten netjes in het midden. Op een telefoon steekt er niets uit, ook je foto niet.</p>
+<p>Op een breed scherm staan je cards netjes in het midden. Op een telefoon steekt er niets uit, ook je foto niet.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Verloop en schaduw</a><a class="volgende" href="blok-8.html">Blok 8 · Hover en overgang →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Gradient en shadow</a><a class="volgende" href="blok-8.html">Blok 8 · Hover en transition →</a></div>
   </article>
 </div>
 <script>

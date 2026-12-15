@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Toeval, tellen en opnieuw · Module 5 · Webdevelopment</title>
+<title>Random, counter en reset · Module 5 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -28,23 +28,57 @@
 <a href="blok-3.html"><small>3</small>Vind en verander</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
 <a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Invoer lezen</a>
+<a href="blok-6.html"><small>6</small>Input lezen</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
-<a href="blok-8.html" class="actief"><small>8</small>Toeval, tellen en opnieuw</a>
+<a href="blok-8.html" class="actief"><small>8</small>Random, counter en reset</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 8</div>
-    <h2 class="paginatitel">Toeval, tellen en opnieuw</h2>
-    <h2>Een geheim getal kiezen</h2>
+    <h2 class="paginatitel">Random, counter en reset</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>random</strong></td>
+<td>willekeurig</td>
+<td>Een getal dat de computer zomaar kiest, met <code>Math.random</code>.</td>
+</tr>
+<tr>
+<td><strong>floor</strong></td>
+<td>vloer, naar beneden</td>
+<td>Komt voor in <code>Math.floor</code>: haalt alles na de komma weg.</td>
+</tr>
+<tr>
+<td><strong>counter</strong></td>
+<td>teller</td>
+<td>Een variabele die telt hoe vaak iets gebeurt.</td>
+</tr>
+<tr>
+<td><strong>reset</strong></td>
+<td>terugzetten</td>
+<td>Alles terug naar het begin zetten.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Een geheim getal kiezen</h2>
 <p class="sub">De computer kiest het getal, zodat jij het ook niet weet.</p>
 <ol>
-<li><strong><code>Math.random()</code>.</strong> <code>Math.random()</code> geeft een willekeurig kommagetal van 0 tot 1, zoals <code>0.7312</code>.</li>
+<li><strong><code>Math.random()</code>.</strong> <code>Math.random()</code> geeft een random (willekeurig) kommagetal van 0 tot 1, zoals <code>0.7312</code>.</li>
 <li><strong>Keer 100 en naar beneden.</strong> <code>* 100</code> maakt er een getal van 0 tot 100 van, zoals <code>73.12</code>. <code>Math.floor</code> haalt alles na de komma weg: <code>73</code>.</li>
 <li><strong>Plus 1.</strong> <code>Math.floor</code> kan ook <code>0</code> geven, en nooit <code>100</code>. Met <code>+ 1</code> krijg je een getal van 1 tot en met 100.</li>
 </ol>
@@ -54,33 +88,33 @@
 </code></pre></div>
 <figure class="demo"><div class="demo-titel">Stap voor stap van Math.random() naar een getal van 1 tot 100</div><iframe class="demo-frame" loading="lazy" title="Stap voor stap van Math.random() naar een getal van 1 tot 100" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
+.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
 button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
 button.donkerknop{background:#1B1F3B}
 input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
+.correct{color:#1E8E4E}.wrong{color:#E44D26}
+.hidden{display:none}
 small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
 &lt;/style&gt;&lt;div style=&quot;display:flex;gap:6px&quot;&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;Math.random()&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;0.7312&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;* 100&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;73.12&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;Math.floor&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;73&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#e9f8ee;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;+ 1&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;74&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">Verander je oude regel, maak geen nieuwe</p>
-<p>Bovenaan je <code>script.js</code> staat al <code>const geheim = 42;</code> uit opdracht 2. Die regel verander je: maak van <code>const</code> een <code>let</code>, en zet de berekening met <code>Math.random</code> achter het <code>=</code>. Zet er geen tweede regel met <code>geheim</code> bij. Dan krijg je een rode fout: <em>Identifier 'geheim' has already been declared</em>. Dat betekent: deze naam bestaat al. Hetzelfde geldt voor <code>let pogingen = 0;</code>. Die regel heb je ook al sinds opdracht 2, dus die maak je niet opnieuw.</p>
+<p>Bovenaan je <code>script.js</code> staat al <code>const geheim = 42;</code> uit opdracht 2. Die regel verander je: maak van <code>const</code> een <code>let</code>, en zet de berekening met <code>Math.random</code> achter het <code>=</code>. Zet er geen tweede regel met <code>geheim</code> bij. Dan krijg je een rode error: <em>Identifier 'geheim' has already been declared</em>. Dat betekent: deze naam bestaat al. Hetzelfde geldt voor <code>let pogingen = 0;</code>. Die regel heb je ook al sinds opdracht 2, dus die maak je niet opnieuw.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Spieken mag tijdens het testen</p>
 <p>Met <code>console.log(geheim)</code> zie je in de Console welk getal de computer heeft gekozen. Zo kun je testen of goed geraden werkt. Haal die regel weg als je spel af is.</p>
 </div>
-<h2>Tellen en opnieuw beginnen</h2>
-<p class="sub">Een teller laat zien hoe vaak je hebt geraden.</p>
+<h2>Counter en reset</h2>
+<p class="sub">Een counter laat zien hoe vaak je hebt geraden.</p>
 <ol>
-<li><strong>De teller begint bij 0.</strong> De regel <code>let pogingen = 0;</code> heb je al sinds opdracht 2. Hij moet bovenaan je script staan, buiten de <code>function</code>. Het is <code>let</code>, want de waarde verandert.</li>
-<li><strong>Bij elke gok eentje erbij.</strong> <code>pogingen = pogingen + 1;</code> betekent: <code>pogingen</code> wordt wat hij was, plus 1. Een leeg vakje is geen gok: dan krijg je alleen de melding en telt het niet mee. Zet de regel daarom in de drie stukken van je <code>if</code> waar een getal is ingevuld: bij Lager!, bij Hoger! en bij Goed geraden!. Zet het getal daarna, onder je <code>if</code>, met <code>textContent</code> op de pagina.</li>
-<li><strong>Een knop Opnieuw.</strong> Een tweede knop zet alles terug: een nieuw geheim getal, de teller op 0, de melding leeg en het vakje leeg met <code>invoer.value = ""</code>.</li>
+<li><strong>De counter begint bij 0.</strong> De regel <code>let pogingen = 0;</code> heb je al sinds opdracht 2. Hij moet bovenaan je script staan, buiten de <code>function</code>. Het is <code>let</code>, want de waarde verandert.</li>
+<li><strong>Bij elke gok eentje erbij.</strong> <code>pogingen = pogingen + 1;</code> betekent: <code>pogingen</code> wordt wat hij was, plus 1. Een lege input is geen gok: dan krijg je alleen de melding en telt het niet mee. Zet de regel daarom in de drie stukken van je <code>if</code> waar een getal is ingevuld: bij Lager!, bij Hoger! en bij Goed geraden!. Zet het getal daarna, onder je <code>if</code>, met <code>textContent</code> op de pagina.</li>
+<li><strong>Een knop Opnieuw.</strong> Een tweede knop doet een reset. Hij zet alles terug: een nieuw geheim getal, de counter op 0, de melding leeg en de input leeg met <code>invoer.value = ""</code>.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">let</span><span class="w"> </span><span class="nx">pogingen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
@@ -101,20 +135,20 @@ small{color:#5b6075}
 </code></pre></div>
 <figure class="demo"><div class="demo-titel">Je hele spel. Probeer het maar.</div><iframe class="demo-frame" loading="lazy" title="Je hele spel. Probeer het maar." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
+.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
 button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
 button.donkerknop{background:#1B1F3B}
 input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
+.correct{color:#1E8E4E}.wrong{color:#E44D26}
+.hidden{display:none}
 small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
-&lt;/style&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;h2&gt;Raad het getal&lt;/h2&gt;&lt;p&gt;Ik denk aan een getal van 1 tot 100.&lt;/p&gt;
-&lt;div class=&quot;rij&quot;&gt;&lt;input id=&quot;gok&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;100&quot; placeholder=&quot;1 - 100&quot;&gt;&lt;button id=&quot;raad&quot;&gt;Raad!&lt;/button&gt;&lt;button id=&quot;opnieuw&quot; class=&quot;donkerknop&quot;&gt;Opnieuw&lt;/button&gt;&lt;/div&gt;
+&lt;/style&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Raad het getal&lt;/h2&gt;&lt;p&gt;Ik denk aan een getal van 1 tot 100.&lt;/p&gt;
+&lt;div class=&quot;row&quot;&gt;&lt;input id=&quot;gok&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;100&quot; placeholder=&quot;1 - 100&quot;&gt;&lt;button id=&quot;raad&quot;&gt;Raad!&lt;/button&gt;&lt;button id=&quot;opnieuw&quot; class=&quot;donkerknop&quot;&gt;Opnieuw&lt;/button&gt;&lt;/div&gt;
 &lt;p id=&quot;melding&quot;&gt;&lt;/p&gt;&lt;small&gt;Pogingen: &lt;span id=&quot;teller&quot;&gt;0&lt;/span&gt;&lt;/small&gt;&lt;/div&gt;&lt;script&gt;
 const invoer = document.querySelector(&quot;#gok&quot;);
 const melding = document.querySelector(&quot;#melding&quot;);
@@ -123,27 +157,27 @@ let geheim = Math.floor(Math.random() * 100) + 1;
 let pogingen = 0;
 document.querySelector(&quot;#raad&quot;).addEventListener(&quot;click&quot;, function () {
   const gok = Number(invoer.value);
-  melding.classList.remove(&quot;goed&quot;);
-  melding.classList.remove(&quot;fout&quot;);
+  melding.classList.remove(&quot;correct&quot;);
+  melding.classList.remove(&quot;wrong&quot;);
   if (invoer.value === &quot;&quot;) { melding.textContent = &quot;Vul eerst een getal in.&quot;; }
-  else if (gok &gt; geheim) { melding.textContent = &quot;Lager!&quot;; melding.classList.add(&quot;fout&quot;); pogingen = pogingen + 1; }
-  else if (gok &lt; geheim) { melding.textContent = &quot;Hoger!&quot;; melding.classList.add(&quot;fout&quot;); pogingen = pogingen + 1; }
-  else { melding.textContent = &quot;Goed geraden!&quot;; melding.classList.add(&quot;goed&quot;); pogingen = pogingen + 1; }
+  else if (gok &gt; geheim) { melding.textContent = &quot;Lager!&quot;; melding.classList.add(&quot;wrong&quot;); pogingen = pogingen + 1; }
+  else if (gok &lt; geheim) { melding.textContent = &quot;Hoger!&quot;; melding.classList.add(&quot;wrong&quot;); pogingen = pogingen + 1; }
+  else { melding.textContent = &quot;Goed geraden!&quot;; melding.classList.add(&quot;correct&quot;); pogingen = pogingen + 1; }
   teller.textContent = pogingen;
 });
 document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;, function () {
   geheim = Math.floor(Math.random() * 100) + 1;
   pogingen = 0; teller.textContent = pogingen;
   melding.textContent = &quot;&quot;; invoer.value = &quot;&quot;;
-  melding.classList.remove(&quot;goed&quot;); melding.classList.remove(&quot;fout&quot;);
+  melding.classList.remove(&quot;correct&quot;); melding.classList.remove(&quot;wrong&quot;);
 });
 &lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">let pogingen buiten de function</p>
-<p>Staat <code>let pogingen = 0;</code> binnen de <code>function</code>, dan begint de teller bij elke klik weer bij 0. Daarom staat hij erbuiten, bovenaan je script.</p>
+<p>Staat <code>let pogingen = 0;</code> binnen de <code>function</code>, dan begint de counter bij elke klik weer bij 0. Daarom staat hij erbuiten, bovenaan je script.</p>
 </div>
 <details class="check">
-<summary>Check: toeval, tellen en opnieuw</summary>
+<summary>Check: random, counter en reset</summary>
 <p><strong>1. Welke getallen kan <code>Math.floor(Math.random() * 10) + 1</code> geven?</strong></p>
 <ul>
 <li>A. 0 tot en met 10</li>
@@ -153,7 +187,7 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 </ul>
 <p><strong>2. De variabele <code>pogingen</code> telt hoe vaak iemand op de knop Raad! klikt. Bij elke klik doet de <code>function</code> van die knop <code>pogingen = pogingen + 1;</code>. Waarom staat <code>let pogingen = 0;</code> buiten die <code>function</code>?</strong></p>
 <ul>
-<li>A. Anders begint de teller bij elke klik weer bij 0</li>
+<li>A. Anders begint de counter bij elke klik weer bij 0</li>
 <li>B. Dan staat het netter</li>
 <li>C. Binnen een <code>function</code> mag geen <code>let</code></li>
 <li>D. Anders werkt <code>Math.random</code> niet</li>
@@ -161,7 +195,7 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
 <p><strong>1. B – 1 tot en met 10.</strong> <code>Math.random() * 10</code> geeft 0 tot 10, maar nooit precies 10. <code>Math.floor</code> maakt daar 0 tot en met 9 van. Met <code>+ 1</code> wordt het 1 tot en met 10.</p>
-<p><strong>2. A – Anders begint de teller bij elke klik weer bij 0.</strong> Alles tussen de <code>{ }</code> wordt bij elke klik opnieuw uitgevoerd. Staat <code>let pogingen = 0;</code> daar, dan begint de teller steeds opnieuw. <code>let</code> mag wel in een <code>function</code>, en met <code>Math.random</code> heeft het niets te maken.</p>
+<p><strong>2. A – Anders begint de counter bij elke klik weer bij 0.</strong> Alles tussen de <code>{ }</code> wordt bij elke klik opnieuw uitgevoerd. Staat <code>let pogingen = 0;</code> daar, dan begint de counter steeds opnieuw. <code>let</code> mag wel in een <code>function</code>, en met <code>Math.random</code> heeft het niets te maken.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -170,9 +204,9 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 <ol>
 <li>Kopieer alle bestanden en mappen uit opdracht-7 naar opdracht-8.</li>
 <li>Verander bovenaan <code>script.js</code> je regel <code>const geheim = 42;</code>. Maak er een <code>let</code> van, want bij Opnieuw verandert het getal, en laat de computer een getal van 1 tot 100 kiezen. Zet er geen tweede regel met <code>geheim</code> bij. Zet het geheime getal met <code>console.log</code> in de Console.</li>
-<li>Zet in je kaart een regel Pogingen: met daarachter een <code>&lt;span&gt;</code> met een <code>id</code> en het getal <code>0</code>.</li>
-<li>Tel in je klik-functie een poging, maar alleen als er een getal is ingevuld. Bij een leeg vakje komt alleen je melding en telt het niet mee. Zet daarna het aantal op de pagina. Gebruik daarvoor de variabele <code>pogingen</code> die je al hebt.</li>
-<li>Maak een knop Opnieuw die alles terugzet: een nieuw getal, de teller, de melding, de kleur en het vakje.</li>
+<li>Zet in je card een regel Pogingen: met daarachter een <code>&lt;span&gt;</code> met een <code>id</code> en het getal <code>0</code>.</li>
+<li>Tel in je klik-functie een poging, maar alleen als er een getal is ingevuld. Bij een lege input komt alleen je melding en telt het niet mee. Zet daarna het aantal op de pagina. Gebruik daarvoor de variabele <code>pogingen</code> die je al hebt.</li>
+<li>Maak een knop Opnieuw die een reset doet en alles terugzet: een nieuw getal, de counter, de melding, de kleur en de input.</li>
 <li>Speel je spel een paar keer. Werkt alles? Haal dan <code>console.log(geheim)</code> weg.</li>
 </ol>
 <details class="hint">
@@ -185,7 +219,7 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>De computer kiest steeds een ander getal. De teller gaat bij elke ingevulde gok één omhoog. Klik je met een leeg vakje, dan krijg je een melding en blijft de teller staan. Na Opnieuw staat alles weer zoals aan het begin.</p>
+<p>De computer kiest steeds een ander getal. De counter gaat bij elke ingevulde gok één omhoog. Klik je met een lege input, dan krijg je een melding en blijft de counter staan. Na Opnieuw staat alles weer zoals aan het begin.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-7.html">← Blok 7 · Hoger of lager</a><a class="volgende" href="eindopdracht.html">Eindopdracht →</a></div>

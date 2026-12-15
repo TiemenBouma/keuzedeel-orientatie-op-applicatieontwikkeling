@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaktermen · Module 4 · Webdevelopment</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="merk" href="../index.html"><span>&lt;/&gt;</span> Webdevelopment</a>
+    <nav><a href="../index.html">Alle modules</a></nav>
+  </div>
+</header>
+<div class="kruimel"><a href="../index.html">Modules</a> › Module 4</div>
+<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Cards in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
+<div class="layout">
+  <aside>
+    <details class="inhoudsopgave" open>
+      <summary>In deze module</summary>
+      <nav><a href="index.html">Start</a>
+<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-2.html"><small>2</small>display: flex</a>
+<a href="blok-3.html"><small>3</small>gap en flex-direction</a>
+<a href="blok-4.html"><small>4</small>justify-content</a>
+<a href="blok-5.html"><small>5</small>align-items</a>
+<a href="blok-6.html"><small>6</small>Cards in een rij</a>
+<a href="blok-7.html"><small>7</small>Header en menu</a>
+<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
+<hr>
+<a href="eindopdracht.html">Eindopdracht</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
+<a href="naslag.html">Naslag</a>
+<a href="vaktermen.html" class="actief">Vaktermen</a></nav>
+    </details>
+  </aside>
+  <article>
+    
+    <h2 class="paginatitel">Vaktermen</h2>
+    <p class="sub">Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 tot en met 3 staan op de pagina Vaktermen van die modules.</p>
+<div class="admonition vakterm">
+<p class="admonition-title">De belangrijkste vaktermen van module 4</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>layout</strong></td>
+<td>indeling</td>
+<td>Hoe de elementen op je pagina staan.</td>
+</tr>
+<tr>
+<td><strong>flexbox</strong> (flexible box)</td>
+<td>flexibele doos</td>
+<td>De techniek in CSS om elementen in een rij of onder elkaar te zetten.</td>
+</tr>
+<tr>
+<td><strong>block</strong></td>
+<td>blok</td>
+<td>Een element dat de hele breedte pakt, zoals <code>&lt;div&gt;</code>. Het volgende element komt eronder.</td>
+</tr>
+<tr>
+<td><strong>inline</strong></td>
+<td>in de regel</td>
+<td>Een element dat zo breed is als de inhoud, zoals <code>&lt;a&gt;</code>. Het volgende element komt ernaast.</td>
+</tr>
+<tr>
+<td><strong>container</strong></td>
+<td>houder, doos</td>
+<td>Het element met <code>display: flex</code>. Je kent het woord al uit module 2.</td>
+</tr>
+<tr>
+<td><strong>item</strong></td>
+<td>onderdeel</td>
+<td>Een element dat direct in de container staat.</td>
+</tr>
+<tr>
+<td><strong>parent</strong></td>
+<td>ouder</td>
+<td>Het element waar een ander element direct in staat.</td>
+</tr>
+<tr>
+<td><strong>child</strong> (meer dan één: children)</td>
+<td>kind</td>
+<td>Een element dat direct in een ander element staat.</td>
+</tr>
+<tr>
+<td><strong>gap</strong></td>
+<td>tussenruimte</td>
+<td>De ruimte tussen de items.</td>
+</tr>
+<tr>
+<td><strong>row</strong></td>
+<td>rij</td>
+<td>De items staan naast elkaar.</td>
+</tr>
+<tr>
+<td><strong>column</strong></td>
+<td>kolom</td>
+<td>De items staan onder elkaar.</td>
+</tr>
+<tr>
+<td><strong>default</strong></td>
+<td>standaard</td>
+<td>De value die geldt als je zelf niets invult.</td>
+</tr>
+<tr>
+<td><strong>wrap</strong></td>
+<td>laten doorlopen</td>
+<td>Items die niet meer passen, gaan naar een nieuwe regel.</td>
+</tr>
+<tr>
+<td><strong>responsive</strong></td>
+<td>past zich aan</td>
+<td>Je site past zich aan de breedte van het scherm aan. Zo werkt hij op een laptop en op een telefoon.</td>
+</tr>
+<tr>
+<td><strong>media query</strong></td>
+<td>vraag over het scherm</td>
+<td>CSS die alleen geldt bij een bepaalde schermbreedte.</td>
+</tr>
+<tr>
+<td><strong>breakpoint</strong></td>
+<td>omslagpunt</td>
+<td>De schermbreedte waarbij je layout verandert, zoals <code>600px</code>.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Andere vaktermen in deze module</h2>
+<p class="sub">Deze termen kom je in module 4 ook tegen. Je hoeft ze niet uit je hoofd te leren, maar je kunt ze hier opzoeken.</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>direction</strong></td>
+<td>richting</td>
+<td>Komt voor in <code>flex-direction</code>: <code>row</code> of <code>column</code>.</td>
+</tr>
+<tr>
+<td><strong>main axis</strong></td>
+<td>hoofdrichting</td>
+<td>De richting waarin de items staan. Bij <code>row</code> is dat van links naar rechts.</td>
+</tr>
+<tr>
+<td><strong>justify</strong></td>
+<td>verdelen</td>
+<td>Komt voor in <code>justify-content</code>: de items verdelen over de main axis.</td>
+</tr>
+<tr>
+<td><strong>space-between</strong></td>
+<td>ruimte ertussen</td>
+<td>Het eerste item staat links, het laatste rechts en de ruimte komt ertussen.</td>
+</tr>
+<tr>
+<td><strong>cross axis</strong></td>
+<td>dwarsrichting</td>
+<td>De richting dwars op de main axis. Bij <code>row</code> is dat van boven naar beneden.</td>
+</tr>
+<tr>
+<td><strong>align</strong></td>
+<td>uitlijnen</td>
+<td>Komt voor in <code>align-items</code>: de items goed zetten op de cross axis.</td>
+</tr>
+<tr>
+<td><strong>stretch</strong></td>
+<td>uitrekken</td>
+<td>Alle items worden even hoog.</td>
+</tr>
+<tr>
+<td><strong>min-width</strong></td>
+<td>minimale breedte</td>
+<td>Een element wordt nooit smaller dan deze maat.</td>
+</tr>
+<tr>
+<td><strong>viewport</strong></td>
+<td>zichtbaar deel</td>
+<td>Het deel van het scherm waarin je pagina staat.</td>
+</tr>
+<tr>
+<td><strong>device mode</strong></td>
+<td>telefoonweergave</td>
+<td>De stand in de DevTools waarmee je ziet hoe je site er op een telefoon uitziet.</td>
+</tr>
+<tr>
+<td><strong>display</strong></td>
+<td>weergave</td>
+<td>De property waarmee je kiest tussen <code>block</code>, <code>inline</code> en <code>flex</code>.</td>
+</tr>
+<tr>
+<td><strong>start / end</strong></td>
+<td>begin / eind</td>
+<td>Komt voor in <code>flex-start</code> en <code>flex-end</code>: links of rechts, boven of onder.</td>
+</tr>
+</tbody>
+</table>
+    <div class="vorige-volgende"><a class="vorige" href="naslag.html">← Naslag</a><span></span></div>
+  </article>
+</div>
+<script>
+  (function () {
+    var d = document.querySelector('.inhoudsopgave');
+    if (!d) return;
+    var smal = window.matchMedia('(max-width: 860px)');
+    if (smal.matches) d.removeAttribute('open');
+    d.querySelector('summary').addEventListener('click', function (e) { if (!smal.matches) e.preventDefault(); });
+  })();
+</script>
+<footer class="site">Keuzedeel Oriëntatie op applicatieontwikkeling · ROC Midden Nederland</footer>
+</body>
+</html>

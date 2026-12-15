@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 4</div>
-<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Kaarten in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
+<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Cards in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,31 +25,55 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
-<a href="blok-3.html"><small>3</small>gap en richting</a>
+<a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html" class="actief"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
-<a href="blok-6.html"><small>6</small>Kaarten in een rij</a>
+<a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 4</div>
     <h2 class="paginatitel">justify-content</h2>
-    <h2>Items verdelen met <code>justify-content</code></h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>justify</strong></td>
+<td>verdelen</td>
+<td>Komt voor in <code>justify-content</code>: de items verdelen over de main axis.</td>
+</tr>
+<tr>
+<td><strong>space-between</strong></td>
+<td>ruimte ertussen</td>
+<td>Het eerste item staat links, het laatste rechts en de ruimte komt ertussen.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Items verdelen met <code>justify-content</code></h2>
 <p class="sub">Met <code>justify-content</code> bepaal je waar de lege ruimte in de rij komt.</p>
 <ol>
-<li><strong><code>flex-start</code>:</strong> alles links. Dit is de standaard.</li>
+<li><strong><code>flex-start</code>:</strong> alles links. Dit is de default.</li>
 <li><strong><code>center</code>:</strong> alles in het midden.</li>
 <li><strong><code>flex-end</code>:</strong> alles rechts.</li>
 <li><strong><code>space-between</code>:</strong> eerste links, laatste rechts, de rest gelijk verdeeld ertussen.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">Dezelfde drie items met vier waarden van justify-content</div><iframe class="demo-frame" loading="lazy" title="Dezelfde drie items met vier waarden van justify-content" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:6px;background:#f6f7fc;border:1px dashed #b8bddc;border-radius:6px;padding:6px;margin-bottom:8px}.r div{background:#2965F1;color:#fff;width:34px;text-align:center;border-radius:4px;padding:3px 0}small{display:block;font-family:Consolas,monospace;font-size:12px;color:#5b6075;margin-bottom:2px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Dezelfde drie items met vier values van justify-content</div><iframe class="demo-frame" loading="lazy" title="Dezelfde drie items met vier values van justify-content" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:6px;background:#f6f7fc;border:1px dashed #b8bddc;border-radius:6px;padding:6px;margin-bottom:8px}.r div{background:#2965F1;color:#fff;width:34px;text-align:center;border-radius:4px;padding:3px 0}small{display:block;font-family:Consolas,monospace;font-size:12px;color:#5b6075;margin-bottom:2px}&lt;/style&gt;
 &lt;small&gt;flex-start&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;justify-content:flex-start&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;
 &lt;small&gt;center&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;justify-content:center&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;
 &lt;small&gt;flex-end&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;justify-content:flex-end&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;
@@ -59,11 +83,11 @@
 <p>Vullen je items de hele rij al, dan valt er niets te verdelen. Dan zie je geen verschil.</p>
 </div>
 <h2><code>justify-content</code> in je site</h2>
-<p class="sub">Twee waarden die je vaak ziet.</p>
+<p class="sub">Twee values die je vaak ziet.</p>
 <ol>
 <li><strong><code>space-between</code>.</strong> Het eerste item helemaal links, het laatste helemaal rechts. Goed voor een naam links en een menu rechts.</li>
-<li><strong><code>center</code>.</strong> Alles in het midden. Bijvoorbeeld een rij knoppen of één kaart.</li>
-<li><strong>Op de container.</strong> Ook <code>justify-content</code> zet je op de doos met <code>display: flex</code>.</li>
+<li><strong><code>center</code>.</strong> Alles in het midden. Bijvoorbeeld een rij knoppen of één card.</li>
+<li><strong>Op de container.</strong> Ook <code>justify-content</code> zet je op de container.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">footer</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
@@ -78,7 +102,7 @@
 </div>
 <details class="check">
 <summary>Check: justify-content</summary>
-<p><strong>1. Je header heeft <code>display: flex</code>. Daarin staan je naam en je menu. Je wilt je naam helemaal links en je menu helemaal rechts. Welke waarde geef je aan <code>justify-content</code>?</strong></p>
+<p><strong>1. Je header heeft <code>display: flex</code>. Daarin staan je naam en je menu. Je wilt je naam helemaal links en je menu helemaal rechts. Welke value geef je aan <code>justify-content</code>?</strong></p>
 <ul>
 <li>A. <code>center</code></li>
 <li>B. <code>flex-start</code></li>
@@ -103,15 +127,15 @@
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-4</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-3</code> naar <code>opdracht-4</code>.</li>
-<li>Probeer in de DevTools met de flex-knop alle waarden van <code>justify-content</code> op je <code>&lt;footer&gt;</code>.</li>
-<li>Kies de waarde die de drie onderdelen van je <code>&lt;footer&gt;</code> over de hele breedte verdeelt. Typ die over in <code>style.css</code>.</li>
-<li>Zet de kaarten in <code>.kaarten</code> in het midden van de rij.</li>
-<li>Kijk op <code>contact.html</code>: je ene kaart staat nu in het midden.</li>
-<li>Kijk op <code>index.html</code>. Je kaarten zijn nog maar zo breed als hun tekst, dus er is ruimte over in de rij. Daarom schuiven ze ook hier naar het midden. In opdracht 6 maak je je kaarten breder.</li>
+<li>Probeer in de DevTools met de flex-knop alle values van <code>justify-content</code> op je <code>&lt;footer&gt;</code>.</li>
+<li>Kies de value die de drie onderdelen van je <code>&lt;footer&gt;</code> over de hele breedte verdeelt. Typ die over in <code>style.css</code>.</li>
+<li>Zet de cards in <code>.cards</code> in het midden van de rij.</li>
+<li>Kijk op <code>contact.html</code>: je ene card staat nu in het midden.</li>
+<li>Kijk op <code>index.html</code>. Je cards zijn nog maar zo breed als hun tekst, dus er is ruimte over in de rij. Daarom schuiven ze ook hier naar het midden. In opdracht 6 maak je je cards breder.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">knoppen</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">buttons</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="w">  </span><span class="k">justify-content</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
 <span class="p">}</span>
@@ -119,10 +143,10 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>De drie onderdelen in je <code>&lt;footer&gt;</code> zijn verdeeld over de hele breedte. De kaart op je contactpagina staat in het midden.</p>
+<p>De drie onderdelen in je <code>&lt;footer&gt;</code> zijn verdeeld over de hele breedte. De card op je contactpagina staat in het midden.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · gap en richting</a><a class="volgende" href="blok-5.html">Blok 5 · align-items →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · gap en flex-direction</a><a class="volgende" href="blok-5.html">Blok 5 · align-items →</a></div>
   </article>
 </div>
 <script>

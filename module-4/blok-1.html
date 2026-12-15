@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 4</div>
-<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Kaarten in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
+<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Cards in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,23 +25,57 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html" class="actief"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
-<a href="blok-3.html"><small>3</small>gap en richting</a>
+<a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
-<a href="blok-6.html"><small>6</small>Kaarten in een rij</a>
+<a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 1</div>
     <h2 class="paginatitel">Opfrissen</h2>
-    <h2>Je nieuwe gereedschap: de flex-knoppen</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>layout</strong></td>
+<td>indeling</td>
+<td>Hoe de elementen op je pagina staan.</td>
+</tr>
+<tr>
+<td><strong>flexbox</strong> (flexible box)</td>
+<td>flexibele doos</td>
+<td>De techniek in CSS om elementen in een rij of onder elkaar te zetten.</td>
+</tr>
+<tr>
+<td><strong>block</strong></td>
+<td>blok</td>
+<td>Een element dat de hele breedte pakt, zoals <code>&lt;div&gt;</code>. Het volgende element komt eronder.</td>
+</tr>
+<tr>
+<td><strong>inline</strong></td>
+<td>in de regel</td>
+<td>Een element dat zo breed is als de inhoud, zoals <code>&lt;a&gt;</code>. Het volgende element komt ernaast.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Je nieuwe gereedschap: de flex-knoppen</h2>
 <p class="sub">De DevTools van je browser laten je precies zien wat flexbox doet.</p>
 <ol>
 <li><strong>Open je pagina.</strong> Met Live Server. Druk daarna op F12.</li>
@@ -52,9 +86,9 @@
 </ol>
 <p>Zo ziet het stukje Elements eruit:</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">main</span><span class="p">&gt;</span>
-  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaarten"</span><span class="p">&gt;</span>   flex
-    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaart"</span><span class="p">&gt;</span>
-    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaart"</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"cards"</span><span class="p">&gt;</span>   flex
+    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>
   <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 <span class="p">&lt;/</span><span class="nt">main</span><span class="p">&gt;</span>
 </code></pre></div>
@@ -69,15 +103,15 @@
 <h2>Waar waren we gebleven?</h2>
 <p class="sub">Je site van module 3 is het startpunt.</p>
 <ol>
-<li><strong>Mooie opmaak.</strong> Een palet, een Google Font, een foto achter je <code>&lt;header&gt;</code> en schaduw op je kaarten.</li>
+<li><strong>Mooie styling.</strong> Een palette, een Google Font, een foto achter je <code>&lt;header&gt;</code> en shadow op je cards.</li>
 <li><strong><code>&lt;main&gt;</code> in het midden.</strong> Met <code>max-width</code> en <code>margin: 0 auto</code> staat je inhoud netjes in het midden.</li>
-<li><strong>Alles staat onder elkaar.</strong> Je kaarten staan nog onder elkaar. In deze module zet je ze naast elkaar.</li>
+<li><strong>Alles staat onder elkaar.</strong> Je cards staan nog onder elkaar. In deze module zet je ze naast elkaar.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">main</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">max-width</span><span class="p">:</span><span class="w"> </span><span class="mi">800</span><span class="kt">px</span><span class="p">;</span>
 <span class="w">  </span><span class="k">margin</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="kc">auto</span><span class="p">;</span>
 <span class="p">}</span>
-<span class="p">.</span><span class="nc">kaart</span><span class="w"> </span><span class="p">{</span>
+<span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">box-shadow</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="mi">4</span><span class="kt">px</span><span class="w"> </span><span class="mi">12</span><span class="kt">px</span><span class="w"> </span><span class="nb">rgba</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.15</span><span class="p">);</span>
 <span class="w">  </span><span class="k">transition</span><span class="p">:</span><span class="w"> </span><span class="kc">all</span><span class="w"> </span><span class="mf">0.3</span><span class="kt">s</span><span class="p">;</span>
 <span class="p">}</span>
@@ -98,7 +132,7 @@
 </div>
 <details class="check">
 <summary>Check: block en inline</summary>
-<p><strong>1. Je hebt drie <code>&lt;div&gt;</code>'s achter elkaar in je HTML, met in elke <code>&lt;div&gt;</code> een kaart. In je CSS staat nog geen <code>display</code> of <code>flex</code>. Hoe staan de <code>&lt;div&gt;</code>'s op je pagina?</strong></p>
+<p><strong>1. Je hebt drie <code>&lt;div&gt;</code>'s achter elkaar in je HTML, met in elke <code>&lt;div&gt;</code> een card. In je CSS staat nog geen <code>display</code> of <code>flex</code>. Hoe staan de <code>&lt;div&gt;</code>'s op je pagina?</strong></p>
 <ul>
 <li>A. Naast elkaar</li>
 <li>B. Onder elkaar</li>
@@ -115,7 +149,7 @@
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
 <p><strong>1. B – onder elkaar.</strong> Een <code>&lt;div&gt;</code> is een block: hij pakt de hele breedte, dus de volgende begint op een nieuwe regel. Naast elkaar kan wel, maar daar heb je CSS voor nodig.</p>
-<p><strong>2. C – <code>&lt;a&gt;</code>.</strong> Een link staat midden in een zin, dus is hij inline. <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code> en <code>&lt;section&gt;</code> zijn blokken die de hele breedte pakken.</p>
+<p><strong>2. C – <code>&lt;a&gt;</code>.</strong> Een link staat midden in een zin, dus is hij inline. <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code> en <code>&lt;section&gt;</code> zijn block-elementen die de hele breedte pakken.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -125,9 +159,9 @@
 <li>Maak in Documenten een map <code>module4-jouwnaam</code>. Maak daarin de mappen <code>opdracht-1</code> tot en met <code>opdracht-8</code> en de map <code>eindopdracht</code>.</li>
 <li>Kopieer alle bestanden en mappen uit de map <code>eindopdracht</code> van module 3 naar <code>opdracht-1</code>.</li>
 <li>Open <code>module4-jouwnaam</code> in VS Code en start Live Server op <code>index.html</code>.</li>
-<li>Druk op F12 en klik met het pijltje op een kaart. Typ bij Computed in het zoekvak (Filter) het woord <code>display</code> en kijk wat er staat.</li>
+<li>Druk op F12 en klik met het pijltje op een card. Typ bij Computed in het zoekvak (Filter) het woord <code>display</code> en kijk wat er staat.</li>
 <li>Doe hetzelfde bij een link in je menu en bij je foto.</li>
-<li>Schrijf bovenaan in <code>style.css</code> tussen <code>/*</code> en <code>*/</code> een opmerking met drie voorbeelden van block-elementen en drie voorbeelden van inline-elementen.</li>
+<li>Schrijf bovenaan in <code>style.css</code> tussen <code>/*</code> en <code>*/</code> een comment met drie voorbeelden van block-elementen en drie voorbeelden van inline-elementen.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
@@ -137,7 +171,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Je site van module 3 werkt in <code>opdracht-1</code>. Bovenin <code>style.css</code> staat een opmerking met minstens drie blokken en drie inline-elementen.</p>
+<p>Je site van module 3 werkt in <code>opdracht-1</code>. Bovenin <code>style.css</code> staat een comment met minstens drie block-elementen en drie inline-elementen.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="index.html">← Start</a><a class="volgende" href="blok-2.html">Blok 2 · display: flex →</a></div>

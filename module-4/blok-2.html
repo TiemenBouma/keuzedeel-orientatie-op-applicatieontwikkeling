@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 4</div>
-<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Kaarten in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
+<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Cards in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,71 +25,105 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html" class="actief"><small>2</small>display: flex</a>
-<a href="blok-3.html"><small>3</small>gap en richting</a>
+<a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
-<a href="blok-6.html"><small>6</small>Kaarten in een rij</a>
+<a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 2</div>
     <h2 class="paginatitel">display: flex</h2>
-    <h2>Dingen naast elkaar met flexbox</h2>
-<p class="sub">Met één regel CSS zet je blokken naast elkaar.</p>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>container</strong></td>
+<td>houder, doos</td>
+<td>Het element met <code>display: flex</code>. Je kent het woord al uit module 2.</td>
+</tr>
+<tr>
+<td><strong>item</strong></td>
+<td>onderdeel</td>
+<td>Een element dat direct in de container staat.</td>
+</tr>
+<tr>
+<td><strong>parent</strong></td>
+<td>ouder</td>
+<td>Het element waar een ander element direct in staat.</td>
+</tr>
+<tr>
+<td><strong>child</strong> (meer dan één: children)</td>
+<td>kind</td>
+<td>Een element dat direct in een ander element staat.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Elementen naast elkaar met flexbox</h2>
+<p class="sub">Met één declaration zet je elementen naast elkaar.</p>
 <ol>
-<li><strong>Een doos om je blokken.</strong> Zet een <code>&lt;div&gt;</code> om de elementen die naast elkaar moeten staan. Die <code>&lt;div&gt;</code> heet de container.</li>
-<li><strong><code>display: flex</code> op de container.</strong> Niet op de kaarten zelf, maar op de doos eromheen.</li>
-<li><strong>De kinderen worden items.</strong> Alles wat direct in de container staat, heet een kind van de container. In flexbox noem je die kinderen items. Ze schuiven naast elkaar. De container zelf is de ouder.</li>
+<li><strong>Een container om je items.</strong> Zet een <code>&lt;div&gt;</code> om de elementen die naast elkaar moeten staan. Die <code>&lt;div&gt;</code> is de container.</li>
+<li><strong><code>display: flex</code> op de container.</strong> Niet op de cards zelf, maar op de container eromheen.</li>
+<li><strong>De children worden items.</strong> Alles wat direct in de container staat, is een child van de container. In flexbox noem je die children items. Ze komen naast elkaar te staan. De container zelf is de parent.</li>
 </ol>
-<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaarten"</span><span class="p">&gt;</span>
-  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaart"</span><span class="p">&gt;</span>Gamen<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
-  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"kaart"</span><span class="p">&gt;</span>Fietsen<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"cards"</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>Gamen<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>Fietsen<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 </code></pre></div>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kaarten</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Zonder flex</div><iframe class="demo-frame" loading="lazy" title="Zonder flex" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kaart{background:#E8EAF6;padding:8px 12px;border-radius:6px;margin:4px;font-weight:bold}&lt;/style&gt;
-&lt;div class=&quot;kaarten&quot;&gt;&lt;div class=&quot;kaart&quot;&gt;Gamen&lt;/div&gt;&lt;div class=&quot;kaart&quot;&gt;Fietsen&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">Met display: flex</div><iframe class="demo-frame" loading="lazy" title="Met display: flex" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kaarten{display:flex}.kaart{background:#E8EAF6;padding:8px 12px;border-radius:6px;margin:4px;font-weight:bold}&lt;/style&gt;
-&lt;div class=&quot;kaarten&quot;&gt;&lt;div class=&quot;kaart&quot;&gt;Gamen&lt;/div&gt;&lt;div class=&quot;kaart&quot;&gt;Fietsen&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Zonder flex</div><iframe class="demo-frame" loading="lazy" title="Zonder flex" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.card{background:#E8EAF6;padding:8px 12px;border-radius:6px;margin:4px;font-weight:bold}&lt;/style&gt;
+&lt;div class=&quot;cards&quot;&gt;&lt;div class=&quot;card&quot;&gt;Gamen&lt;/div&gt;&lt;div class=&quot;card&quot;&gt;Fietsen&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Met display: flex</div><iframe class="demo-frame" loading="lazy" title="Met display: flex" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.cards{display:flex}.card{background:#E8EAF6;padding:8px 12px;border-radius:6px;margin:4px;font-weight:bold}&lt;/style&gt;
+&lt;div class=&quot;cards&quot;&gt;&lt;div class=&quot;card&quot;&gt;Gamen&lt;/div&gt;&lt;div class=&quot;card&quot;&gt;Fietsen&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition onthoud">
-<p class="admonition-title">Onthoud: flex zet je op de ouder</p>
-<p>De doos met <code>display: flex</code> is de container. Wat erin staat, zijn de items.</p>
+<p class="admonition-title">Onthoud: flex zet je op de parent</p>
+<p>Het element met <code>display: flex</code> is de container. Wat er direct in staat, zijn de items.</p>
 </div>
-<h2>Alleen de kinderen doen mee</h2>
+<h2>Alleen de children doen mee</h2>
 <p class="sub">Flexbox werkt op de items die direct in de container staan.</p>
 <ol>
-<li><strong>Direct erin = item.</strong> De kaarten staan direct in <code>.kaarten</code>. Zij zijn de items en staan naast elkaar.</li>
-<li><strong>Wat dieper staat, verandert niet.</strong> De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> in een kaart zijn geen items. Die staan nog gewoon onder elkaar.</li>
-<li><strong>Vanzelf even hoog.</strong> Items worden even hoog als het hoogste item. Handig voor kaarten met veel en weinig tekst.</li>
+<li><strong>Direct erin = item.</strong> De cards staan direct in <code>.cards</code>. Zij zijn de items en staan naast elkaar.</li>
+<li><strong>Wat dieper staat, verandert niet.</strong> De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> in een card zijn geen items. Die staan nog gewoon onder elkaar.</li>
+<li><strong>Vanzelf even hoog.</strong> Items worden even hoog als het hoogste item. Handig voor cards met veel en weinig tekst.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">.kaarten is de container, de kaarten zijn de items. De h2 en p in een kaart doen niet mee.</div><iframe class="demo-frame" loading="lazy" title=".kaarten is de container, de kaarten zijn de items. De h2 en p in een kaart doen niet mee." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kaarten{display:flex;gap:10px;border:2px dashed #2965F1;padding:8px;border-radius:8px}.kaart{flex:1;background:#E8EAF6;border:2px solid #E44D26;padding:8px;border-radius:6px}h2{font-size:15px;margin:0 0 4px}p{margin:0;font-size:13px}&lt;/style&gt;
-&lt;div class=&quot;kaarten&quot;&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;h2&gt;Gamen&lt;/h2&gt;&lt;p&gt;Elke vrijdag met vrienden online.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;kaart&quot;&gt;&lt;h2&gt;Fietsen&lt;/h2&gt;&lt;p&gt;Kort.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">.cards is de container, de cards zijn de items. De h2 en p in een card doen niet mee.</div><iframe class="demo-frame" loading="lazy" title=".cards is de container, de cards zijn de items. De h2 en p in een card doen niet mee." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.cards{display:flex;gap:10px;border:2px dashed #2965F1;padding:8px;border-radius:8px}.card{flex:1;background:#E8EAF6;border:2px solid #E44D26;padding:8px;border-radius:6px}h2{font-size:15px;margin:0 0 4px}p{margin:0;font-size:13px}&lt;/style&gt;
+&lt;div class=&quot;cards&quot;&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Gamen&lt;/h2&gt;&lt;p&gt;Elke vrijdag met vrienden online.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Fietsen&lt;/h2&gt;&lt;p&gt;Kort.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Zie je het label flex?</p>
 <p>In Elements staat nu <code>flex</code> achter je container. Klik erop: je ziet paarse lijnen om elk item.</p>
 </div>
 <details class="check">
 <summary>Check: display: flex</summary>
-<p><strong>1. Je wilt drie kaarten naast elkaar zetten. De kaarten staan samen in één <code>&lt;div&gt;</code>. Waar zet je <code>display: flex</code>?</strong></p>
+<p><strong>1. Je wilt drie cards naast elkaar zetten. De cards staan samen in één <code>&lt;div&gt;</code>. Waar zet je <code>display: flex</code>?</strong></p>
 <ul>
-<li>A. Op elke kaart</li>
-<li>B. Op de doos om de kaarten</li>
+<li>A. Op elke card</li>
+<li>B. Op de <code>&lt;div&gt;</code> om de cards</li>
 <li>C. In de <code>&lt;head&gt;</code></li>
 <li>D. Op de <code>&lt;footer&gt;</code></li>
 </ul>
-<p><strong>2. In een kaart staan een <code>&lt;h2&gt;</code> en een <code>&lt;p&gt;</code>. De doos om de kaarten heeft <code>display: flex</code>. Hoe staan de <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code>?</strong></p>
+<p><strong>2. In een card staan een <code>&lt;h2&gt;</code> en een <code>&lt;p&gt;</code>. De <code>&lt;div&gt;</code> om de cards heeft <code>display: flex</code>. Hoe staan de <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code>?</strong></p>
 <ul>
 <li>A. Naast elkaar</li>
 <li>B. Onder elkaar</li>
@@ -98,39 +132,39 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – op de doos om de kaarten.</strong> Flex zet je op de ouder, de container. Die zet zijn kinderen naast elkaar. Zet je het op een kaart, dan komt de inhoud van díe kaart naast elkaar.</p>
-<p><strong>2. B – onder elkaar.</strong> Alleen de kaarten zijn items. De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> staan een laag dieper, dus daar verandert niets.</p>
+<p><strong>1. B – op de <code>&lt;div&gt;</code> om de cards.</strong> Flex zet je op de parent, de container. Die zet zijn children naast elkaar. Zet je het op een card, dan komt de inhoud van díe card naast elkaar.</p>
+<p><strong>2. B – onder elkaar.</strong> Alleen de cards zijn items. De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> staan een laag dieper, dus daar verandert niets.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">2. Zet je kaarten naast elkaar</p>
+<p class="admonition-title">2. Zet je cards naast elkaar</p>
 <p class="meta">Ongeveer 20 minuten · Je werkt in: <code>opdracht-2</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-1</code> naar <code>opdracht-2</code>.</li>
-<li>Maak op <code>hobbys.html</code> van je lijstje hobby's kaarten: per hobby een <code>&lt;div&gt;</code> met de class <code>kaart</code>, met daarin een <code>&lt;h2&gt;</code> met de naam van de hobby en een <code>&lt;p&gt;</code> met een zin erover. Maak er minstens vier. Het lijstje mag daarna weg.</li>
-<li>Zet op <code>contact.html</code> je contactgegevens, bijvoorbeeld je mailadres en je stad, in één kaart.</li>
-<li>Zet op alle drie je pagina's een <code>&lt;div&gt;</code> met class <code>kaarten</code> om je kaarten heen.</li>
-<li>Geef <code>.kaarten</code> in <code>style.css</code> <code>display: flex</code>. Sla op en kijk: staan je kaarten naast elkaar?</li>
+<li>Maak op <code>hobbys.html</code> van je lijstje hobby's cards: per hobby een <code>&lt;div&gt;</code> met de class <code>card</code>, met daarin een <code>&lt;h2&gt;</code> met de naam van de hobby en een <code>&lt;p&gt;</code> met een zin erover. Maak er minstens vier. Het lijstje mag daarna weg.</li>
+<li>Zet op <code>contact.html</code> je contactgegevens, bijvoorbeeld je mailadres en je stad, in één card.</li>
+<li>Zet op alle drie je pagina's een <code>&lt;div&gt;</code> met class <code>cards</code> om je cards heen.</li>
+<li>Geef <code>.cards</code> in <code>style.css</code> <code>display: flex</code>. Sla op en kijk: staan je cards naast elkaar?</li>
 <li>Klik in de DevTools op het label <code>flex</code> achter je <code>&lt;div&gt;</code>.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
-<p><div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">footer</span> <span class="na">class</span><span class="o">=</span><span class="s">"rij"</span><span class="p">&gt;</span>
+<p><div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">footer</span> <span class="na">class</span><span class="o">=</span><span class="s">"row"</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
 <span class="p">&lt;/</span><span class="nt">footer</span><span class="p">&gt;</span>
 </code></pre></div>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">rij</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">row</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div></p>
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op <code>hobbys.html</code> staan minstens vier hobbykaarten en op <code>contact.html</code> staat een kaart met je contactgegevens. Op alle drie je pagina's staan je kaarten in een <code>&lt;div&gt;</code> met de class <code>kaarten</code>, en ze staan naast elkaar. Ze plakken nog tegen elkaar aan. Dat los je op in opdracht 3.</p>
+<p>Op <code>hobbys.html</code> staan minstens vier hobbycards en op <code>contact.html</code> staat een card met je contactgegevens. Op alle drie je pagina's staan je cards in een <code>&lt;div&gt;</code> met de class <code>cards</code>, en ze staan naast elkaar. Ze plakken nog tegen elkaar aan. Dat los je op in opdracht 3.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Opfrissen</a><a class="volgende" href="blok-3.html">Blok 3 · gap en richting →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Opfrissen</a><a class="volgende" href="blok-3.html">Blok 3 · gap en flex-direction →</a></div>
   </article>
 </div>
 <script>

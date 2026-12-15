@@ -28,14 +28,14 @@
 <a href="blok-3.html"><small>3</small>Vind en verander</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
 <a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Invoer lezen</a>
+<a href="blok-6.html"><small>6</small>Input lezen</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
-<a href="blok-8.html"><small>8</small>Toeval, tellen en opnieuw</a>
+<a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html" class="actief">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
@@ -58,14 +58,14 @@
 
 <span class="nx">knop</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="s2">"click"</span><span class="p">,</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Hoi!"</span><span class="p">;</span>
-<span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"goed"</span><span class="p">);</span>
-<span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">remove</span><span class="p">(</span><span class="s2">"fout"</span><span class="p">);</span>
-<span class="w">  </span><span class="nx">regels</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">toggle</span><span class="p">(</span><span class="s2">"verborgen"</span><span class="p">);</span>
+<span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"correct"</span><span class="p">);</span>
+<span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">remove</span><span class="p">(</span><span class="s2">"wrong"</span><span class="p">);</span>
+<span class="w">  </span><span class="nx">regels</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">toggle</span><span class="p">(</span><span class="s2">"hidden"</span><span class="p">);</span>
 <span class="p">});</span>
 </code></pre></div>
 <div class="admonition onthoud">
 <p class="admonition-title">Het recept</p>
-<p>Vind het element met <code>querySelector</code>. Wacht op een klik met <code>addEventListener</code>. Verander de tekst met <code>textContent</code> of de opmaak met <code>classList</code>.</p>
+<p>Vind het element met <code>querySelector</code>. Wacht op een klik met <code>addEventListener</code>. Verander de tekst met <code>textContent</code> of de styling met <code>classList</code>.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Selectors</p>
@@ -73,9 +73,9 @@
 </div>
 <h2>Het spel</h2>
 <p class="sub">Alles van blok 6 t/m 8, en de Console.</p>
-<p class="bestandsnaam">Invoer lezen</p>
+<p class="bestandsnaam">Input lezen</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">gok</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Number</span><span class="p">(</span><span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="p">);</span>
-<span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">""</span><span class="p">;</span><span class="w"> </span><span class="c1">// vakje leegmaken</span>
+<span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">""</span><span class="p">;</span><span class="w"> </span><span class="c1">// input leegmaken</span>
 </code></pre></div>
 <p class="bestandsnaam">Kiezen</p>
 <div class="code"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">""</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -88,7 +88,7 @@
 <span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Goed geraden!"</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<p class="bestandsnaam">Toeval</p>
+<p class="bestandsnaam">Random</p>
 <div class="code"><pre><span></span><code><span class="kd">let</span><span class="w"> </span><span class="nx">geheim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">floor</span><span class="p">(</span><span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">100</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
 </code></pre></div>
 <div class="admonition tip">
@@ -97,9 +97,9 @@
 </div>
 <div class="admonition onthoud">
 <p class="admonition-title">Console</p>
-<p>F12 en dan het tabblad Console. Rood is een fout: klik rechts op <code>script.js</code> met het regelnummer.</p>
+<p>F12 en dan het tabblad Console. Rood is een error: klik rechts op <code>script.js</code> met het regelnummer.</p>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Werkt het niet?</a><a class="volgende" href="woordenlijst.html">Woordenlijst →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Debugging: werkt het niet?</a><a class="volgende" href="vaktermen.html">Vaktermen →</a></div>
   </article>
 </div>
 <script>

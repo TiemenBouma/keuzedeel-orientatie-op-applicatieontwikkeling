@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Paden · Module 2 · Webdevelopment</title>
+<title>Paths · Module 2 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 2</div>
-<div class="module-kop"><h1>Module 2 · Van pagina naar site</h1><p>Je pagina wordt een echte website: drie pagina&#x27;s met een menubalk die naar elkaar linken.</p></div>
+<div class="module-kop"><h1>Module 2 · Van pagina naar site</h1><p>Je pagina wordt een echte website: drie pagina&#x27;s met een navbar die naar elkaar linken.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,24 +25,48 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>Groeperen met div</a>
-<a href="blok-3.html"><small>3</small>Semantische tags</a>
-<a href="blok-4.html"><small>4</small>id en ankerlinks</a>
+<a href="blok-3.html"><small>3</small>Semantic HTML</a>
+<a href="blok-4.html"><small>4</small>id en anchor links</a>
 <a href="blok-5.html"><small>5</small>Een tweede pagina</a>
-<a href="blok-6.html" class="actief"><small>6</small>Paden</a>
-<a href="blok-7.html"><small>7</small>De menubalk</a>
-<a href="blok-8.html"><small>8</small>Menu opmaken</a>
+<a href="blok-6.html" class="actief"><small>6</small>Paths</a>
+<a href="blok-7.html"><small>7</small>De navbar</a>
+<a href="blok-8.html"><small>8</small>Navbar stylen</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 6</div>
-    <h2 class="paginatitel">Paden</h2>
-    <h2>Waar staat dat bestand?</h2>
-<p class="sub">Een <strong>pad</strong> is de route van je HTML-bestand naar het bestand dat je zoekt.</p>
+    <h2 class="paginatitel">Paths</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>path</strong></td>
+<td>pad, route</td>
+<td>De route naar een bestand, zoals <code>images/foto.jpg</code>.</td>
+</tr>
+<tr>
+<td><strong>subfolder</strong></td>
+<td>submap</td>
+<td>Een map in een andere map, zoals <code>images</code>.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Waar staat dat bestand?</h2>
+<p class="sub">Een <strong>path</strong> is de route van je HTML-bestand naar het bestand dat je zoekt.</p>
 <div class="code"><pre><span></span><code>opdracht-6/
    index.html
    hobbys.html
@@ -57,7 +81,7 @@
 <thead>
 <tr>
 <th>Locatie van bestand</th>
-<th>Zo schrijf je het pad</th>
+<th>Zo schrijf je het path</th>
 <th>Uitleg</th>
 </tr>
 </thead>
@@ -83,7 +107,7 @@
 <p class="admonition-title">Let op de richting</p>
 <p>Het is een schuine streep vooruit: <code>/</code> en niet <code>\</code>. Op je toetsenbord zit die naast de rechter Shift.</p>
 </div>
-<h2>Waarom je plaatje niet laadt</h2>
+<h2>Waarom je image niet laadt</h2>
 <p class="sub">Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je foto staat alleen je alt-tekst.</p>
 <table>
 <thead>
@@ -128,10 +152,10 @@
 </table>
 <div class="admonition tip">
 <p class="admonition-title">Laat VS Code het voor je typen</p>
-<p>Typ <code>src="</code> en druk daarna op Ctrl + Spatie. VS Code laat zien welke bestanden en mappen er echt zijn. Kies je er een, dan is het pad altijd goed.</p>
+<p>Typ <code>src="</code> en druk daarna op Ctrl + Spatie. VS Code laat zien welke bestanden en mappen er echt zijn. Kies je er een, dan is het path altijd goed.</p>
 </div>
 <details class="check">
-<summary>Check: paden</summary>
+<summary>Check: paths</summary>
 <p><strong>1. Je HTML-bestand staat naast de map <code>images</code>. In die map staat <code>foto.jpg</code>. Wat zet je in de <code>src</code> van je <code>&lt;img&gt;</code>?</strong></p>
 <ul>
 <li>A. <code>foto.jpg</code></li>
@@ -139,7 +163,7 @@
 <li>C. <code>images\foto.jpg</code></li>
 <li>D. <code>../images/foto.jpg</code></li>
 </ul>
-<p><strong>2. Wat betekent <code>../</code> aan het begin van een pad?</strong></p>
+<p><strong>2. Wat betekent <code>../</code> aan het begin van een path?</strong></p>
 <ul>
 <li>A. Ga één map omlaag</li>
 <li>B. Ga naar de hoofdmap</li>
@@ -160,7 +184,7 @@
 <li>Maak in <code>opdracht-6</code> een map <code>images</code>.</li>
 <li>Zet een foto in die map. Kleine letters, geen spaties in de naam.</li>
 <li>Toon de foto op <code>index.html</code> met <code>&lt;img&gt;</code> en een alt-tekst.</li>
-<li>Zie je alleen je alt-tekst? Loop het lijstje 'Waarom je plaatje niet laadt' hierboven af.</li>
+<li>Zie je alleen je alt-tekst? Loop het lijstje 'Waarom je image niet laadt' hierboven af.</li>
 <li>Geef de foto in <code>style.css</code> een <code>border-radius</code> van <code>8px</code>.</li>
 </ol>
 <details class="hint">
@@ -177,7 +201,7 @@
 <p>Je foto staat op de pagina, terwijl het bestand netjes in de map <code>images</code> zit en niet los in je opdrachtmap.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-5.html">← Blok 5 · Een tweede pagina</a><a class="volgende" href="blok-7.html">Blok 7 · De menubalk →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-5.html">← Blok 5 · Een tweede pagina</a><a class="volgende" href="blok-7.html">Blok 7 · De navbar →</a></div>
   </article>
 </div>
 <script>

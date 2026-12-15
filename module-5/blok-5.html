@@ -28,69 +28,103 @@
 <a href="blok-3.html"><small>3</small>Vind en verander</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
 <a href="blok-5.html" class="actief"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Invoer lezen</a>
+<a href="blok-6.html"><small>6</small>Input lezen</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
-<a href="blok-8.html"><small>8</small>Toeval, tellen en opnieuw</a>
+<a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 5</div>
     <h2 class="paginatitel">Classes aan en uit</h2>
-    <h2>Een class toevoegen en weghalen</h2>
-<p class="sub">Met <code>classList</code> verander je de opmaak van een element.</p>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>classList</strong></td>
+<td>lijst met classes</td>
+<td>Hiermee zet je met JavaScript een class aan of uit.</td>
+</tr>
+<tr>
+<td><strong>toggle</strong></td>
+<td>wisselen, aan en uit</td>
+<td>Zet een class aan als hij uit staat, en uit als hij aan staat.</td>
+</tr>
+<tr>
+<td><strong>hidden</strong></td>
+<td>verborgen</td>
+<td>De naam van de class waarmee je een element verbergt.</td>
+</tr>
+<tr>
+<td><strong>dark mode</strong></td>
+<td>donkere modus</td>
+<td>Een donkere versie van je pagina.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Een class toevoegen en weghalen</h2>
+<p class="sub">Met <code>classList</code> verander je de styling van een element.</p>
 <ol>
-<li><strong>Maak de class in CSS.</strong> In <code>style.css</code> maak je een class met de opmaak die je wilt, bijvoorbeeld <code>.goed</code> met een groene kleur.</li>
-<li><strong><code>classList.add</code> zet hem aan.</strong> <code>melding.classList.add("goed")</code> geeft het element de class <code>goed</code>. Dan krijgt het meteen de opmaak uit je CSS.</li>
-<li><strong><code>classList.remove</code> haalt hem weg.</strong> <code>melding.classList.remove("goed")</code> haalt de class weer weg. De opmaak verdwijnt dan ook.</li>
+<li><strong>Maak de class in CSS.</strong> In <code>style.css</code> maak je een class met de styling die je wilt, bijvoorbeeld <code>.correct</code> met een groene kleur.</li>
+<li><strong><code>classList.add</code> zet hem aan.</strong> <code>melding.classList.add("correct")</code> geeft het element de class <code>correct</code>. Dan krijgt het meteen de styling uit je CSS.</li>
+<li><strong><code>classList.remove</code> haalt hem weg.</strong> <code>melding.classList.remove("correct")</code> haalt de class weer weg. De styling verdwijnt dan ook.</li>
 </ol>
 <div class="naast">
 <div>
 <p><strong>Goed geraden</strong></p>
 <p class="bestandsnaam">style.css</p>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">goed</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">correct</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="mh">#1e8e4e</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Goed geraden!"</span><span class="p">;</span>
-<span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"goed"</span><span class="p">);</span>
+<span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"correct"</span><span class="p">);</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Resultaat</div><iframe class="demo-frame" loading="lazy" title="Resultaat" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}.kaart p{margin:0}.goed{color:#1E8E4E}.fout{color:#E44D26}&lt;/style&gt;
-&lt;div class=&quot;kaart&quot;&gt;&lt;p class=&quot;goed&quot;&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Resultaat</div><iframe class="demo-frame" loading="lazy" title="Resultaat" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}.card p{margin:0}.correct{color:#1E8E4E}.wrong{color:#E44D26}&lt;/style&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;p class=&quot;correct&quot;&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div>
 <p><strong>Te hoog gegokt</strong></p>
 <p class="bestandsnaam">style.css</p>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">fout</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">wrong</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="mh">#e44d26</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Lager!"</span><span class="p">;</span>
-<span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"fout"</span><span class="p">);</span>
+<span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"wrong"</span><span class="p">);</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Resultaat</div><iframe class="demo-frame" loading="lazy" title="Resultaat" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}.kaart p{margin:0}.goed{color:#1E8E4E}.fout{color:#E44D26}&lt;/style&gt;
-&lt;div class=&quot;kaart&quot;&gt;&lt;p class=&quot;fout&quot;&gt;&lt;b&gt;Lager!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Resultaat</div><iframe class="demo-frame" loading="lazy" title="Resultaat" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}.card p{margin:0}.correct{color:#1E8E4E}.wrong{color:#E44D26}&lt;/style&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;p class=&quot;wrong&quot;&gt;&lt;b&gt;Lager!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 </div>
 <div class="admonition let-op">
 <p class="admonition-title">Geen punt in classList</p>
-<p>In CSS schrijf je <code>.goed</code> met een punt. In <code>classList</code> schrijf je <code>"goed"</code> zonder punt. JavaScript weet al dat het om een class gaat.</p>
+<p>In CSS schrijf je <code>.correct</code> met een punt. In <code>classList</code> schrijf je <code>"correct"</code> zonder punt. JavaScript weet al dat het om een class gaat.</p>
 </div>
 <h2>Aan en uit met <code>toggle</code></h2>
 <p class="sub">Eén knop die iets aanzet, en bij de volgende klik weer uit.</p>
 <ol>
-<li><strong><code>toggle</code> wisselt.</strong> <code>classList.toggle("verborgen")</code> zet de class aan als hij er niet is, en haalt hem weg als hij er wel is. Elke klik wisselt hij.</li>
-<li><strong>Uitklappen.</strong> Met <code>.verborgen { display: none; }</code> verdwijnt een element. Toggle je die class, dan klapt de tekst open en weer dicht.</li>
-<li><strong>Donkere modus.</strong> Toggle je een class <code>donker</code> op de <code>&lt;body&gt;</code>, dan kan je hele pagina donker worden. In CSS schrijf je dan <code>body.donker { ... }</code>.</li>
+<li><strong><code>toggle</code> wisselt.</strong> <code>classList.toggle("hidden")</code> zet de class aan als hij er niet is, en haalt hem weg als hij er wel is. Elke klik wisselt hij.</li>
+<li><strong>Uitklappen.</strong> Met <code>.hidden { display: none; }</code> verdwijnt een element. Toggle je die class, dan klapt de tekst open en weer dicht.</li>
+<li><strong>Dark mode.</strong> Toggle je een class <code>dark</code> op de <code>&lt;body&gt;</code>, dan kan je hele pagina donker worden. In CSS schrijf je dan <code>body.dark { ... }</code>.</li>
 </ol>
 <p class="bestandsnaam">style.css</p>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">verborgen</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">hidden</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">none</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
@@ -99,49 +133,49 @@
 <span class="kd">const</span><span class="w"> </span><span class="nx">regels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#regels"</span><span class="p">);</span>
 
 <span class="nx">regelsKnop</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="s2">"click"</span><span class="p">,</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="nx">regels</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">toggle</span><span class="p">(</span><span class="s2">"verborgen"</span><span class="p">);</span>
+<span class="w">  </span><span class="nx">regels</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">toggle</span><span class="p">(</span><span class="s2">"hidden"</span><span class="p">);</span>
 <span class="p">});</span>
 </code></pre></div>
 <figure class="demo"><div class="demo-titel">Klik op Spelregels: de tekst klapt open en weer dicht</div><iframe class="demo-frame" loading="lazy" title="Klik op Spelregels: de tekst klapt open en weer dicht" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
+.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
 button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
 button.donkerknop{background:#1B1F3B}
 input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
+.correct{color:#1E8E4E}.wrong{color:#E44D26}
+.hidden{display:none}
 small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
-&lt;/style&gt;&lt;div class=&quot;kaart&quot; style=&quot;min-height:105px;box-sizing:border-box&quot;&gt;&lt;button id=&quot;regels-knop&quot; class=&quot;donkerknop&quot;&gt;Spelregels&lt;/button&gt;
-&lt;p id=&quot;regels&quot; class=&quot;verborgen&quot;&gt;De computer kiest een getal van 1 tot 100. Jij raadt. Je hoort of het hoger of lager is.&lt;/p&gt;&lt;/div&gt;
-&lt;script&gt;document.querySelector(&quot;#regels-knop&quot;).addEventListener(&quot;click&quot;, function () { document.querySelector(&quot;#regels&quot;).classList.toggle(&quot;verborgen&quot;); });&lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;/style&gt;&lt;div class=&quot;card&quot; style=&quot;min-height:105px;box-sizing:border-box&quot;&gt;&lt;button id=&quot;regels-knop&quot; class=&quot;donkerknop&quot;&gt;Spelregels&lt;/button&gt;
+&lt;p id=&quot;regels&quot; class=&quot;hidden&quot;&gt;De computer kiest een getal van 1 tot 100. Jij raadt. Je hoort of het hoger of lager is.&lt;/p&gt;&lt;/div&gt;
+&lt;script&gt;document.querySelector(&quot;#regels-knop&quot;).addEventListener(&quot;click&quot;, function () { document.querySelector(&quot;#regels&quot;).classList.toggle(&quot;hidden&quot;); });&lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Kijk in Elements</p>
 <p>Klik op je knop en kijk in Elements naar het element. Je ziet de class erbij komen en weer verdwijnen. Zo weet je zeker dat je JavaScript werkt, ook als je CSS nog niet klopt.</p>
 </div>
 <details class="check">
 <summary>Check: classes aan en uit</summary>
-<p><strong>1. In de variabele <code>melding</code> staat een <code>&lt;p&gt;</code> van je pagina. Welke regel geeft dat element de class <code>goed</code>?</strong></p>
+<p><strong>1. In de variabele <code>melding</code> staat een <code>&lt;p&gt;</code> van je pagina. Welke regel geeft dat element de class <code>correct</code>?</strong></p>
 <ul>
-<li>A. <code>melding.classList.add(".goed");</code></li>
-<li>B. <code>melding.classList.add("goed");</code></li>
+<li>A. <code>melding.classList.add(".correct");</code></li>
+<li>B. <code>melding.classList.add("correct");</code></li>
 <li>C. <code>melding.class = goed;</code></li>
-<li>D. <code>melding.classList.remove("goed");</code></li>
+<li>D. <code>melding.classList.remove("correct");</code></li>
 </ul>
-<p><strong>2. In je CSS staat <code>.verborgen { display: none; }</code>. Op je pagina staat een <code>&lt;p&gt;</code> met de class <code>verborgen</code>, dus je ziet die tekst niet. Die <code>&lt;p&gt;</code> staat in de variabele <code>regels</code>. Je voert <code>regels.classList.toggle("verborgen");</code> uit. Wat gebeurt er?</strong></p>
+<p><strong>2. In je CSS staat <code>.hidden { display: none; }</code>. Op je pagina staat een <code>&lt;p&gt;</code> met de class <code>hidden</code>, dus je ziet die tekst niet. Die <code>&lt;p&gt;</code> staat in de variabele <code>regels</code>. Je voert <code>regels.classList.toggle("hidden");</code> uit. Wat gebeurt er?</strong></p>
 <ul>
 <li>A. De class gaat weg en je ziet de tekst</li>
 <li>B. De class komt er nog een keer bij</li>
 <li>C. De <code>&lt;p&gt;</code> wordt uit de pagina gehaald</li>
-<li>D. Je krijgt een rode fout</li>
+<li>D. Je krijgt een rode error</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>melding.classList.add("goed");</code>.</strong> In <code>classList</code> schrijf je de naam zonder punt, tussen aanhalingstekens. Met <code>".goed"</code> zoekt JavaScript naar een class die <code>.goed</code> heet, met de punt erbij. <code>melding.class</code> bestaat niet, en <code>remove</code> haalt de class juist weg.</p>
+<p><strong>1. B – <code>melding.classList.add("correct");</code>.</strong> In <code>classList</code> schrijf je de naam zonder punt, tussen aanhalingstekens. Met <code>".correct"</code> zoekt JavaScript naar een class die <code>.correct</code> heet, met de punt erbij. <code>melding.class</code> bestaat niet, en <code>remove</code> haalt de class juist weg.</p>
 <p><strong>2. A – De class gaat weg en je ziet de tekst.</strong> <code>toggle</code> wisselt: de class was er, dus hij gaat weg. Dan geldt <code>display: none</code> niet meer en zie je de tekst. Bij de volgende klik komt de class terug. Het element zelf blijft gewoon in de pagina.</p>
 </details>
 </details>
@@ -150,15 +184,15 @@ small{color:#5b6075}
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-5</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit opdracht-4 naar opdracht-5.</li>
-<li>Maak in <code>style.css</code> de classes <code>.goed</code> (groene tekst), <code>.fout</code> (een andere kleur) en <code>.verborgen</code> (<code>display: none</code>).</li>
-<li>Zet in je kaart een knop Spelregels met een eigen <code>id</code>. Zet daaronder een <code>&lt;p&gt;</code> met een eigen <code>id</code>, de class <code>verborgen</code> en de spelregels in je eigen woorden.</li>
-<li>Zoek de knop en de <code>&lt;p&gt;</code> op in <code>script.js</code>. Laat de knop bij een klik de class <code>verborgen</code> toggelen.</li>
-<li>Geef in de <code>function</code> van je knop Raad! de melding ook de class <code>goed</code>. Klopt de kleur?</li>
+<li>Maak in <code>style.css</code> de classes <code>.correct</code> (groene tekst), <code>.wrong</code> (een andere kleur) en <code>.hidden</code> (<code>display: none</code>).</li>
+<li>Zet in je card een knop Spelregels met een eigen <code>id</code>. Zet daaronder een <code>&lt;p&gt;</code> met een eigen <code>id</code>, de class <code>hidden</code> en de spelregels in je eigen woorden.</li>
+<li>Zoek de knop en de <code>&lt;p&gt;</code> op in <code>script.js</code>. Laat de knop bij een klik de class <code>hidden</code> toggelen.</li>
+<li>Geef in de <code>function</code> van je knop Raad! de melding ook de class <code>correct</code>. Klopt de kleur?</li>
 <li>Klik op je knoppen en kijk in Elements hoe de classes erbij komen en weggaan.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
-<p><div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">groot</span><span class="w"> </span><span class="p">{</span>
+<p><div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">large</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">width</span><span class="p">:</span><span class="w"> </span><span class="mi">300</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
@@ -170,7 +204,7 @@ small{color:#5b6075}
 <p>Met de knop Spelregels klap je de tekst open en weer dicht. Na een klik op Raad! is je melding groen.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Een knop die werkt</a><a class="volgende" href="blok-6.html">Blok 6 · Invoer lezen →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Een knop die werkt</a><a class="volgende" href="blok-6.html">Blok 6 · Input lezen →</a></div>
   </article>
 </div>
 <script>

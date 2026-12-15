@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kaarten in een rij · Module 4 · Webdevelopment</title>
+<title>Cards in een rij · Module 4 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 4</div>
-<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Kaarten in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
+<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Cards in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,30 +25,54 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
-<a href="blok-3.html"><small>3</small>gap en richting</a>
+<a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
-<a href="blok-6.html" class="actief"><small>6</small>Kaarten in een rij</a>
+<a href="blok-6.html" class="actief"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 6</div>
-    <h2 class="paginatitel">Kaarten in een rij</h2>
-    <h2>Te veel kaarten voor één rij</h2>
+    <h2 class="paginatitel">Cards in een rij</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>wrap</strong></td>
+<td>laten doorlopen</td>
+<td>Items die niet meer passen, gaan naar een nieuwe regel.</td>
+</tr>
+<tr>
+<td><strong>min-width</strong></td>
+<td>minimale breedte</td>
+<td>Een element wordt nooit smaller dan deze maat.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Te veel cards voor één rij</h2>
 <p class="sub">Met <code>flex-wrap</code> schuiven items door naar de volgende regel.</p>
 <ol>
-<li><strong>Standaard: alles op één regel.</strong> Flexbox propt alle items in één rij. Bij veel kaarten worden ze heel smal.</li>
+<li><strong>De default: alles op één regel.</strong> Flexbox propt alle items in één rij. Bij veel cards worden ze heel smal.</li>
 <li><strong><code>flex-wrap: wrap</code>.</strong> Past het niet meer, dan gaat het volgende item naar een nieuwe regel.</li>
-<li><strong><code>gap</code> werkt ook tussen de regels.</strong> De ruimte tussen de rijen is net zo groot als tussen de kaarten.</li>
+<li><strong><code>gap</code> werkt ook tussen de regels.</strong> De ruimte tussen de rijen is net zo groot als tussen de cards.</li>
 </ol>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kaarten</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="w">  </span><span class="k">flex-wrap</span><span class="p">:</span><span class="w"> </span><span class="kc">wrap</span><span class="p">;</span>
 <span class="w">  </span><span class="k">gap</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="kt">px</span><span class="p">;</span>
@@ -62,16 +86,16 @@
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Maak je venster smaller</p>
-<p>Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de kaarten doorschuiven.</p>
+<p>Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</p>
 </div>
 <h2>Even breed met <code>flex: 1</code></h2>
 <p class="sub">Laat de items de ruimte eerlijk verdelen.</p>
 <ol>
-<li><strong><code>flex: 1</code> op de items.</strong> Nu op de kaart zelf, niet op de container. Elke kaart krijgt een even groot deel van de rij.</li>
-<li><strong><code>min-width</code> als grens.</strong> Met <code>min-width: 200px</code> wordt een kaart nooit smaller. Past het niet, dan schuift hij door.</li>
+<li><strong><code>flex: 1</code> op de items.</strong> Nu op de card zelf, niet op de container. Elke card krijgt een even groot deel van de rij.</li>
+<li><strong><code>min-width</code> als grens.</strong> Met <code>min-width: 200px</code> wordt een card nooit smaller. Past het niet, dan schuift hij door.</li>
 <li><strong><code>flex: 2</code> is dubbel.</strong> Een item met <code>flex: 2</code> wordt twee keer zo breed als een item met <code>flex: 1</code>.</li>
 </ol>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kaart</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">flex</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <span class="w">  </span><span class="k">min-width</span><span class="p">:</span><span class="w"> </span><span class="mi">200</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
@@ -84,15 +108,15 @@
 <p><code>display</code>, <code>gap</code>, <code>justify-content</code>, <code>align-items</code> en <code>flex-wrap</code> zet je op de container. <code>flex</code> en <code>min-width</code> zet je op het item.</p>
 </div>
 <details class="check">
-<summary>Check: kaarten in een rij</summary>
-<p><strong>1. Wat doet <code>flex-wrap: wrap</code> op een flex-container?</strong></p>
+<summary>Check: cards in een rij</summary>
+<p><strong>1. Wat doet <code>flex-wrap: wrap</code> op een flex container?</strong></p>
 <ul>
 <li>A. Alle items worden even breed</li>
 <li>B. Items die niet meer passen, gaan naar een nieuwe regel</li>
 <li>C. Er komt een rand om de items</li>
 <li>D. Lange woorden worden afgebroken</li>
 </ul>
-<p><strong>2. Drie kaarten staan naast elkaar in een flex-container en hebben alle drie <code>flex: 1</code>. Hoe breed worden ze?</strong></p>
+<p><strong>2. Drie cards staan naast elkaar in een flex container en hebben alle drie <code>flex: 1</code>. Hoe breed worden ze?</strong></p>
 <ul>
 <li>A. Allemaal even breed</li>
 <li>B. <code>1</code> pixel breed</li>
@@ -106,19 +130,19 @@
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">6. Laat je kaarten meeschuiven</p>
+<p class="admonition-title">6. Laat je cards meeschuiven</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-6</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-5</code> naar <code>opdracht-6</code>.</li>
 <li>Maak <code>main</code> breder: een <code>max-width</code> van <code>1000px</code>.</li>
-<li>Laat de kaarten in <code>.kaarten</code> doorschuiven naar een nieuwe regel.</li>
-<li>Geef <code>.kaart</code> <code>flex: 1</code> en een <code>min-width</code>.</li>
-<li>Rijen te ver uit elkaar? Haal <code>margin-top</code> en <code>margin-bottom</code> weg bij <code>.kaart</code>. Geef <code>.kaarten</code> <code>margin: 20px 0</code>.</li>
-<li>Maak je browservenster smaller en kijk op <code>hobbys.html</code> hoe de kaarten doorschuiven.</li>
+<li>Laat de cards in <code>.cards</code> doorschuiven naar een nieuwe regel.</li>
+<li>Geef <code>.card</code> <code>flex: 1</code> en een <code>min-width</code>.</li>
+<li>Rijen te ver uit elkaar? Haal <code>margin-top</code> en <code>margin-bottom</code> weg bij <code>.card</code>. Geef <code>.cards</code> <code>margin: 20px 0</code>.</li>
+<li>Maak je browservenster smaller en kijk op <code>hobbys.html</code> hoe de cards doorschuiven.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">foto</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">photo</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">flex</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <span class="w">  </span><span class="k">min-width</span><span class="p">:</span><span class="w"> </span><span class="mi">150</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
@@ -126,7 +150,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op <code>hobbys.html</code> staan je kaarten naast elkaar en zijn ze even breed. Maak je het venster smaller, dan schuiven ze netjes door.</p>
+<p>Op <code>hobbys.html</code> staan je cards naast elkaar en zijn ze even breed. Maak je het venster smaller, dan schuiven ze netjes door.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-5.html">← Blok 5 · align-items</a><a class="volgende" href="blok-7.html">Blok 7 · Header en menu →</a></div>

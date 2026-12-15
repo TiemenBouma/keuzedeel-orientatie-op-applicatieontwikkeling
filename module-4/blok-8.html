@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Op je telefoon · Module 4 · Webdevelopment</title>
+<title>Responsive: op je telefoon · Module 4 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 4</div>
-<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Kaarten in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
+<div class="module-kop"><h1>Module 4 · Layout met flexbox</h1><p>Cards in een rij, je naam links en je menu rechts, en op een telefoon alles onder elkaar.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,61 +25,100 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
-<a href="blok-3.html"><small>3</small>gap en richting</a>
+<a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
-<a href="blok-6.html"><small>6</small>Kaarten in een rij</a>
+<a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html" class="actief"><small>8</small>Op je telefoon</a>
+<a href="blok-8.html" class="actief"><small>8</small>Responsive: op je telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 8</div>
-    <h2 class="paginatitel">Op je telefoon</h2>
-    <h2>Je site op een telefoon</h2>
-<p class="sub">Drie kaarten naast elkaar passen niet op een smal scherm.</p>
+    <h2 class="paginatitel">Responsive: op je telefoon</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>responsive</strong></td>
+<td>past zich aan</td>
+<td>Je site past zich aan de breedte van het scherm aan. Zo werkt hij op een laptop en op een telefoon.</td>
+</tr>
+<tr>
+<td><strong>media query</strong></td>
+<td>vraag over het scherm</td>
+<td>CSS die alleen geldt bij een bepaalde schermbreedte.</td>
+</tr>
+<tr>
+<td><strong>breakpoint</strong></td>
+<td>omslagpunt</td>
+<td>De schermbreedte waarbij je layout verandert, zoals <code>600px</code>.</td>
+</tr>
+<tr>
+<td><strong>viewport</strong></td>
+<td>zichtbaar deel</td>
+<td>Het deel van het scherm waarin je pagina staat.</td>
+</tr>
+<tr>
+<td><strong>device mode</strong></td>
+<td>telefoonweergave</td>
+<td>De stand in de DevTools waarmee je ziet hoe je site er op een telefoon uitziet.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Responsive: je site op een telefoon</h2>
+<p class="sub">Drie cards naast elkaar passen niet op een smal scherm. Past je site zich aan het scherm aan, dan is hij responsive.</p>
 <ol>
-<li><strong>Een smal scherm.</strong> Een telefoon is zo'n <code>400px</code> breed. Drie kaarten naast elkaar worden dan heel smal.</li>
-<li><strong>Test met Ctrl + Shift + M.</strong> In de DevTools kies je bovenin een telefoon, zoals iPhone SE.</li>
-<li><strong>De viewport-regel.</strong> In je <code>&lt;head&gt;</code> staat <code>&lt;meta name="viewport" ...&gt;</code>. Die kwam er met <code>!</code> + Tab. Zonder die regel doet een telefoon alsof hij een groot scherm is.</li>
+<li><strong>Een smal scherm.</strong> Een telefoon is zo'n <code>400px</code> breed. Drie cards naast elkaar worden dan heel smal.</li>
+<li><strong>Test met Ctrl + Shift + M.</strong> Daarmee zet je in de DevTools device mode aan. Kies bovenin een telefoon, zoals iPhone SE.</li>
+<li><strong>De viewport-tag.</strong> In je <code>&lt;head&gt;</code> staat <code>&lt;meta name="viewport" ...&gt;</code>. Die kwam er met <code>!</code> + Tab. Zonder die tag doet een telefoon alsof hij een groot scherm is.</li>
 </ol>
 <div class="naast">
 <figure class="demo"><div class="demo-titel">Laptop: past</div><iframe class="demo-frame" loading="lazy" title="Laptop: past" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{flex:1;background:#E8EAF6;padding:14px 6px;text-align:center;border-radius:6px}&lt;/style&gt;
-&lt;div class=&quot;k&quot;&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <figure class="demo"><div class="demo-titel">Telefoon: te smal</div><iframe class="demo-frame" loading="lazy" title="Telefoon: te smal" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.t{width:150px;margin:0 auto;border:3px solid #1B1F3B;border-radius:14px;padding:8px}.k{display:flex;gap:4px}.k div{flex:1;background:#E8EAF6;padding:14px 0;text-align:center;border-radius:4px;font-size:10px;overflow:hidden}&lt;/style&gt;
-&lt;div class=&quot;t&quot;&gt;&lt;div class=&quot;k&quot;&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;div class=&quot;t&quot;&gt;&lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Eerst kijken, dan aanpassen</p>
-<p>Open al je pagina's in de telefoonweergave. Schrijf op wat te smal is of uitsteekt.</p>
+<p>Open al je pagina's in device mode. Schrijf op wat te smal is of uitsteekt.</p>
 </div>
 <h2>Andere CSS voor een smal scherm</h2>
-<p class="sub">Met een media query geef je regels die alleen op een smal scherm gelden.</p>
+<p class="sub">Met een media query schrijf je rules die alleen op een smal scherm gelden.</p>
 <ol>
-<li><strong><code>@media (max-width: 600px)</code>.</strong> Alles tussen de accolades geldt alleen als het scherm <code>600px</code> of smaller is.</li>
-<li><strong>Twee paar accolades.</strong> Eén paar voor de media query. Daarbinnen staan je gewone regels, met hun eigen accolades.</li>
-<li><strong>Onderaan je <code>style.css</code>.</strong> Zet de media query helemaal onderaan. Dan wint hij van de regels erboven.</li>
+<li><strong><code>@media (max-width: 600px)</code>.</strong> Alles tussen de accolades geldt alleen als het scherm <code>600px</code> of smaller is. Die <code>600px</code> is je breakpoint: de breedte waarbij je layout verandert.</li>
+<li><strong>Twee paar accolades.</strong> Eén paar voor de media query. Daarbinnen staan je gewone rules, met hun eigen accolades.</li>
+<li><strong>Onderaan je <code>style.css</code>.</strong> Zet de media query helemaal onderaan. Dan gaat hij voor op de rules erboven. Dat is een override.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">@</span><span class="k">media</span><span class="w"> </span><span class="o">(</span><span class="nt">max-width</span><span class="o">:</span><span class="w"> </span><span class="nt">600px</span><span class="o">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="p">.</span><span class="nc">kaarten</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="k">flex-direction</span><span class="p">:</span><span class="w"> </span><span class="kc">column</span><span class="p">;</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
 <figure class="demo"><div class="demo-titel">Breder dan 600px</div><iframe class="demo-frame" loading="lazy" title="Breder dan 600px" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{flex:1;background:#E8EAF6;padding:10px;text-align:center;border-radius:6px}&lt;/style&gt;
-&lt;div class=&quot;k&quot;&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <figure class="demo"><div class="demo-titel">600px of smaller</div><iframe class="demo-frame" loading="lazy" title="600px of smaller" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-direction:column;gap:6px;width:150px;margin:0 auto}.k div{background:#E8EAF6;padding:8px;text-align:center;border-radius:6px}&lt;/style&gt;
-&lt;div class=&quot;k&quot;&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;div&gt;kaart&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition let-op">
 <p class="admonition-title">Tel je accolades</p>
-<p>Mist er een <code>}</code>, dan werkt alles eronder niet meer. Sla op, dan springt Prettier je code in. Staat de laatste <code>}</code> niet helemaal links? Dan mist er ergens een <code>}</code>.</p>
+<p>Mist er een <code>}</code>, dan werkt alles eronder niet meer. Sla op, dan zet Prettier je indentation goed. Staat de laatste <code>}</code> niet helemaal links? Dan mist er ergens een <code>}</code>.</p>
 </div>
 <details class="check">
 <summary>Check: op je telefoon</summary>
@@ -99,18 +138,18 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – als het scherm <code>600px</code> of smaller is.</strong> <code>max-width</code> betekent: tot en met deze breedte. Op een laptop geldt de regel dus niet.</p>
-<p><strong>2. C – helemaal onderaan.</strong> Zeggen twee regels iets anders over hetzelfde element, dan wint de onderste. Staat je media query bovenaan, dan wint de gewone regel eronder.</p>
+<p><strong>1. B – als het scherm <code>600px</code> of smaller is.</strong> <code>max-width</code> betekent: tot en met deze breedte. Op een laptop geldt die rule dus niet.</p>
+<p><strong>2. C – helemaal onderaan.</strong> Zeggen twee rules iets anders over hetzelfde element, dan gaat de onderste voor. Staat je media query bovenaan, dan gaat de gewone rule eronder voor.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">8. Maak je site geschikt voor een telefoon</p>
+<p class="admonition-title">8. Maak je site responsive</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-8</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-7</code> naar <code>opdracht-8</code>.</li>
 <li>Druk in de DevTools op Ctrl + Shift + M en kies bovenin een telefoon.</li>
 <li>Zet onderaan <code>style.css</code> een media query voor schermen tot <code>600px</code>.</li>
-<li>Zet daarin je kaarten onder elkaar.</li>
+<li>Zet daarin je cards onder elkaar.</li>
 <li>Doe hetzelfde voor je <code>&lt;header&gt;</code>, je foto met tekst en je <code>&lt;footer&gt;</code>.</li>
 <li>Is je foto nu te klein? Maak hem in de media query weer breder.</li>
 </ol>
@@ -125,7 +164,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op een laptop staan je kaarten naast elkaar. In de telefoonweergave staat alles onder elkaar en steekt er niets uit.</p>
+<p>Op een laptop staan je cards naast elkaar. In device mode staat alles onder elkaar en steekt er niets uit.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-7.html">← Blok 7 · Header en menu</a><a class="volgende" href="eindopdracht.html">Eindopdracht →</a></div>

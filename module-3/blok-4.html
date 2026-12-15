@@ -17,65 +17,99 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 3</div>
-<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: lettertypes, kleuren, achtergronden en beweging.</p></div>
+<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: fonts, kleuren, achtergronden en beweging.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
-<a href="blok-2.html"><small>2</small>Lettertypes</a>
+<a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html" class="actief"><small>4</small>Kleuren</a>
-<a href="blok-5.html"><small>5</small>Achtergrondfoto</a>
-<a href="blok-6.html"><small>6</small>Verloop en schaduw</a>
+<a href="blok-5.html"><small>5</small>Background image</a>
+<a href="blok-6.html"><small>6</small>Gradient en shadow</a>
 <a href="blok-7.html"><small>7</small>Breedte en centreren</a>
-<a href="blok-8.html"><small>8</small>Hover en overgang</a>
+<a href="blok-8.html"><small>8</small>Hover en transition</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 4</div>
     <h2 class="paginatitel">Kleuren</h2>
-    <h2>Kleuren die bij elkaar passen</h2>
-<p class="sub">Een palet is een vast rijtje kleuren voor je hele site. Kies het voordat je begint, en gebruik daarna alleen die kleuren.</p>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>color palette</strong></td>
+<td>kleurenpalet</td>
+<td>De vaste kleuren van je site.</td>
+</tr>
+<tr>
+<td><strong>contrast</strong></td>
+<td>verschil</td>
+<td>Het verschil tussen de tekstkleur en de achtergrond. Veel contrast is goed leesbaar.</td>
+</tr>
+<tr>
+<td><strong>opacity</strong></td>
+<td>dekking</td>
+<td>Hoe dekkend een kleur is: <code>0</code> is onzichtbaar en <code>1</code> is helemaal dekkend.</td>
+</tr>
+<tr>
+<td><strong>comment</strong></td>
+<td>opmerking</td>
+<td>Tekst in je code die de browser overslaat. In CSS zet je die tussen <code>/*</code> en <code>*/</code>.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Kleuren die bij elkaar passen</h2>
+<p class="sub">Een color palette is een vast rijtje kleuren voor je hele site. Kies het voordat je begint, en gebruik daarna alleen die kleuren.</p>
 <ol>
 <li><strong>Kies drie of vier kleuren.</strong> Een donkere, een lichte en één opvallende. Meer heb je niet nodig.</li>
-<li><strong>Gebruik een palet-site.</strong> Op coolors.co druk je op de spatiebalk voor een nieuw palet. Met het slotje houd je een kleur vast.</li>
+<li><strong>Gebruik een palette-site.</strong> Op coolors.co druk je op de spatiebalk voor een nieuw palette. Met het slotje houd je een kleur vast.</li>
 <li><strong>Verdeel ze 60 · 30 · 10.</strong> 60% licht voor de achtergrond, 30% donker voor tekst en balken, 10% opvallend voor knoppen.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">Voorbeeld van een palet</div><iframe class="demo-frame" loading="lazy" title="Voorbeeld van een palet" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:8px}.r div{flex:1;border-radius:8px;padding:30px 8px 8px;font-size:12px;border:1px solid #b8bddc}b{display:block;font-size:13px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Voorbeeld van een palette</div><iframe class="demo-frame" loading="lazy" title="Voorbeeld van een palette" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:8px}.r div{flex:1;border-radius:8px;padding:30px 8px 8px;font-size:12px;border:1px solid #b8bddc}b{display:block;font-size:13px}&lt;/style&gt;
 &lt;div class=&quot;r&quot;&gt;
 &lt;div style=&quot;background:#E8EAF6&quot;&gt;&lt;b&gt;Licht&lt;/b&gt;#E8EAF6&lt;br&gt;achtergrond&lt;/div&gt;
-&lt;div style=&quot;background:#FFFFFF&quot;&gt;&lt;b&gt;Wit&lt;/b&gt;#FFFFFF&lt;br&gt;kaarten&lt;/div&gt;
+&lt;div style=&quot;background:#FFFFFF&quot;&gt;&lt;b&gt;Wit&lt;/b&gt;#FFFFFF&lt;br&gt;cards&lt;/div&gt;
 &lt;div style=&quot;background:#1B1F3B;color:#fff&quot;&gt;&lt;b&gt;Donker&lt;/b&gt;#1B1F3B&lt;br&gt;tekst en balken&lt;/div&gt;
-&lt;div style=&quot;background:#E44D26;color:#fff&quot;&gt;&lt;b&gt;Opvallend&lt;/b&gt;#E44D26&lt;br&gt;knoppen en actief&lt;/div&gt;
+&lt;div style=&quot;background:#E44D26;color:#fff&quot;&gt;&lt;b&gt;Opvallend&lt;/b&gt;#E44D26&lt;br&gt;knoppen en active&lt;/div&gt;
 &lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Twijfel je?</p>
 <p>Kijk hoe een site die je vaak gebruikt het doet. Ook daar zie je meestal maar een paar kleuren terugkomen.</p>
 </div>
-<h2>Leesbaar en doorzichtig</h2>
+<h2>Contrast en opacity</h2>
 <p class="sub">Een mooie kleur is pas goed als je de tekst ook kunt lezen.</p>
 <figure class="demo"><div class="demo-titel">Contrast: tekst tegen achtergrond</div><iframe class="demo-frame" loading="lazy" title="Contrast: tekst tegen achtergrond" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:8px}.r div{flex:1;padding:10px;border-radius:6px;font-weight:bold;text-align:center;border:1px solid #ddd}&lt;/style&gt;
 &lt;div class=&quot;r&quot;&gt;&lt;div style=&quot;background:#fff;color:#1B1F3B&quot;&gt;Goed&lt;/div&gt;&lt;div style=&quot;background:#fff;color:#ddd&quot;&gt;Slecht&lt;/div&gt;&lt;div style=&quot;background:#fff;color:#f5e663&quot;&gt;Slecht&lt;/div&gt;&lt;div style=&quot;background:#1B1F3B;color:#fff&quot;&gt;Goed&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <p>Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (<code>color</code>). In het venster dat opent staat Contrast ratio. Staat daar een vinkje, dan is je tekst goed te lezen.</p>
 <p><strong><code>rgba</code>: een kleur die doorzichtig is</strong></p>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kaart</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="nb">rgba</span><span class="p">(</span><span class="mi">255</span><span class="p">,</span><span class="w"> </span><span class="mi">255</span><span class="p">,</span><span class="w"> </span><span class="mi">255</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre></div>
 <ol>
 <li><strong><code>255, 255, 255</code></strong> is rood, groen, blauw: elk van 0 tot 255. Dit is wit.</li>
-<li><strong><code>0.8</code></strong> is hoe dekkend de kleur is. <code>0</code> = helemaal doorzichtig (je ziet niets), <code>1</code> = helemaal niet doorzichtig.</li>
+<li><strong><code>0.8</code></strong> is de opacity: hoe dekkend de kleur is. <code>0</code> = helemaal doorzichtig (je ziet niets), <code>1</code> = helemaal niet doorzichtig.</li>
 </ol>
 <div class="admonition tip">
 <p class="admonition-title">Waar heb je dit in blok 5 en 6 voor nodig?</p>
-<p>In blok 5 zet je een foto achter je <code>&lt;header&gt;</code>. Met <code>rgba</code> leg je er een kaart of een donker laagje overheen, waar de foto nog een beetje doorheen schijnt.</p>
+<p>In blok 5 zet je een foto achter je <code>&lt;header&gt;</code>. Met <code>rgba</code> leg je er een card of een donkere overlay overheen, waar de foto nog een beetje doorheen schijnt.</p>
 </div>
 <details class="check">
 <summary>Check: kleuren</summary>
@@ -95,24 +129,24 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. D – de kleur wordt half doorzichtig.</strong> De eerste drie getallen zijn rood, groen en blauw. Het vierde getal is hoe dekkend de kleur is: 1 is helemaal dekkend en 0 is helemaal doorzichtig. 0.5 zit precies in het midden, dus de kleur is half doorzichtig.</p>
+<p><strong>1. D – de kleur wordt half doorzichtig.</strong> De eerste drie getallen zijn rood, groen en blauw. Het vierde getal is de opacity, dus hoe dekkend de kleur is: 1 is helemaal dekkend en 0 is helemaal doorzichtig. 0.5 zit precies in het midden, dus de kleur is half doorzichtig.</p>
 <p><strong>2. C – donkerblauwe tekst op wit.</strong> Donker op licht geeft veel contrast. Lichtgrijs en geel op wit zijn slecht te lezen. Rood en groen kunnen sommige mensen niet goed uit elkaar houden.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">4. Kies je eigen palet</p>
+<p class="admonition-title">4. Kies je eigen palette</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-4</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-3</code> naar <code>opdracht-4</code>.</li>
-<li>Maak op coolors.co een palet en kies drie of vier kleuren.</li>
-<li>Schrijf de hexcodes bovenaan in <code>style.css</code> tussen <code>/*</code> en <code>*/</code>. Zo'n stukje heet een opmerking: de browser slaat het over.</li>
-<li>Pas de kleuren van <code>body</code>, <code>header</code>, <code>nav</code> en <code>footer</code> aan je palet aan.</li>
-<li>Geef <code>.actief</code> en de hover van je menu je opvallende kleur.</li>
+<li>Maak op coolors.co een palette en kies drie of vier kleuren.</li>
+<li>Schrijf de hexcodes bovenaan in <code>style.css</code> tussen <code>/*</code> en <code>*/</code>. Zo'n stukje heet een comment: de browser slaat het over.</li>
+<li>Pas de kleuren van <code>body</code>, <code>header</code>, <code>nav</code> en <code>footer</code> aan je palette aan.</li>
+<li>Geef <code>.active</code> en de hover van je menu je opvallende kleur.</li>
 <li>Controleer met de DevTools het contrast van je tekst.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
-<div class="code"><pre><span></span><code><span class="c">/* mijn palet</span>
+<div class="code"><pre><span></span><code><span class="c">/* mijn palette</span>
 <span class="c">   #E8EAF6 licht</span>
 <span class="c">   #1B1F3B donker</span>
 <span class="c">   #E44D26 opvallend */</span>
@@ -124,10 +158,10 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Je hele site gebruikt alleen de kleuren uit je palet, en in de DevTools staat een vinkje bij het contrast van je tekst.</p>
+<p>Je hele site gebruikt alleen de kleuren uit je palette, en in de DevTools staat een vinkje bij het contrast van je tekst.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Google Fonts</a><a class="volgende" href="blok-5.html">Blok 5 · Achtergrondfoto →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Google Fonts</a><a class="volgende" href="blok-5.html">Blok 5 · Background image →</a></div>
   </article>
 </div>
 <script>

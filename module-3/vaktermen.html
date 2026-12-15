@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaktermen · Module 3 · Webdevelopment</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="merk" href="../index.html"><span>&lt;/&gt;</span> Webdevelopment</a>
+    <nav><a href="../index.html">Alle modules</a></nav>
+  </div>
+</header>
+<div class="kruimel"><a href="../index.html">Modules</a> › Module 3</div>
+<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: fonts, kleuren, achtergronden en beweging.</p></div>
+<div class="layout">
+  <aside>
+    <details class="inhoudsopgave" open>
+      <summary>In deze module</summary>
+      <nav><a href="index.html">Start</a>
+<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-2.html"><small>2</small>Fonts</a>
+<a href="blok-3.html"><small>3</small>Google Fonts</a>
+<a href="blok-4.html"><small>4</small>Kleuren</a>
+<a href="blok-5.html"><small>5</small>Background image</a>
+<a href="blok-6.html"><small>6</small>Gradient en shadow</a>
+<a href="blok-7.html"><small>7</small>Breedte en centreren</a>
+<a href="blok-8.html"><small>8</small>Hover en transition</a>
+<hr>
+<a href="eindopdracht.html">Eindopdracht</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
+<a href="naslag.html">Naslag</a>
+<a href="vaktermen.html" class="actief">Vaktermen</a></nav>
+    </details>
+  </aside>
+  <article>
+    
+    <h2 class="paginatitel">Vaktermen</h2>
+    <p class="sub">Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 tot en met 2 staan op de pagina Vaktermen van die modules.</p>
+<div class="admonition vakterm">
+<p class="admonition-title">De belangrijkste vaktermen van module 3</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>override</strong></td>
+<td>overschrijven, voorgaan</td>
+<td>Een declaration gaat voor op een andere declaration voor dezelfde property.</td>
+</tr>
+<tr>
+<td><strong>Console</strong></td>
+<td>berichtenvenster</td>
+<td>Het tabblad in de DevTools met meldingen en fouten.</td>
+</tr>
+<tr>
+<td><strong>fallback</strong></td>
+<td>reserve</td>
+<td>Wat de browser gebruikt als het eerste font niet werkt.</td>
+</tr>
+<tr>
+<td><strong>color palette</strong></td>
+<td>kleurenpalet</td>
+<td>De vaste kleuren van je site.</td>
+</tr>
+<tr>
+<td><strong>contrast</strong></td>
+<td>verschil</td>
+<td>Het verschil tussen de tekstkleur en de achtergrond. Veel contrast is goed leesbaar.</td>
+</tr>
+<tr>
+<td><strong>opacity</strong></td>
+<td>dekking</td>
+<td>Hoe dekkend een kleur is: <code>0</code> is onzichtbaar en <code>1</code> is helemaal dekkend.</td>
+</tr>
+<tr>
+<td><strong>comment</strong></td>
+<td>opmerking</td>
+<td>Tekst in je code die de browser overslaat. In CSS zet je die tussen <code>/*</code> en <code>*/</code>.</td>
+</tr>
+<tr>
+<td><strong>background image</strong></td>
+<td>achtergrondafbeelding</td>
+<td>Een foto achter de inhoud van een element.</td>
+</tr>
+<tr>
+<td><strong>gradient</strong></td>
+<td>kleurverloop</td>
+<td>De ene kleur loopt langzaam over in de andere.</td>
+</tr>
+<tr>
+<td><strong>overlay</strong></td>
+<td>laag eroverheen</td>
+<td>Een doorzichtige laag over een foto, zodat je de tekst beter kunt lezen.</td>
+</tr>
+<tr>
+<td><strong>shadow</strong></td>
+<td>schaduw</td>
+<td>Een schaduw achter een element of achter letters.</td>
+</tr>
+<tr>
+<td><strong>max-width</strong></td>
+<td>maximale breedte</td>
+<td>Een element wordt nooit breder dan deze maat.</td>
+</tr>
+<tr>
+<td><strong>transition</strong></td>
+<td>overgang</td>
+<td>Een verandering die rustig gaat, in plaats van in één keer.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Andere vaktermen in deze module</h2>
+<p class="sub">Deze termen kom je in module 3 ook tegen. Je hoeft ze niet uit je hoofd te leren, maar je kunt ze hier opzoeken.</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>404</strong> (not found)</td>
+<td>niet gevonden</td>
+<td>De browser kan een bestand niet vinden.</td>
+</tr>
+<tr>
+<td><strong>inspect</strong></td>
+<td>inspecteren, bekijken</td>
+<td>Met de DevTools kijken hoe een element gemaakt is.</td>
+</tr>
+<tr>
+<td><strong>sans-serif</strong></td>
+<td>zonder schreef</td>
+<td>Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif.</td>
+</tr>
+<tr>
+<td><strong>weight</strong></td>
+<td>gewicht, dikte</td>
+<td>Hoe dik de letters zijn, met <code>font-weight</code>.</td>
+</tr>
+<tr>
+<td><strong>italic</strong></td>
+<td>cursief, schuin</td>
+<td>Schuine letters, met <code>font-style: italic</code>.</td>
+</tr>
+<tr>
+<td><strong>line-height</strong></td>
+<td>regelhoogte</td>
+<td>De ruimte tussen de regels van je tekst.</td>
+</tr>
+<tr>
+<td><strong>embed code</strong></td>
+<td>insluitcode</td>
+<td>Code die je kopieert om iets van een andere site te gebruiken, zoals een Google Font.</td>
+</tr>
+<tr>
+<td><strong>cover</strong></td>
+<td>bedekken</td>
+<td>De foto vult het hele vlak.</td>
+</tr>
+<tr>
+<td><strong>repeat</strong></td>
+<td>herhalen</td>
+<td>De foto komt steeds opnieuw naast en onder elkaar, als tegels.</td>
+</tr>
+<tr>
+<td><strong>blur</strong></td>
+<td>vervaging</td>
+<td>Hoe vaag de rand van de shadow is.</td>
+</tr>
+<tr>
+<td><strong>width</strong></td>
+<td>breedte</td>
+<td>Hoe breed een element is.</td>
+</tr>
+<tr>
+<td><strong>center</strong></td>
+<td>midden</td>
+<td>Iets in het midden zetten. In het Nederlands zeg je ook wel centreren.</td>
+</tr>
+<tr>
+<td><strong>transform</strong></td>
+<td>vervormen</td>
+<td>De property waarmee je een element verschuift of groter maakt.</td>
+</tr>
+<tr>
+<td><strong>styles</strong></td>
+<td>stijlen</td>
+<td>Het tabblad in de DevTools met de CSS van een element.</td>
+</tr>
+<tr>
+<td><strong>computed</strong></td>
+<td>berekend</td>
+<td>Het tabblad in de DevTools met de values die de browser echt gebruikt.</td>
+</tr>
+<tr>
+<td><strong>font-family</strong></td>
+<td>lettertypefamilie</td>
+<td>De property waarmee je een font kiest.</td>
+</tr>
+<tr>
+<td><strong>contrast ratio</strong></td>
+<td>contrastverhouding</td>
+<td>Het getal in de DevTools dat zegt hoe goed je tekst te lezen is.</td>
+</tr>
+<tr>
+<td><strong>rgba</strong> (red, green, blue, alpha)</td>
+<td>rood, groen, blauw, dekking</td>
+<td>Een kleur met een eigen opacity.</td>
+</tr>
+<tr>
+<td><strong>url</strong> (uniform resource locator)</td>
+<td>webadres, path</td>
+<td>Geeft in CSS aan waar je foto staat.</td>
+</tr>
+<tr>
+<td><strong>position</strong></td>
+<td>positie, plek</td>
+<td>Komt voor in <code>background-position</code>: welk deel van de foto zichtbaar blijft.</td>
+</tr>
+<tr>
+<td><strong>linear</strong></td>
+<td>in een rechte lijn</td>
+<td>Komt voor in <code>linear-gradient</code>: een gradient in één richting.</td>
+</tr>
+<tr>
+<td><strong>auto</strong></td>
+<td>automatisch</td>
+<td>De browser verdeelt de lege ruimte zelf.</td>
+</tr>
+<tr>
+<td><strong>translate</strong></td>
+<td>verplaatsen</td>
+<td>Komt voor in <code>translateY(-4px)</code>: het element schuift omhoog.</td>
+</tr>
+<tr>
+<td><strong>scale</strong></td>
+<td>schalen</td>
+<td>Een element groter of kleiner maken.</td>
+</tr>
+</tbody>
+</table>
+    <div class="vorige-volgende"><a class="vorige" href="naslag.html">← Naslag</a><span></span></div>
+  </article>
+</div>
+<script>
+  (function () {
+    var d = document.querySelector('.inhoudsopgave');
+    if (!d) return;
+    var smal = window.matchMedia('(max-width: 860px)');
+    if (smal.matches) d.removeAttribute('open');
+    d.querySelector('summary').addEventListener('click', function (e) { if (!smal.matches) e.preventDefault(); });
+  })();
+</script>
+<footer class="site">Keuzedeel Oriëntatie op applicatieontwikkeling · ROC Midden Nederland</footer>
+</body>
+</html>

@@ -24,5 +24,6 @@ De HTML-pagina's in de mappen `module-1` t/m `module-6` worden daaruit gemaakt. 
 - De `tags` zijn de labels op de startpagina, gescheiden door ` | `. Zet er `html`, `css` of `js` voor om de code kleur te geven, bijvoorbeeld `css padding:`. Zonder taal ervoor wordt het een gewoon label.
 - Een nieuwe pagina begint met een regel als `=== blok-2 | display: flex`.
 - Kaders: `!!! tip "Titel"`, `!!! onthoud`, `!!! let-op`, `!!! klaar`, `!!! opdracht`.
+- Nieuwe vaktermen: een kader `!!! vakterm "Nieuwe vaktermen"` bovenaan de pagina waar de term voor het eerst komt, met een tabel: Vakterm, Vertaling, Uitleg. Zet dezelfde regel ook op de pagina `=== vaktermen | Vaktermen` van die module: in het kader met de belangrijkste termen of in de tabel met andere termen.
 - Uitklapvelden: `??? check "Titel"`, `??? antwoord`, `??? hint`.
 - Een echt voorbeeld dat in de pagina getekend wordt: een codeblok met ```` ```demo titel="..." ````.

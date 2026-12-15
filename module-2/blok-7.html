@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>De menubalk · Module 2 · Webdevelopment</title>
+<title>De navbar · Module 2 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,7 +17,7 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 2</div>
-<div class="module-kop"><h1>Module 2 · Van pagina naar site</h1><p>Je pagina wordt een echte website: drie pagina&#x27;s met een menubalk die naar elkaar linken.</p></div>
+<div class="module-kop"><h1>Module 2 · Van pagina naar site</h1><p>Je pagina wordt een echte website: drie pagina&#x27;s met een navbar die naar elkaar linken.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
@@ -25,26 +25,50 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
 <a href="blok-2.html"><small>2</small>Groeperen met div</a>
-<a href="blok-3.html"><small>3</small>Semantische tags</a>
-<a href="blok-4.html"><small>4</small>id en ankerlinks</a>
+<a href="blok-3.html"><small>3</small>Semantic HTML</a>
+<a href="blok-4.html"><small>4</small>id en anchor links</a>
 <a href="blok-5.html"><small>5</small>Een tweede pagina</a>
-<a href="blok-6.html"><small>6</small>Paden</a>
-<a href="blok-7.html" class="actief"><small>7</small>De menubalk</a>
-<a href="blok-8.html"><small>8</small>Menu opmaken</a>
+<a href="blok-6.html"><small>6</small>Paths</a>
+<a href="blok-7.html" class="actief"><small>7</small>De navbar</a>
+<a href="blok-8.html"><small>8</small>Navbar stylen</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 7</div>
-    <h2 class="paginatitel">De menubalk</h2>
-    <h2>Een menu is een lijstje met links</h2>
+    <h2 class="paginatitel">De navbar</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>navbar</strong> (navigation bar)</td>
+<td>menubalk</td>
+<td>De balk met links naar je pagina's.</td>
+</tr>
+<tr>
+<td><strong>active</strong></td>
+<td>actief</td>
+<td>De naam van de class voor de link van de pagina die nu open is.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Een menu is een lijstje met links</h2>
 <p class="sub">Drie tags die je allemaal al kent, in elkaar gezet.</p>
 <ol>
-<li><strong><code>&lt;nav&gt;</code> zegt: dit is het menu.</strong> De doos eromheen. Hierin zet je je hele menu.</li>
+<li><strong><code>&lt;nav&gt;</code> zegt: dit is het menu.</strong> De container eromheen. Hierin zet je je hele menu.</li>
 <li><strong><code>&lt;ul&gt;</code> is het lijstje.</strong> Precies hetzelfde lijstje als bij je hobby's. In blok 8 haal je de bolletjes weg.</li>
 <li><strong>In elke <code>&lt;li&gt;</code> een <code>&lt;a&gt;</code>.</strong> Elke regel van het lijstje is een link naar een andere pagina van je site.</li>
 </ol>
@@ -59,14 +83,14 @@
 <figure class="demo"><div class="demo-titel">Zonder CSS ziet je menu eruit als een gewoon lijstje met bolletjes. Dat is goed.</div><iframe class="demo-frame" loading="lazy" title="Zonder CSS ziet je menu eruit als een gewoon lijstje met bolletjes. Dat is goed." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hobby&#x27;s&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
 <p class="admonition-title">Op elke pagina plaats je hetzelfde menu.</p>
-<p>Staat het menu op elke pagina anders, dan raakt je bezoeker de weg kwijt. Kopieer daarom de hele <code>&lt;nav&gt;</code> van <code>index.html</code> naar je andere pagina's. Alleen <code>class="actief"</code> verplaats je (zie hieronder).</p>
+<p>Staat het menu op elke pagina anders, dan raakt je bezoeker de weg kwijt. Kopieer daarom de hele <code>&lt;nav&gt;</code> van <code>index.html</code> naar je andere pagina's. Alleen <code>class="active"</code> verplaats je (zie hieronder).</p>
 </div>
 <h2>Laat zien waar je bent</h2>
-<p class="sub">Eén extra class maakt duidelijk welke pagina open is. Het enige verschil tussen de pagina's is waar <code>class="actief"</code> staat. De rest is letterlijk gelijk.</p>
+<p class="sub">Eén extra class maakt duidelijk welke pagina open is. Het enige verschil tussen de pagina's is waar <code>class="active"</code> staat. De rest is letterlijk gelijk.</p>
 <p class="bestandsnaam">index.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">nav</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
-    <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"index.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"actief"</span><span class="p">&gt;</span>Home<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"index.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"active"</span><span class="p">&gt;</span>Home<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
     <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"hobbys.html"</span><span class="p">&gt;</span>Hobby's<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
   <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
 <span class="p">&lt;/</span><span class="nt">nav</span><span class="p">&gt;</span>
@@ -75,16 +99,16 @@
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">nav</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
     <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"index.html"</span><span class="p">&gt;</span>Home<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-    <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"hobbys.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"actief"</span><span class="p">&gt;</span>Hobby's<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"hobbys.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"active"</span><span class="p">&gt;</span>Hobby's<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
   <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
 <span class="p">&lt;/</span><span class="nt">nav</span><span class="p">&gt;</span>
 </code></pre></div>
 <div class="admonition tip">
 <p class="admonition-title">Werkvolgorde</p>
-<p>Kopieer eerst je <code>&lt;nav&gt;</code> naar alle pagina's. Zet daarna op elke pagina <code>class="actief"</code> bij de link naar die pagina zelf. Zo vergeet je niets.</p>
+<p>Kopieer eerst je <code>&lt;nav&gt;</code> naar alle pagina's. Zet daarna op elke pagina <code>class="active"</code> bij de link naar die pagina zelf. Zo vergeet je niets.</p>
 </div>
 <details class="check">
-<summary>Check: de menubalk</summary>
+<summary>Check: de navbar</summary>
 <p><strong>1. Je menu is een <code>&lt;nav&gt;</code> met daarin een <code>&lt;ul&gt;</code>, en elke menuregel is een <code>&lt;li&gt;</code>. Wat zet je binnen elke <code>&lt;li&gt;</code>?</strong></p>
 <ul>
 <li>A. Een <code>&lt;ul&gt;</code></li>
@@ -92,7 +116,7 @@
 <li>C. Een <code>&lt;nav&gt;</code></li>
 <li>D. Een <code>&lt;div&gt;</code></li>
 </ul>
-<p><strong>2. In een menu geef je vaak één link een extra class, bijvoorbeeld <code>class="actief"</code>. Waarom doe je dat?</strong></p>
+<p><strong>2. In een menu geef je vaak één link een extra class, bijvoorbeeld <code>class="active"</code>. Waarom doe je dat?</strong></p>
 <ul>
 <li>A. Anders werkt de link niet</li>
 <li>B. Om te laten zien op welke pagina je bent</li>
@@ -113,14 +137,14 @@
 <li>Maak een derde pagina <code>contact.html</code> en koppel <code>style.css</code>.</li>
 <li>Bouw op <code>index.html</code> een <code>&lt;nav&gt;</code> met een <code>&lt;ul&gt;</code> en drie <code>&lt;li&gt;</code>'s met links.</li>
 <li>Kopieer die hele <code>&lt;nav&gt;</code> naar <code>hobbys.html</code> en <code>contact.html</code>.</li>
-<li>Geef op elke pagina de juiste link de class <code>actief</code>.</li>
+<li>Geef op elke pagina de juiste link de class <code>active</code>.</li>
 <li>Test: klik vanaf elke pagina naar elke andere pagina.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">nav</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
-    <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"index.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"actief"</span><span class="p">&gt;</span>Home<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"index.html"</span> <span class="na">class</span><span class="o">=</span><span class="s">"active"</span><span class="p">&gt;</span>Home<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
   <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
 <span class="p">&lt;/</span><span class="nt">nav</span><span class="p">&gt;</span>
 </code></pre></div>
@@ -130,7 +154,7 @@
 <p>Je kunt vanaf elke pagina naar elke andere pagina klikken en je komt nooit vast te zitten. Het menu ziet er nog uit als een lijstje met bolletjes, dat is goed.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Paden</a><a class="volgende" href="blok-8.html">Blok 8 · Menu opmaken →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Paths</a><a class="volgende" href="blok-8.html">Blok 8 · Navbar stylen →</a></div>
   </article>
 </div>
 <script>

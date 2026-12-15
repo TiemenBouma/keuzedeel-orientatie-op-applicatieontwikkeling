@@ -28,44 +28,83 @@
 <a href="blok-3.html"><small>3</small>Vind en verander</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
 <a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Invoer lezen</a>
+<a href="blok-6.html"><small>6</small>Input lezen</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
-<a href="blok-8.html"><small>8</small>Toeval, tellen en opnieuw</a>
+<a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 1</div>
     <h2 class="paginatitel">Kennismaken</h2>
-    <h2>De Console: hier zie je wat je JavaScript doet</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>JavaScript</strong></td>
+<td>programmeertaal voor websites</td>
+<td>De taal waarmee je pagina reageert op de bezoeker.</td>
+</tr>
+<tr>
+<td><strong>script</strong></td>
+<td>programmaatje</td>
+<td>Een bestand met JavaScript, zoals <code>script.js</code>.</td>
+</tr>
+<tr>
+<td><strong>error</strong></td>
+<td>fout, foutmelding</td>
+<td>Een rode melding in de Console. Je JavaScript stopt daar.</td>
+</tr>
+<tr>
+<td><strong>log</strong></td>
+<td>opschrijven</td>
+<td>Komt voor in <code>console.log</code>: een bericht in de Console zetten.</td>
+</tr>
+<tr>
+<td><strong>defer</strong></td>
+<td>uitstellen</td>
+<td>De browser voert je script pas uit als de hele pagina geladen is.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>De Console: hier zie je wat je JavaScript doet</h2>
 <p class="sub">De Console ken je al uit module 3: daar zag je een rode 404 als een foto niet gevonden werd. Nu gebruik je de Console voor je JavaScript. Hier zie je wat je JavaScript doet, en wat er misgaat.</p>
 <ol>
 <li><strong>Open de DevTools.</strong> Open je pagina met Live Server en druk op F12.</li>
 <li><strong>Klik op Console.</strong> Bovenin staan tabbladen. Console staat naast Elements. Zie je hem niet? Klik op &gt;&gt; om meer tabbladen te zien.</li>
 <li><strong>Lees je berichten.</strong> Wat je met <code>console.log</code> opschrijft, staat hier. Rechts staat in welk bestand en op welke regel.</li>
-<li><strong>Rood is een fout.</strong> Een rode regel betekent: hier stopt je JavaScript. Lees wat er staat en klik rechts op <code>script.js:2</code>. De browser laat dan de regel zien.</li>
+<li><strong>Rood is een error.</strong> Een rode regel betekent: er is een error en hier stopt je JavaScript. Lees wat er staat en klik rechts op <code>script.js:2</code>. De browser laat dan de regel zien.</li>
 <li><strong>Maak hem leeg.</strong> Met het rondje met de streep erdoor, linksboven in de Console, haal je oude berichten weg.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">Zo ziet de Console eruit: een bericht en een rode fout op regel 2</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de Console eruit: een bericht en een rode fout op regel 2" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">Zo ziet de Console eruit: een bericht en een error op regel 2</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de Console eruit: een bericht en een error op regel 2" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 .dt{font-family:Consolas,monospace;font-size:13px;border:1px solid #c9ccd8;border-radius:6px;overflow:hidden;background:#fff}
 .dt .tabs{background:#f1f3f4;border-bottom:1px solid #c9ccd8;padding:5px 8px;font-family:Arial,sans-serif;font-size:12px;color:#5f6368}
 .dt .tabs b{color:#1a73e8;border-bottom:2px solid #1a73e8;padding-bottom:3px;margin:0 8px}
 .dt .r{display:flex;justify-content:space-between;gap:10px;padding:4px 10px;border-bottom:1px solid #eee}
 .dt .r u{color:#5f6368;text-decoration:underline}
-.dt .r.fout{background:#fdeceb;color:#c5221f;border-color:#f6c6c2}
+.dt .r.wrong{background:#fdeceb;color:#c5221f;border-color:#f6c6c2}
 .dt .r.in{color:#1a73e8}
-&lt;/style&gt;&lt;div class=&quot;dt&quot;&gt;&lt;div class=&quot;tabs&quot;&gt;Elements &lt;b&gt;Console&lt;/b&gt; Sources&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;Hallo vanuit script.js!&lt;/span&gt;&lt;u&gt;script.js:1&lt;/u&gt;&lt;/div&gt;&lt;div class=&quot;r fout&quot;&gt;&lt;span&gt;&amp;#9940; Uncaught ReferenceError: consol is not defined&lt;/span&gt;&lt;u&gt;script.js:2&lt;/u&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;/style&gt;&lt;div class=&quot;dt&quot;&gt;&lt;div class=&quot;tabs&quot;&gt;Elements &lt;b&gt;Console&lt;/b&gt; Sources&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;Hallo vanuit script.js!&lt;/span&gt;&lt;u&gt;script.js:1&lt;/u&gt;&lt;/div&gt;&lt;div class=&quot;r wrong&quot;&gt;&lt;span&gt;&amp;#9940; Uncaught ReferenceError: consol is not defined&lt;/span&gt;&lt;u&gt;script.js:2&lt;/u&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Zet hem altijd open</p>
-<p>Werk je met JavaScript, laat dan de Console de hele tijd openstaan. Dan zie je een fout meteen.</p>
+<p>Werk je met JavaScript, laat dan de Console de hele tijd openstaan. Dan zie je een error meteen.</p>
 </div>
 <div class="admonition let-op">
-<p class="admonition-title">Typfout = fout</p>
-<p><code>consol</code> in plaats van <code>console</code> is al genoeg voor een rode melding. JavaScript let op elke letter, ook op hoofdletters.</p>
+<p class="admonition-title">Typfout = error</p>
+<p><code>consol</code> in plaats van <code>console</code> is al genoeg voor een error. JavaScript let op elke letter, ook op hoofdletters.</p>
 </div>
 <h2>Wat is JavaScript?</h2>
 <p class="sub">HTML en CSS maken je pagina. JavaScript laat hem reageren.</p>
@@ -76,15 +115,15 @@
 </ol>
 <figure class="demo"><div class="demo-titel">Dezelfde knop met HTML, met CSS en met JavaScript. Klik maar op de derde.</div><iframe class="demo-frame" loading="lazy" title="Dezelfde knop met HTML, met CSS en met JavaScript. Klik maar op de derde." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
-.kaart{background:#E8EAF6;border-radius:10px;padding:14px 16px}
-.kaart h2{margin:0 0 6px;font-size:19px}.kaart p{margin:6px 0}
+.card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
 button{padding:7px 14px;border:0;border-radius:6px;background:#2965F1;color:#fff;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
 button.donkerknop{background:#1B1F3B}
 input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radius:5px}
-.rij{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #melding{font-weight:bold;min-height:20px}
-.goed{color:#1E8E4E}.fout{color:#E44D26}
-.verborgen{display:none}
+.correct{color:#1E8E4E}.wrong{color:#E44D26}
+.hidden{display:none}
 small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
@@ -101,7 +140,7 @@ small{color:#5b6075}
 <p class="sub">Net als <code>style.css</code> koppel je <code>script.js</code> in de <code>&lt;head&gt;</code>.</p>
 <ol>
 <li><strong>Maak <code>script.js</code>.</strong> Maak in dezelfde map als <code>spel.html</code> een nieuw bestand <code>script.js</code>.</li>
-<li><strong>Koppel het in de <code>&lt;head&gt;</code>.</strong> Zet in de <code>&lt;head&gt;</code> van <code>spel.html</code> een script-regel met <code>src="script.js"</code>. Vergeet de sluittag <code>&lt;/script&gt;</code> niet.</li>
+<li><strong>Koppel het in de <code>&lt;head&gt;</code>.</strong> Zet in de <code>&lt;head&gt;</code> van <code>spel.html</code> een script-tag met <code>src="script.js"</code>. Vergeet de closing tag <code>&lt;/script&gt;</code> niet.</li>
 <li><strong><code>defer</code> betekent: wacht even.</strong> Met <code>defer</code> voert de browser je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn.</li>
 </ol>
 <p class="bestandsnaam">spel.html</p>
@@ -119,7 +158,7 @@ small{color:#5b6075}
 .dt .tabs b{color:#1a73e8;border-bottom:2px solid #1a73e8;padding-bottom:3px;margin:0 8px}
 .dt .r{display:flex;justify-content:space-between;gap:10px;padding:4px 10px;border-bottom:1px solid #eee}
 .dt .r u{color:#5f6368;text-decoration:underline}
-.dt .r.fout{background:#fdeceb;color:#c5221f;border-color:#f6c6c2}
+.dt .r.wrong{background:#fdeceb;color:#c5221f;border-color:#f6c6c2}
 .dt .r.in{color:#1a73e8}
 &lt;/style&gt;&lt;div class=&quot;dt&quot;&gt;&lt;div class=&quot;tabs&quot;&gt;Elements &lt;b&gt;Console&lt;/b&gt; Sources&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;Hallo vanuit script.js!&lt;/span&gt;&lt;u&gt;script.js:1&lt;/u&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
@@ -137,15 +176,15 @@ small{color:#5b6075}
 </ul>
 <p><strong>2. Je kijkt in de DevTools bij de Console en ziet een rode regel. Wat betekent dat?</strong></p>
 <ul>
-<li>A. Er zit een fout in je JavaScript</li>
+<li>A. Er is een error in je JavaScript</li>
 <li>B. Je bericht van <code>console.log</code></li>
 <li>C. Je CSS is niet goed</li>
 <li>D. Je pagina is helemaal klaar</li>
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – In de <code>&lt;head&gt;</code> van je HTML-bestand.</strong> Net als de link naar <code>style.css</code> staat de script-regel in de <code>&lt;head&gt;</code>. Door <code>defer</code> wacht de browser tot de hele pagina klaar is. In <code>style.css</code> en <code>script.js</code> zelf hoort geen HTML, en achter <code>&lt;/html&gt;</code> mag niets meer staan.</p>
-<p><strong>2. A – Er zit een fout in je JavaScript.</strong> Rood betekent een fout: daar stopt je JavaScript. Een gewoon bericht van <code>console.log</code> is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).</p>
+<p><strong>1. B – In de <code>&lt;head&gt;</code> van je HTML-bestand.</strong> Net als de link naar <code>style.css</code> staat de script-tag in de <code>&lt;head&gt;</code>. Door <code>defer</code> wacht de browser tot de hele pagina klaar is. In <code>style.css</code> en <code>script.js</code> zelf hoort geen HTML, en achter <code>&lt;/html&gt;</code> mag niets meer staan.</p>
+<p><strong>2. A – Er is een error in je JavaScript.</strong> Rood betekent een error: daar stopt je JavaScript. Een gewoon bericht van <code>console.log</code> is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -155,7 +194,7 @@ small{color:#5b6075}
 <li>Maak in Documenten een map <code>module5-jouwnaam</code>. Maak daarin de mappen <code>opdracht-1</code> tot en met <code>opdracht-8</code> en de map <code>eindopdracht</code>.</li>
 <li>Kopieer alle bestanden en mappen uit de map <code>eindopdracht</code> van module 4 naar <code>opdracht-1</code>.</li>
 <li>Maak een kopie van <code>contact.html</code> en noem die <code>spel.html</code>. Haal alles uit de <code>&lt;main&gt;</code> weg en zet er een <code>&lt;h2&gt;</code> met de tekst Raad het getal in.</li>
-<li>Zet in het menu van al je pagina's een link Spel naar <code>spel.html</code>. Op <code>spel.html</code> krijgt die link de class <code>actief</code>.</li>
+<li>Zet in het menu van al je pagina's een link Spel naar <code>spel.html</code>. Op <code>spel.html</code> krijgt die link de class <code>active</code>.</li>
 <li>Maak een bestand <code>script.js</code> naast <code>style.css</code>. Koppel het in de <code>&lt;head&gt;</code> van <code>spel.html</code>, met <code>defer</code>.</li>
 <li>Zet in <code>script.js</code> een <code>console.log</code> met een eigen bericht. Open <code>spel.html</code> met Live Server, druk op F12 en kijk in de Console.</li>
 </ol>
@@ -168,7 +207,7 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Klaar als...</p>
-<p>Op elke pagina staat Spel in het menu. Op <code>spel.html</code> staat je kop, en in de Console staat jouw bericht. Er staan geen rode fouten.</p>
+<p>Op elke pagina staat Spel in het menu. Op <code>spel.html</code> staat je heading, en in de Console staat jouw bericht. Er staan geen rode errors.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="index.html">← Start</a><a class="volgende" href="blok-2.html">Blok 2 · Variabelen →</a></div>

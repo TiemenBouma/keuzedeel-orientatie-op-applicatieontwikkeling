@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Werkt het niet? · Module 1 · Webdevelopment</title>
+<title>Debugging: werkt het niet? · Module 1 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -25,30 +25,49 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
-<a href="blok-3.html"><small>3</small>Het skelet</a>
-<a href="blok-4.html"><small>4</small>Koppen en lijstjes</a>
-<a href="blok-5.html"><small>5</small>Links en plaatjes</a>
+<a href="blok-3.html"><small>3</small>De boilerplate</a>
+<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
 <a href="blok-8.html"><small>8</small>Kleur en tekst</a>
-<a href="blok-9.html"><small>9</small>Boxmodel</a>
+<a href="blok-9.html"><small>9</small>Box model</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html" class="actief">Werkt het niet?</a>
+<a href="werkt-het-niet.html" class="actief">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     
-    <h2 class="paginatitel">Werkt het niet?</h2>
-    <p class="sub">Werkt je pagina niet zoals je wilt? Bijna altijd komt het door een van deze zes fouten.</p>
+    <h2 class="paginatitel">Debugging: werkt het niet?</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vakterm</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>debugging</strong></td>
+<td>fouten zoeken en oplossen</td>
+<td>Uitzoeken waarom je code niet werkt en de fout oplossen.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="sub">Werkt je pagina niet zoals je wilt? Dan ga je debuggen: je zoekt de fout en lost hem op. Bijna altijd komt het door een van deze zes fouten.</p>
 <ol>
 <li><strong>Heb je opgeslagen?</strong> Ctrl + S. Zonder opslaan verandert er niets in de browser.</li>
 <li><strong>Klopt de bestandsnaam?</strong> <code>style.css</code> met kleine letters en zonder spaties. Op een echte website online is <code>Style.CSS</code> (met hoofdletters) een ander bestand dan <code>style.css</code>. Op je eigen laptop werkt het soms toch, maar zet je je site later online, dan gaat het mis. Gebruik daarom altijd kleine letters.</li>
 <li><strong>Staan de bestanden in dezelfde map?</strong> <code>index.html</code>, <code>style.css</code> en je foto horen in dezelfde opdrachtmap.</li>
-<li><strong>Is de sluittag er?</strong> Kijk of elke <code>&lt;tag&gt;</code> ook een <code>&lt;/tag&gt;</code> heeft.</li>
-<li><strong>Puntkomma vergeten in je CSS?</strong> Zet achter elke waarde een puntkomma, bijvoorbeeld <code>color: blue;</code>. Achter een selector zoals <code>h1 {</code> komt geen puntkomma.</li>
+<li><strong>Is de closing tag er?</strong> Kijk of elke <code>&lt;tag&gt;</code> ook een <code>&lt;/tag&gt;</code> heeft.</li>
+<li><strong>Puntkomma vergeten in je CSS?</strong> Zet achter elke value een puntkomma, bijvoorbeeld <code>color: blue;</code>. Achter een selector zoals <code>h1 {</code> komt geen puntkomma.</li>
 <li><strong>Zie je je foto niet, maar alleen je alt-tekst?</strong> Windows verbergt vaak het laatste stukje van een bestandsnaam: de extensie, zoals <code>.jpg</code> of <code>.png</code>. Je foto heet dan misschien <code>foto.jpeg</code>, <code>foto.png</code> of zelfs <code>foto.jpg.jpg</code>, terwijl je in je HTML <code>foto.jpg</code> hebt getypt. Zet de extensies aan in de Verkenner: in Windows 11 bij <strong>Weergave &gt; Weergeven &gt; Bestandsnaamextensies</strong>, in Windows 10 bij het tabblad <strong>Beeld</strong> en dan <strong>Bestandsnaamextensies</strong>. Dan zie je hoe je bestand echt heet.</li>
 </ol>
 <div class="admonition tip">

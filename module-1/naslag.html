@@ -25,18 +25,18 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
-<a href="blok-3.html"><small>3</small>Het skelet</a>
-<a href="blok-4.html"><small>4</small>Koppen en lijstjes</a>
-<a href="blok-5.html"><small>5</small>Links en plaatjes</a>
+<a href="blok-3.html"><small>3</small>De boilerplate</a>
+<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
 <a href="blok-8.html"><small>8</small>Kleur en tekst</a>
-<a href="blok-9.html"><small>9</small>Boxmodel</a>
+<a href="blok-9.html"><small>9</small>Box model</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html" class="actief">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
@@ -45,8 +45,8 @@
     <h2>HTML</h2>
 <p class="sub">Alles van module 1 op een rij. Kijk hier eerst als je iets kwijt bent.</p>
 <p class="bestandsnaam">De tags die je nu kent</p>
-<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Grote kop<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
-<span class="p">&lt;</span><span class="nt">h2</span><span class="p">&gt;</span>Kopje daaronder<span class="p">&lt;/</span><span class="nt">h2</span><span class="p">&gt;</span>
+<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Grote heading<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">h2</span><span class="p">&gt;</span>Kleinere heading<span class="p">&lt;/</span><span class="nt">h2</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Een alinea tekst<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;</span>Regel met bolletje<span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
@@ -69,10 +69,10 @@
 </code></pre></div>
 <div class="admonition onthoud">
 <p class="admonition-title">Onthoud</p>
-<p>Openen en sluiten hoort bij elkaar: <code>&lt;p&gt; ... &lt;/p&gt;</code>. Een paar tags sluit je niet, want ze hebben geen sluittag: <code>&lt;img&gt;</code>, <code>&lt;link&gt;</code> en <code>&lt;meta&gt;</code>. Typ het skelet met ! en dan Tab.</p>
+<p>Openen en sluiten hoort bij elkaar: <code>&lt;p&gt; ... &lt;/p&gt;</code>. Een paar tags sluit je niet, want ze hebben geen closing tag: <code>&lt;img&gt;</code>, <code>&lt;link&gt;</code> en <code>&lt;meta&gt;</code>. Typ de boilerplate met ! en dan Tab.</p>
 </div>
 <h2>CSS</h2>
-<p class="bestandsnaam">Eigenschappen die je kent</p>
+<p class="bestandsnaam">Properties die je kent</p>
 <div class="code"><pre><span></span><code><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="nt">navy</span><span class="o">;</span>
 <span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">2965F1</span><span class="o">;</span>
 <span class="nt">font-family</span><span class="o">:</span><span class="w"> </span><span class="nt">Arial</span><span class="o">;</span>
@@ -90,25 +90,25 @@
 <span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="kc">lightblue</span><span class="p">;</span>
 <span class="w">  </span><span class="k">font-family</span><span class="p">:</span><span class="w"> </span><span class="n">Arial</span><span class="p">;</span>
 <span class="p">}</span>
-<span class="p">.</span><span class="nc">kop</span><span class="w"> </span><span class="p">{</span>
+<span class="p">.</span><span class="nc">heading</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">white</span><span class="p">;</span>
 <span class="w">  </span><span class="k">text-align</span><span class="p">:</span><span class="w"> </span><span class="kc">center</span><span class="p">;</span>
 <span class="p">}</span>
-<span class="p">.</span><span class="nc">knop</span><span class="w"> </span><span class="p">{</span>
+<span class="p">.</span><span class="nc">button</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">inline-block</span><span class="p">;</span>
 <span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span><span class="kt">px</span><span class="w"> </span><span class="mi">24</span><span class="kt">px</span><span class="p">;</span>
 <span class="w">  </span><span class="k">border-radius</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition onthoud">
-<p class="admonition-title">De vorm van elke regel</p>
-<p><code>selector { eigenschap: waarde; }</code> Een dubbele punt tussen eigenschap en waarde, en een puntkomma erachter.</p>
+<p class="admonition-title">De vorm van elke rule</p>
+<p><code>selector { property: value; }</code> Een dubbele punt tussen property en value, en een puntkomma erachter.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Koppelen aan je HTML</p>
 <p>Zet <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> in de <code>&lt;head&gt;</code>, en houd beide bestanden in dezelfde map.</p>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Werkt het niet?</a><a class="volgende" href="woordenlijst.html">Woordenlijst →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Debugging: werkt het niet?</a><a class="volgende" href="vaktermen.html">Vaktermen →</a></div>
   </article>
 </div>
 <script>

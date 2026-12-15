@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Het skelet · Module 1 · Webdevelopment</title>
+<title>De boilerplate · Module 1 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -25,24 +25,58 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
-<a href="blok-3.html" class="actief"><small>3</small>Het skelet</a>
-<a href="blok-4.html"><small>4</small>Koppen en lijstjes</a>
-<a href="blok-5.html"><small>5</small>Links en plaatjes</a>
+<a href="blok-3.html" class="actief"><small>3</small>De boilerplate</a>
+<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
 <a href="blok-8.html"><small>8</small>Kleur en tekst</a>
-<a href="blok-9.html"><small>9</small>Boxmodel</a>
+<a href="blok-9.html"><small>9</small>Box model</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 3</div>
-    <h2 class="paginatitel">Het skelet</h2>
-    <h2>Elke pagina heeft een vast skelet</h2>
+    <h2 class="paginatitel">De boilerplate</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>boilerplate</strong></td>
+<td>vaste basiscode</td>
+<td>De standaardcode waarmee elke HTML-pagina begint.</td>
+</tr>
+<tr>
+<td><strong>head</strong></td>
+<td>hoofd</td>
+<td>Het deel met informatie over de pagina. De bezoeker ziet dit niet.</td>
+</tr>
+<tr>
+<td><strong>body</strong></td>
+<td>lichaam</td>
+<td>Het deel met alles wat de bezoeker wel ziet.</td>
+</tr>
+<tr>
+<td><strong>title</strong></td>
+<td>titel</td>
+<td>De tekst in het tabblad van je browser.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Elke pagina heeft dezelfde boilerplate</h2>
 <p class="sub">Deze onderdelen staan op elke website ter wereld.</p>
 <div class="code"><pre><span></span><code><span class="cp">&lt;!DOCTYPE html&gt;</span>
 <span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">"nl"</span><span class="p">&gt;</span>
@@ -82,8 +116,8 @@
 </tbody>
 </table>
 <div class="admonition onthoud">
-<p class="admonition-title">Het skelet in één keer typen</p>
-<p>Typ in een leeg <code>.html</code>-bestand een uitroepteken (<code>!</code>) en druk op Tab. Het hele skelet verschijnt vanzelf.</p>
+<p class="admonition-title">De boilerplate in één keer typen</p>
+<p>Typ in een leeg <code>.html</code>-bestand een uitroepteken (<code>!</code>) en druk op Tab. De hele boilerplate verschijnt vanzelf.</p>
 </div>
 <h2>Head of body: waar hoort het?</h2>
 <p class="sub">Het verschil zie je meteen in de browser.</p>
@@ -97,7 +131,7 @@
 <tbody>
 <tr>
 <td>De titel van het tabblad. In blok 6 zet je hier ook de koppeling naar je CSS-bestand.</td>
-<td>Al je tekst, koppen, lijstjes, links en plaatjes.</td>
+<td>Al je tekst, headings, lijstjes, links en images.</td>
 </tr>
 <tr>
 <td><code>&lt;title&gt;Sam Jansen&lt;/title&gt;</code></td>
@@ -109,7 +143,7 @@
 &lt;div class=&quot;tab&quot;&gt;Sam Jansen&lt;/div&gt; &lt;small&gt;← dit is de &amp;lt;title&amp;gt; uit de head&lt;/small&gt;
 &lt;div class=&quot;pagina&quot;&gt;&lt;h1 style=&quot;margin:0&quot;&gt;Sam Jansen&lt;/h1&gt;&lt;small&gt;↑ dit is de &amp;lt;h1&amp;gt; uit de body&lt;/small&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <details class="check">
-<summary>Check: het skelet</summary>
+<summary>Check: de boilerplate</summary>
 <p><strong>1. Waar zet je de tekst die de bezoeker moet zien?</strong></p>
 <ul>
 <li>A. In de <code>&lt;head&gt;</code></li>
@@ -117,7 +151,7 @@
 <li>C. In de <code>&lt;title&gt;</code></li>
 <li>D. In de <code>&lt;meta&gt;</code></li>
 </ul>
-<p><strong>2. Je hebt in VS Code een leeg bestand <code>index.html</code>. Wat typ je om in één keer het HTML-skelet (de basiscode van een pagina) te krijgen?</strong></p>
+<p><strong>2. Je hebt in VS Code een leeg bestand <code>index.html</code>. Wat typ je om in één keer de HTML-boilerplate (de basiscode van een pagina) te krijgen?</strong></p>
 <ul>
 <li>A. <code>?</code> en Tab</li>
 <li>B. <code>!</code> en Tab</li>
@@ -131,7 +165,7 @@
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">3. Zet je pagina netjes in het skelet</p>
+<p class="admonition-title">3. Zet je pagina netjes in de boilerplate</p>
 <p class="meta">Ongeveer 5 minuten · Je werkt in: <code>opdracht-3</code></p>
 <ol>
 <li>Maak in je map <code>opdracht-3</code> een leeg bestand <code>index.html</code>.</li>
@@ -161,7 +195,7 @@
 <p>In het tabblad van je browser staat jouw naam. Op de pagina zelf staat je tekst.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · Tags</a><a class="volgende" href="blok-4.html">Blok 4 · Koppen en lijstjes →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · Tags</a><a class="volgende" href="blok-4.html">Blok 4 · Headings en lijstjes →</a></div>
   </article>
 </div>
 <script>

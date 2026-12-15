@@ -25,30 +25,74 @@
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html" class="actief"><small>2</small>Tags</a>
-<a href="blok-3.html"><small>3</small>Het skelet</a>
-<a href="blok-4.html"><small>4</small>Koppen en lijstjes</a>
-<a href="blok-5.html"><small>5</small>Links en plaatjes</a>
+<a href="blok-3.html"><small>3</small>De boilerplate</a>
+<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
 <a href="blok-8.html"><small>8</small>Kleur en tekst</a>
-<a href="blok-9.html"><small>9</small>Boxmodel</a>
+<a href="blok-9.html"><small>9</small>Box model</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 2</div>
     <h2 class="paginatitel">Tags</h2>
-    <h2>HTML werkt met tags</h2>
-<p class="sub">Met een tag vertel je de browser wat voor soort tekst het is, bijvoorbeeld een kop, een alinea of een lijstje.</p>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>tag</strong></td>
+<td>label</td>
+<td>Een stukje HTML tussen <code>&lt;</code> en <code>&gt;</code>, zoals <code>&lt;h1&gt;</code>.</td>
+</tr>
+<tr>
+<td><strong>opening tag</strong></td>
+<td>openingslabel, begin</td>
+<td>De tag waarmee een element begint, zoals <code>&lt;h1&gt;</code>.</td>
+</tr>
+<tr>
+<td><strong>closing tag</strong></td>
+<td>sluitlabel, einde</td>
+<td>De tag waarmee een element eindigt, met een <code>/</code> erin, zoals <code>&lt;/h1&gt;</code>.</td>
+</tr>
+<tr>
+<td><strong>element</strong></td>
+<td>onderdeel</td>
+<td>Een opening tag, de inhoud en een closing tag samen.</td>
+</tr>
+<tr>
+<td><strong>heading</strong> (<code>&lt;h1&gt;</code> tot en met <code>&lt;h6&gt;</code>)</td>
+<td>kop, titel</td>
+<td>Een titel boven je pagina of boven een stukje tekst.</td>
+</tr>
+<tr>
+<td><strong>paragraph</strong> (<code>&lt;p&gt;</code>)</td>
+<td>alinea</td>
+<td>Een stukje gewone tekst.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>HTML werkt met tags</h2>
+<p class="sub">Met een tag vertel je de browser wat voor soort tekst het is, bijvoorbeeld een heading, een alinea of een lijstje.</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Sam Jansen<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
 </code></pre></div>
 <ol>
 <li><strong>Elke tag staat tussen punthaken.</strong> <code>&lt;</code> typ je met Shift + komma, <code>&gt;</code> met Shift + punt.</li>
-<li><strong>Openen en sluiten hoort bij elkaar.</strong> De sluittag is dezelfde tag, met een <code>/</code> direct na de <code>&lt;</code>. Dus <code>&lt;h1&gt;</code> wordt <code>&lt;/h1&gt;</code>.</li>
+<li><strong>Openen en sluiten hoort bij elkaar.</strong> De closing tag is dezelfde tag, met een <code>/</code> direct na de <code>&lt;</code>. Dus <code>&lt;h1&gt;</code> wordt <code>&lt;/h1&gt;</code>.</li>
 <li><strong>Wat ertussen staat, zie je op de pagina.</strong> De tags zelf zie je niet in de browser.</li>
 </ol>
 <h2>Drie tags om mee te beginnen</h2>
@@ -63,7 +107,7 @@
 <tbody>
 <tr>
 <td><code>&lt;h1&gt;</code></td>
-<td>Een grote kop. Gebruik je één keer, voor je naam bovenaan.</td>
+<td>Een grote heading. Gebruik je één keer, voor je naam bovenaan.</td>
 <td><code>&lt;h1&gt;Sam Jansen&lt;/h1&gt;</code></td>
 </tr>
 <tr>
@@ -73,7 +117,7 @@
 </tr>
 <tr>
 <td><code>&lt;h2&gt;</code></td>
-<td>Een kleinere kop, voor een kopje boven een stukje tekst.</td>
+<td>Een kleinere heading, voor boven een stukje tekst.</td>
 <td><code>&lt;h2&gt;Mijn hobby's&lt;/h2&gt;</code></td>
 </tr>
 </tbody>
@@ -95,7 +139,7 @@
 <li>C. <code>/h1</code></li>
 <li>D. <code>&lt;stop&gt;</code></li>
 </ul>
-<p><strong>2. De titel bovenaan je pagina staat in een <code>&lt;h1&gt;</code>. Welke tag gebruik je voor een kopje daaronder?</strong></p>
+<p><strong>2. De titel bovenaan je pagina staat in een <code>&lt;h1&gt;</code>. Welke tag gebruik je voor een heading daaronder?</strong></p>
 <ul>
 <li>A. <code>&lt;p&gt;</code></li>
 <li>B. <code>&lt;h2&gt;</code></li>
@@ -104,8 +148,8 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. A – <code>&lt;/h1&gt;</code>.</strong> De sluittag is dezelfde tag als de openingstag, maar met een schuine streep erin.</p>
-<p><strong>2. B – <code>&lt;h2&gt;</code>.</strong> <code>&lt;h1&gt;</code> is de grootste kop en gebruik je één keer, bovenaan. Daaronder gebruik je <code>&lt;h2&gt;</code>. <code>&lt;h6&gt;</code> bestaat wel, maar is de kleinste. <code>&lt;kop&gt;</code> bestaat niet.</p>
+<p><strong>1. A – <code>&lt;/h1&gt;</code>.</strong> De closing tag is dezelfde tag als de opening tag, maar met een schuine streep erin.</p>
+<p><strong>2. B – <code>&lt;h2&gt;</code>.</strong> <code>&lt;h1&gt;</code> is de grootste heading en gebruik je één keer, bovenaan. Daaronder gebruik je <code>&lt;h2&gt;</code>. <code>&lt;h6&gt;</code> bestaat wel, maar is de kleinste. <code>&lt;kop&gt;</code> bestaat niet.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -132,7 +176,7 @@
 <p>Je ziet je naam groot en dik. Daaronder staan twee stukjes gewone tekst.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Aan de slag</a><a class="volgende" href="blok-3.html">Blok 3 · Het skelet →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Aan de slag</a><a class="volgende" href="blok-3.html">Blok 3 · De boilerplate →</a></div>
   </article>
 </div>
 <script>

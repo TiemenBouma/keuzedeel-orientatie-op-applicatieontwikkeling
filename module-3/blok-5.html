@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Achtergrondfoto · Module 3 · Webdevelopment</title>
+<title>Background image · Module 3 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,35 +17,64 @@
   </div>
 </header>
 <div class="kruimel"><a href="../index.html">Modules</a> › Module 3</div>
-<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: lettertypes, kleuren, achtergronden en beweging.</p></div>
+<div class="module-kop"><h1>Module 3 · Meer CSS</h1><p>Je mini-site gaat eruitzien als een echte website: fonts, kleuren, achtergronden en beweging.</p></div>
 <div class="layout">
   <aside>
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
-<a href="blok-2.html"><small>2</small>Lettertypes</a>
+<a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
-<a href="blok-5.html" class="actief"><small>5</small>Achtergrondfoto</a>
-<a href="blok-6.html"><small>6</small>Verloop en schaduw</a>
+<a href="blok-5.html" class="actief"><small>5</small>Background image</a>
+<a href="blok-6.html"><small>6</small>Gradient en shadow</a>
 <a href="blok-7.html"><small>7</small>Breedte en centreren</a>
-<a href="blok-8.html"><small>8</small>Hover en overgang</a>
+<a href="blok-8.html"><small>8</small>Hover en transition</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
-<a href="werkt-het-niet.html">Werkt het niet?</a>
+<a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
 <a href="naslag.html">Naslag</a>
-<a href="woordenlijst.html">Woordenlijst</a></nav>
+<a href="vaktermen.html">Vaktermen</a></nav>
     </details>
   </aside>
   <article>
     <div class="bloklabel">BLOK 5</div>
-    <h2 class="paginatitel">Achtergrondfoto</h2>
-    <h2>Een foto als achtergrond</h2>
-<p class="sub">Met <code>background-image</code> zet je een plaatje achter je tekst.</p>
+    <h2 class="paginatitel">Background image</h2>
+    <div class="admonition vakterm">
+<p class="admonition-title">Nieuwe vaktermen</p>
+<table>
+<thead>
+<tr>
+<th>Vakterm</th>
+<th>Vertaling</th>
+<th>Uitleg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>background image</strong></td>
+<td>achtergrondafbeelding</td>
+<td>Een foto achter de inhoud van een element.</td>
+</tr>
+<tr>
+<td><strong>cover</strong></td>
+<td>bedekken</td>
+<td>De foto vult het hele vlak.</td>
+</tr>
+<tr>
+<td><strong>repeat</strong></td>
+<td>herhalen</td>
+<td>De foto komt steeds opnieuw naast en onder elkaar, als tegels.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Een foto als achtergrond</h2>
+<p class="sub">Met <code>background-image</code> zet je een image achter je tekst.</p>
 <ol>
-<li><strong><code>background-image: url()</code>.</strong> Tussen de haakjes staat het pad naar je foto, tussen aanhalingstekens.</li>
-<li><strong>Het pad begint bij <code>style.css</code>.</strong> De browser zoekt vanaf je CSS-bestand. <code>style.css</code> staat naast <code>images</code>, dus: <code>images/header.jpg</code>.</li>
+<li><strong><code>background-image: url()</code>.</strong> Tussen de haakjes staat het path naar je foto, tussen aanhalingstekens.</li>
+<li><strong>Het path begint bij <code>style.css</code>.</strong> De browser zoekt vanaf je CSS-bestand. <code>style.css</code> staat naast <code>images</code>, dus: <code>images/header.jpg</code>.</li>
 <li><strong>Je tekst staat erbovenop.</strong> De foto ligt achter alles wat in het element staat. Je <code>&lt;h1&gt;</code> staat er gewoon overheen.</li>
 </ol>
 <div class="code"><pre><span></span><code>opdracht-5/
@@ -63,11 +92,11 @@
 <p>Een <code>&lt;img&gt;</code> is inhoud: een foto die bij je verhaal hoort. Een achtergrond is versiering. Daar zet je tekst overheen, en hij staat in je CSS.</p>
 </div>
 <h2>De foto netjes laten passen</h2>
-<p class="sub">Zonder extra regels herhaalt de foto zich als tegels, of zie je maar een stukje.</p>
+<p class="sub">Zonder extra declarations herhaalt de foto zich als tegels, of zie je maar een stukje.</p>
 <table>
 <thead>
 <tr>
-<th>Regel</th>
+<th>Declaration</th>
 <th>Wat doet het?</th>
 </tr>
 </thead>
@@ -82,11 +111,11 @@
 </tr>
 <tr>
 <td><code>background-repeat: no-repeat</code></td>
-<td>Zonder deze regel herhaalt de browser een foto die kleiner is dan het vlak, als tegels naast en onder elkaar.</td>
+<td>Zonder deze declaration herhaalt de browser een foto die kleiner is dan het vlak, als tegels naast en onder elkaar.</td>
 </tr>
 <tr>
 <td><code>background-color</code></td>
-<td>Kleur als reserve. Laadt de foto niet, dan zie je deze kleur. Kies er een die past.</td>
+<td>Kleur als fallback. Laadt de foto niet, dan zie je deze kleur. Kies er een die past.</td>
 </tr>
 </tbody>
 </table>
@@ -100,10 +129,10 @@
 </code></pre></div>
 <div class="admonition tip">
 <p class="admonition-title">Is je tekst slecht te lezen?</p>
-<p>Kies een rustige foto en maak je tekst wit. In blok 6 leer je een donker laagje over de foto te leggen.</p>
+<p>Kies een rustige foto en maak je tekst wit. In blok 6 leer je een donkere overlay over de foto te leggen.</p>
 </div>
 <details class="check">
-<summary>Check: achtergrondfoto</summary>
+<summary>Check: background image</summary>
 <p><strong>1. Je wilt in <code>style.css</code> de foto <code>header.jpg</code> als achtergrond gebruiken. De foto staat in de map <code>images</code>, en die map staat naast <code>style.css</code>. Welke code is goed?</strong></p>
 <ul>
 <li>A. <code>url("header.jpg")</code></li>
@@ -111,7 +140,7 @@
 <li>C. <code>url("../header.jpg")</code></li>
 <li>D. <code>src("images/header.jpg")</code></li>
 </ul>
-<p><strong>2. Een element heeft een achtergrondfoto. Met welke regel vult de foto het hele vlak, zonder lege plekken?</strong></p>
+<p><strong>2. Een element heeft een background image. Met welke declaration vult de foto het hele vlak, zonder lege plekken?</strong></p>
 <ul>
 <li>A. <code>background-size: cover;</code></li>
 <li>B. <code>background-repeat: repeat;</code></li>
@@ -120,7 +149,7 @@
 </ul>
 <details class="antwoord">
 <summary>Bekijk de antwoorden</summary>
-<p><strong>1. B – <code>url("images/header.jpg")</code>.</strong> Het pad begint bij <code>style.css</code>. Vanaf daar ga je de map <code>images</code> in. <code>src</code> gebruik je bij <code>&lt;img&gt;</code>, niet in je CSS.</p>
+<p><strong>1. B – <code>url("images/header.jpg")</code>.</strong> Het path begint bij <code>style.css</code>. Vanaf daar ga je de map <code>images</code> in. <code>src</code> gebruik je bij <code>&lt;img&gt;</code>, niet in je CSS.</p>
 <p><strong>2. A – <code>background-size: cover;</code></strong> <code>cover</code> maakt de foto zo groot dat het hele vlak bedekt is. <code>repeat</code> zet hem juist als tegels naast elkaar, en <code>cover</code> is geen kleur.</p>
 </details>
 </details>
@@ -130,14 +159,14 @@
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-4</code> naar <code>opdracht-5</code>.</li>
 <li>Zet een brede foto in <code>images</code>, bijvoorbeeld van unsplash.com. Noem hem <code>header.jpg</code>.</li>
-<li>Geef je <code>&lt;header&gt;</code> een <code>background-image</code> met het pad naar die foto.</li>
+<li>Geef je <code>&lt;header&gt;</code> een <code>background-image</code> met het path naar die foto.</li>
 <li>Voeg <code>background-size: cover</code> en <code>background-position: center</code> toe.</li>
 <li>Geef je <code>&lt;header&gt;</code> <code>padding: 60px 20px</code>, zodat de foto ruimte krijgt.</li>
 <li>Zie je geen foto? Kijk met F12 in de Console naar een rode 404.</li>
 </ol>
 <details class="hint">
 <summary>Codehint (niet het antwoord)</summary>
-<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">kaart</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-image</span><span class="p">:</span><span class="w"> </span><span class="nb">url</span><span class="p">(</span><span class="s2">"images/patroon.png"</span><span class="p">);</span>
 <span class="w">  </span><span class="k">background-size</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
 <span class="p">}</span>
@@ -148,7 +177,7 @@
 <p>Achter je naam bovenaan staat een foto die het hele vlak vult, op alle drie je pagina's.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Kleuren</a><a class="volgende" href="blok-6.html">Blok 6 · Verloop en schaduw →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Kleuren</a><a class="volgende" href="blok-6.html">Blok 6 · Gradient en shadow →</a></div>
   </article>
 </div>
 <script>

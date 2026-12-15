@@ -29,7 +29,7 @@ Daarna schrijf je een document met eisen. Daarin laat je je opdrachtgever weten 
 Je opdrachtgever leest je document en keurt het goed of af. Is het goedgekeurd? Dan ga je naar stap 2. Is het afgekeurd? Dan hoor je waarom. Je past je document aan en levert het opnieuw in.
 
 !!! let-op "Denk aan de eisen voor je website"
-    Je website moet ook voldoen aan de eisen op de pagina **De eisen**. Zorg dat de eisen in je document daarbij passen. Er moet bijvoorbeeld altijd een invoerveld met een knop in je website zitten.
+    Je website moet ook voldoen aan de eisen op de pagina **De eisen**. Zorg dat de eisen in je document daarbij passen. Er moet bijvoorbeeld altijd een input met een knop in je website zitten.
 
 ### Stap 2. Maak je website en laat hem zien (opdracht 2)
 
@@ -76,17 +76,17 @@ Hier staan alle eisen voor opdracht 1, 2 en 3. Lever je iets in? Loop dan eerst 
 | Onderdeel | Dit moet er minstens zijn |
 |---|---|
 | **Bestanden** | Je website opent zonder problemen met Live Server. Je hebt een eigen `style.css` en een eigen `script.js`. |
-| **HTML** | Minstens twee pagina's, met een menu dat op elke pagina werkt. Koppen, tekst en minstens één foto met alt-tekst. |
-| **CSS** | Eigen kleuren, een zelfgekozen lettertype (`font-family`) en ruimte (`padding` of `margin`). Minstens één keer elementen naast elkaar met `display: flex`. |
-| **JavaScript** | Een invoerveld en een knop. Na een klik leest je code wat er is ingevuld. Met `if` en `else` kiest je code tussen minstens twee meldingen. De melding komt op de pagina te staan. |
-| **Console** | Bij normaal gebruik staan er geen rode foutmeldingen in de Console. |
+| **HTML** | Minstens twee pagina's, met een menu dat op elke pagina werkt. Headings, tekst en minstens één foto met alt-tekst. |
+| **CSS** | Eigen kleuren, een zelfgekozen font (`font-family`) en ruimte (`padding` of `margin`). Minstens één keer elementen naast elkaar met `display: flex`. |
+| **JavaScript** | Een input en een knop. Na een klik leest je code wat er is ingevuld. Met `if` en `else` kiest je code tussen minstens twee meldingen. De melding komt op de pagina te staan. |
+| **Console** | Bij normaal gebruik staan er geen rode errors in de Console. |
 | **Feedback** | Bij opdracht 3: de feedback van je opdrachtgever is verwerkt in je website. |
 
 ??? hint "Waar vind je dit terug?"
     - Pagina's, menu en foto: module 1 en 2
-    - Kleuren, lettertype en ruimte: module 1 en 3
+    - Kleuren, font en ruimte: module 1 en 3
     - Flexbox: module 4
-    - Invoerveld, knop, if en else: module 5
+    - Input, knop, if en else: module 5
     - De Console: module 3 en 5
 
 ### Je rapport (opdracht 3)

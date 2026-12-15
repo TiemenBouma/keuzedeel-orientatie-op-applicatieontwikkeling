@@ -2,7 +2,7 @@
 nr: 5
 titel: JavaScript: je pagina reageert
 kort: Je bouwt het spel Raad het getal op een nieuwe pagina in je eigen site.
-tags: js let pogingen = 0; | js document.querySelector("#gok") | js knop.addEventListener("click", ...) | js if (gok > geheim) { }
+tags: js let | js querySelector() | js addEventListener() | js if ()
 ---
 
 === start | Start

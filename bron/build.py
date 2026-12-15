@@ -158,7 +158,7 @@ def tag_html(tag):
     voor, na = "", ""
     if taal == "html" and not code.startswith("<"):
         voor, na = "<a ", ">"
-    elif taal == "css" and "{" not in code:
+    elif taal == "css" and "{" not in code and code[0] not in ":.#@":
         voor, na = ("a{" if ":" in code else "a{background:"), "}"
     start, eind = len(voor), len(voor) + len(code)
     stukjes = [
@@ -179,7 +179,7 @@ def bouw_home(modules):
         klasse = "module examen" if examen else "module"
         if m.get("status") == "binnenkort":
             klasse += " binnenkort"
-        label = f"Module {m['nr']}" + (" · Examen" if examen else "")
+        label = f"Module {m['nr']}" + (" · Examenvoorbereiding" if examen else "")
         tags = "".join(tag_html(t) for t in m["tags"])
         kaarten.append(
             f'<a class="{klasse}" href="{m["map"]}/index.html">'

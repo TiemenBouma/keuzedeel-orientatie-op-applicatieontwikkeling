@@ -2,7 +2,7 @@
 nr: 2
 titel: Van pagina naar site
 kort: Je pagina wordt een echte website: drie pagina's met een menubalk die naar elkaar linken.
-tags: html <div> | html <nav> | html id="contact" | html src="images/foto.jpg"
+tags: html <div> | html <nav> | html id="" | html src=""
 ---
 
 === start | Start

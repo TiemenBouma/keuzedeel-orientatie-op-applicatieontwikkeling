@@ -2,7 +2,7 @@
 nr: 3
 titel: Meer CSS
 kort: Je mini-site gaat eruitzien als een echte website: lettertypes, kleuren, achtergronden en beweging.
-tags: css font-family: Poppins; | css linear-gradient(red, blue) | css box-shadow: 0 2px 6px gray; | css .kaart:hover { }
+tags: css font-family: | css linear-gradient() | css box-shadow: | css :hover
 ---
 
 === start | Start

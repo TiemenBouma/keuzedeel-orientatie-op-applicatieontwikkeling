@@ -71,8 +71,8 @@ Elk blok werkt hetzelfde: eerst de **uitleg**, dan een **check** om te kijken of
     |---|---|---|
     | **layout** | indeling | Hoe de elementen op je pagina staan. |
     | **flexbox** (flexible box) | flexibele doos | De techniek in CSS om elementen in een rij of onder elkaar te zetten. |
-    | **block** | blok | Een element dat de hele breedte pakt, zoals `<div>`. Het volgende element komt eronder. |
-    | **inline** | in de regel | Een element dat zo breed is als de inhoud, zoals `<a>`. Het volgende element komt ernaast. |
+    | **`block`** | blok | Een element dat de hele breedte pakt, zoals `<div>`. Het volgende element komt eronder. |
+    | **`inline`** | in de regel | Een element dat zo breed is als de inhoud, zoals `<a>`. Het volgende element komt ernaast. |
 
 ## Je nieuwe gereedschap: de flex-knoppen
 
@@ -296,9 +296,9 @@ Flexbox werkt op de items die direct in de container staan.
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **gap** | tussenruimte | De ruimte tussen de items. |
-    | **row** | rij | De items staan naast elkaar. |
-    | **column** | kolom | De items staan onder elkaar. |
+    | **`gap`** | tussenruimte | De ruimte tussen de items. |
+    | **`row`** | rij | De items staan naast elkaar. |
+    | **`column`** | kolom | De items staan onder elkaar. |
     | **direction** | richting | Komt voor in `flex-direction`: `row` of `column`. |
     | **default** | standaard | De value die geldt als je zelf niets invult. |
     | **main axis** | hoofdrichting | De richting waarin de items staan. Bij `row` is dat van links naar rechts. |
@@ -367,7 +367,7 @@ Je bepaalt zelf of de items naast of onder elkaar staan.
 </div>
 
 !!! tip "Waarom dan flex met column?"
-    Met `column` ziet het er hetzelfde uit als zonder flex. Maar met flex kun je ook `gap` gebruiken en de items uitlijnen.
+    Met `column` ziet het er hetzelfde uit als zonder `flex`. Maar met `flex` kun je ook `gap` gebruiken en de items uitlijnen.
 
 ??? check "Check: gap en flex-direction"
     **1. Wat doet `gap: 20px` op een flex container?**
@@ -416,7 +416,7 @@ Je bepaalt zelf of de items naast of onder elkaar staan.
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **justify** | verdelen | Komt voor in `justify-content`: de items verdelen over de main axis. |
-    | **space-between** | ruimte ertussen | Het eerste item staat links, het laatste rechts en de ruimte komt ertussen. |
+    | **`space-between`** | ruimte ertussen | Het eerste item staat links, het laatste rechts en de ruimte komt ertussen. |
 
 ## Items verdelen met `justify-content`
 
@@ -511,7 +511,7 @@ footer {
     |---|---|---|
     | **cross axis** | dwarsrichting | De richting dwars op de main axis. Bij `row` is dat van boven naar beneden. |
     | **align** | uitlijnen | Komt voor in `align-items`: de items goed zetten op de cross axis. |
-    | **stretch** | uitrekken | Alle items worden even hoog. |
+    | **`stretch`** | uitrekken | Alle items worden even hoog. |
 
 ## Uitlijnen met `align-items`
 
@@ -618,8 +618,8 @@ Het bekendste voorbeeld van `align-items: center`.
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **wrap** | laten doorlopen | Items die niet meer passen, gaan naar een nieuwe regel. |
-    | **min-width** | minimale breedte | Een element wordt nooit smaller dan deze maat. |
+    | **`wrap`** | laten doorlopen | Items die niet meer passen, gaan naar een nieuwe regel. |
+    | **`min-width`** | minimale breedte | Een element wordt nooit smaller dan deze maat. |
 
 ## Te veel cards voor één rij
 
@@ -725,7 +725,7 @@ Laat de items de ruimte eerlijk verdelen.
 === blok-7 | Header en menu
 ## Je menu met flexbox
 
-In module 2 gebruikte je `inline-block`. Met flex gaat het makkelijker.
+In module 2 gebruikte je `inline-block`. Met `flex` gaat het makkelijker.
 {: .sub}
 
 1. **`display: flex` op de `<ul>`.** De `<ul>` is de container, de `<li>`'s zijn de items. Ze komen vanzelf naast elkaar.
@@ -760,7 +760,7 @@ nav ul {
 
 ## Naam links, menu rechts
 
-Het bekendste patroon van het web: een `<header>` met flex.
+Het bekendste patroon van het web: een `<header>` met `flex`.
 {: .sub}
 
 !!! let-op "Eerst: zet je nav in je header"
@@ -801,7 +801,7 @@ header {
     Stond je `<header>` in het midden met `text-align: center`? Flex regelt nu waar alles staat. Geef je `<h1>` ook `margin: 0`.
 
 ??? check "Check: header en menu"
-    **1. Je menu-items (de `<li>`'s) stonden naast elkaar met `display: inline-block`. Nu zet je `display: flex` op `nav ul`, zodat flex de `<li>`'s naast elkaar zet. Welke declaration mag nu weg?**
+    **1. Je menu-items (de `<li>`'s) stonden naast elkaar met `display: inline-block`. Nu zet je `display: flex` op `nav ul`, zodat `flex` de `<li>`'s naast elkaar zet. Welke declaration mag nu weg?**
 
     - A. `display: flex` bij `nav ul`
     - B. `display: inline-block` bij `nav li`
@@ -826,7 +826,7 @@ header {
 
     1. Kopieer alle bestanden en mappen uit `opdracht-6` naar `opdracht-7`.
     2. Verplaats op alle drie je pagina's je `<nav>` naar binnen je `<header>`, direct onder je `<h1>`. Staat de link Mail mij nog in je `<header>`? Zet die dan in je `<main>`.
-    3. Zet je menu met flexbox naast elkaar, met een gap. Haal de oude rule bij `nav li` weg.
+    3. Zet je menu met flexbox naast elkaar, met een `gap`. Haal de oude rule bij `nav li` weg.
     4. Zet in je `<header>` je naam links en je menu rechts.
     5. Zet je naam en je menu in de hoogte netjes in het midden.
     6. Haal `text-align: center` en overbodige margins weg als dat nodig is.
@@ -965,7 +965,7 @@ Met een media query schrijf je rules die alleen op een smal scherm gelden.
 
     - Map `eindopdracht` met je drie pagina's, `style.css` en de map `images`
     - Een `<header>` met je naam links en je menu rechts, op dezelfde hoogte
-    - Een menu met `display: flex` en `gap`, zonder inline-block
+    - Een menu met `display: flex` en `gap`, zonder `inline-block`
     - Cards naast elkaar met ruimte ertussen, op al je pagina's
     - Minstens vier hobbycards, even breed, die naar een nieuwe regel schuiven als het venster smaller wordt
     - Op je homepage een foto met tekst ernaast, met de tekst in de hoogte in het midden naast de foto
@@ -1104,17 +1104,17 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     |---|---|---|
     | **layout** | indeling | Hoe de elementen op je pagina staan. |
     | **flexbox** (flexible box) | flexibele doos | De techniek in CSS om elementen in een rij of onder elkaar te zetten. |
-    | **block** | blok | Een element dat de hele breedte pakt, zoals `<div>`. Het volgende element komt eronder. |
-    | **inline** | in de regel | Een element dat zo breed is als de inhoud, zoals `<a>`. Het volgende element komt ernaast. |
+    | **`block`** | blok | Een element dat de hele breedte pakt, zoals `<div>`. Het volgende element komt eronder. |
+    | **`inline`** | in de regel | Een element dat zo breed is als de inhoud, zoals `<a>`. Het volgende element komt ernaast. |
     | **container** | houder, doos | Het element met `display: flex`. Je kent het woord al uit module 2. |
     | **item** | onderdeel | Een element dat direct in de container staat. |
     | **parent** | ouder | Het element waar een ander element direct in staat. |
     | **child** (meer dan één: children) | kind | Een element dat direct in een ander element staat. |
-    | **gap** | tussenruimte | De ruimte tussen de items. |
-    | **row** | rij | De items staan naast elkaar. |
-    | **column** | kolom | De items staan onder elkaar. |
+    | **`gap`** | tussenruimte | De ruimte tussen de items. |
+    | **`row`** | rij | De items staan naast elkaar. |
+    | **`column`** | kolom | De items staan onder elkaar. |
     | **default** | standaard | De value die geldt als je zelf niets invult. |
-    | **wrap** | laten doorlopen | Items die niet meer passen, gaan naar een nieuwe regel. |
+    | **`wrap`** | laten doorlopen | Items die niet meer passen, gaan naar een nieuwe regel. |
     | **responsive** | past zich aan | Je site past zich aan de breedte van het scherm aan. Zo werkt hij op een laptop en op een telefoon. |
     | **media query** | vraag over het scherm | CSS die alleen geldt bij een bepaalde schermbreedte. |
     | **breakpoint** | omslagpunt | De schermbreedte waarbij je layout verandert, zoals `600px`. |
@@ -1129,12 +1129,12 @@ Deze termen kom je in module 4 ook tegen. Je hoeft ze niet uit je hoofd te leren
 | **direction** | richting | Komt voor in `flex-direction`: `row` of `column`. |
 | **main axis** | hoofdrichting | De richting waarin de items staan. Bij `row` is dat van links naar rechts. |
 | **justify** | verdelen | Komt voor in `justify-content`: de items verdelen over de main axis. |
-| **space-between** | ruimte ertussen | Het eerste item staat links, het laatste rechts en de ruimte komt ertussen. |
+| **`space-between`** | ruimte ertussen | Het eerste item staat links, het laatste rechts en de ruimte komt ertussen. |
 | **cross axis** | dwarsrichting | De richting dwars op de main axis. Bij `row` is dat van boven naar beneden. |
 | **align** | uitlijnen | Komt voor in `align-items`: de items goed zetten op de cross axis. |
-| **stretch** | uitrekken | Alle items worden even hoog. |
-| **min-width** | minimale breedte | Een element wordt nooit smaller dan deze maat. |
+| **`stretch`** | uitrekken | Alle items worden even hoog. |
+| **`min-width`** | minimale breedte | Een element wordt nooit smaller dan deze maat. |
 | **viewport** | zichtbaar deel | Het deel van het scherm waarin je pagina staat. |
 | **device mode** | telefoonweergave | De stand in de DevTools waarmee je ziet hoe je site er op een telefoon uitziet. |
-| **display** | weergave | De property waarmee je kiest tussen `block`, `inline` en `flex`. |
+| **`display`** | weergave | De property waarmee je kiest tussen `block`, `inline` en `flex`. |
 | **start / end** | begin / eind | Komt voor in `flex-start` en `flex-end`: links of rechts, boven of onder. |

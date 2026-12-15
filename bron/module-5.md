@@ -96,7 +96,7 @@ Elk blok werkt hetzelfde: eerst de **uitleg**, dan een **check** om te kijken of
     | **script** | programmaatje | Een bestand met JavaScript, zoals `script.js`. |
     | **error** | fout, foutmelding | Een rode melding in de Console. Je JavaScript stopt daar. |
     | **log** | opschrijven | Komt voor in `console.log`: een bericht in de Console zetten. |
-    | **defer** | uitstellen | De browser voert je script pas uit als de hele pagina geladen is. |
+    | **`defer`** | uitstellen | De browser voert je script pas uit als de hele pagina geladen is. |
 
 ## De Console: hier zie je wat je JavaScript doet
 
@@ -249,8 +249,8 @@ console.log("Hallo vanuit script.js!");
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **variable** | variabele | Een naam voor een waarde die je later weer gebruikt. |
-    | **const** (constant) | vast | Een variabele waarvan de waarde hetzelfde blijft. |
-    | **let** | laten | Een variabele waarvan de waarde mag veranderen. |
+    | **`const`** (constant) | vast | Een variabele waarvan de waarde hetzelfde blijft. |
+    | **`let`** | laten | Een variabele waarvan de waarde mag veranderen. |
     | **string** | tekst | Tekst tussen aanhalingstekens, zoals `"Sam"`. |
     | **number** | getal | Een getal waarmee je kunt rekenen, zoals `42`. |
     | **camelCase** | kameelschrift | Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter: `raadKnop`. |
@@ -393,11 +393,11 @@ console.log("5" + 5);
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **function** | functie | Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt. |
-    | **document** | document | De hele pagina, zoals JavaScript hem ziet. |
-    | **querySelector** | zoeken met een selector | Zoekt een element op je pagina. |
-    | **textContent** | tekstinhoud | De tekst die in een element staat. |
-    | **null** | niets | Dit krijg je als `querySelector` niets heeft gevonden. |
+    | **`function`** | functie | Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt. |
+    | **`document`** | document | De hele pagina, zoals JavaScript hem ziet. |
+    | **`querySelector`** | zoeken met een selector | Zoekt een element op je pagina. |
+    | **`textContent`** | tekstinhoud | De tekst die in een element staat. |
+    | **`null`** | niets | Dit krijg je als `querySelector` niets heeft gevonden. |
 
 ## Een element vinden
 
@@ -555,7 +555,7 @@ small{color:#5b6075}
     | **event** | gebeurtenis | Iets wat op je pagina gebeurt, zoals een klik. |
     | **click event** | klik | Het event als iemand op een element klikt. |
     | **event listener** | luisteraar | Code die wacht op een event en daarna iets doet. |
-    | **button** | knop | Een element waar de bezoeker op klikt. |
+    | **`<button>`** | knop | Een element waar de bezoeker op klikt. |
 
 ## Wachten op een klik
 
@@ -705,9 +705,9 @@ small{color:#5b6075}
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **classList** | lijst met classes | Hiermee zet je met JavaScript een class aan of uit. |
-    | **toggle** | wisselen, aan en uit | Zet een class aan als hij uit staat, en uit als hij aan staat. |
-    | **hidden** | verborgen | De naam van de class waarmee je een element verbergt. |
+    | **`classList`** | lijst met classes | Hiermee zet je met JavaScript een class aan of uit. |
+    | **`toggle`** | wisselen, aan en uit | Zet een class aan als hij uit staat, en uit als hij aan staat. |
+    | **`hidden`** | verborgen | De naam van de class waarmee je een element verbergt. |
     | **dark mode** | donkere modus | Een donkere versie van je pagina. |
 
 ## Een class toevoegen en weghalen
@@ -880,8 +880,8 @@ small{color:#5b6075}
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **input** | invoerveld, invoer | Een veld waarin de bezoeker iets typt. |
-    | **value** | waarde | Bij een input: wat de bezoeker heeft ingevuld. |
+    | **`<input>`** | invoerveld, invoer | Een veld waarin de bezoeker iets typt. |
+    | **`value`** | waarde | Bij een input: wat de bezoeker heeft ingevuld. |
     | **placeholder** | tijdelijke hulptekst | De grijze tekst in een lege input. |
 
 ## Een input
@@ -1012,9 +1012,9 @@ small{color:#5b6075}
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **if / else** | als / anders | Hiermee kiest je code wat er gebeurt. |
+    | **`if` / `else`** | als / anders | Hiermee kiest je code wat er gebeurt. |
     | **condition** | voorwaarde | Wat tussen de haakjes van `if` staat. Het is waar of niet waar. |
-    | **true / false** | waar / niet waar | De uitkomst van een condition. |
+    | **`true` / `false`** | waar / niet waar | De uitkomst van een condition. |
     | **validation** | controle van de invoer | Controleren of de bezoeker iets goeds heeft ingevuld. |
 
 ## Kiezen met `if` en `else`
@@ -1494,16 +1494,16 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **script** | programmaatje | Een bestand met JavaScript, zoals `script.js`. |
     | **error** | fout, foutmelding | Een rode melding in de Console. Je JavaScript stopt daar. |
     | **variable** | variabele | Een naam voor een waarde die je later weer gebruikt. |
-    | **const** (constant) | vast | Een variabele waarvan de waarde hetzelfde blijft. |
-    | **let** | laten | Een variabele waarvan de waarde mag veranderen. |
+    | **`const`** (constant) | vast | Een variabele waarvan de waarde hetzelfde blijft. |
+    | **`let`** | laten | Een variabele waarvan de waarde mag veranderen. |
     | **string** | tekst | Tekst tussen aanhalingstekens, zoals `"Sam"`. |
     | **number** | getal | Een getal waarmee je kunt rekenen, zoals `42`. |
-    | **function** | functie | Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt. |
+    | **`function`** | functie | Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt. |
     | **event** | gebeurtenis | Iets wat op je pagina gebeurt, zoals een klik. |
     | **event listener** | luisteraar | Code die wacht op een event en daarna iets doet. |
-    | **toggle** | wisselen, aan en uit | Zet een class aan als hij uit staat, en uit als hij aan staat. |
-    | **input** | invoerveld, invoer | Een veld waarin de bezoeker iets typt. |
-    | **if / else** | als / anders | Hiermee kiest je code wat er gebeurt. |
+    | **`toggle`** | wisselen, aan en uit | Zet een class aan als hij uit staat, en uit als hij aan staat. |
+    | **`<input>`** | invoerveld, invoer | Een veld waarin de bezoeker iets typt. |
+    | **`if` / `else`** | als / anders | Hiermee kiest je code wat er gebeurt. |
     | **condition** | voorwaarde | Wat tussen de haakjes van `if` staat. Het is waar of niet waar. |
     | **validation** | controle van de invoer | Controleren of de bezoeker iets goeds heeft ingevuld. |
     | **counter** | teller | Een variabele die telt hoe vaak iets gebeurt. |
@@ -1517,21 +1517,21 @@ Deze termen kom je in module 5 ook tegen. Je hoeft ze niet uit je hoofd te leren
 | Vakterm | Vertaling | Uitleg |
 |---|---|---|
 | **log** | opschrijven | Komt voor in `console.log`: een bericht in de Console zetten. |
-| **defer** | uitstellen | De browser voert je script pas uit als de hele pagina geladen is. |
+| **`defer`** | uitstellen | De browser voert je script pas uit als de hele pagina geladen is. |
 | **camelCase** | kameelschrift | Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter: `raadKnop`. |
-| **document** | document | De hele pagina, zoals JavaScript hem ziet. |
-| **querySelector** | zoeken met een selector | Zoekt een element op je pagina. |
-| **textContent** | tekstinhoud | De tekst die in een element staat. |
-| **null** | niets | Dit krijg je als `querySelector` niets heeft gevonden. |
+| **`document`** | document | De hele pagina, zoals JavaScript hem ziet. |
+| **`querySelector`** | zoeken met een selector | Zoekt een element op je pagina. |
+| **`textContent`** | tekstinhoud | De tekst die in een element staat. |
+| **`null`** | niets | Dit krijg je als `querySelector` niets heeft gevonden. |
 | **click event** | klik | Het event als iemand op een element klikt. |
-| **button** | knop | Een element waar de bezoeker op klikt. |
-| **classList** | lijst met classes | Hiermee zet je met JavaScript een class aan of uit. |
-| **hidden** | verborgen | De naam van de class waarmee je een element verbergt. |
+| **`<button>`** | knop | Een element waar de bezoeker op klikt. |
+| **`classList`** | lijst met classes | Hiermee zet je met JavaScript een class aan of uit. |
+| **`hidden`** | verborgen | De naam van de class waarmee je een element verbergt. |
 | **dark mode** | donkere modus | Een donkere versie van je pagina. |
-| **value** | waarde | Bij een input: wat de bezoeker heeft ingevuld. |
+| **`value`** | waarde | Bij een input: wat de bezoeker heeft ingevuld. |
 | **placeholder** | tijdelijke hulptekst | De grijze tekst in een lege input. |
-| **true / false** | waar / niet waar | De uitkomst van een condition. |
+| **`true` / `false`** | waar / niet waar | De uitkomst van een condition. |
 | **random** | willekeurig | Een getal dat de computer zomaar kiest, met `Math.random`. |
 | **floor** | vloer, naar beneden | Komt voor in `Math.floor`: haalt alles na de komma weg. |
-| **click** | klik | De naam van het event in `addEventListener("click", ...)`. |
-| **undefined** | niet bepaald | Iets zonder waarde, of iets wat niet bestaat. |
+| **`click`** | klik | De naam van het event in `addEventListener("click", ...)`. |
+| **`undefined`** | niet bepaald | Iets zonder waarde, of iets wat niet bestaat. |

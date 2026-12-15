@@ -170,10 +170,10 @@ Vier dingen die je in deze module steeds tegenkomt.
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **fallback** | reserve | Wat de browser gebruikt als het eerste font niet werkt. |
-    | **sans-serif** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
+    | **`sans-serif`** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
     | **weight** | gewicht, dikte | Hoe dik de letters zijn, met `font-weight`. |
-    | **italic** | cursief, schuin | Schuine letters, met `font-style: italic`. |
-    | **line-height** | regelhoogte | De ruimte tussen de regels van je tekst. |
+    | **`italic`** | cursief, schuin | Schuine letters, met `font-style: italic`. |
+    | **`line-height`** | regelhoogte | De ruimte tussen de regels van je tekst. |
 
 ## Een font kiezen
 
@@ -477,8 +477,8 @@ Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **background image** | achtergrondafbeelding | Een foto achter de inhoud van een element. |
-    | **cover** | bedekken | De foto vult het hele vlak. |
-    | **repeat** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
+    | **`cover`** | bedekken | De foto vult het hele vlak. |
+    | **`repeat`** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
 
 ## Een foto als achtergrond
 
@@ -709,9 +709,9 @@ Houd het rustig: een lichte, vage shadow ziet er netter uit dan een harde zwarte
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **max-width** | maximale breedte | Een element wordt nooit breder dan deze maat. |
-    | **width** | breedte | Hoe breed een element is. |
-    | **center** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
+    | **`max-width`** | maximale breedte | Een element wordt nooit breder dan deze maat. |
+    | **`width`** | breedte | Hoe breed een element is. |
+    | **`center`** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
 
 ## Hoe breed is een element?
 
@@ -805,8 +805,8 @@ img {
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **transition** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
-    | **transform** | vervormen | De property waarmee je een element verschuift of groter maakt. |
+    | **`transition`** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
+    | **`transform`** | vervormen | De property waarmee je een element verschuift of groter maakt. |
 
 ## Reageren op je muis
 
@@ -1063,8 +1063,8 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **gradient** | kleurverloop | De ene kleur loopt langzaam over in de andere. |
     | **overlay** | laag eroverheen | Een doorzichtige laag over een foto, zodat je de tekst beter kunt lezen. |
     | **shadow** | schaduw | Een schaduw achter een element of achter letters. |
-    | **max-width** | maximale breedte | Een element wordt nooit breder dan deze maat. |
-    | **transition** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
+    | **`max-width`** | maximale breedte | Een element wordt nooit breder dan deze maat. |
+    | **`transition`** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
 
 ## Andere vaktermen in deze module
 
@@ -1075,25 +1075,25 @@ Deze termen kom je in module 3 ook tegen. Je hoeft ze niet uit je hoofd te leren
 |---|---|---|
 | **404** (not found) | niet gevonden | De browser kan een bestand niet vinden. |
 | **inspect** | inspecteren, bekijken | Met de DevTools kijken hoe een element gemaakt is. |
-| **sans-serif** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
+| **`sans-serif`** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
 | **weight** | gewicht, dikte | Hoe dik de letters zijn, met `font-weight`. |
-| **italic** | cursief, schuin | Schuine letters, met `font-style: italic`. |
-| **line-height** | regelhoogte | De ruimte tussen de regels van je tekst. |
+| **`italic`** | cursief, schuin | Schuine letters, met `font-style: italic`. |
+| **`line-height`** | regelhoogte | De ruimte tussen de regels van je tekst. |
 | **embed code** | insluitcode | Code die je kopieert om iets van een andere site te gebruiken, zoals een Google Font. |
-| **cover** | bedekken | De foto vult het hele vlak. |
-| **repeat** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
+| **`cover`** | bedekken | De foto vult het hele vlak. |
+| **`repeat`** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
 | **blur** | vervaging | Hoe vaag de rand van de shadow is. |
-| **width** | breedte | Hoe breed een element is. |
-| **center** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
-| **transform** | vervormen | De property waarmee je een element verschuift of groter maakt. |
+| **`width`** | breedte | Hoe breed een element is. |
+| **`center`** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
+| **`transform`** | vervormen | De property waarmee je een element verschuift of groter maakt. |
 | **styles** | stijlen | Het tabblad in de DevTools met de CSS van een element. |
 | **computed** | berekend | Het tabblad in de DevTools met de values die de browser echt gebruikt. |
-| **font-family** | lettertypefamilie | De property waarmee je een font kiest. |
+| **`font-family`** | lettertypefamilie | De property waarmee je een font kiest. |
 | **contrast ratio** | contrastverhouding | Het getal in de DevTools dat zegt hoe goed je tekst te lezen is. |
-| **rgba** (red, green, blue, alpha) | rood, groen, blauw, dekking | Een kleur met een eigen opacity. |
-| **url** (uniform resource locator) | webadres, path | Geeft in CSS aan waar je foto staat. |
+| **`rgba`** (red, green, blue, alpha) | rood, groen, blauw, dekking | Een kleur met een eigen opacity. |
+| **`url`** (uniform resource locator) | webadres, path | Geeft in CSS aan waar je foto staat. |
 | **position** | positie, plek | Komt voor in `background-position`: welk deel van de foto zichtbaar blijft. |
 | **linear** | in een rechte lijn | Komt voor in `linear-gradient`: een gradient in één richting. |
-| **auto** | automatisch | De browser verdeelt de lege ruimte zelf. |
+| **`auto`** | automatisch | De browser verdeelt de lege ruimte zelf. |
 | **translate** | verplaatsen | Komt voor in `translateY(-4px)`: het element schuift omhoog. |
-| **scale** | schalen | Een element groter of kleiner maken. |
+| **`scale`** | schalen | Een element groter of kleiner maken. |

@@ -191,7 +191,7 @@ a { color: red; }
     | **container** | houder, doos | Een element waar je andere elementen in zet, zoals een `<div>`. |
     | **card** | kaart | Een vak met informatie die bij elkaar hoort, bijvoorbeeld een heading met een stukje tekst. |
     | **nesting** | nesten | Een element in een ander element zetten. Je zegt dan: het element is genest. |
-    | **div** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
+    | **`<div>`** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
 
 ## Een container om je elementen heen
 
@@ -295,11 +295,11 @@ Zo maak je de container zichtbaar. Zonder CSS zie je een `<div>` niet.
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **semantic HTML** | HTML met betekenis | Tags waarvan de naam zegt wat erin staat, zoals `<header>` en `<nav>`. |
-    | **header** | bovenkant | Het bovenste deel van je pagina. |
-    | **nav** (navigation) | navigatie | Het deel met je menu. |
-    | **main** | hoofddeel | Het deel waar het op je pagina om gaat. |
-    | **footer** | onderkant, voettekst | Het onderste deel van je pagina. |
-    | **section** | deel, sectie | Een stuk van je pagina met een eigen heading. |
+    | **`<header>`** | bovenkant | Het bovenste deel van je pagina. |
+    | **`<nav>`** (navigation) | navigatie | Het deel met je menu. |
+    | **`<main>`** | hoofddeel | Het deel waar het op je pagina om gaat. |
+    | **`<footer>`** | onderkant, voettekst | Het onderste deel van je pagina. |
+    | **`<section>`** | deel, sectie | Een stuk van je pagina met een eigen heading. |
     | **screen reader** | schermlezer | Een programma dat een pagina voorleest aan blinde bezoekers. |
 
 ## Divs met een naam
@@ -401,7 +401,7 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **id** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
+    | **`id`** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
     | **anchor link** | ankerlink | Een link die naar een plek op dezelfde pagina springt. |
 
 ## `id`: elke naam maar één keer per pagina
@@ -695,7 +695,7 @@ Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je fot
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **navbar** (navigation bar) | menubalk | De balk met links naar je pagina's. |
-    | **active** | actief | De naam van de class voor de link van de pagina die nu open is. |
+    | **`active`** | actief | De naam van de class voor de link van de pagina die nu open is. |
 
 ## Een menu is een lijstje met links
 
@@ -1059,9 +1059,9 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **card** | kaart | Een vak met informatie die bij elkaar hoort, bijvoorbeeld een heading met een stukje tekst. |
     | **nesting** | nesten | Een element in een ander element zetten. Je zegt dan: het element is genest. |
     | **semantic HTML** | HTML met betekenis | Tags waarvan de naam zegt wat erin staat, zoals `<header>` en `<nav>`. |
-    | **header** | bovenkant | Het bovenste deel van je pagina. |
-    | **footer** | onderkant, voettekst | Het onderste deel van je pagina. |
-    | **id** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
+    | **`<header>`** | bovenkant | Het bovenste deel van je pagina. |
+    | **`<footer>`** | onderkant, voettekst | Het onderste deel van je pagina. |
+    | **`id`** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
     | **homepage** | startpagina | De eerste pagina van je site. Dat is `index.html`. |
     | **path** | pad, route | De route naar een bestand, zoals `images/foto.jpg`. |
     | **navbar** (navigation bar) | menubalk | De balk met links naar je pagina's. |
@@ -1075,15 +1075,15 @@ Deze termen kom je in module 2 ook tegen. Je hoeft ze niet uit je hoofd te leren
 | Vakterm | Vertaling | Uitleg |
 |---|---|---|
 | **format** | netjes opmaken | Je code automatisch netjes rechtzetten. Dat doet Prettier. |
-| **div** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
-| **nav** (navigation) | navigatie | Het deel met je menu. |
-| **main** | hoofddeel | Het deel waar het op je pagina om gaat. |
-| **section** | deel, sectie | Een stuk van je pagina met een eigen heading. |
+| **`<div>`** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
+| **`<nav>`** (navigation) | navigatie | Het deel met je menu. |
+| **`<main>`** | hoofddeel | Het deel waar het op je pagina om gaat. |
+| **`<section>`** | deel, sectie | Een stuk van je pagina met een eigen heading. |
 | **screen reader** | schermlezer | Een programma dat een pagina voorleest aan blinde bezoekers. |
 | **anchor link** | ankerlink | Een link die naar een plek op dezelfde pagina springt. |
 | **subfolder** | submap | Een map in een andere map, zoals `images`. |
-| **active** | actief | De naam van de class voor de link van de pagina die nu open is. |
+| **`active`** | actief | De naam van de class voor de link van de pagina die nu open is. |
 | **index** | inhoudsopgave | Daarom heet je homepage `index.html`. |
-| **list-style** | stijl van de lijst | De property waarmee je de bolletjes van een lijst weghaalt. |
-| **inline-block** | vak in de regel | De value die elementen naast elkaar zet, met eigen `padding` en `margin`. |
+| **`list-style`** | stijl van de lijst | De property waarmee je de bolletjes van een lijst weghaalt. |
+| **`inline-block`** | vak in de regel | De value die elementen naast elkaar zet, met eigen `padding` en `margin`. |
 | **shadow** | schaduw | Komt voor in `box-shadow`. In module 3 leer je er meer over. |

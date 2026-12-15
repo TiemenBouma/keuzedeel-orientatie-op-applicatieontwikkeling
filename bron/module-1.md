@@ -314,9 +314,9 @@ Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **boilerplate** | vaste basiscode | De standaardcode waarmee elke HTML-pagina begint. |
-    | **head** | hoofd | Het deel met informatie over de pagina. De bezoeker ziet dit niet. |
-    | **body** | lichaam | Het deel met alles wat de bezoeker wel ziet. |
-    | **title** | titel | De tekst in het tabblad van je browser. |
+    | **`<head>`** | hoofd | Het deel met informatie over de pagina. De bezoeker ziet dit niet. |
+    | **`<body>`** | lichaam | Het deel met alles wat de bezoeker wel ziet. |
+    | **`<title>`** | titel | De tekst in het tabblad van je browser. |
 
 ## Elke pagina heeft dezelfde boilerplate
 
@@ -500,10 +500,10 @@ Zo krijgt je pagina structuur.
     |---|---|---|
     | **attribute** | kenmerk, extra informatie | Extra informatie in een opening tag, zoals `href` of `src`. |
     | **link** (`<a>`) | koppeling | Een tekst of knop waarmee je naar een andere pagina gaat. |
-    | **href** (hypertext reference) | adres van de link | Het attribute dat zegt waar een link naartoe gaat. |
+    | **`href`** (hypertext reference) | adres van de link | Het attribute dat zegt waar een link naartoe gaat. |
     | **image** (`<img>`) | afbeelding, plaatje | Een foto of tekening op je pagina. |
-    | **src** (source) | bron | Het attribute dat zegt waar je image staat. |
-    | **alt** (alternative text) | vervangende tekst | Het attribute met een beschrijving van je image. |
+    | **`src`** (source) | bron | Het attribute dat zegt waar je image staat. |
+    | **`alt`** (alternative text) | vervangende tekst | Het attribute met een beschrijving van je image. |
 
 ## Links en images
 
@@ -875,9 +875,9 @@ Hiermee bepaal je hoe je tekst eruitziet.
     |---|---|---|
     | **box model** | doosmodel | De lagen om de inhoud van elk element: `padding`, `border` en `margin`. |
     | **box** | doos, vak | Elk element op je pagina is een rechthoek. Zo'n rechthoek heet een box. |
-    | **padding** | opvulling | De ruimte binnen de rand, om de inhoud heen. |
-    | **border** | rand | De lijn om een element heen. |
-    | **margin** | marge | De ruimte buiten de rand, tussen een element en de elementen ernaast. |
+    | **`padding`** | opvulling | De ruimte binnen de rand, om de inhoud heen. |
+    | **`border`** | rand | De lijn om een element heen. |
+    | **`margin`** | marge | De ruimte buiten de rand, tussen een element en de elementen ernaast. |
     | **DevTools** (developer tools) | gereedschap voor ontwikkelaars | Het venster in je browser waarin je ziet hoe een pagina gemaakt is. Je opent het met F12. |
 
 ## Ruimte maken: het box model
@@ -1196,8 +1196,8 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **tag** | label | Een stukje HTML tussen `<` en `>`, zoals `<h1>`. |
     | **element** | onderdeel | Een opening tag, de inhoud en een closing tag samen. |
     | **heading** (`<h1>` tot en met `<h6>`) | kop, titel | Een titel boven je pagina of boven een stukje tekst. |
-    | **head** | hoofd | Het deel met informatie over de pagina. De bezoeker ziet dit niet. |
-    | **body** | lichaam | Het deel met alles wat de bezoeker wel ziet. |
+    | **`<head>`** | hoofd | Het deel met informatie over de pagina. De bezoeker ziet dit niet. |
+    | **`<body>`** | lichaam | Het deel met alles wat de bezoeker wel ziet. |
     | **attribute** | kenmerk, extra informatie | Extra informatie in een opening tag, zoals `href` of `src`. |
     | **link** (`<a>`) | koppeling | Een tekst of knop waarmee je naar een andere pagina gaat. |
     | **image** (`<img>`) | afbeelding, plaatje | Een foto of tekening op je pagina. |
@@ -1208,9 +1208,9 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **class** | klasse, groepsnaam | Een naam die je aan elementen geeft, zodat je ze in CSS kunt aanwijzen. Je mag dezelfde class bij meer elementen gebruiken. |
     | **font** | lettertype | Hoe de letters eruitzien, bijvoorbeeld Arial. |
     | **box model** | doosmodel | De lagen om de inhoud van elk element: `padding`, `border` en `margin`. |
-    | **padding** | opvulling | De ruimte binnen de rand, om de inhoud heen. |
-    | **border** | rand | De lijn om een element heen. |
-    | **margin** | marge | De ruimte buiten de rand, tussen een element en de elementen ernaast. |
+    | **`padding`** | opvulling | De ruimte binnen de rand, om de inhoud heen. |
+    | **`border`** | rand | De lijn om een element heen. |
+    | **`margin`** | marge | De ruimte buiten de rand, tussen een element en de elementen ernaast. |
     | **debugging** | fouten zoeken en oplossen | Uitzoeken waarom je code niet werkt en de fout oplossen. |
 
 ## Andere vaktermen in deze module
@@ -1228,13 +1228,13 @@ Deze termen kom je in module 1 ook tegen. Je hoeft ze niet uit je hoofd te leren
 | **closing tag** | sluitlabel, einde | De tag waarmee een element eindigt, met een `/` erin, zoals `</h1>`. |
 | **paragraph** (`<p>`) | alinea | Een stukje gewone tekst. |
 | **boilerplate** | vaste basiscode | De standaardcode waarmee elke HTML-pagina begint. |
-| **title** | titel | De tekst in het tabblad van je browser. |
+| **`<title>`** | titel | De tekst in het tabblad van je browser. |
 | **unordered list** (`<ul>`) | lijst zonder volgorde | Een lijst met bolletjes. |
 | **ordered list** (`<ol>`) | lijst met volgorde | Een lijst met nummers. |
 | **list item** (`<li>`) | regel van de lijst | Eén onderdeel van een lijst. |
-| **href** (hypertext reference) | adres van de link | Het attribute dat zegt waar een link naartoe gaat. |
-| **src** (source) | bron | Het attribute dat zegt waar je image staat. |
-| **alt** (alternative text) | vervangende tekst | Het attribute met een beschrijving van je image. |
+| **`href`** (hypertext reference) | adres van de link | Het attribute dat zegt waar een link naartoe gaat. |
+| **`src`** (source) | bron | Het attribute dat zegt waar je image staat. |
+| **`alt`** (alternative text) | vervangende tekst | Het attribute met een beschrijving van je image. |
 | **style sheet** | opmaakblad | Je CSS-bestand, bijvoorbeeld `style.css`. |
 | **declaration** | opdracht in CSS | Een property met een value, zoals `color: blue;`. |
 | **background** | achtergrond | Het vlak achter de tekst, zoals bij `background-color`. |
@@ -1244,10 +1244,10 @@ Deze termen kom je in module 1 ook tegen. Je hoeft ze niet uit je hoofd te leren
 | **DevTools** (developer tools) | gereedschap voor ontwikkelaars | Het venster in je browser waarin je ziet hoe een pagina gemaakt is. Je opent het met F12. |
 | **save** | opslaan | Dat doe je met Ctrl + S. |
 | **anchor** (`<a>`) | anker | De officiële naam van de tag voor een link. |
-| **color** | kleur | De property voor de kleur van de tekst. |
+| **`color`** | kleur | De property voor de kleur van de tekst. |
 | **size** | grootte | Komt voor in `font-size`: de grootte van de letters. |
 | **align** | uitlijnen | Komt voor in `text-align`: tekst links, in het midden of rechts zetten. |
 | **decoration** | versiering | Komt voor in `text-decoration`, zoals de streep onder een link. |
-| **none** | geen | Een value waarmee je iets uitzet. |
+| **`none`** | geen | Een value waarmee je iets uitzet. |
 | **radius** | straal | Komt voor in `border-radius`: hoe rond de hoeken zijn. |
-| **solid** | doorgetrokken | Een soort `border`: een dichte lijn. |
+| **`solid`** | doorgetrokken | Een soort `border`: een dichte lijn. |

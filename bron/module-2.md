@@ -181,7 +181,7 @@ a { color: red; }
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je pagina heeft een eigen achtergrondkleur en in het tabblad staat je naam. Lukt het niet uit je hoofd? De naslag van module 1 mag erbij. Probeer het daarna nog een keer zonder.
 
 === blok-2 | Groeperen met `<div>`
@@ -287,7 +287,7 @@ Zo maak je de container zichtbaar. Zonder CSS zie je een `<div>` niet.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je ziet twee gekleurde cards onder elkaar staan, met ruimte tussen de rand en de tekst, en ruimte tussen de cards.
 
 === blok-3 | Semantic HTML
@@ -394,7 +394,7 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Bovenaan je pagina staat een gekleurde balk met je naam, onderaan een balk met je mailadres, en je cards staan ertussen.
 
 === blok-4 | `id` en anchor links
@@ -501,7 +501,7 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
         #hobbys { padding: 30px; }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je klikt bovenaan op Mail mij en je komt onderaan bij je `<footer>` uit. Gebeurt er niets? Dan past je hele pagina nog op één scherm.
 
 === blok-5 | Een tweede pagina
@@ -593,7 +593,7 @@ In de `<head>` van élke pagina
         <a href="over-mij.html">Over mij</a>
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je klikt heen en weer tussen je twee pagina's, en ze hebben allebei dezelfde achtergrondkleur. Is de tweede pagina wit? Dan mist de link-tag in de `<head>`.
 
 === blok-6 | Paths
@@ -687,7 +687,7 @@ Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je fot
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je foto staat op de pagina, terwijl het bestand netjes in de map `images` zit en niet los in je opdrachtmap.
 
 === blok-7 | De navbar
@@ -795,7 +795,7 @@ hobbys.html
         </nav>
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je kunt vanaf elke pagina naar elke andere pagina klikken en je komt nooit vast te zitten. Het menu ziet er nog uit als een lijstje met bolletjes, dat is goed.
 
 === blok-8 | Navbar stylen
@@ -902,7 +902,7 @@ nav a:hover {
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Bovenaan elke pagina staat een gekleurde balk met je drie links naast elkaar. Je ziet aan de kleur welke pagina open is, en de links reageren als je er met je muis overheen gaat.
 
 === eindopdracht | Eindopdracht
@@ -922,7 +922,10 @@ nav a:hover {
     - Een link met een hekje die naar je `<footer>` met een `id` springt
     {: .checklist}
 
-    !!! tip "Al klaar?"
+    !!! klaar "Je bent klaar als:"
+        Alles uit de lijst hierboven staat op je site. Je kunt vanaf elke pagina naar elke andere pagina klikken, en aan de kleur in het menu zie je welke pagina open is. Klik je op de link met het hekje, dan kom je bij je `<footer>` uit. Gebeurt er bij die link niets? Dan past je hele pagina nog op één scherm.
+
+    !!! tip "Bonus (niet verplicht)"
         Geef je cards een schaduw (shadow) met `box-shadow: 0 2px 8px gray;`. Of zet je `<footer>`-tekst in het midden met `text-align: center;`.
 
 Alles wat je nodig hebt, heb je in de mini-opdrachten al een keer gemaakt. Kijk gerust terug in je eigen mappen.
@@ -949,7 +952,7 @@ Zip de hele map `module2-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
 !!! tip "Werk je thuis?"
     Je hebt alleen VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit, schrijf je vraag op en neem hem mee naar de les.
 
-Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
+Twijfel je of iets af is? Kijk bij **Je bent klaar als** bij die opdracht.
 
 === werkt-het-niet | Debugging: werkt het niet?
 Met meerdere bestanden gaat het vaker mis op dezelfde zes plekken.

@@ -214,7 +214,7 @@ Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op d
         <h1>Hallo, ik ben ...</h1>
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Links in VS Code zie je `module1-jouwnaam` met 10 mappen erin, en `index.html` staat in `opdracht-1`. In je browser zie je de tekst 'Hallo, ik ben ...'. Verander de tekst, sla op, en kijk of de pagina meteen verandert.
 
 === blok-2 | Tags
@@ -306,7 +306,7 @@ Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg
 
         </div>
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je ziet je naam groot en dik. Daaronder staan twee stukjes gewone tekst.
 
 === blok-3 | De boilerplate
@@ -412,7 +412,7 @@ Het verschil zie je meteen in de browser.
 
         </div>
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         In het tabblad van je browser staat jouw naam. Op de pagina zelf staat je tekst.
 
 === blok-4 | Headings en lijstjes
@@ -491,7 +491,7 @@ Zo krijgt je pagina structuur.
         </ul>
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je pagina heeft een `<h1>`, je tekst, een heading met een lijstje met bolletjes en een heading met een lijstje met nummers.
 
 === blok-5 | Links en images
@@ -568,7 +568,7 @@ Deze twee tags hebben extra informatie nodig. Die extra informatie heet een **at
         <img src="logo.png" alt="...">
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je link opent de goede site en je foto staat op je pagina. Typ je de bestandsnaam van je foto even fout, dan zie je je alt-tekst.
 
 === blok-6 | CSS koppelen
@@ -680,7 +680,7 @@ index.html, in de head
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je pagina heeft een gekleurde achtergrond en je naam heeft een andere kleur dan de rest.
 
 === blok-7 | Selectors
@@ -772,7 +772,7 @@ p { color: gray; }
         .intro { color: green; }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je link en je heading hebben allebei hun eigen kleur, terwijl je alinea's onveranderd blijven.
 
 === blok-8 | Kleur en tekst
@@ -866,7 +866,7 @@ Hiermee bepaal je hoe je tekst eruitziet.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je pagina heeft een eigen font, een gekleurde balk bovenaan en je link ziet er niet meer uit als gewone linktekst.
 
 === blok-9 | Box model
@@ -1033,7 +1033,7 @@ Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alle
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je knop heeft ronde hoeken en ruimte eromheen. En je kunt in de tekening bij Computed aanwijzen waar de `margin` (oranje) en de `padding` (groen) van je knop staan.
 
 === eindopdracht | Eindopdracht
@@ -1053,7 +1053,10 @@ Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alle
     - Minstens één element met een `border` en een `border-radius`, en minstens drie verschillende kleuren
     {: .checklist}
 
-    !!! tip "Al klaar?"
+    !!! klaar "Je bent klaar als:"
+        Alles uit de lijst hierboven staat op je pagina. Je opent `index.html` met Live Server en je ziet je naam, je twee alinea's, je lijstje en je foto. Klik je op je knop, dan opent de goede pagina.
+
+    !!! tip "Bonus (niet verplicht)"
         Maak je foto rond met `border-radius: 50%` en geef je pagina een tweede kleur.
 
 Alles wat je nodig hebt, heb je in de mini-opdrachten al een keer gemaakt. Kijk gerust terug in je eigen mappen.
@@ -1078,7 +1081,7 @@ Zip de hele map `module1-jouwnaam`, met `opdracht-1` tot en met `opdracht-9` en 
 !!! tip "Werk je thuis?"
     Je hebt alleen VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit, schrijf je vraag op en neem hem mee naar de les.
 
-Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
+Twijfel je of iets af is? Kijk bij **Je bent klaar als** bij die opdracht.
 
 === werkt-het-niet | Debugging: werkt het niet?
 !!! vakterm "Nieuwe vakterm"

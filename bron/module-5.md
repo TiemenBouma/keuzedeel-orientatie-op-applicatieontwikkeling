@@ -241,7 +241,7 @@ console.log("Hallo vanuit script.js!");
         console.log("...");
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Op elke pagina staat Spel in het menu. Op `spel.html` staat je heading, en in de Console staat jouw bericht. Er staan geen rode errors.
 
 === blok-2 | Variabelen
@@ -386,7 +386,7 @@ console.log("5" + 5);
         console.log("Ik woon in " + ...);
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         In de Console staan je zin met je naam, en daarna de getallen 0 en 1. Je hebt de rode error gezien en weer opgelost.
 
 === blok-3 | Vind en verander
@@ -545,7 +545,7 @@ small{color:#5b6075}
         titel.textContent = "...";
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Op `spel.html` staat in je melding de tekst die je in `script.js` hebt gezet. In `spel.html` in VS Code is de `<p>` nog leeg. Er staan geen rode errors in de Console.
 
 === blok-4 | Een knop die werkt
@@ -698,7 +698,7 @@ small{color:#5b6075}
         });
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Als je op Raad! klikt, verschijnt je tekst onder de knop. In de Console staat je bericht, en het getal ernaast wordt bij elke klik één hoger.
 
 === blok-5 | Classes aan en uit
@@ -873,7 +873,7 @@ small{color:#5b6075}
         foto.classList.toggle("...");
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Met de knop Spelregels klap je de tekst open en weer dicht. Na een klik op Raad! is je melding groen.
 
 === blok-6 | Input lezen
@@ -1005,7 +1005,7 @@ small{color:#5b6075}
         uitslag.textContent = "Jij bent " + leeftijd;
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Typ je 50 en klik je op Raad!, dan staat er Jij raadt 50 op de pagina. In de Console staat 51.
 
 === blok-7 | Hoger of lager
@@ -1164,7 +1164,7 @@ small{color:#5b6075}
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Bij een lege input, bij 10, bij 90 en bij 42 krijg je steeds de goede melding. Goed geraden is groen, hoger en lager hebben een andere kleur.
 
 === blok-8 | Random, counter en reset
@@ -1331,7 +1331,7 @@ document.querySelector("#opnieuw").addEventListener("click", function () {
         scoreVak.textContent = ...;
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         De computer kiest steeds een ander getal. De counter gaat bij elke ingevulde gok één omhoog. Klik je met een lege input, dan krijg je een melding en blijft de counter staan. Na Opnieuw staat alles weer zoals aan het begin.
 
 === eindopdracht | Eindopdracht
@@ -1353,7 +1353,10 @@ document.querySelector("#opnieuw").addEventListener("click", function () {
     - Geen rode errors in de Console, en geen `console.log(geheim)` meer
     {: .checklist}
 
-    !!! tip "Al klaar?"
+    !!! klaar "Je bent klaar als:"
+        Alles uit de lijst hierboven staat op je site en je kunt je spel helemaal spelen. Na elke gok lees je of je hoger of lager moet raden, en bij het goede getal wordt de melding groen. Klik je op Opnieuw, dan staat de counter weer op 0 en kiest de computer een nieuw getal. In de Console staan geen rode errors.
+
+    !!! tip "Bonus (niet verplicht)"
         Geef de speler maximaal 10 pogingen. Bij de tiende foute gok staat er: Helaas, het getal was ... Of maak een knop die met `toggle` dark mode aan- en uitzet op `spel.html`.
 
 Alles wat je nodig hebt, heb je in de mini-opdrachten al een keer gemaakt. Kijk gerust terug in je eigen mappen.
@@ -1380,7 +1383,7 @@ Zip de hele map `module5-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
 !!! tip "Werk je thuis?"
     Je hebt VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit? Schrijf je vraag op, met de rode error uit de Console, en neem hem mee.
 
-Twijfel je of iets af is? Kijk bij Klaar als... bij die opdracht.
+Twijfel je of iets af is? Kijk bij **Je bent klaar als** bij die opdracht.
 
 === werkt-het-niet | Debugging: werkt het niet?
 Open de Console. Daar staat meestal precies wat er misgaat.

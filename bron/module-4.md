@@ -177,7 +177,7 @@ Waarom staan sommige dingen onder elkaar, en andere naast elkaar?
            inline: ... */
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je site van module 3 werkt in `opdracht-1`. Bovenin `style.css` staat een comment met minstens drie block-elementen en drie inline-elementen.
 
 === blok-2 | `display: flex`
@@ -289,7 +289,7 @@ Flexbox werkt op de items die direct in de container staan.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Op `hobbys.html` staan minstens vier hobbycards en op `contact.html` staat een card met je contactgegevens. Op alle drie je pagina's staan je cards in een `<div>` met de class `cards`, en ze staan naast elkaar. Ze plakken nog tegen elkaar aan. Dat los je op in opdracht 3.
 
 === blok-3 | `gap` en `flex-direction`
@@ -408,7 +408,7 @@ Je bepaalt zelf of de items naast of onder elkaar staan.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Tussen je cards zit ruimte. De drie onderdelen in je `<footer>` staan naast elkaar.
 
 === blok-4 | `justify-content`
@@ -502,7 +502,7 @@ footer {
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         De drie onderdelen in je `<footer>` zijn verdeeld over de hele breedte. De card op je contactpagina staat in het midden.
 
 === blok-5 | `align-items`
@@ -611,7 +611,7 @@ Het bekendste voorbeeld van `align-items: center`.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Op je homepage staat je foto met de tekst in het midden ernaast. En je weet waarom je cards even hoog zijn.
 
 === blok-6 | Cards in een rij
@@ -719,7 +719,7 @@ Laat de items de ruimte eerlijk verdelen.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Op `hobbys.html` staan je cards naast elkaar en zijn ze even breed. Maak je het venster smaller, dan schuiven ze netjes door.
 
 === blok-7 | Header en menu
@@ -840,7 +840,7 @@ header {
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Op alle drie je pagina's staat je naam links en je menu rechts, op dezelfde hoogte. Bij `nav li` staat geen `inline-block` meer.
 
 === blok-8 | Responsive: op je telefoon
@@ -953,7 +953,7 @@ Met een media query schrijf je rules die alleen op een smal scherm gelden.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Op een laptop staan je cards naast elkaar. In device mode staat alles onder elkaar en steekt er niets uit.
 
 === eindopdracht | Eindopdracht
@@ -973,7 +973,10 @@ Met een media query schrijf je rules die alleen op een smal scherm gelden.
     - Een responsive layout: met een media query staat alles onder elkaar op schermen tot `600px`
     {: .checklist}
 
-    !!! tip "Al klaar?"
+    !!! klaar "Je bent klaar als:"
+        Alles uit de lijst hierboven staat op je site. Op een laptop staan je naam en je menu op dezelfde hoogte en staan je cards naast elkaar. Maak je het venster smaller, dan schuiven je hobbycards naar een nieuwe regel. In device mode staat alles onder elkaar en steekt er niets uit.
+
+    !!! tip "Bonus (niet verplicht)"
         Geef één card `flex: 2`, zodat hij twee keer zo breed wordt. Of zet op je contactpagina twee cards naast elkaar.
 
 Alles wat je nodig hebt, heb je in de mini-opdrachten al een keer gemaakt. Kijk gerust terug in je eigen mappen.
@@ -1000,7 +1003,7 @@ Zip de hele map `module4-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
 !!! tip "Werk je thuis?"
     Je hebt VS Code en een browser nodig, zoals Chrome of Edge. Device mode zit in de DevTools van je browser, je hebt geen echte telefoon nodig. Kom je er niet uit? Schrijf je vraag op en neem hem mee.
 
-Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
+Twijfel je of iets af is? Kijk bij **Je bent klaar als** bij die opdracht.
 
 === werkt-het-niet | Debugging: werkt het niet?
 Met de DevTools en het label `flex` vind je de fout meestal binnen een minuut.

@@ -162,7 +162,7 @@ Vier dingen die je in deze module steeds tegenkomt.
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je cards hebben een nieuwe kleur, en die kleur blijft staan als je de pagina ververst met F5.
 
 === blok-2 | Fonts
@@ -269,7 +269,7 @@ footer p {
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je heading heeft een ander font dan je gewone tekst, je regels staan wat verder uit elkaar en je `<footer>` is schuin gedrukt.
 
 === blok-3 | Google Fonts
@@ -366,7 +366,7 @@ h1 {
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je headings staan in het font van Google, op alle drie je pagina's. Bij Computed in de DevTools zie je de naam van dat font staan.
 
 === blok-4 | Kleuren
@@ -469,7 +469,7 @@ Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je hele site gebruikt alleen de kleuren uit je palette, en in de DevTools staat een vinkje bij het contrast van je tekst.
 
 === blok-5 | Background image
@@ -570,7 +570,7 @@ header {
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Achter je naam bovenaan staat een foto die het hele vlak vult, op alle drie je pagina's.
 
 === blok-6 | Gradient en shadow
@@ -702,7 +702,7 @@ Houd het rustig: een lichte, vage shadow ziet er netter uit dan een harde zwarte
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Je navbar loopt van de ene kleur in de andere, je naam is goed te lezen op de foto, en je cards zweven een beetje.
 
 === blok-7 | Breedte en centreren
@@ -798,7 +798,7 @@ img {
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Op een breed scherm staan je cards netjes in het midden. Op een telefoon steekt er niets uit, ook je foto niet.
 
 === blok-8 | Hover en `transition`
@@ -904,7 +904,7 @@ nav a {
         }
         ```
 
-    !!! klaar "Klaar als..."
+    !!! klaar "Je bent klaar als:"
         Gaat je muis over een card, dan komt die soepel een stukje omhoog. De knoppen in je menu veranderen rustig van kleur.
 
 === eindopdracht | Eindopdracht
@@ -924,7 +924,10 @@ nav a {
     - `<main>` met een `max-width`, netjes in het midden
     {: .checklist}
 
-    !!! tip "Al klaar?"
+    !!! klaar "Je bent klaar als:"
+        Alles uit de lijst hierboven staat op je site. Op alle drie je pagina's zie je je Google Font, de kleuren uit je palette en de foto achter je `<header>`. De tekst op die foto is goed te lezen. Ga je met je muis over een card, dan komt die soepel een stukje omhoog.
+
+    !!! tip "Bonus (niet verplicht)"
         Laat je menuknoppen groter worden met `transform: scale(1.1)`, of geef je foto bij hover ronde hoeken met `border-radius`.
 
 Alles wat je nodig hebt, heb je in de mini-opdrachten al een keer gemaakt. Kijk gerust terug in je eigen mappen.
@@ -951,7 +954,7 @@ Zip de hele map `module3-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdra
 !!! tip "Werk je thuis?"
     Je hebt VS Code, een browser (Chrome of Edge) en internet nodig. Zonder internet laadt je Google Font niet. Kom je er niet uit? Schrijf je vraag op en neem hem mee.
 
-Twijfel je of iets af is? Kijk bij **Klaar als...** bij die opdracht.
+Twijfel je of iets af is? Kijk bij **Je bent klaar als** bij die opdracht.
 
 === werkt-het-niet | Debugging: werkt het niet?
 Met de DevTools vind je de fout meestal binnen een minuut.

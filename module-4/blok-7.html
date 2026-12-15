@@ -64,13 +64,13 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">margin: 0 op de ul</p>
+<p class="admonition-title"><code>margin: 0</code> op de <code>&lt;ul&gt;</code></p>
 <p>Een <code>&lt;ul&gt;</code> heeft uit zichzelf ruimte boven en onder. Met <code>margin: 0</code> staat je menu netjes in de balk.</p>
 </div>
 <h2>Naam links, menu rechts</h2>
 <p class="sub">Het bekendste patroon van het web: een <code>&lt;header&gt;</code> met <code>flex</code>.</p>
 <div class="admonition let-op">
-<p class="admonition-title">Eerst: zet je nav in je header</p>
+<p class="admonition-title">Eerst: zet je <code>&lt;nav&gt;</code> in je <code>&lt;header&gt;</code></p>
 <p>In module 2 zette je je <code>&lt;nav&gt;</code> onder je <code>&lt;header&gt;</code>. Nu moet je <code>&lt;nav&gt;</code> <strong>in</strong> je <code>&lt;header&gt;</code> staan, direct onder je <code>&lt;h1&gt;</code>. Alleen wat direct in de <code>&lt;header&gt;</code> staat, is een item. Staat je <code>&lt;nav&gt;</code> erbuiten, dan doet hij niet mee en blijft hij onder je <code>&lt;header&gt;</code> staan. Verplaats je <code>&lt;nav&gt;</code> op alle drie je pagina's.</p>
 <p>Staat de link Mail mij uit module 2 nog in je <code>&lt;header&gt;</code>? Zet die dan in je <code>&lt;main&gt;</code>, bijvoorbeeld in een card. Blijft hij in je <code>&lt;header&gt;</code> staan, dan wordt hij een derde item en komt hij tussen je naam en je menu in.</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">header</span><span class="p">&gt;</span>
@@ -98,11 +98,11 @@
 <figure class="demo"><div class="demo-titel">Zo ziet je header eruit</div><iframe class="demo-frame" loading="lazy" title="Zo ziet je header eruit" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;header{display:flex;justify-content:space-between;align-items:center;background:#1B1F3B;color:#fff;padding:12px 16px;border-radius:8px}h1{margin:0;font-size:20px}ul{list-style:none;padding:0;margin:0;display:flex;gap:10px}a{color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px}a.active{background:#E44D26}&lt;/style&gt;
 &lt;header&gt;&lt;h1&gt;Sam Jansen&lt;/h1&gt;&lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a class=&quot;active&quot; href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hobby&#x27;s&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;&lt;/header&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">text-align: center mag weg</p>
+<p class="admonition-title"><code>text-align: center</code> mag weg</p>
 <p>Stond je <code>&lt;header&gt;</code> in het midden met <code>text-align: center</code>? Flex regelt nu waar alles staat. Geef je <code>&lt;h1&gt;</code> ook <code>margin: 0</code>.</p>
 </div>
 <details class="check">
-<summary>Check: header en menu</summary>
+<summary><span>Check: header en menu</span></summary>
 <p><strong>1. Je menu-items (de <code>&lt;li&gt;</code>'s) stonden naast elkaar met <code>display: inline-block</code>. Nu zet je <code>display: flex</code> op <code>nav ul</code>, zodat <code>flex</code> de <code>&lt;li&gt;</code>'s naast elkaar zet. Welke declaration mag nu weg?</strong></p>
 <ul>
 <li>A. <code>display: flex</code> bij <code>nav ul</code></li>
@@ -118,13 +118,13 @@
 <li>D. <code>flex-wrap: wrap;</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>display: inline-block</code> bij <code>nav li</code>.</strong> Flex zet de <code>&lt;li&gt;</code>'s al naast elkaar. <code>list-style: none</code> heb je nog wel nodig, anders komen de bolletjes terug.</p>
 <p><strong>2. A – <code>align-items: center;</code></strong> In een rij werkt <code>align-items</code> in de hoogte. <code>justify-content: center</code> zou je naam en je menu allebei naar het midden schuiven.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">7. Bouw je header met flex</p>
+<p class="admonition-title">7. Bouw je header met <code>flex</code></p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-7</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-6</code> naar <code>opdracht-7</code>.</li>
@@ -135,7 +135,7 @@
 <li>Haal <code>text-align: center</code> en overbodige margins weg als dat nodig is.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="nt">footer</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="w">  </span><span class="k">justify-content</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>

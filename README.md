@@ -24,6 +24,7 @@ De HTML-pagina's in de mappen `module-1` t/m `module-6` worden daaruit gemaakt. 
 - De `tags` zijn de labels op de startpagina, gescheiden door ` | `. Zet er `html`, `css` of `js` voor om de code kleur te geven, bijvoorbeeld `css padding:`. Zonder taal ervoor wordt het een gewoon label.
 - Een nieuwe pagina begint met een regel als `=== blok-2 | display: flex`.
 - Kaders: `!!! tip "Titel"`, `!!! onthoud`, `!!! let-op`, `!!! klaar`, `!!! opdracht`.
-- Nieuwe vaktermen: een kader `!!! vakterm "Nieuwe vaktermen"` bovenaan de pagina waar de term voor het eerst komt, met een tabel: Vakterm, Vertaling, Uitleg. Is de vakterm echte code die je zo typt, zet hem dan ook in code-lettertype, bijvoorbeeld **`classList`** of **`<div>`**. Zet dezelfde regel ook op de pagina `=== vaktermen | Vaktermen` van die module: in het kader met de belangrijkste termen of in de tabel met andere termen.
+- Nieuwe vaktermen: een kader `!!! vakterm "Nieuwe vaktermen"` bovenaan de pagina waar de term voor het eerst komt, met een tabel: Vakterm, Vertaling, Uitleg. De vakterm in de eerste kolom is altijd vet en nooit in code-lettertype, ook niet als het een codewoord is, zoals **classList**. Zo zien alle termen er hetzelfde uit. Zet dezelfde regel ook op de pagina `=== vaktermen | Vaktermen` van die module: in het kader met de belangrijkste termen of in de tabel met andere termen.
 - Uitklapvelden: `??? check "Titel"`, `??? antwoord`, `??? hint`.
+- Verwijst de tekst buiten de kolom Vakterm naar iets uit de code, zet dat dan tussen backticks. Dat werkt ook in titels van pagina's, kaders en voorbeelden.
 - Een echt voorbeeld dat in de pagina getekend wordt: een codeblok met ```` ```demo titel="..." ````.

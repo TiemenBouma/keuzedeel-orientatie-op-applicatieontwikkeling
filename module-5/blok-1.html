@@ -73,7 +73,7 @@
 <td>Komt voor in <code>console.log</code>: een bericht in de Console zetten.</td>
 </tr>
 <tr>
-<td><strong><code>defer</code></strong></td>
+<td><strong>defer</strong></td>
 <td>uitstellen</td>
 <td>De browser voert je script pas uit als de hele pagina geladen is.</td>
 </tr>
@@ -152,7 +152,7 @@ small{color:#5b6075}
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Hallo vanuit script.js!"</span><span class="p">);</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">In de Console zie je het bericht uit script.js</div><iframe class="demo-frame" loading="lazy" title="In de Console zie je het bericht uit script.js" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">In de Console zie je het bericht uit <code>script.js</code></div><iframe class="demo-frame" loading="lazy" title="In de Console zie je het bericht uit script.js" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 .dt{font-family:Consolas,monospace;font-size:13px;border:1px solid #c9ccd8;border-radius:6px;overflow:hidden;background:#fff}
 .dt .tabs{background:#f1f3f4;border-bottom:1px solid #c9ccd8;padding:5px 8px;font-family:Arial,sans-serif;font-size:12px;color:#5f6368}
 .dt .tabs b{color:#1a73e8;border-bottom:2px solid #1a73e8;padding-bottom:3px;margin:0 8px}
@@ -162,11 +162,11 @@ small{color:#5b6075}
 .dt .r.in{color:#1a73e8}
 &lt;/style&gt;&lt;div class=&quot;dt&quot;&gt;&lt;div class=&quot;tabs&quot;&gt;Elements &lt;b&gt;Console&lt;/b&gt; Sources&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;Hallo vanuit script.js!&lt;/span&gt;&lt;u&gt;script.js:1&lt;/u&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">console.log is je controle</p>
+<p class="admonition-title"><code>console.log</code> is je controle</p>
 <p>Met <code>console.log("...")</code> schrijf je een bericht in de Console. Zo kun je altijd even controleren of je script werkt. Bezoekers van je site zien dit niet.</p>
 </div>
 <details class="check">
-<summary>Check: kennismaken</summary>
+<summary><span>Check: kennismaken</span></summary>
 <p><strong>1. Je koppelt <code>script.js</code> aan je HTML-pagina met <code>&lt;script src="script.js" defer&gt;&lt;/script&gt;</code>. Waar zet je die regel?</strong></p>
 <ul>
 <li>A. In <code>style.css</code></li>
@@ -182,13 +182,13 @@ small{color:#5b6075}
 <li>D. Je pagina is helemaal klaar</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – In de <code>&lt;head&gt;</code> van je HTML-bestand.</strong> Net als de link naar <code>style.css</code> staat de script-tag in de <code>&lt;head&gt;</code>. Door <code>defer</code> wacht de browser tot de hele pagina klaar is. In <code>style.css</code> en <code>script.js</code> zelf hoort geen HTML, en achter <code>&lt;/html&gt;</code> mag niets meer staan.</p>
 <p><strong>2. A – Er is een error in je JavaScript.</strong> Rood betekent een error: daar stopt je JavaScript. Een gewoon bericht van <code>console.log</code> is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">1. Maak je spelpagina en koppel script.js</p>
+<p class="admonition-title">1. Maak je spelpagina en koppel <code>script.js</code></p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-1</code></p>
 <ol>
 <li>Maak in Documenten een map <code>module5-jouwnaam</code>. Maak daarin de mappen <code>opdracht-1</code> tot en met <code>opdracht-8</code> en de map <code>eindopdracht</code>.</li>
@@ -199,7 +199,7 @@ small{color:#5b6075}
 <li>Zet in <code>script.js</code> een <code>console.log</code> met een eigen bericht. Open <code>spel.html</code> met Live Server, druk op F12 en kijk in de Console.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <p><div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">"..."</span> <span class="na">defer</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
 </code></pre></div>
 <div class="code"><pre><span></span><code><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"..."</span><span class="p">);</span>

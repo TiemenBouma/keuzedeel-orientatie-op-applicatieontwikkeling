@@ -101,14 +101,14 @@
 <span class="nt">p</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">gray</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
 <span class="p">.</span><span class="nc">button</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">red</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Beide alinea&#x27;s worden grijs, want p pakt ze allebei. De h1 en de link hebben elk hun eigen class.</div><iframe class="demo-frame" loading="lazy" title="Beide alinea&#x27;s worden grijs, want p pakt ze allebei. De h1 en de link hebben elk hun eigen class." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.heading{color:navy}p{color:gray}.button{color:red}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Beide alinea's worden grijs, want <code>p</code> pakt ze allebei. De <code>&lt;h1&gt;</code> en de link hebben elk hun eigen class.</div><iframe class="demo-frame" loading="lazy" title="Beide alinea&#x27;s worden grijs, want p pakt ze allebei. De &lt;h1&gt; en de link hebben elk hun eigen class." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.heading{color:navy}p{color:gray}.button{color:red}&lt;/style&gt;
 &lt;h1 class=&quot;heading&quot;&gt;Sam&lt;/h1&gt;&lt;p&gt;Ik woon in Utrecht.&lt;/p&gt;&lt;p&gt;Ik game graag.&lt;/p&gt;&lt;a href=&quot;#&quot; class=&quot;button&quot;&gt;Mail&lt;/a&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Er komt er later nog één bij</p>
 <p>Naast de tagnaam en de class bestaat er ook nog een <code>id</code>. Die leer je in module 2. Voor module 1 heb je genoeg aan deze twee.</p>
 </div>
 <details class="check">
-<summary>Check: selectors</summary>
+<summary><span>Check: selectors</span></summary>
 <p><strong>1. Je hebt <code>class="button"</code>. Hoe schrijf je dat in je CSS?</strong></p>
 <ul>
 <li>A. <code>#button</code></li>
@@ -124,7 +124,7 @@
 <li>D. Nergens</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>.button</code>.</strong> Een class herken je in CSS aan de punt ervoor. Zonder punt zoekt de browser naar een tag.</p>
 <p><strong>2. B – in je CSS.</strong> In je HTML staat <code>class="button"</code> zonder punt. In je CSS schrijf je <code>.button { }</code>. Die punt zegt tegen de browser: zoek naar een class.</p>
 </details>
@@ -140,7 +140,7 @@
 <li>Maak een rule voor <code>.heading</code> met een andere kleur.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <p><div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">p</span> <span class="na">class</span><span class="o">=</span><span class="s">"intro"</span><span class="p">&gt;</span>Ik woon in Utrecht.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
 </code></pre></div>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">intro</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">green</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>

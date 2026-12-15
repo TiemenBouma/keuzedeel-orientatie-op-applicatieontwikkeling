@@ -53,27 +53,27 @@
 </thead>
 <tbody>
 <tr>
-<td><strong><code>function</code></strong></td>
+<td><strong>function</strong></td>
 <td>functie</td>
 <td>Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt.</td>
 </tr>
 <tr>
-<td><strong><code>document</code></strong></td>
+<td><strong>document</strong></td>
 <td>document</td>
 <td>De hele pagina, zoals JavaScript hem ziet.</td>
 </tr>
 <tr>
-<td><strong><code>querySelector</code></strong></td>
+<td><strong>querySelector</strong></td>
 <td>zoeken met een selector</td>
 <td>Zoekt een element op je pagina.</td>
 </tr>
 <tr>
-<td><strong><code>textContent</code></strong></td>
+<td><strong>textContent</strong></td>
 <td>tekstinhoud</td>
 <td>De tekst die in een element staat.</td>
 </tr>
 <tr>
-<td><strong><code>null</code></strong></td>
+<td><strong>null</strong></td>
 <td>niets</td>
 <td>Dit krijg je als <code>querySelector</code> niets heeft gevonden.</td>
 </tr>
@@ -156,11 +156,11 @@ small{color:#5b6075}
 &lt;/style&gt;&lt;div class=&quot;twee&quot;&gt;&lt;div&gt;&lt;p class=&quot;label&quot;&gt;Zonder JavaScript&lt;/p&gt;&lt;div class=&quot;card&quot;&gt;&lt;p id=&quot;a&quot;&gt;Ik denk aan een getal.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;div&gt;&lt;p class=&quot;label&quot;&gt;Met JavaScript&lt;/p&gt;&lt;div class=&quot;card&quot;&gt;&lt;p&gt;&lt;b&gt;Raad maar!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title">null in de Console?</p>
+<p class="admonition-title"><code>null</code> in de Console?</p>
 <p>Staat er <code>null</code> of een rode error met <code>null</code> erin? Dan heeft <code>querySelector</code> niets gevonden. Kijk of de <code>id</code> in je HTML precies hetzelfde is, en of je het hekje <code>#</code> niet bent vergeten.</p>
 </div>
 <details class="check">
-<summary>Check: vind en verander</summary>
+<summary><span>Check: vind en verander</span></summary>
 <p><strong>1. Welke regel vindt het element <code>&lt;p id="uitslag"&gt;</code>?</strong></p>
 <ul>
 <li>A. <code>document.querySelector("uitslag");</code></li>
@@ -176,7 +176,7 @@ small{color:#5b6075}
 <li>D. Het maakt een nieuwe <code>&lt;p&gt;</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>document.querySelector("#uitslag");</code>.</strong> Voor een id zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag <code>uitslag</code>, en met een punt naar een class. <code>find</code> bestaat niet: dan krijg je een rode error.</p>
 <p><strong>2. B – Het zet Hoger! in het element op de pagina.</strong> <code>textContent</code> is de tekst in het element. Met <code>=</code> komt er Hoger! te staan, op de pagina in je browser. Je bestand in VS Code verandert niet. In de Console schrijf je met <code>console.log</code>, en er komt geen nieuw element bij.</p>
 </details>
@@ -193,7 +193,7 @@ small{color:#5b6075}
 <li>Kijk in de DevTools bij Elements: staat de tekst in je <code>&lt;p&gt;</code>? Kijk daarna in VS Code in <code>spel.html</code>: staat hij daar ook?</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">titel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#titel"</span><span class="p">);</span>
 <span class="nx">titel</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"..."</span><span class="p">;</span>
 </code></pre></div>

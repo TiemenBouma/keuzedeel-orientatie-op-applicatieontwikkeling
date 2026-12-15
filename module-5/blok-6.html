@@ -53,12 +53,12 @@
 </thead>
 <tbody>
 <tr>
-<td><strong><code>&lt;input&gt;</code></strong></td>
+<td><strong>input</strong></td>
 <td>invoerveld, invoer</td>
 <td>Een veld waarin de bezoeker iets typt.</td>
 </tr>
 <tr>
-<td><strong><code>value</code></strong></td>
+<td><strong>value</strong></td>
 <td>waarde</td>
 <td>Bij een input: wat de bezoeker heeft ingevuld.</td>
 </tr>
@@ -133,11 +133,11 @@ small{color:#5b6075}
 &lt;/style&gt;&lt;div class=&quot;card&quot;&gt;&lt;div class=&quot;row&quot;&gt;&lt;input id=&quot;gok&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;100&quot; placeholder=&quot;1 - 100&quot;&gt;&lt;button id=&quot;raad&quot;&gt;Raad!&lt;/button&gt;&lt;/div&gt;&lt;p id=&quot;melding&quot;&gt;&lt;/p&gt;&lt;/div&gt;
 &lt;script&gt;const invoer = document.querySelector(&quot;#gok&quot;); document.querySelector(&quot;#raad&quot;).addEventListener(&quot;click&quot;, function () { const gok = Number(invoer.value); document.querySelector(&quot;#melding&quot;).textContent = &quot;Jij raadt &quot; + gok; });&lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title">Vergeet Number() niet</p>
+<p class="admonition-title">Vergeet <code>Number()</code> niet</p>
 <p>Zonder <code>Number()</code> is de input een string. Typt iemand 50, dan wordt <code>invoer.value + 1</code> niet <code>51</code> maar <code>"501"</code>. Net als <code>"5" + 5</code> in blok 2.</p>
 </div>
 <details class="check">
-<summary>Check: input lezen</summary>
+<summary><span>Check: input lezen</span></summary>
 <p><strong>1. In de variabele <code>invoer</code> staat de input <code>&lt;input id="gok"&gt;</code>. Met welke code lees je wat er in die input is getypt?</strong></p>
 <ul>
 <li>A. <code>invoer.textContent</code></li>
@@ -153,7 +153,7 @@ small{color:#5b6075}
 <li>D. Een rode error</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>invoer.value</code>.</strong> Wat er in een input staat, is de <code>value</code>. <code>textContent</code> is de tekst tussen een opening tag en een closing tag, en die heeft een <code>&lt;input&gt;</code> niet. <code>input</code> en <code>number</code> bestaan niet: dan krijg je <code>undefined</code>.</p>
 <p><strong>2. B – <code>82</code>.</strong> <code>value</code> is altijd een string. String + number wordt een string: <code>82</code>. Voor <code>10</code> moet je eerst <code>Number(invoer.value)</code> gebruiken. Een error krijg je niet, JavaScript plakt gewoon.</p>
 </details>
@@ -170,7 +170,7 @@ small{color:#5b6075}
 <li>Zet in je melding een zin met het getal, zoals Jij raadt 50. Zet ook <code>console.log(gok + 1)</code> in de <code>function</code>: komt er <code>51</code>?</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">leeftijdVak</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#leeftijd"</span><span class="p">);</span>
 
 <span class="kd">const</span><span class="w"> </span><span class="nx">leeftijd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Number</span><span class="p">(...);</span>

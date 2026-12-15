@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Groeperen met div · Module 2 · Webdevelopment</title>
+<title>Groeperen met &lt;div&gt; · Module 2 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -24,7 +24,7 @@
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
 <a href="blok-1.html"><small>1</small>Opfrissen</a>
-<a href="blok-2.html" class="actief"><small>2</small>Groeperen met div</a>
+<a href="blok-2.html" class="actief"><small>2</small>Groeperen met &lt;div&gt;</a>
 <a href="blok-3.html"><small>3</small>Semantic HTML</a>
 <a href="blok-4.html"><small>4</small>id en anchor links</a>
 <a href="blok-5.html"><small>5</small>Een tweede pagina</a>
@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 2</div>
-    <h2 class="paginatitel">Groeperen met div</h2>
+    <h2 class="paginatitel">Groeperen met <code>&lt;div&gt;</code></h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -68,7 +68,7 @@
 <td>Een element in een ander element zetten. Je zegt dan: het element is genest.</td>
 </tr>
 <tr>
-<td><strong><code>&lt;div&gt;</code></strong> (division)</td>
+<td><strong>div</strong> (division)</td>
 <td>deel, vak</td>
 <td>De tag voor een container zonder eigen betekenis.</td>
 </tr>
@@ -101,7 +101,7 @@
 <li><strong>Wat je als laatste opent, sluit je als eerste.</strong> Dus <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/p&gt;&lt;/div&gt;</code> en niet <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/div&gt;&lt;/p&gt;</code>.</li>
 <li><strong>Zorg voor goede indentation.</strong> Alles wat binnen een tag staat, zet je met de Tab-toets één stap naar rechts. Snel rechtzetten: Shift + Alt + F.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">De h2 en de p staan in de code binnen de div, dus op de pagina ook</div><iframe class="demo-frame" loading="lazy" title="De h2 en de p staan in de code binnen de div, dus op de pagina ook" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.div{border:3px solid #2965F1;padding:8px;border-radius:8px;position:relative}.l{font-family:Consolas,monospace;font-size:11px;font-weight:bold;color:#fff;padding:1px 6px;border-radius:4px;margin-right:6px}h2,p{margin:4px 0;padding:4px;border-radius:4px}h2{border:2px solid #E44D26;font-size:17px}p{border:2px solid #1E8E4E}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> staan in de code binnen de <code>&lt;div&gt;</code>, dus op de pagina ook</div><iframe class="demo-frame" loading="lazy" title="De &lt;h2&gt; en de &lt;p&gt; staan in de code binnen de &lt;div&gt;, dus op de pagina ook" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.div{border:3px solid #2965F1;padding:8px;border-radius:8px;position:relative}.l{font-family:Consolas,monospace;font-size:11px;font-weight:bold;color:#fff;padding:1px 6px;border-radius:4px;margin-right:6px}h2,p{margin:4px 0;padding:4px;border-radius:4px}h2{border:2px solid #E44D26;font-size:17px}p{border:2px solid #1E8E4E}&lt;/style&gt;
 &lt;div class=&quot;div&quot;&gt;&lt;span class=&quot;l&quot; style=&quot;background:#2965F1&quot;&gt;div&lt;/span&gt;
 &lt;h2&gt;&lt;span class=&quot;l&quot; style=&quot;background:#E44D26&quot;&gt;h2&lt;/span&gt;Mijn hobby&#x27;s&lt;/h2&gt;
 &lt;p&gt;&lt;span class=&quot;l&quot; style=&quot;background:#1E8E4E&quot;&gt;p&lt;/span&gt;Ik game graag.&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
@@ -112,10 +112,10 @@
 <span class="w">  </span><span class="k">border-radius</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Twee cards met een achtergrond, padding, ronde hoeken en ruimte ertussen</div><iframe class="demo-frame" loading="lazy" title="Twee cards met een achtergrond, padding, ronde hoeken en ruimte ertussen" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#f6f7fc}.card{background:#fff;padding:20px;border-radius:8px;margin-bottom:12px}h2{margin:0 0 4px;font-size:18px}p{margin:0}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Twee cards met een achtergrond, <code>padding</code>, ronde hoeken en ruimte ertussen</div><iframe class="demo-frame" loading="lazy" title="Twee cards met een achtergrond, padding, ronde hoeken en ruimte ertussen" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#f6f7fc}.card{background:#fff;padding:20px;border-radius:8px;margin-bottom:12px}h2{margin:0 0 4px;font-size:18px}p{margin:0}&lt;/style&gt;
 &lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Mijn hobby&#x27;s&lt;/h2&gt;&lt;p&gt;Ik game graag.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Over mij&lt;/h2&gt;&lt;p&gt;Ik woon in Utrecht.&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <details class="check">
-<summary>Check: groeperen met div</summary>
+<summary><span>Check: groeperen met <code>&lt;div&gt;</code></span></summary>
 <p><strong>1. Waarvoor gebruik je een <code>&lt;div&gt;</code>?</strong></p>
 <ul>
 <li>A. Om tekst dik te maken</li>
@@ -131,7 +131,7 @@
 <li>D. <code>&lt;div&gt;&lt;p&gt;Hoi&lt;div&gt;&lt;/p&gt;</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – om elementen te groeperen.</strong> Een <code>&lt;div&gt;</code> doet uit zichzelf niets. Hij zet dingen bij elkaar, zodat je ze samen kunt stylen of verplaatsen.</p>
 <p><strong>2. B – <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/p&gt;&lt;/div&gt;</code>.</strong> De <code>&lt;p&gt;</code> is als laatste geopend, dus die sluit je als eerste. Bij de andere antwoorden lopen de tags door elkaar heen.</p>
 </details>
@@ -148,7 +148,7 @@
 <li>Zet er ruimte tussen met <code>margin-bottom: 20px</code>.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="nt">h2</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="mh">#FFE0D6</span><span class="p">;</span>
 <span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span><span class="kt">px</span><span class="p">;</span>

@@ -64,17 +64,17 @@
 <td>Elk element op je pagina is een rechthoek. Zo'n rechthoek heet een box.</td>
 </tr>
 <tr>
-<td><strong><code>padding</code></strong></td>
+<td><strong>padding</strong></td>
 <td>opvulling</td>
 <td>De ruimte binnen de rand, om de inhoud heen.</td>
 </tr>
 <tr>
-<td><strong><code>border</code></strong></td>
+<td><strong>border</strong></td>
 <td>rand</td>
 <td>De lijn om een element heen.</td>
 </tr>
 <tr>
-<td><strong><code>margin</code></strong></td>
+<td><strong>margin</strong></td>
 <td>marge</td>
 <td>De ruimte buiten de rand, tussen een element en de elementen ernaast.</td>
 </tr>
@@ -110,7 +110,7 @@
 </tr>
 </tbody>
 </table>
-<figure class="demo"><div class="demo-titel">Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 &gt; Computed.</div><iframe class="demo-frame" loading="lazy" title="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 &gt; Computed." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.m{background:#f9cc9d;padding:16px;display:inline-block}.b{border:4px solid #1B1F3B}.p{background:#c3d08b;padding:16px}.t{background:#8cb6c0;padding:6px 14px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Van binnen naar buiten: tekst (blauw), <code>padding</code> (groen), <code>border</code> (zwart), <code>margin</code> (oranje). Dezelfde kleuren zie je in je browser bij F12 &gt; Computed.</div><iframe class="demo-frame" loading="lazy" title="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 &gt; Computed." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.m{background:#f9cc9d;padding:16px;display:inline-block}.b{border:4px solid #1B1F3B}.p{background:#c3d08b;padding:16px}.t{background:#8cb6c0;padding:6px 14px}&lt;/style&gt;
 &lt;div class=&quot;m&quot;&gt;&lt;div class=&quot;b&quot;&gt;&lt;div class=&quot;p&quot;&gt;&lt;div class=&quot;t&quot;&gt;jouw tekst&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
 <p class="admonition-title">Ezelsbruggetje</p>
@@ -174,7 +174,7 @@
 </tr>
 </tbody>
 </table>
-<figure class="demo"><div class="demo-titel">Drie soorten rand: solid, dashed en dotted</div><iframe class="demo-frame" loading="lazy" title="Drie soorten rand: solid, dashed en dotted" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{display:inline-block;padding:10px 16px;margin-right:10px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Drie soorten rand: <code>solid</code>, <code>dashed</code> en <code>dotted</code></div><iframe class="demo-frame" loading="lazy" title="Drie soorten rand: solid, dashed en dotted" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{display:inline-block;padding:10px 16px;margin-right:10px}&lt;/style&gt;
 &lt;div style=&quot;border:3px solid #1B1F3B&quot;&gt;3px solid&lt;/div&gt;&lt;div style=&quot;border:3px dashed #2965F1&quot;&gt;3px dashed&lt;/div&gt;&lt;div style=&quot;border:3px dotted #E4572E&quot;&gt;3px dotted&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <p>Met <code>border-radius</code> maak je de hoeken rond. Het getal zegt hoe rond: <code>8px</code> is een beetje rond, <code>30px</code> veel.</p>
 <h2>Een link als knop: <code>display: inline-block</code></h2>
@@ -189,11 +189,11 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Zonder display: inline-block</div><iframe class="demo-frame" loading="lazy" title="Zonder display: inline-block" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;margin:0&quot;&gt;Regel erboven&lt;br&gt;&lt;a href=&quot;#&quot; style=&quot;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px;opacity:.9&quot;&gt;Mail mij&lt;/a&gt;&lt;br&gt;Regel eronder&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">Met display: inline-block</div><iframe class="demo-frame" loading="lazy" title="Met display: inline-block" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;margin:0&quot;&gt;Regel erboven&lt;br&gt;&lt;a href=&quot;#&quot; style=&quot;display:inline-block;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px&quot;&gt;Mail mij&lt;/a&gt;&lt;br&gt;Regel eronder&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Zonder <code>display: inline-block</code></div><iframe class="demo-frame" loading="lazy" title="Zonder display: inline-block" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;margin:0&quot;&gt;Regel erboven&lt;br&gt;&lt;a href=&quot;#&quot; style=&quot;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px;opacity:.9&quot;&gt;Mail mij&lt;/a&gt;&lt;br&gt;Regel eronder&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Met <code>display: inline-block</code></div><iframe class="demo-frame" loading="lazy" title="Met display: inline-block" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;margin:0&quot;&gt;Regel erboven&lt;br&gt;&lt;a href=&quot;#&quot; style=&quot;display:inline-block;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px&quot;&gt;Mail mij&lt;/a&gt;&lt;br&gt;Regel eronder&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <details class="check">
-<summary>Check: het box model</summary>
+<summary><span>Check: het box model</span></summary>
 <p><strong>1. Een element heeft een rand (<code>border</code>). Hoe heet de ruimte tussen de rand en de inhoud, dus binnen de rand?</strong></p>
 <ul>
 <li>A. <code>margin</code></li>
@@ -209,7 +209,7 @@
 <li>D. alleen boven</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>padding</code>.</strong> Padding zit tussen de rand en je tekst. De ruimte buiten de rand heet <code>margin</code>.</p>
 <p><strong>2. B – links en rechts.</strong> Bij twee getallen is het eerste boven en onder, het tweede links en rechts.</p>
 </details>
@@ -225,7 +225,7 @@
 <li><strong>Kijk naar de rechterkant.</strong> Daar staan tabbladen: <em>Styles</em>, <em>Computed</em>, <em>Layout</em> en meer. Klik op <em>Computed</em>.</li>
 <li><strong>Bovenaan bij Computed staat een tekening.</strong> Dat is het box model van het element dat je aanklikte, met de getallen erbij.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">Zo ziet de tekening bij Computed eruit voor je knop (padding 12px 24px, margin 20px)</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de tekening bij Computed eruit voor je knop (padding 12px 24px, margin 20px)" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.bx{font:12px Arial,sans-serif;color:#1B1F3B;position:relative;text-align:center;padding:4px 30px;display:block}.bx&gt;.l{position:absolute;left:6px;top:3px}.bx&gt;.t{display:block;margin-bottom:3px}.bx&gt;.o{display:block;margin-top:3px}.bx&gt;.zij{display:flex;align-items:center;gap:10px}.bx&gt;.zij&gt;.bx{flex:1}.mar{background:#f9cc9d;border:1px dashed #333;max-width:420px}.brd{background:#fddd9b;border:2px solid #1B1F3B}.pad{background:#c3d08b;border:1px dashed #333}.cnt{background:#8cb6c0;border:1px solid #555;padding:8px;flex:1}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Zo ziet de tekening bij Computed eruit voor je knop (<code>padding: 12px 24px</code>, <code>margin: 20px</code>)</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de tekening bij Computed eruit voor je knop (padding: 12px 24px, margin: 20px)" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.bx{font:12px Arial,sans-serif;color:#1B1F3B;position:relative;text-align:center;padding:4px 30px;display:block}.bx&gt;.l{position:absolute;left:6px;top:3px}.bx&gt;.t{display:block;margin-bottom:3px}.bx&gt;.o{display:block;margin-top:3px}.bx&gt;.zij{display:flex;align-items:center;gap:10px}.bx&gt;.zij&gt;.bx{flex:1}.mar{background:#f9cc9d;border:1px dashed #333;max-width:420px}.brd{background:#fddd9b;border:2px solid #1B1F3B}.pad{background:#c3d08b;border:1px dashed #333}.cnt{background:#8cb6c0;border:1px solid #555;padding:8px;flex:1}&lt;/style&gt;
 &lt;div class=&quot;bx mar&quot;&gt;&lt;span class=&quot;l&quot;&gt;margin&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;20&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;20&lt;/span&gt;&lt;div class=&quot;bx brd&quot;&gt;&lt;span class=&quot;l&quot;&gt;border&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;0&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;0&lt;/span&gt;&lt;div class=&quot;bx pad&quot;&gt;&lt;span class=&quot;l&quot;&gt;padding&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;12&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;24&lt;/span&gt;&lt;div class=&quot;cnt&quot;&gt;je knop&lt;/div&gt;&lt;span&gt;24&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;12&lt;/span&gt;&lt;/div&gt;&lt;span&gt;0&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;0&lt;/span&gt;&lt;/div&gt;&lt;span&gt;20&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;20&lt;/span&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">Zie je geen Computed?</p>
@@ -248,7 +248,7 @@
 <li>Zoek bovenaan de gekleurde tekening. Staat bij <code>margin</code> overal 20? Staat bij <code>padding</code> boven en onder 12 en links en rechts 24?</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">button</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
 <span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>

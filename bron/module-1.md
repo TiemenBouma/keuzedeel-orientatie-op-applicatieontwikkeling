@@ -225,8 +225,8 @@ Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op d
     | **opening tag** | openingslabel, begin | De tag waarmee een element begint, zoals `<h1>`. |
     | **closing tag** | sluitlabel, einde | De tag waarmee een element eindigt, met een `/` erin, zoals `</h1>`. |
     | **element** | onderdeel | Een opening tag, de inhoud en een closing tag samen. |
-    | **heading** (`<h1>` tot en met `<h6>`) | kop, titel | Een titel boven je pagina of boven een stukje tekst. |
-    | **paragraph** (`<p>`) | alinea | Een stukje gewone tekst. |
+    | **heading** (&lt;h1&gt; tot en met &lt;h6&gt;) | kop, titel | Een titel boven je pagina of boven een stukje tekst. |
+    | **paragraph** (&lt;p&gt;) | alinea | Een stukje gewone tekst. |
 
 ## HTML werkt met tags
 
@@ -314,9 +314,9 @@ Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **boilerplate** | vaste basiscode | De standaardcode waarmee elke HTML-pagina begint. |
-    | **`<head>`** | hoofd | Het deel met informatie over de pagina. De bezoeker ziet dit niet. |
-    | **`<body>`** | lichaam | Het deel met alles wat de bezoeker wel ziet. |
-    | **`<title>`** | titel | De tekst in het tabblad van je browser. |
+    | **head** | hoofd | Het deel met informatie over de pagina. De bezoeker ziet dit niet. |
+    | **body** | lichaam | Het deel met alles wat de bezoeker wel ziet. |
+    | **title** | titel | De tekst in het tabblad van je browser. |
 
 ## Elke pagina heeft dezelfde boilerplate
 
@@ -346,7 +346,7 @@ Deze onderdelen staan op elke website ter wereld.
 !!! onthoud "De boilerplate in één keer typen"
     Typ in een leeg `.html`-bestand een uitroepteken (`!`) en druk op Tab. De hele boilerplate verschijnt vanzelf.
 
-## Head of body: waar hoort het?
+## `<head>` of `<body>`: waar hoort het?
 
 Het verschil zie je meteen in de browser.
 {: .sub}
@@ -356,7 +356,7 @@ Het verschil zie je meteen in de browser.
 | De titel van het tabblad. In blok 6 zet je hier ook de koppeling naar je CSS-bestand. | Al je tekst, headings, lijstjes, links en images. |
 | `<title>Sam Jansen</title>` | `<h1>Sam Jansen</h1>` |
 
-```demo titel="De title zie je in het tabblad, de h1 op de pagina zelf"
+```demo titel="De `<title>` zie je in het tabblad, de `<h1>` op de pagina zelf"
 <style>.tab{display:inline-block;background:#E8EAF6;border-radius:8px 8px 0 0;padding:6px 14px;font-size:13px}.pagina{border:1px solid #b8bddc;padding:10px 14px}small{color:#E44D26;font-size:12px}</style>
 <div class="tab">Sam Jansen</div> <small>← dit is de &lt;title&gt; uit de head</small>
 <div class="pagina"><h1 style="margin:0">Sam Jansen</h1><small>↑ dit is de &lt;h1&gt; uit de body</small></div>
@@ -419,9 +419,9 @@ Het verschil zie je meteen in de browser.
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **unordered list** (`<ul>`) | lijst zonder volgorde | Een lijst met bolletjes. |
-    | **ordered list** (`<ol>`) | lijst met volgorde | Een lijst met nummers. |
-    | **list item** (`<li>`) | regel van de lijst | Eén onderdeel van een lijst. |
+    | **unordered list** (&lt;ul&gt;) | lijst zonder volgorde | Een lijst met bolletjes. |
+    | **ordered list** (&lt;ol&gt;) | lijst met volgorde | Een lijst met nummers. |
+    | **list item** (&lt;li&gt;) | regel van de lijst | Eén onderdeel van een lijst. |
 
 ## Headings en lijstjes
 
@@ -446,7 +446,7 @@ Zo krijgt je pagina structuur.
 </ol>
 ```
 
-```demo titel="ul geeft bolletjes, ol geeft nummers"
+```demo titel="`<ul>` geeft bolletjes, `<ol>` geeft nummers"
 <h2 style="margin:0 0 4px">Mijn hobby's</h2>
 <ul style="margin-top:0"><li>Gamen</li><li>Fietsen</li><li>Tekenen</li></ul>
 <ol><li>Eerst dit</li><li>Daarna dit</li></ol>
@@ -499,11 +499,11 @@ Zo krijgt je pagina structuur.
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **attribute** | kenmerk, extra informatie | Extra informatie in een opening tag, zoals `href` of `src`. |
-    | **link** (`<a>`) | koppeling | Een tekst of knop waarmee je naar een andere pagina gaat. |
-    | **`href`** (hypertext reference) | adres van de link | Het attribute dat zegt waar een link naartoe gaat. |
-    | **image** (`<img>`) | afbeelding, plaatje | Een foto of tekening op je pagina. |
-    | **`src`** (source) | bron | Het attribute dat zegt waar je image staat. |
-    | **`alt`** (alternative text) | vervangende tekst | Het attribute met een beschrijving van je image. |
+    | **link** (&lt;a&gt;) | koppeling | Een tekst of knop waarmee je naar een andere pagina gaat. |
+    | **href** (hypertext reference) | adres van de link | Het attribute dat zegt waar een link naartoe gaat. |
+    | **image** (&lt;img&gt;) | afbeelding, plaatje | Een foto of tekening op je pagina. |
+    | **src** (source) | bron | Het attribute dat zegt waar je image staat. |
+    | **alt** (alternative text) | vervangende tekst | Het attribute met een beschrijving van je image. |
 
 ## Links en images
 
@@ -519,7 +519,7 @@ Deze twee tags hebben extra informatie nodig. Die extra informatie heet een **at
 <img src="foto.jpg" alt="Foto van Sam">
 ```
 
-```demo titel="Een link, en een foto die niet gevonden wordt: dan zie je de alt-tekst"
+```demo titel="Een link, en een foto die niet gevonden wordt: dan zie je de `alt`-tekst"
 <a href="#">Naar het nieuws</a><br><br>
 <img src="bestaat-niet.jpg" alt="Foto van Sam" style="border:1px dashed #b8bddc;padding:20px">
 ```
@@ -527,7 +527,7 @@ Deze twee tags hebben extra informatie nodig. Die extra informatie heet een **at
 !!! let-op "Let op: dezelfde map"
     Je foto moet in dezelfde map staan als je `index.html`. Staat hij ergens anders, dan blijft de plek op je pagina leeg.
 
-!!! tip "Waarom alt-tekst?"
+!!! tip "Waarom `alt`-tekst?"
     Blinde bezoekers laten de tekst voorlezen door hun computer. En als je foto kapot is, zie je de alt-tekst staan.
 
 ??? check "Check: links en images"
@@ -726,7 +726,7 @@ p { color: gray; }
 .button { color: red; }
 ```
 
-```demo titel="Beide alinea's worden grijs, want p pakt ze allebei. De h1 en de link hebben elk hun eigen class."
+```demo titel="Beide alinea's worden grijs, want `p` pakt ze allebei. De `<h1>` en de link hebben elk hun eigen class."
 <style>.heading{color:navy}p{color:gray}.button{color:red}</style>
 <h1 class="heading">Sam</h1><p>Ik woon in Utrecht.</p><p>Ik game graag.</p><a href="#" class="button">Mail</a>
 ```
@@ -782,7 +782,7 @@ p { color: gray; }
     | **font** | lettertype | Hoe de letters eruitzien, bijvoorbeeld Arial. |
     | **background** | achtergrond | Het vlak achter de tekst, zoals bij `background-color`. |
     | **hex code** | hexcode, kleurcode | Een kleur als code, zoals `#2965F1`. |
-    | **pixel** (`px`) | beeldpunt | Een puntje op je scherm. Je geeft er een maat mee aan. |
+    | **pixel** (px) | beeldpunt | Een puntje op je scherm. Je geeft er een maat mee aan. |
 
 ## Properties: kleur
 
@@ -824,7 +824,7 @@ Hiermee bepaal je hoe je tekst eruitziet.
 <a href="#" style="text-decoration:none">text-decoration: none (geen streep)</a>
 ```
 
-!!! tip "Wat is px?"
+!!! tip "Wat is `px`?"
     px staat voor pixels: de puntjes waaruit je scherm bestaat. `font-size: 20px` betekent dus letters van twintig puntjes hoog.
 
 ??? check "Check: properties"
@@ -875,9 +875,9 @@ Hiermee bepaal je hoe je tekst eruitziet.
     |---|---|---|
     | **box model** | doosmodel | De lagen om de inhoud van elk element: `padding`, `border` en `margin`. |
     | **box** | doos, vak | Elk element op je pagina is een rechthoek. Zo'n rechthoek heet een box. |
-    | **`padding`** | opvulling | De ruimte binnen de rand, om de inhoud heen. |
-    | **`border`** | rand | De lijn om een element heen. |
-    | **`margin`** | marge | De ruimte buiten de rand, tussen een element en de elementen ernaast. |
+    | **padding** | opvulling | De ruimte binnen de rand, om de inhoud heen. |
+    | **border** | rand | De lijn om een element heen. |
+    | **margin** | marge | De ruimte buiten de rand, tussen een element en de elementen ernaast. |
     | **DevTools** (developer tools) | gereedschap voor ontwikkelaars | Het venster in je browser waarin je ziet hoe een pagina gemaakt is. Je opent het met F12. |
 
 ## Ruimte maken: het box model
@@ -891,7 +891,7 @@ Elk element is een box: een rechthoek. Om de inhoud heen zitten drie lagen: `pad
 | `border` | De **lijn** om het element heen. Die zit tussen de `padding` en de `margin`. Verderop lees je hoe je hem maakt. |
 | `margin` | Ruimte **buiten** de rand, tussen dit element en de buren. |
 
-```demo titel="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 > Computed."
+```demo titel="Van binnen naar buiten: tekst (blauw), `padding` (groen), `border` (zwart), `margin` (oranje). Dezelfde kleuren zie je in je browser bij F12 > Computed."
 <style>.m{background:#f9cc9d;padding:16px;display:inline-block}.b{border:4px solid #1B1F3B}.p{background:#c3d08b;padding:16px}.t{background:#8cb6c0;padding:6px 14px}</style>
 <div class="m"><div class="b"><div class="p"><div class="t">jouw tekst</div></div></div></div>
 ```
@@ -932,7 +932,7 @@ Achter `border:` schrijf je drie dingen, met een spatie ertussen. In `border: 2p
 | Soort | `solid` | Hoe de lijn eruitziet. `solid` is een doorgetrokken lijn, `dashed` zijn streepjes en `dotted` zijn puntjes. |
 | Kleur | `black` | De kleur van de lijn. Een naam zoals `black` of een kleurcode zoals `#2965F1`. |
 
-```demo titel="Drie soorten rand: solid, dashed en dotted"
+```demo titel="Drie soorten rand: `solid`, `dashed` en `dotted`"
 <style>div{display:inline-block;padding:10px 16px;margin-right:10px}</style>
 <div style="border:3px solid #1B1F3B">3px solid</div><div style="border:3px dashed #2965F1">3px dashed</div><div style="border:3px dotted #E4572E">3px dotted</div>
 ```
@@ -956,11 +956,11 @@ Maak je van een link een knop, dan moet je op één ding letten.
 
 <div class="naast" markdown>
 
-```demo titel="Zonder display: inline-block"
+```demo titel="Zonder `display: inline-block`"
 <p style="margin:0">Regel erboven<br><a href="#" style="background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px;opacity:.9">Mail mij</a><br>Regel eronder</p>
 ```
 
-```demo titel="Met display: inline-block"
+```demo titel="Met `display: inline-block`"
 <p style="margin:0">Regel erboven<br><a href="#" style="display:inline-block;background:#2965F1;color:#fff;text-decoration:none;padding:12px 24px;margin:20px;border-radius:8px">Mail mij</a><br>Regel eronder</p>
 ```
 
@@ -1000,7 +1000,7 @@ Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alle
 5. **Kijk naar de rechterkant.** Daar staan tabbladen: *Styles*, *Computed*, *Layout* en meer. Klik op *Computed*.
 6. **Bovenaan bij Computed staat een tekening.** Dat is het box model van het element dat je aanklikte, met de getallen erbij.
 
-```demo titel="Zo ziet de tekening bij Computed eruit voor je knop (padding 12px 24px, margin 20px)"
+```demo titel="Zo ziet de tekening bij Computed eruit voor je knop (`padding: 12px 24px`, `margin: 20px`)"
 <style>.bx{font:12px Arial,sans-serif;color:#1B1F3B;position:relative;text-align:center;padding:4px 30px;display:block}.bx>.l{position:absolute;left:6px;top:3px}.bx>.t{display:block;margin-bottom:3px}.bx>.o{display:block;margin-top:3px}.bx>.zij{display:flex;align-items:center;gap:10px}.bx>.zij>.bx{flex:1}.mar{background:#f9cc9d;border:1px dashed #333;max-width:420px}.brd{background:#fddd9b;border:2px solid #1B1F3B}.pad{background:#c3d08b;border:1px dashed #333}.cnt{background:#8cb6c0;border:1px solid #555;padding:8px;flex:1}</style>
 <div class="bx mar"><span class="l">margin</span><span class="t">20</span><div class="zij"><span>20</span><div class="bx brd"><span class="l">border</span><span class="t">0</span><div class="zij"><span>0</span><div class="bx pad"><span class="l">padding</span><span class="t">12</span><div class="zij"><span>24</span><div class="cnt">je knop</div><span>24</span></div><span class="o">12</span></div><span>0</span></div><span class="o">0</span></div><span>20</span></div><span class="o">20</span></div>
 ```
@@ -1195,12 +1195,12 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **styling** | opmaak, vormgeving | Hoe je pagina eruitziet, bijvoorbeeld de kleuren en de ruimte. Dat maak je met CSS. |
     | **tag** | label | Een stukje HTML tussen `<` en `>`, zoals `<h1>`. |
     | **element** | onderdeel | Een opening tag, de inhoud en een closing tag samen. |
-    | **heading** (`<h1>` tot en met `<h6>`) | kop, titel | Een titel boven je pagina of boven een stukje tekst. |
-    | **`<head>`** | hoofd | Het deel met informatie over de pagina. De bezoeker ziet dit niet. |
-    | **`<body>`** | lichaam | Het deel met alles wat de bezoeker wel ziet. |
+    | **heading** (&lt;h1&gt; tot en met &lt;h6&gt;) | kop, titel | Een titel boven je pagina of boven een stukje tekst. |
+    | **head** | hoofd | Het deel met informatie over de pagina. De bezoeker ziet dit niet. |
+    | **body** | lichaam | Het deel met alles wat de bezoeker wel ziet. |
     | **attribute** | kenmerk, extra informatie | Extra informatie in een opening tag, zoals `href` of `src`. |
-    | **link** (`<a>`) | koppeling | Een tekst of knop waarmee je naar een andere pagina gaat. |
-    | **image** (`<img>`) | afbeelding, plaatje | Een foto of tekening op je pagina. |
+    | **link** (&lt;a&gt;) | koppeling | Een tekst of knop waarmee je naar een andere pagina gaat. |
+    | **image** (&lt;img&gt;) | afbeelding, plaatje | Een foto of tekening op je pagina. |
     | **rule** | regel met opmaak | Een selector met alles wat erachter tussen `{ }` staat. |
     | **selector** | aanwijzer | Wat je aanpast, zoals `h1`. |
     | **property** | eigenschap | Wat je verandert, zoals `color`. |
@@ -1208,9 +1208,9 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **class** | klasse, groepsnaam | Een naam die je aan elementen geeft, zodat je ze in CSS kunt aanwijzen. Je mag dezelfde class bij meer elementen gebruiken. |
     | **font** | lettertype | Hoe de letters eruitzien, bijvoorbeeld Arial. |
     | **box model** | doosmodel | De lagen om de inhoud van elk element: `padding`, `border` en `margin`. |
-    | **`padding`** | opvulling | De ruimte binnen de rand, om de inhoud heen. |
-    | **`border`** | rand | De lijn om een element heen. |
-    | **`margin`** | marge | De ruimte buiten de rand, tussen een element en de elementen ernaast. |
+    | **padding** | opvulling | De ruimte binnen de rand, om de inhoud heen. |
+    | **border** | rand | De lijn om een element heen. |
+    | **margin** | marge | De ruimte buiten de rand, tussen een element en de elementen ernaast. |
     | **debugging** | fouten zoeken en oplossen | Uitzoeken waarom je code niet werkt en de fout oplossen. |
 
 ## Andere vaktermen in deze module
@@ -1226,28 +1226,28 @@ Deze termen kom je in module 1 ook tegen. Je hoeft ze niet uit je hoofd te leren
 | **folder** | map | Een plek waar je bestanden bewaart. In VS Code maak je er een met New Folder. |
 | **opening tag** | openingslabel, begin | De tag waarmee een element begint, zoals `<h1>`. |
 | **closing tag** | sluitlabel, einde | De tag waarmee een element eindigt, met een `/` erin, zoals `</h1>`. |
-| **paragraph** (`<p>`) | alinea | Een stukje gewone tekst. |
+| **paragraph** (&lt;p&gt;) | alinea | Een stukje gewone tekst. |
 | **boilerplate** | vaste basiscode | De standaardcode waarmee elke HTML-pagina begint. |
-| **`<title>`** | titel | De tekst in het tabblad van je browser. |
-| **unordered list** (`<ul>`) | lijst zonder volgorde | Een lijst met bolletjes. |
-| **ordered list** (`<ol>`) | lijst met volgorde | Een lijst met nummers. |
-| **list item** (`<li>`) | regel van de lijst | Eén onderdeel van een lijst. |
-| **`href`** (hypertext reference) | adres van de link | Het attribute dat zegt waar een link naartoe gaat. |
-| **`src`** (source) | bron | Het attribute dat zegt waar je image staat. |
-| **`alt`** (alternative text) | vervangende tekst | Het attribute met een beschrijving van je image. |
+| **title** | titel | De tekst in het tabblad van je browser. |
+| **unordered list** (&lt;ul&gt;) | lijst zonder volgorde | Een lijst met bolletjes. |
+| **ordered list** (&lt;ol&gt;) | lijst met volgorde | Een lijst met nummers. |
+| **list item** (&lt;li&gt;) | regel van de lijst | Eén onderdeel van een lijst. |
+| **href** (hypertext reference) | adres van de link | Het attribute dat zegt waar een link naartoe gaat. |
+| **src** (source) | bron | Het attribute dat zegt waar je image staat. |
+| **alt** (alternative text) | vervangende tekst | Het attribute met een beschrijving van je image. |
 | **style sheet** | opmaakblad | Je CSS-bestand, bijvoorbeeld `style.css`. |
 | **declaration** | opdracht in CSS | Een property met een value, zoals `color: blue;`. |
 | **background** | achtergrond | Het vlak achter de tekst, zoals bij `background-color`. |
 | **hex code** | hexcode, kleurcode | Een kleur als code, zoals `#2965F1`. |
-| **pixel** (`px`) | beeldpunt | Een puntje op je scherm. Je geeft er een maat mee aan. |
+| **pixel** (px) | beeldpunt | Een puntje op je scherm. Je geeft er een maat mee aan. |
 | **box** | doos, vak | Elk element op je pagina is een rechthoek. Zo'n rechthoek heet een box. |
 | **DevTools** (developer tools) | gereedschap voor ontwikkelaars | Het venster in je browser waarin je ziet hoe een pagina gemaakt is. Je opent het met F12. |
 | **save** | opslaan | Dat doe je met Ctrl + S. |
-| **anchor** (`<a>`) | anker | De officiële naam van de tag voor een link. |
-| **`color`** | kleur | De property voor de kleur van de tekst. |
+| **anchor** (&lt;a&gt;) | anker | De officiële naam van de tag voor een link. |
+| **color** | kleur | De property voor de kleur van de tekst. |
 | **size** | grootte | Komt voor in `font-size`: de grootte van de letters. |
 | **align** | uitlijnen | Komt voor in `text-align`: tekst links, in het midden of rechts zetten. |
 | **decoration** | versiering | Komt voor in `text-decoration`, zoals de streep onder een link. |
-| **`none`** | geen | Een value waarmee je iets uitzet. |
+| **none** | geen | Een value waarmee je iets uitzet. |
 | **radius** | straal | Komt voor in `border-radius`: hoe rond de hoeken zijn. |
-| **`solid`** | doorgetrokken | Een soort `border`: een dichte lijn. |
+| **solid** | doorgetrokken | Een soort `border`: een dichte lijn. |

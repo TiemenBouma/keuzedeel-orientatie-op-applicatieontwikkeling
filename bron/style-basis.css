@@ -78,6 +78,7 @@ article > ol > li::before { content: counter(p); position: absolute; left: 0; to
 pre, code { font-family: Consolas, "Cascadia Code", monospace; }
 .code pre, article pre { background: #1B1F3B; color: #e8eaf6; padding: 14px 18px; border-radius: 10px; overflow-x: auto; font-size: 15px; line-height: 1.5; margin: 12px 0; }
 article :not(pre) > code { background: var(--licht); padding: 1px 6px; border-radius: 5px; font-size: .92em; white-space: nowrap; }
+.demo-titel code, .admonition-title code, details > summary code, .paginatitel code { white-space: normal; overflow-wrap: anywhere; }
 .bestandsnaam { font-size: 13px; font-weight: 700; color: var(--grijs); margin: 14px 0 -6px; font-family: Consolas, monospace; }
 
 /* kaders (admonitions) */

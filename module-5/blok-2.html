@@ -58,12 +58,12 @@
 <td>Een naam voor een waarde die je later weer gebruikt.</td>
 </tr>
 <tr>
-<td><strong><code>const</code></strong> (constant)</td>
+<td><strong>const</strong> (constant)</td>
 <td>vast</td>
 <td>Een variabele waarvan de waarde hetzelfde blijft.</td>
 </tr>
 <tr>
-<td><strong><code>let</code></strong></td>
+<td><strong>let</strong></td>
 <td>laten</td>
 <td>Een variabele waarvan de waarde mag veranderen.</td>
 </tr>
@@ -158,11 +158,11 @@ small{color:#5b6075}
 .dt .r.in{color:#1a73e8}
 &lt;/style&gt;&lt;div class=&quot;dt&quot;&gt;&lt;div class=&quot;tabs&quot;&gt;Elements &lt;b&gt;Console&lt;/b&gt; Sources&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;18&lt;/span&gt;&lt;u&gt;script.js:4&lt;/u&gt;&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;Hoi Sam&lt;/span&gt;&lt;u&gt;script.js:5&lt;/u&gt;&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;55&lt;/span&gt;&lt;u&gt;script.js:6&lt;/u&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title">"5" + 5 is geen 10</p>
+<p class="admonition-title"><code>"5" + 5</code> is geen <code>10</code></p>
 <p>Is één van de twee een string, dan wordt het samen een string. "5" + 5 wordt dan "55". Dit kom je in blok 6 weer tegen bij een input.</p>
 </div>
 <details class="check">
-<summary>Check: variabelen</summary>
+<summary><span>Check: variabelen</span></summary>
 <p><strong>1. Je maakt een variabele <code>pogingen</code> die begint bij <code>0</code>. Later in je code wordt de waarde steeds 1 groter. Hoe maak je die variabele?</strong></p>
 <ul>
 <li>A. <code>const pogingen = 0;</code></li>
@@ -178,7 +178,7 @@ small{color:#5b6075}
 <li>D. Een rode error</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>let pogingen = 0;</code>.</strong> De waarde verandert later, dus gebruik je <code>let</code>. Met <code>const</code> krijg je een rode error zodra je de waarde verandert. <code>change</code> bestaat niet, en <code>==</code> vergelijkt alleen, het geeft geen waarde.</p>
 <p><strong>2. B – 34.</strong> "3" staat tussen aanhalingstekens, dus het is een string. String + number wordt samen een string: 34. Er komt geen 7, want er wordt niet gerekend. Een error is het ook niet: JavaScript plakt gewoon.</p>
 </details>
@@ -195,7 +195,7 @@ small{color:#5b6075}
 <li>Probeer ook <code>geheim</code> te veranderen naar <code>50</code>. Lees de rode error in de Console. Haal die regel daarna weer weg.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">stad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Utrecht"</span><span class="p">;</span>
 <span class="kd">let</span><span class="w"> </span><span class="nx">score</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
 <span class="nx">score</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">5</span><span class="p">;</span>

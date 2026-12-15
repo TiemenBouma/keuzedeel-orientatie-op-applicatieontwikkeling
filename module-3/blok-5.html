@@ -58,12 +58,12 @@
 <td>Een foto achter de inhoud van een element.</td>
 </tr>
 <tr>
-<td><strong><code>cover</code></strong></td>
+<td><strong>cover</strong></td>
 <td>bedekken</td>
 <td>De foto vult het hele vlak.</td>
 </tr>
 <tr>
-<td><strong><code>repeat</code></strong></td>
+<td><strong>repeat</strong></td>
 <td>herhalen</td>
 <td>De foto komt steeds opnieuw naast en onder elkaar, als tegels.</td>
 </tr>
@@ -88,7 +88,7 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom geen &lt;img&gt;?</p>
+<p class="admonition-title">Waarom geen <code>&lt;img&gt;</code>?</p>
 <p>Een <code>&lt;img&gt;</code> is inhoud: een foto die bij je verhaal hoort. Een achtergrond is versiering. Daar zet je tekst overheen, en hij staat in je CSS.</p>
 </div>
 <h2>De foto netjes laten passen</h2>
@@ -132,7 +132,7 @@
 <p>Kies een rustige foto en maak je tekst wit. In blok 6 leer je een donkere overlay over de foto te leggen.</p>
 </div>
 <details class="check">
-<summary>Check: background image</summary>
+<summary><span>Check: background image</span></summary>
 <p><strong>1. Je wilt in <code>style.css</code> de foto <code>header.jpg</code> als achtergrond gebruiken. De foto staat in de map <code>images</code>, en die map staat naast <code>style.css</code>. Welke code is goed?</strong></p>
 <ul>
 <li>A. <code>url("header.jpg")</code></li>
@@ -148,7 +148,7 @@
 <li>D. <code>width: 100%;</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>url("images/header.jpg")</code>.</strong> Het path begint bij <code>style.css</code>. Vanaf daar ga je de map <code>images</code> in. <code>src</code> gebruik je bij <code>&lt;img&gt;</code>, niet in je CSS.</p>
 <p><strong>2. A – <code>background-size: cover;</code></strong> <code>cover</code> maakt de foto zo groot dat het hele vlak bedekt is. <code>repeat</code> zet hem juist als tegels naast elkaar, en <code>cover</code> is geen kleur.</p>
 </details>
@@ -165,7 +165,7 @@
 <li>Zie je geen foto? Kijk met F12 in de Console naar een rode 404.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-image</span><span class="p">:</span><span class="w"> </span><span class="nb">url</span><span class="p">(</span><span class="s2">"images/patroon.png"</span><span class="p">);</span>
 <span class="w">  </span><span class="k">background-size</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>

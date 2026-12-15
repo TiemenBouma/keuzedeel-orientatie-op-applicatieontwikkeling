@@ -59,17 +59,17 @@
 <td>De standaardcode waarmee elke HTML-pagina begint.</td>
 </tr>
 <tr>
-<td><strong><code>&lt;head&gt;</code></strong></td>
+<td><strong>head</strong></td>
 <td>hoofd</td>
 <td>Het deel met informatie over de pagina. De bezoeker ziet dit niet.</td>
 </tr>
 <tr>
-<td><strong><code>&lt;body&gt;</code></strong></td>
+<td><strong>body</strong></td>
 <td>lichaam</td>
 <td>Het deel met alles wat de bezoeker wel ziet.</td>
 </tr>
 <tr>
-<td><strong><code>&lt;title&gt;</code></strong></td>
+<td><strong>title</strong></td>
 <td>titel</td>
 <td>De tekst in het tabblad van je browser.</td>
 </tr>
@@ -119,7 +119,7 @@
 <p class="admonition-title">De boilerplate in één keer typen</p>
 <p>Typ in een leeg <code>.html</code>-bestand een uitroepteken (<code>!</code>) en druk op Tab. De hele boilerplate verschijnt vanzelf.</p>
 </div>
-<h2>Head of body: waar hoort het?</h2>
+<h2><code>&lt;head&gt;</code> of <code>&lt;body&gt;</code>: waar hoort het?</h2>
 <p class="sub">Het verschil zie je meteen in de browser.</p>
 <table>
 <thead>
@@ -139,11 +139,11 @@
 </tr>
 </tbody>
 </table>
-<figure class="demo"><div class="demo-titel">De title zie je in het tabblad, de h1 op de pagina zelf</div><iframe class="demo-frame" loading="lazy" title="De title zie je in het tabblad, de h1 op de pagina zelf" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.tab{display:inline-block;background:#E8EAF6;border-radius:8px 8px 0 0;padding:6px 14px;font-size:13px}.pagina{border:1px solid #b8bddc;padding:10px 14px}small{color:#E44D26;font-size:12px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">De <code>&lt;title&gt;</code> zie je in het tabblad, de <code>&lt;h1&gt;</code> op de pagina zelf</div><iframe class="demo-frame" loading="lazy" title="De &lt;title&gt; zie je in het tabblad, de &lt;h1&gt; op de pagina zelf" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.tab{display:inline-block;background:#E8EAF6;border-radius:8px 8px 0 0;padding:6px 14px;font-size:13px}.pagina{border:1px solid #b8bddc;padding:10px 14px}small{color:#E44D26;font-size:12px}&lt;/style&gt;
 &lt;div class=&quot;tab&quot;&gt;Sam Jansen&lt;/div&gt; &lt;small&gt;← dit is de &amp;lt;title&amp;gt; uit de head&lt;/small&gt;
 &lt;div class=&quot;pagina&quot;&gt;&lt;h1 style=&quot;margin:0&quot;&gt;Sam Jansen&lt;/h1&gt;&lt;small&gt;↑ dit is de &amp;lt;h1&amp;gt; uit de body&lt;/small&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <details class="check">
-<summary>Check: de boilerplate</summary>
+<summary><span>Check: de boilerplate</span></summary>
 <p><strong>1. Waar zet je de tekst die de bezoeker moet zien?</strong></p>
 <ul>
 <li>A. In de <code>&lt;head&gt;</code></li>
@@ -159,7 +159,7 @@
 <li>D. <code>*</code> en Tab</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – in de <code>&lt;body&gt;</code>.</strong> In de <code>&lt;head&gt;</code> staat alleen informatie over de pagina, zoals de titel van het tabblad.</p>
 <p><strong>2. B – <code>!</code> en dan Tab.</strong> Dit werkt alleen in een leeg bestand dat op <code>.html</code> eindigt.</p>
 </details>
@@ -176,7 +176,7 @@
 <li>Open met Live Server en kijk naar het tabblad bovenin je browser.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="naast" markdown>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Sam Jansen<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>

@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 3</div>
-    <h2 class="paginatitel">gap en flex-direction</h2>
+    <h2 class="paginatitel"><code>gap</code> en <code>flex-direction</code></h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -53,17 +53,17 @@
 </thead>
 <tbody>
 <tr>
-<td><strong><code>gap</code></strong></td>
+<td><strong>gap</strong></td>
 <td>tussenruimte</td>
 <td>De ruimte tussen de items.</td>
 </tr>
 <tr>
-<td><strong><code>row</code></strong></td>
+<td><strong>row</strong></td>
 <td>rij</td>
 <td>De items staan naast elkaar.</td>
 </tr>
 <tr>
-<td><strong><code>column</code></strong></td>
+<td><strong>column</strong></td>
 <td>kolom</td>
 <td>De items staan onder elkaar.</td>
 </tr>
@@ -98,16 +98,16 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Zonder gap</div><iframe class="demo-frame" loading="lazy" title="Zonder gap" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;border:2px dashed #b8bddc}.k div{flex:1;background:#E8EAF6;border:1px solid #b8bddc;padding:10px;text-align:center}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Zonder <code>gap</code></div><iframe class="demo-frame" loading="lazy" title="Zonder gap" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;border:2px dashed #b8bddc}.k div{flex:1;background:#E8EAF6;border:1px solid #b8bddc;padding:10px;text-align:center}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">Met gap: 20px</div><iframe class="demo-frame" loading="lazy" title="Met gap: 20px" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:20px;border:2px dashed #b8bddc}.k div{flex:1;background:#E8EAF6;border:1px solid #b8bddc;padding:10px;text-align:center}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Met <code>gap: 20px</code></div><iframe class="demo-frame" loading="lazy" title="Met gap: 20px" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:20px;border:2px dashed #b8bddc}.k div{flex:1;background:#E8EAF6;border:1px solid #b8bddc;padding:10px;text-align:center}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom geen margin?</p>
+<p class="admonition-title">Waarom geen <code>margin</code>?</p>
 <p>Met <code>margin</code> krijgen ook de eerste en de laatste card ruimte aan de buitenkant. Met <code>gap</code> komt de ruimte alleen tussen de cards. Je hoeft niets weg te halen bij de eerste of de laatste card.</p>
 </div>
-<h2>Row of column: <code>flex-direction</code></h2>
+<h2><code>row</code> of <code>column</code>: <code>flex-direction</code></h2>
 <p class="sub">Je bepaalt zelf of de items naast of onder elkaar staan.</p>
 <ol>
 <li><strong><code>row</code> is de default.</strong> Dat is de value die geldt als je zelf niets invult. Zonder <code>flex-direction</code> staan de items naast elkaar, van links naar rechts.</li>
@@ -120,17 +120,17 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">flex-direction: row</div><iframe class="demo-frame" loading="lazy" title="flex-direction: row" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{background:#E8EAF6;padding:8px 14px;border-radius:6px;font-weight:bold}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel"><code>flex-direction: row</code></div><iframe class="demo-frame" loading="lazy" title="flex-direction: row" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{background:#E8EAF6;padding:8px 14px;border-radius:6px;font-weight:bold}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">flex-direction: column</div><iframe class="demo-frame" loading="lazy" title="flex-direction: column" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-direction:column;gap:8px}.k div{background:#E8EAF6;padding:8px 14px;border-radius:6px;font-weight:bold}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel"><code>flex-direction: column</code></div><iframe class="demo-frame" loading="lazy" title="flex-direction: column" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-direction:column;gap:8px}.k div{background:#E8EAF6;padding:8px 14px;border-radius:6px;font-weight:bold}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom dan flex met column?</p>
+<p class="admonition-title">Waarom dan <code>flex</code> met <code>column</code>?</p>
 <p>Met <code>column</code> ziet het er hetzelfde uit als zonder <code>flex</code>. Maar met <code>flex</code> kun je ook <code>gap</code> gebruiken en de items uitlijnen.</p>
 </div>
 <details class="check">
-<summary>Check: gap en flex-direction</summary>
+<summary><span>Check: <code>gap</code> en <code>flex-direction</code></span></summary>
 <p><strong>1. Wat doet <code>gap: 20px</code> op een flex container?</strong></p>
 <ul>
 <li>A. <code>20px</code> om de container</li>
@@ -146,7 +146,7 @@
 <li>D. <code>direction: down;</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>20px</code> tussen de items.</strong> <code>gap</code> werkt alleen tussen de items. Ruimte om de hele container geef je met <code>margin</code> of <code>padding</code>.</p>
 <p><strong>2. B – <code>flex-direction: column;</code></strong> <code>row</code> is naast elkaar, en dat is de default. <code>display: column</code> en <code>direction: down</code> bestaan niet. De DevTools laten dan een geel driehoekje zien.</p>
 </details>
@@ -163,7 +163,7 @@
 <li>Haal die declaration in de DevTools weer weg.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">row</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="w">  </span><span class="k">gap</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="kt">px</span><span class="p">;</span>

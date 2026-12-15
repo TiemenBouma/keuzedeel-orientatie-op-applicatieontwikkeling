@@ -22,6 +22,18 @@ SITE_TITEL = "Webdevelopment"
 SITE_ONDERTITEL = "Keuzedeel Oriëntatie op applicatieontwikkeling"
 
 
+# ---------- titels met code ----------
+
+def titel_html(titel):
+    """Zet tekst tussen backticks in een titel om naar code."""
+    return re.sub(r"`([^`]+)`", r"<code>\1</code>", html.escape(titel, quote=False))
+
+
+def titel_kaal(titel):
+    """De titel als gewone tekst, voor het menu, de knoppen en het tabblad."""
+    return titel.replace("`", "")
+
+
 # ---------- demo-blokken: HTML/CSS die echt getekend wordt ----------
 
 DEMO_BASIS = (
@@ -40,10 +52,10 @@ def demo_formatter(src, language, class_name, options, md, **kwargs):
     titel = options.get("titel", "")
     doc = DEMO_BASIS + src
     srcdoc = html.escape(doc, quote=True)
-    kop = f'<div class="demo-titel">{html.escape(titel)}</div>' if titel else ""
+    kop = f'<div class="demo-titel">{titel_html(titel)}</div>' if titel else ""
     return (
         f'<figure class="demo">{kop}<iframe class="demo-frame" loading="lazy" '
-        f'title="{html.escape(titel or "Voorbeeld")}" srcdoc="{srcdoc}" '
+        f'title="{html.escape(titel_kaal(titel) or "Voorbeeld")}" srcdoc="{srcdoc}" '
         "style=\"height:40px\" onload=\"this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'\">"
         "</iframe></figure>"
     )
@@ -211,6 +223,8 @@ def bouw_module(m):
     for i, p in enumerate(paginas):
         md = maak_md()
         body = md.convert(p["md"])
+        # Een uitklaptitel is een flexbox: houd tekst en code bij elkaar in één span.
+        body = re.sub(r"<summary>(.*?)</summary>", r"<summary><span>\1</span></summary>", body, flags=re.S)
 
         links = []
         for j, q in enumerate(paginas):
@@ -218,7 +232,7 @@ def bouw_module(m):
             nummer = f'<small>{q["label"].split()[-1]}</small>' if q["label"] else ""
             if not q["label"] and j > 0 and paginas[j - 1]["label"]:
                 links.append("<hr>")
-            links.append(f'<a href="{q["bestand"]}"{actief}>{nummer}{html.escape(q["titel"])}</a>')
+            links.append(f'<a href="{q["bestand"]}"{actief}>{nummer}{html.escape(titel_kaal(q["titel"]))}</a>')
         zijbalk = "\n".join(links)
 
         vorige = paginas[i - 1] if i > 0 else None
@@ -227,7 +241,7 @@ def bouw_module(m):
         def knop(q, richting):
             if not q:
                 return "<span></span>"
-            naam = (q["label"] + " · " if q["label"] else "") + q["titel"]
+            naam = (q["label"] + " · " if q["label"] else "") + titel_kaal(q["titel"])
             pijl_l, pijl_r = ("← ", "") if richting == "vorige" else ("", " →")
             return f'<a class="{richting}" href="{q["bestand"]}">{pijl_l}{html.escape(naam)}{pijl_r}</a>'
 
@@ -243,12 +257,12 @@ def bouw_module(m):
   </aside>
   <article>
     {label}
-    <h2 class="paginatitel">{html.escape(p['titel'])}</h2>
+    <h2 class="paginatitel">{titel_html(p['titel'])}</h2>
     {body}
     <div class="vorige-volgende">{knop(vorige, 'vorige')}{knop(volgende, 'volgende')}</div>
   </article>
 </div>"""
-        titel = f"{p['titel']} · Module {m['nr']} · {SITE_TITEL}"
+        titel = f"{titel_kaal(p['titel'])} · Module {m['nr']} · {SITE_TITEL}"
         (map_ / p["bestand"]).write_text(pagina_html(titel, inhoud, 1), encoding="utf-8")
 
 

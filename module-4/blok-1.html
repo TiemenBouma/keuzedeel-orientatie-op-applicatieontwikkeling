@@ -63,12 +63,12 @@
 <td>De techniek in CSS om elementen in een rij of onder elkaar te zetten.</td>
 </tr>
 <tr>
-<td><strong><code>block</code></strong></td>
+<td><strong>block</strong></td>
 <td>blok</td>
 <td>Een element dat de hele breedte pakt, zoals <code>&lt;div&gt;</code>. Het volgende element komt eronder.</td>
 </tr>
 <tr>
-<td><strong><code>inline</code></strong></td>
+<td><strong>inline</strong></td>
 <td>in de regel</td>
 <td>Een element dat zo breed is als de inhoud, zoals <code>&lt;a&gt;</code>. Het volgende element komt ernaast.</td>
 </tr>
@@ -116,14 +116,14 @@
 <span class="w">  </span><span class="k">transition</span><span class="p">:</span><span class="w"> </span><span class="kc">all</span><span class="w"> </span><span class="mf">0.3</span><span class="kt">s</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<h2>Block en inline</h2>
+<h2><code>block</code> en <code>inline</code></h2>
 <p class="sub">Waarom staan sommige dingen onder elkaar, en andere naast elkaar?</p>
 <ol>
 <li><strong><code>block</code></strong> neemt de hele breedte. Het volgende element begint op een nieuwe regel. Bijvoorbeeld <code>div</code>, <code>p</code>, <code>h1</code> en <code>section</code>.</li>
 <li><strong><code>inline</code></strong> is zo breed als de inhoud en staat naast andere inline-elementen. Bijvoorbeeld <code>a</code>, <code>img</code> en <code>span</code>.</li>
 <li><strong><code>display</code></strong> verandert dat. In module 2 zette <code>display: inline-block</code> je menu naast elkaar.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">block: onder elkaar · inline: naast elkaar</div><iframe class="demo-frame" loading="lazy" title="block: onder elkaar · inline: naast elkaar" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.b{background:#E8EAF6;padding:6px 10px;margin:4px 0;border-radius:6px}.i{background:#ffe0d6;padding:4px 8px;border-radius:6px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel"><code>block</code>: onder elkaar · <code>inline</code>: naast elkaar</div><iframe class="demo-frame" loading="lazy" title="block: onder elkaar · inline: naast elkaar" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.b{background:#E8EAF6;padding:6px 10px;margin:4px 0;border-radius:6px}.i{background:#ffe0d6;padding:4px 8px;border-radius:6px}&lt;/style&gt;
 &lt;div class=&quot;b&quot;&gt;div&lt;/div&gt;&lt;div class=&quot;b&quot;&gt;p&lt;/div&gt;&lt;div class=&quot;b&quot;&gt;section&lt;/div&gt;
 &lt;p&gt;&lt;span class=&quot;i&quot;&gt;a&lt;/span&gt; &lt;span class=&quot;i&quot;&gt;img&lt;/span&gt; &lt;span class=&quot;i&quot;&gt;span&lt;/span&gt;&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
@@ -131,7 +131,7 @@
 <p>Klik in de DevTools op een element. Typ bij Computed in het zoekvak (Filter) het woord <code>display</code>. Dan zie je of het <code>block</code> of <code>inline</code> is.</p>
 </div>
 <details class="check">
-<summary>Check: block en inline</summary>
+<summary><span>Check: <code>block</code> en <code>inline</code></span></summary>
 <p><strong>1. Je hebt drie <code>&lt;div&gt;</code>'s achter elkaar in je HTML, met in elke <code>&lt;div&gt;</code> een card. In je CSS staat nog geen <code>display</code> of <code>flex</code>. Hoe staan de <code>&lt;div&gt;</code>'s op je pagina?</strong></p>
 <ul>
 <li>A. Naast elkaar</li>
@@ -147,7 +147,7 @@
 <li>D. <code>&lt;section&gt;</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – onder elkaar.</strong> Een <code>&lt;div&gt;</code> is een block: hij pakt de hele breedte, dus de volgende begint op een nieuwe regel. Naast elkaar kan wel, maar daar heb je CSS voor nodig.</p>
 <p><strong>2. C – <code>&lt;a&gt;</code>.</strong> Een link staat midden in een zin, dus is hij inline. <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code> en <code>&lt;section&gt;</code> zijn block-elementen die de hele breedte pakken.</p>
 </details>
@@ -164,7 +164,7 @@
 <li>Schrijf bovenaan in <code>style.css</code> tussen <code>/*</code> en <code>*/</code> een comment met drie voorbeelden van block-elementen en drie voorbeelden van inline-elementen.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="c">/* block: div, ...</span>
 <span class="c">   inline: ... */</span>
 </code></pre></div>

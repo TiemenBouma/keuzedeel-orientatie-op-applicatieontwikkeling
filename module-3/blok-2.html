@@ -58,7 +58,7 @@
 <td>Wat de browser gebruikt als het eerste font niet werkt.</td>
 </tr>
 <tr>
-<td><strong><code>sans-serif</code></strong></td>
+<td><strong>sans-serif</strong></td>
 <td>zonder schreef</td>
 <td>Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif.</td>
 </tr>
@@ -68,12 +68,12 @@
 <td>Hoe dik de letters zijn, met <code>font-weight</code>.</td>
 </tr>
 <tr>
-<td><strong><code>italic</code></strong></td>
+<td><strong>italic</strong></td>
 <td>cursief, schuin</td>
 <td>Schuine letters, met <code>font-style: italic</code>.</td>
 </tr>
 <tr>
-<td><strong><code>line-height</code></strong></td>
+<td><strong>line-height</strong></td>
 <td>regelhoogte</td>
 <td>De ruimte tussen de regels van je tekst.</td>
 </tr>
@@ -93,7 +93,7 @@
 <p class="admonition-title">Zet er altijd een fallback achter</p>
 <p><code>font-family: Verdana, sans-serif;</code> De komma betekent: lukt het eerste font niet, gebruik dan het volgende. Heeft een computer Verdana niet, dan pakt de browser een ander font zonder schreef (zonder de kleine voetjes onderaan de letters).</p>
 </div>
-<h2>Weight, italic en line-height</h2>
+<h2>Weight, <code>italic</code> en <code>line-height</code></h2>
 <p class="sub">Drie properties die je tekst beter leesbaar maken.</p>
 <ol>
 <li><strong><code>font-weight</code>.</strong> Hoe dik de letters zijn. <code>bold</code> is dik, <code>normal</code> is gewoon.</li>
@@ -112,15 +112,15 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">line-height: 1</div><iframe class="demo-frame" loading="lazy" title="line-height: 1" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;line-height:1;margin:0&quot;&gt;Ik ben Sam. Ik woon in Utrecht en fiets elke dag naar school. In het weekend game ik met vrienden.&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">line-height: 1.5</div><iframe class="demo-frame" loading="lazy" title="line-height: 1.5" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;line-height:1.5;margin:0&quot;&gt;Ik ben Sam. Ik woon in Utrecht en fiets elke dag naar school. In het weekend game ik met vrienden.&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel"><code>line-height: 1</code></div><iframe class="demo-frame" loading="lazy" title="line-height: 1" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;line-height:1;margin:0&quot;&gt;Ik ben Sam. Ik woon in Utrecht en fiets elke dag naar school. In het weekend game ik met vrienden.&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel"><code>line-height: 1.5</code></div><iframe class="demo-frame" loading="lazy" title="line-height: 1.5" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;line-height:1.5;margin:0&quot;&gt;Ik ben Sam. Ik woon in Utrecht en fiets elke dag naar school. In het weekend game ik met vrienden.&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Probeer het in de DevTools</p>
 <p>Klik op een alinea en verander <code>line-height</code> van <code>1</code> naar <code>2</code>. Zie je de regels uit elkaar schuiven?</p>
 </div>
 <details class="check">
-<summary>Check: fonts</summary>
+<summary><span>Check: fonts</span></summary>
 <p><strong>1. Wat betekent de komma in <code>font-family: Verdana, sans-serif;</code>?</strong></p>
 <ul>
 <li>A. <code>Verdana</code>, en anders <code>sans-serif</code></li>
@@ -136,7 +136,7 @@
 <li>D. <code>padding</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. A – <code>Verdana</code>, en anders <code>sans-serif</code>.</strong> De browser probeert eerst het eerste font. Heeft de computer dat niet, dan pakt hij het volgende uit het rijtje.</p>
 <p><strong>2. C – <code>line-height</code>.</strong> <code>font-size</code> maakt de letters zelf groter. <code>padding</code> maakt ruimte binnen de rand van een element, niet tussen de regels.</p>
 </details>
@@ -153,7 +153,7 @@
 <li>Druk op F12 en klik met het pijltje op een alinea. Kijk rechts bij het tabblad Computed. Helemaal onderaan, bij <strong>Rendered Fonts</strong>, staat welk font de browser echt gebruikt.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="nt">footer</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">font-family</span><span class="p">:</span><span class="w"> </span><span class="s2">"Courier New"</span><span class="p">,</span><span class="w"> </span><span class="kc">monospace</span><span class="p">;</span>
 <span class="w">  </span><span class="k">line-height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>

@@ -46,7 +46,7 @@ In opdracht 1 maak je in Documenten de map `module3-jouwnaam`, met daarin de map
 | 5 | Background image |
 | 6 | Gradient en shadow |
 | 7 | Breedte en centreren |
-| 8 | Hover en transition |
+| 8 | Hover en `transition` |
 
 === blok-1 | Opfrissen
 !!! vakterm "Nieuwe vaktermen"
@@ -170,10 +170,10 @@ Vier dingen die je in deze module steeds tegenkomt.
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **fallback** | reserve | Wat de browser gebruikt als het eerste font niet werkt. |
-    | **`sans-serif`** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
+    | **sans-serif** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
     | **weight** | gewicht, dikte | Hoe dik de letters zijn, met `font-weight`. |
-    | **`italic`** | cursief, schuin | Schuine letters, met `font-style: italic`. |
-    | **`line-height`** | regelhoogte | De ruimte tussen de regels van je tekst. |
+    | **italic** | cursief, schuin | Schuine letters, met `font-style: italic`. |
+    | **line-height** | regelhoogte | De ruimte tussen de regels van je tekst. |
 
 ## Een font kiezen
 
@@ -193,7 +193,7 @@ Met `font-family` bepaal je welk font de browser gebruikt.
 !!! onthoud "Zet er altijd een fallback achter"
     `font-family: Verdana, sans-serif;` De komma betekent: lukt het eerste font niet, gebruik dan het volgende. Heeft een computer Verdana niet, dan pakt de browser een ander font zonder schreef (zonder de kleine voetjes onderaan de letters).
 
-## Weight, italic en line-height
+## Weight, `italic` en `line-height`
 
 Drie properties die je tekst beter leesbaar maken.
 {: .sub}
@@ -217,11 +217,11 @@ footer p {
 
 <div class="naast" markdown>
 
-```demo titel="line-height: 1"
+```demo titel="`line-height: 1`"
 <p style="line-height:1;margin:0">Ik ben Sam. Ik woon in Utrecht en fiets elke dag naar school. In het weekend game ik met vrienden.</p>
 ```
 
-```demo titel="line-height: 1.5"
+```demo titel="`line-height: 1.5`"
 <p style="line-height:1.5;margin:0">Ik ben Sam. Ik woon in Utrecht en fiets elke dag naar school. In het weekend game ik met vrienden.</p>
 ```
 
@@ -301,7 +301,7 @@ Dat plak je in de `<head>`:
 </head>
 ```
 
-!!! tip "Waarom boven style.css?"
+!!! tip "Waarom boven `style.css`?"
     Dan kent de browser het font al als hij je CSS gaat lezen.
 
 !!! onthoud "Kies er hooguit twee"
@@ -477,8 +477,8 @@ Klik in de DevTools bij Styles op het gekleurde vierkantje naast de tekstkleur (
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **background image** | achtergrondafbeelding | Een foto achter de inhoud van een element. |
-    | **`cover`** | bedekken | De foto vult het hele vlak. |
-    | **`repeat`** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
+    | **cover** | bedekken | De foto vult het hele vlak. |
+    | **repeat** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
 
 ## Een foto als achtergrond
 
@@ -503,7 +503,7 @@ header {
 }
 ```
 
-!!! tip "Waarom geen &lt;img&gt;?"
+!!! tip "Waarom geen `<img>`?"
     Een `<img>` is inhoud: een foto die bij je verhaal hoort. Een achtergrond is versiering. Daar zet je tekst overheen, en hij staat in je CSS.
 
 ## De foto netjes laten passen
@@ -597,7 +597,7 @@ nav {
 }
 ```
 
-```demo titel="linear-gradient(to right, #2965F1, #1B1F3B)"
+```demo titel="`linear-gradient(to right, #2965F1, #1B1F3B)`"
 <div style="height:50px;border-radius:8px;background-image:linear-gradient(to right,#2965F1,#1B1F3B)"></div>
 ```
 
@@ -631,7 +631,7 @@ header {
 
 </div>
 
-!!! let-op "Eén background-image, met een komma"
+!!! let-op "Eén `background-image`, met een komma"
     Zet de overlay vóór je `url()`, in dezelfde declaration. Wat je als eerste noemt, ligt bovenop. Typ je een tweede `background-image` eronder, dan gaat die voor (override) en is je foto weg.
 
 ## Shadow geven
@@ -658,7 +658,7 @@ box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 
 Houd het rustig: een lichte, vage shadow ziet er netter uit dan een harde zwarte rand.
 
-!!! tip "text-shadow werkt net zo"
+!!! tip "`text-shadow` werkt net zo"
     Alleen om de letters, niet om het hele element. Handig voor witte tekst op een foto. De vier values betekenen hetzelfde als bij `box-shadow`: opzij, omlaag, blur (hoe vaag) en de kleur. `h1 { text-shadow: 1px 1px 3px black; }`
 
 ??? check "Check: gradient en shadow"
@@ -709,9 +709,9 @@ Houd het rustig: een lichte, vage shadow ziet er netter uit dan een harde zwarte
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **`max-width`** | maximale breedte | Een element wordt nooit breder dan deze maat. |
-    | **`width`** | breedte | Hoe breed een element is. |
-    | **`center`** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
+    | **max-width** | maximale breedte | Een element wordt nooit breder dan deze maat. |
+    | **width** | breedte | Hoe breed een element is. |
+    | **center** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
 
 ## Hoe breed is een element?
 
@@ -722,7 +722,7 @@ Uit zichzelf is een element zoals `<div>` of `<main>` net zo breed als het scher
 2. **`max-width`.** Nooit breder dan dit, bijvoorbeeld `max-width: 800px`. Op een klein scherm wordt hij smaller. In deze module gebruik je alleen `max-width`.
 3. **Procenten.** `width: 50%` is de helft van de container waar het element in staat.
 
-```demo titel="Boven: zo breed als het scherm. Onder: max-width, de rest blijft leeg."
+```demo titel="Boven: zo breed als het scherm. Onder: `max-width`, de rest blijft leeg."
 <style>div{background:#E8EAF6;border-radius:6px;padding:8px;margin-bottom:8px;font-size:13px}</style>
 <div>Zonder max-width: zo breed als het scherm</div>
 <div style="max-width:60%">Met max-width: stopt bij een vaste breedte</div>
@@ -751,12 +751,12 @@ img {
 }
 ```
 
-```demo titel="main met max-width en margin: 0 auto"
+```demo titel="`<main>` met `max-width` en `margin: 0 auto`"
 <style>body{background:#f6f7fc}main{max-width:60%;margin:0 auto;background:#E8EAF6;border-radius:6px;padding:12px;text-align:center}</style>
 <main>main staat in het midden</main>
 ```
 
-!!! onthoud "Niet hetzelfde als text-align"
+!!! onthoud "Niet hetzelfde als `text-align`"
     `text-align: center` zet de tekst in het midden. `margin: 0 auto` zet het hele element in het midden.
 
 ??? check "Check: breedte en centreren"
@@ -801,12 +801,12 @@ img {
     !!! klaar "Klaar als..."
         Op een breed scherm staan je cards netjes in het midden. Op een telefoon steekt er niets uit, ook je foto niet.
 
-=== blok-8 | Hover en transition
+=== blok-8 | Hover en `transition`
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **`transition`** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
-    | **`transform`** | vervormen | De property waarmee je een element verschuift of groter maakt. |
+    | **transition** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
+    | **transform** | vervormen | De property waarmee je een element verschuift of groter maakt. |
 
 ## Reageren op je muis
 
@@ -824,7 +824,7 @@ img {
 }
 ```
 
-!!! tip "Testen met :hov"
+!!! tip "Testen met `:hov`"
     In de DevTools staat bij Styles een knopje `:hov`. Vink daar hover aan. Dan blijft het element in de hover-stand staan, ook als je je muis weghaalt.
 
 ## Rustig veranderen met `transition`
@@ -848,12 +848,12 @@ nav a {
 
 <div class="naast" markdown>
 
-```demo titel="Zonder transition: ga met je muis erover"
+```demo titel="Zonder `transition`: ga met je muis erover"
 <style>body{background:#E8EAF6}.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}</style>
 <div class="card">Springt in één keer</div>
 ```
 
-```demo titel="Met transition: all 0.3s"
+```demo titel="Met `transition: all 0.3s`"
 <style>body{background:#E8EAF6}.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px;transition:all .3s}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}</style>
 <div class="card">Glijdt rustig omhoog</div>
 ```
@@ -863,7 +863,7 @@ nav a {
 !!! tip "Houd het kort"
     Tussen `0.2s` en `0.5s` voelt goed. Duurt het langer, dan zit je bezoeker te wachten.
 
-??? check "Check: hover en transition"
+??? check "Check: hover en `transition`"
     **1. Een element met de class `card` krijgt bij `.card:hover` een andere kleur. Je wilt dat die kleur rustig verandert, met `transition`. Waar zet je `transition`?**
 
     - A. Alleen bij `:hover`
@@ -879,7 +879,7 @@ nav a {
     - D. `card:hover`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. C – bij de gewone rule, zoals `.card`.** Dan werkt de transition als je muis erop gaat én als je muis weggaat. Staat hij alleen bij `:hover`, dan springt het terug.
+        **1. C – bij de gewone rule, zoals `.card`.** Dan werkt de `transition` als je muis erop gaat én als je muis weggaat. Staat hij alleen bij `:hover`, dan springt het terug.
 
         **2. B – `.card:hover`.** Geen spatie, en een dubbele punt. Met een spatie zoekt de browser binnen de card. Met een punt zoekt hij een class `hover`, en zonder punt een tag `card`.
 
@@ -1063,8 +1063,8 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **gradient** | kleurverloop | De ene kleur loopt langzaam over in de andere. |
     | **overlay** | laag eroverheen | Een doorzichtige laag over een foto, zodat je de tekst beter kunt lezen. |
     | **shadow** | schaduw | Een schaduw achter een element of achter letters. |
-    | **`max-width`** | maximale breedte | Een element wordt nooit breder dan deze maat. |
-    | **`transition`** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
+    | **max-width** | maximale breedte | Een element wordt nooit breder dan deze maat. |
+    | **transition** | overgang | Een verandering die rustig gaat, in plaats van in één keer. |
 
 ## Andere vaktermen in deze module
 
@@ -1075,25 +1075,25 @@ Deze termen kom je in module 3 ook tegen. Je hoeft ze niet uit je hoofd te leren
 |---|---|---|
 | **404** (not found) | niet gevonden | De browser kan een bestand niet vinden. |
 | **inspect** | inspecteren, bekijken | Met de DevTools kijken hoe een element gemaakt is. |
-| **`sans-serif`** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
+| **sans-serif** | zonder schreef | Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif. |
 | **weight** | gewicht, dikte | Hoe dik de letters zijn, met `font-weight`. |
-| **`italic`** | cursief, schuin | Schuine letters, met `font-style: italic`. |
-| **`line-height`** | regelhoogte | De ruimte tussen de regels van je tekst. |
+| **italic** | cursief, schuin | Schuine letters, met `font-style: italic`. |
+| **line-height** | regelhoogte | De ruimte tussen de regels van je tekst. |
 | **embed code** | insluitcode | Code die je kopieert om iets van een andere site te gebruiken, zoals een Google Font. |
-| **`cover`** | bedekken | De foto vult het hele vlak. |
-| **`repeat`** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
+| **cover** | bedekken | De foto vult het hele vlak. |
+| **repeat** | herhalen | De foto komt steeds opnieuw naast en onder elkaar, als tegels. |
 | **blur** | vervaging | Hoe vaag de rand van de shadow is. |
-| **`width`** | breedte | Hoe breed een element is. |
-| **`center`** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
-| **`transform`** | vervormen | De property waarmee je een element verschuift of groter maakt. |
+| **width** | breedte | Hoe breed een element is. |
+| **center** | midden | Iets in het midden zetten. In het Nederlands zeg je ook wel centreren. |
+| **transform** | vervormen | De property waarmee je een element verschuift of groter maakt. |
 | **styles** | stijlen | Het tabblad in de DevTools met de CSS van een element. |
 | **computed** | berekend | Het tabblad in de DevTools met de values die de browser echt gebruikt. |
-| **`font-family`** | lettertypefamilie | De property waarmee je een font kiest. |
+| **font-family** | lettertypefamilie | De property waarmee je een font kiest. |
 | **contrast ratio** | contrastverhouding | Het getal in de DevTools dat zegt hoe goed je tekst te lezen is. |
-| **`rgba`** (red, green, blue, alpha) | rood, groen, blauw, dekking | Een kleur met een eigen opacity. |
-| **`url`** (uniform resource locator) | webadres, path | Geeft in CSS aan waar je foto staat. |
+| **rgba** (red, green, blue, alpha) | rood, groen, blauw, dekking | Een kleur met een eigen opacity. |
+| **url** (uniform resource locator) | webadres, path | Geeft in CSS aan waar je foto staat. |
 | **position** | positie, plek | Komt voor in `background-position`: welk deel van de foto zichtbaar blijft. |
 | **linear** | in een rechte lijn | Komt voor in `linear-gradient`: een gradient in één richting. |
-| **`auto`** | automatisch | De browser verdeelt de lege ruimte zelf. |
+| **auto** | automatisch | De browser verdeelt de lege ruimte zelf. |
 | **translate** | verplaatsen | Komt voor in `translateY(-4px)`: het element schuift omhoog. |
-| **`scale`** | schalen | Een element groter of kleiner maken. |
+| **scale** | schalen | Een element groter of kleiner maken. |

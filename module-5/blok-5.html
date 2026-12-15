@@ -53,17 +53,17 @@
 </thead>
 <tbody>
 <tr>
-<td><strong><code>classList</code></strong></td>
+<td><strong>classList</strong></td>
 <td>lijst met classes</td>
 <td>Hiermee zet je met JavaScript een class aan of uit.</td>
 </tr>
 <tr>
-<td><strong><code>toggle</code></strong></td>
+<td><strong>toggle</strong></td>
 <td>wisselen, aan en uit</td>
 <td>Zet een class aan als hij uit staat, en uit als hij aan staat.</td>
 </tr>
 <tr>
-<td><strong><code>hidden</code></strong></td>
+<td><strong>hidden</strong></td>
 <td>verborgen</td>
 <td>De naam van de class waarmee je een element verbergt.</td>
 </tr>
@@ -113,7 +113,7 @@
 </div>
 </div>
 <div class="admonition let-op">
-<p class="admonition-title">Geen punt in classList</p>
+<p class="admonition-title">Geen punt in <code>classList</code></p>
 <p>In CSS schrijf je <code>.correct</code> met een punt. In <code>classList</code> schrijf je <code>"correct"</code> zonder punt. JavaScript weet al dat het om een class gaat.</p>
 </div>
 <h2>Aan en uit met <code>toggle</code></h2>
@@ -158,7 +158,7 @@ small{color:#5b6075}
 <p>Klik op je knop en kijk in Elements naar het element. Je ziet de class erbij komen en weer verdwijnen. Zo weet je zeker dat je JavaScript werkt, ook als je CSS nog niet klopt.</p>
 </div>
 <details class="check">
-<summary>Check: classes aan en uit</summary>
+<summary><span>Check: classes aan en uit</span></summary>
 <p><strong>1. In de variabele <code>melding</code> staat een <code>&lt;p&gt;</code> van je pagina. Welke regel geeft dat element de class <code>correct</code>?</strong></p>
 <ul>
 <li>A. <code>melding.classList.add(".correct");</code></li>
@@ -174,7 +174,7 @@ small{color:#5b6075}
 <li>D. Je krijgt een rode error</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>melding.classList.add("correct");</code>.</strong> In <code>classList</code> schrijf je de naam zonder punt, tussen aanhalingstekens. Met <code>".correct"</code> zoekt JavaScript naar een class die <code>.correct</code> heet, met de punt erbij. <code>melding.class</code> bestaat niet, en <code>remove</code> haalt de class juist weg.</p>
 <p><strong>2. A – De class gaat weg en je ziet de tekst.</strong> <code>toggle</code> wisselt: de class was er, dus hij gaat weg. Dan geldt <code>display: none</code> niet meer en zie je de tekst. Bij de volgende klik komt de class terug. Het element zelf blijft gewoon in de pagina.</p>
 </details>
@@ -191,7 +191,7 @@ small{color:#5b6075}
 <li>Klik op je knoppen en kijk in Elements hoe de classes erbij komen en weggaan.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <p><div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">large</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">width</span><span class="p">:</span><span class="w"> </span><span class="mi">300</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>

@@ -111,9 +111,9 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Breder dan 600px</div><iframe class="demo-frame" loading="lazy" title="Breder dan 600px" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{flex:1;background:#E8EAF6;padding:10px;text-align:center;border-radius:6px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Breder dan <code>600px</code></div><iframe class="demo-frame" loading="lazy" title="Breder dan 600px" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{flex:1;background:#E8EAF6;padding:10px;text-align:center;border-radius:6px}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">600px of smaller</div><iframe class="demo-frame" loading="lazy" title="600px of smaller" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-direction:column;gap:6px;width:150px;margin:0 auto}.k div{background:#E8EAF6;padding:8px;text-align:center;border-radius:6px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel"><code>600px</code> of smaller</div><iframe class="demo-frame" loading="lazy" title="600px of smaller" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-direction:column;gap:6px;width:150px;margin:0 auto}.k div{background:#E8EAF6;padding:8px;text-align:center;border-radius:6px}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition let-op">
@@ -121,7 +121,7 @@
 <p>Mist er een <code>}</code>, dan werkt alles eronder niet meer. Sla op, dan zet Prettier je indentation goed. Staat de laatste <code>}</code> niet helemaal links? Dan mist er ergens een <code>}</code>.</p>
 </div>
 <details class="check">
-<summary>Check: op je telefoon</summary>
+<summary><span>Check: op je telefoon</span></summary>
 <p><strong>1. In <code>style.css</code> staat CSS binnen <code>@media (max-width: 600px) { }</code>. Wanneer geldt die CSS?</strong></p>
 <ul>
 <li>A. Altijd</li>
@@ -137,7 +137,7 @@
 <li>D. In een apart bestand</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – als het scherm <code>600px</code> of smaller is.</strong> <code>max-width</code> betekent: tot en met deze breedte. Op een laptop geldt die rule dus niet.</p>
 <p><strong>2. C – helemaal onderaan.</strong> Zeggen twee rules iets anders over hetzelfde element, dan gaat de onderste voor. Staat je media query bovenaan, dan gaat de gewone rule eronder voor.</p>
 </details>
@@ -154,7 +154,7 @@
 <li>Is je foto nu te klein? Maak hem in de media query weer breder.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="p">@</span><span class="k">media</span><span class="w"> </span><span class="o">(</span><span class="nt">max-width</span><span class="o">:</span><span class="w"> </span><span class="nt">600px</span><span class="o">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="nt">nav</span><span class="w"> </span><span class="nt">ul</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="k">flex-direction</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>

@@ -68,7 +68,7 @@
 <td>Code die wacht op een event en daarna iets doet.</td>
 </tr>
 <tr>
-<td><strong><code>&lt;button&gt;</code></strong></td>
+<td><strong>button</strong></td>
 <td>knop</td>
 <td>Een element waar de bezoeker op klikt.</td>
 </tr>
@@ -112,7 +112,7 @@ small{color:#5b6075}
 &lt;div&gt;&lt;p class=&quot;label&quot;&gt;Na de klik&lt;/p&gt;&lt;div class=&quot;card&quot;&gt;&lt;button id=&quot;raad&quot;&gt;Raad!&lt;/button&gt;&lt;p id=&quot;melding&quot; style=&quot;font-weight:bold;min-height:20px&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;script&gt;document.querySelector(&quot;#raad&quot;).addEventListener(&quot;click&quot;, function () { document.querySelector(&quot;#melding&quot;).textContent = &quot;Je hebt geklikt!&quot;; });&lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title">Sluit goed af met });</p>
+<p class="admonition-title">Sluit goed af met <code>});</code></p>
 <p>De <code>function</code> sluit je af met <code>}</code>. Daarna sluit je <code>addEventListener</code> af met <code>)</code>. De puntkomma maakt de regel af. Samen: <code>});</code></p>
 </div>
 <h2>Het recept: vind, wacht, verander</h2>
@@ -149,11 +149,11 @@ small{color:#5b6075}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
 &lt;/style&gt;&lt;div style=&quot;display:flex;gap:8px&quot;&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;1. Vind&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;querySelector zoekt de knop en de melding&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#ffe0d6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;2. Wacht&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;addEventListener wacht op een klik&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#e9f8ee;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;3. Verander&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;textContent of classList verandert de pagina&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">// is een comment</p>
+<p class="admonition-title"><code>//</code> is een comment</p>
 <p>Een regel die begint met // is een comment. JavaScript slaat die over. Zo kun je in je eigen woorden opschrijven wat je code doet. Dat helpt je ook bij het examen.</p>
 </div>
 <details class="check">
-<summary>Check: een knop die werkt</summary>
+<summary><span>Check: een knop die werkt</span></summary>
 <p><strong>1. In de variabele <code>knop</code> staat een <code>&lt;button&gt;</code>. Je schrijft <code>knop.addEventListener("click", function () { ... });</code>. Wanneer wordt de code tussen de <code>{ }</code> van de <code>function</code> uitgevoerd?</strong></p>
 <ul>
 <li>A. Als de pagina laadt</li>
@@ -172,7 +172,7 @@ small{color:#5b6075}
 <li>D. Niets, het werkt zo</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – Als iemand op de knop klikt.</strong> <code>addEventListener</code> wacht op het event <code>"click"</code>. Pas dan, en bij elke klik opnieuw, wordt de code tussen de <code>{ }</code> uitgevoerd. De regels erbuiten worden wel meteen uitgevoerd als de pagina laadt.</p>
 <p><strong>2. B – <code>});</code>.</strong> De <code>{</code> van de <code>function</code> en de <code>(</code> van <code>addEventListener</code> zijn nog open. Je sluit af met <code>});</code>. Zonder dat krijg je een rode error in de Console. Een punt of een hekje helpt hier niet.</p>
 </details>
@@ -189,7 +189,7 @@ small{color:#5b6075}
 <li>Klik een paar keer en kijk in de Console. Komt hetzelfde bericht nog een keer, dan zet de browser het niet op een nieuwe regel. Er komt een getal naast je bericht te staan. Dat getal telt hoe vaak het bericht kwam.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">hallo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#hallo"</span><span class="p">);</span>
 <span class="nx">hallo</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="s2">"click"</span><span class="p">,</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="p">...</span>

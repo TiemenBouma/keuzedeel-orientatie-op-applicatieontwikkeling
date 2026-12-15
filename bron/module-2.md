@@ -184,14 +184,14 @@ a { color: red; }
     !!! klaar "Klaar als..."
         Je pagina heeft een eigen achtergrondkleur en in het tabblad staat je naam. Lukt het niet uit je hoofd? De naslag van module 1 mag erbij. Probeer het daarna nog een keer zonder.
 
-=== blok-2 | Groeperen met div
+=== blok-2 | Groeperen met `<div>`
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **container** | houder, doos | Een element waar je andere elementen in zet, zoals een `<div>`. |
     | **card** | kaart | Een vak met informatie die bij elkaar hoort, bijvoorbeeld een heading met een stukje tekst. |
     | **nesting** | nesten | Een element in een ander element zetten. Je zegt dan: het element is genest. |
-    | **`<div>`** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
+    | **div** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
 
 ## Een container om je elementen heen
 
@@ -224,7 +224,7 @@ De `<div>` is hier de container. De andere elementen staan erin. Een element in 
 1. **Wat je als laatste opent, sluit je als eerste.** Dus `<div><p>Hoi</p></div>` en niet `<div><p>Hoi</div></p>`.
 2. **Zorg voor goede indentation.** Alles wat binnen een tag staat, zet je met de Tab-toets één stap naar rechts. Snel rechtzetten: Shift + Alt + F.
 
-```demo titel="De h2 en de p staan in de code binnen de div, dus op de pagina ook"
+```demo titel="De `<h2>` en de `<p>` staan in de code binnen de `<div>`, dus op de pagina ook"
 <style>.div{border:3px solid #2965F1;padding:8px;border-radius:8px;position:relative}.l{font-family:Consolas,monospace;font-size:11px;font-weight:bold;color:#fff;padding:1px 6px;border-radius:4px;margin-right:6px}h2,p{margin:4px 0;padding:4px;border-radius:4px}h2{border:2px solid #E44D26;font-size:17px}p{border:2px solid #1E8E4E}</style>
 <div class="div"><span class="l" style="background:#2965F1">div</span>
 <h2><span class="l" style="background:#E44D26">h2</span>Mijn hobby's</h2>
@@ -241,12 +241,12 @@ Zo maak je de container zichtbaar. Zonder CSS zie je een `<div>` niet.
 }
 ```
 
-```demo titel="Twee cards met een achtergrond, padding, ronde hoeken en ruimte ertussen"
+```demo titel="Twee cards met een achtergrond, `padding`, ronde hoeken en ruimte ertussen"
 <style>body{background:#f6f7fc}.card{background:#fff;padding:20px;border-radius:8px;margin-bottom:12px}h2{margin:0 0 4px;font-size:18px}p{margin:0}</style>
 <div class="card"><h2>Mijn hobby's</h2><p>Ik game graag.</p></div><div class="card"><h2>Over mij</h2><p>Ik woon in Utrecht.</p></div>
 ```
 
-??? check "Check: groeperen met div"
+??? check "Check: groeperen met `<div>`"
     **1. Waarvoor gebruik je een `<div>`?**
 
     - A. Om tekst dik te maken
@@ -295,11 +295,11 @@ Zo maak je de container zichtbaar. Zonder CSS zie je een `<div>` niet.
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **semantic HTML** | HTML met betekenis | Tags waarvan de naam zegt wat erin staat, zoals `<header>` en `<nav>`. |
-    | **`<header>`** | bovenkant | Het bovenste deel van je pagina. |
-    | **`<nav>`** (navigation) | navigatie | Het deel met je menu. |
-    | **`<main>`** | hoofddeel | Het deel waar het op je pagina om gaat. |
-    | **`<footer>`** | onderkant, voettekst | Het onderste deel van je pagina. |
-    | **`<section>`** | deel, sectie | Een stuk van je pagina met een eigen heading. |
+    | **header** | bovenkant | Het bovenste deel van je pagina. |
+    | **nav** (navigation) | navigatie | Het deel met je menu. |
+    | **main** | hoofddeel | Het deel waar het op je pagina om gaat. |
+    | **footer** | onderkant, voettekst | Het onderste deel van je pagina. |
+    | **section** | deel, sectie | Een stuk van je pagina met een eigen heading. |
     | **screen reader** | schermlezer | Een programma dat een pagina voorleest aan blinde bezoekers. |
 
 ## Divs met een naam
@@ -314,7 +314,7 @@ Deze vier tags werken net als een `<div>`, maar de naam zegt welk deel van de pa
 | `<main>` | De hoofdinhoud | Waar het op deze pagina echt om gaat. Eén keer per pagina, net als `<h1>`. |
 | `<footer>` | De onderkant | Contactgegevens, je mailadres, het jaartal. |
 
-!!! tip "Waarom niet gewoon overal div?"
+!!! tip "Waarom niet gewoon overal `<div>`?"
     Omdat je dan in je code sneller ziet welk deel van de pagina waar staat. Google leest je pagina ook beter. En blinde bezoekers gebruiken een screen reader die met deze tags meteen naar het menu of de hoofdinhoud kan springen. Dat heet **semantic HTML**: de tag zegt wat het is.
 
 ## Zo ziet je `<body>` er dan uit
@@ -397,11 +397,11 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
     !!! klaar "Klaar als..."
         Bovenaan je pagina staat een gekleurde balk met je naam, onderaan een balk met je mailadres, en je cards staan ertussen.
 
-=== blok-4 | id en anchor links
+=== blok-4 | `id` en anchor links
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **`id`** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
+    | **id** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
     | **anchor link** | ankerlink | Een link die naar een plek op dezelfde pagina springt. |
 
 ## `id`: elke naam maar één keer per pagina
@@ -458,7 +458,7 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
 !!! tip "Zie je niks gebeuren?"
     Springen kan alleen als je pagina langer is dan je scherm. Zet er tijdelijk wat extra alinea's in en probeer het opnieuw.
 
-??? check "Check: id en anchor links"
+??? check "Check: `id` en anchor links"
     **1. Hoe schrijf je in CSS een rule voor `id="contact"`?**
 
     - A. `.contact { }`
@@ -695,7 +695,7 @@ Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je fot
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **navbar** (navigation bar) | menubalk | De balk met links naar je pagina's. |
-    | **`active`** | actief | De naam van de class voor de link van de pagina die nu open is. |
+    | **active** | actief | De naam van de class voor de link van de pagina die nu open is. |
 
 ## Een menu is een lijstje met links
 
@@ -1059,9 +1059,9 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **card** | kaart | Een vak met informatie die bij elkaar hoort, bijvoorbeeld een heading met een stukje tekst. |
     | **nesting** | nesten | Een element in een ander element zetten. Je zegt dan: het element is genest. |
     | **semantic HTML** | HTML met betekenis | Tags waarvan de naam zegt wat erin staat, zoals `<header>` en `<nav>`. |
-    | **`<header>`** | bovenkant | Het bovenste deel van je pagina. |
-    | **`<footer>`** | onderkant, voettekst | Het onderste deel van je pagina. |
-    | **`id`** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
+    | **header** | bovenkant | Het bovenste deel van je pagina. |
+    | **footer** | onderkant, voettekst | Het onderste deel van je pagina. |
+    | **id** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
     | **homepage** | startpagina | De eerste pagina van je site. Dat is `index.html`. |
     | **path** | pad, route | De route naar een bestand, zoals `images/foto.jpg`. |
     | **navbar** (navigation bar) | menubalk | De balk met links naar je pagina's. |
@@ -1075,15 +1075,15 @@ Deze termen kom je in module 2 ook tegen. Je hoeft ze niet uit je hoofd te leren
 | Vakterm | Vertaling | Uitleg |
 |---|---|---|
 | **format** | netjes opmaken | Je code automatisch netjes rechtzetten. Dat doet Prettier. |
-| **`<div>`** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
-| **`<nav>`** (navigation) | navigatie | Het deel met je menu. |
-| **`<main>`** | hoofddeel | Het deel waar het op je pagina om gaat. |
-| **`<section>`** | deel, sectie | Een stuk van je pagina met een eigen heading. |
+| **div** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
+| **nav** (navigation) | navigatie | Het deel met je menu. |
+| **main** | hoofddeel | Het deel waar het op je pagina om gaat. |
+| **section** | deel, sectie | Een stuk van je pagina met een eigen heading. |
 | **screen reader** | schermlezer | Een programma dat een pagina voorleest aan blinde bezoekers. |
 | **anchor link** | ankerlink | Een link die naar een plek op dezelfde pagina springt. |
 | **subfolder** | submap | Een map in een andere map, zoals `images`. |
-| **`active`** | actief | De naam van de class voor de link van de pagina die nu open is. |
+| **active** | actief | De naam van de class voor de link van de pagina die nu open is. |
 | **index** | inhoudsopgave | Daarom heet je homepage `index.html`. |
-| **`list-style`** | stijl van de lijst | De property waarmee je de bolletjes van een lijst weghaalt. |
-| **`inline-block`** | vak in de regel | De value die elementen naast elkaar zet, met eigen `padding` en `margin`. |
+| **list-style** | stijl van de lijst | De property waarmee je de bolletjes van een lijst weghaalt. |
+| **inline-block** | vak in de regel | De value die elementen naast elkaar zet, met eigen `padding` en `margin`. |
 | **shadow** | schaduw | Komt voor in `box-shadow`. In module 3 leer je er meer over. |

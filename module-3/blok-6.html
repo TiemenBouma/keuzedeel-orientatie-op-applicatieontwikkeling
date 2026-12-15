@@ -86,7 +86,7 @@
 <span class="w">  </span><span class="k">background-image</span><span class="p">:</span><span class="w"> </span><span class="nb">linear-gradient</span><span class="p">(</span><span class="kc">to</span><span class="w"> </span><span class="kc">right</span><span class="p">,</span><span class="w"> </span><span class="mh">#2965F1</span><span class="p">,</span><span class="w"> </span><span class="mh">#1B1F3B</span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">linear-gradient(to right, #2965F1, #1B1F3B)</div><iframe class="demo-frame" loading="lazy" title="linear-gradient(to right, #2965F1, #1B1F3B)" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;div style=&quot;height:50px;border-radius:8px;background-image:linear-gradient(to right,#2965F1,#1B1F3B)&quot;&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel"><code>linear-gradient(to right, #2965F1, #1B1F3B)</code></div><iframe class="demo-frame" loading="lazy" title="linear-gradient(to right, #2965F1, #1B1F3B)" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;div style=&quot;height:50px;border-radius:8px;background-image:linear-gradient(to right,#2965F1,#1B1F3B)&quot;&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <h2>Een donkere overlay over je foto</h2>
 <p class="sub">Je foto wordt donkerder, zodat witte tekst er goed op te lezen is.</p>
 <ol>
@@ -106,7 +106,7 @@
 <figure class="demo"><div class="demo-titel">Met donkere overlay</div><iframe class="demo-frame" loading="lazy" title="Met donkere overlay" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;div style=&quot;padding:26px;color:#fff;text-align:center;font-size:20px;font-weight:bold;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),linear-gradient(135deg,#bcd3f5,#f5d7a8)&quot;&gt;Sam Jansen&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition let-op">
-<p class="admonition-title">Eén background-image, met een komma</p>
+<p class="admonition-title">Eén <code>background-image</code>, met een komma</p>
 <p>Zet de overlay vóór je <code>url()</code>, in dezelfde declaration. Wat je als eerste noemt, ligt bovenop. Typ je een tweede <code>background-image</code> eronder, dan gaat die voor (override) en is je foto weg.</p>
 </div>
 <h2>Shadow geven</h2>
@@ -120,11 +120,11 @@
 </div>
 <p>Houd het rustig: een lichte, vage shadow ziet er netter uit dan een harde zwarte rand.</p>
 <div class="admonition tip">
-<p class="admonition-title">text-shadow werkt net zo</p>
+<p class="admonition-title"><code>text-shadow</code> werkt net zo</p>
 <p>Alleen om de letters, niet om het hele element. Handig voor witte tekst op een foto. De vier values betekenen hetzelfde als bij <code>box-shadow</code>: opzij, omlaag, blur (hoe vaag) en de kleur. <code>h1 { text-shadow: 1px 1px 3px black; }</code></p>
 </div>
 <details class="check">
-<summary>Check: gradient en shadow</summary>
+<summary><span>Check: gradient en shadow</span></summary>
 <p><strong>1. Je wilt een gradient van twee kleuren als achtergrond maken met <code>linear-gradient</code>. Bij welke CSS-property schrijf je dat?</strong></p>
 <ul>
 <li>A. <code>color</code></li>
@@ -140,7 +140,7 @@
 <li>D. Blur: hoe vaag de shadow is</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>background-image</code>.</strong> Voor de browser is een gradient een image. Daarom hoort hij bij <code>background-image</code>, net als een foto.</p>
 <p><strong>2. D – blur: hoe vaag de shadow is.</strong> Het eerste getal is opzij, het tweede omlaag en het derde de blur. Hoe groter dat getal, hoe zachter de shadow.</p>
 </details>
@@ -157,7 +157,7 @@
 <li>Verander in de DevTools de getallen van je shadow tot je hem mooi vindt.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="nt">footer</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-image</span><span class="p">:</span><span class="w"> </span><span class="nb">linear-gradient</span><span class="p">(</span><span class="kc">to</span><span class="w"> </span><span class="kc">bottom</span><span class="p">,</span><span class="w"> </span><span class="mh">#E8EAF6</span><span class="p">,</span><span class="w"> </span><span class="mh">#FFFFFF</span><span class="p">);</span>
 <span class="p">}</span>

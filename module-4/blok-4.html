@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 4</div>
-    <h2 class="paginatitel">justify-content</h2>
+    <h2 class="paginatitel"><code>justify-content</code></h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -58,7 +58,7 @@
 <td>Komt voor in <code>justify-content</code>: de items verdelen over de main axis.</td>
 </tr>
 <tr>
-<td><strong><code>space-between</code></strong></td>
+<td><strong>space-between</strong></td>
 <td>ruimte ertussen</td>
 <td>Het eerste item staat links, het laatste rechts en de ruimte komt ertussen.</td>
 </tr>
@@ -73,7 +73,7 @@
 <li><strong><code>flex-end</code>:</strong> alles rechts.</li>
 <li><strong><code>space-between</code>:</strong> eerste links, laatste rechts, de rest gelijk verdeeld ertussen.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">Dezelfde drie items met vier values van justify-content</div><iframe class="demo-frame" loading="lazy" title="Dezelfde drie items met vier values van justify-content" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:6px;background:#f6f7fc;border:1px dashed #b8bddc;border-radius:6px;padding:6px;margin-bottom:8px}.r div{background:#2965F1;color:#fff;width:34px;text-align:center;border-radius:4px;padding:3px 0}small{display:block;font-family:Consolas,monospace;font-size:12px;color:#5b6075;margin-bottom:2px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Dezelfde drie items met vier values van <code>justify-content</code></div><iframe class="demo-frame" loading="lazy" title="Dezelfde drie items met vier values van justify-content" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:6px;background:#f6f7fc;border:1px dashed #b8bddc;border-radius:6px;padding:6px;margin-bottom:8px}.r div{background:#2965F1;color:#fff;width:34px;text-align:center;border-radius:4px;padding:3px 0}small{display:block;font-family:Consolas,monospace;font-size:12px;color:#5b6075;margin-bottom:2px}&lt;/style&gt;
 &lt;small&gt;flex-start&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;justify-content:flex-start&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;
 &lt;small&gt;center&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;justify-content:center&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;
 &lt;small&gt;flex-end&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;justify-content:flex-end&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;
@@ -101,7 +101,7 @@
 <p>Klik bij Styles op het icoontje naast <code>display: flex</code>. Klik op de knoppen bij <code>justify-content</code> en kijk wat er gebeurt.</p>
 </div>
 <details class="check">
-<summary>Check: justify-content</summary>
+<summary><span>Check: <code>justify-content</code></span></summary>
 <p><strong>1. Je header heeft <code>display: flex</code>. Daarin staan je naam en je menu. Je wilt je naam helemaal links en je menu helemaal rechts. Welke value geef je aan <code>justify-content</code>?</strong></p>
 <ul>
 <li>A. <code>center</code></li>
@@ -117,7 +117,7 @@
 <li>D. Bij <code>:hover</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. C – <code>space-between</code>.</strong> De lege ruimte komt tussen de items. Het eerste gaat helemaal naar links, het laatste helemaal naar rechts. Bij <code>flex-start</code> staan ze allebei links, bij <code>flex-end</code> allebei rechts.</p>
 <p><strong>2. A – op de container.</strong> Alles wat de rij regelt, zet je op de container: <code>display: flex</code>, <code>gap</code> en <code>justify-content</code>.</p>
 </details>
@@ -134,7 +134,7 @@
 <li>Kijk op <code>index.html</code>. Je cards zijn nog maar zo breed als hun tekst, dus er is ruimte over in de rij. Daarom schuiven ze ook hier naar het midden. In opdracht 6 maak je je cards breder.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">buttons</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="w">  </span><span class="k">justify-content</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>

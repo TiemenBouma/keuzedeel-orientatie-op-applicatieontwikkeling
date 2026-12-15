@@ -96,7 +96,7 @@ Elk blok werkt hetzelfde: eerst de **uitleg**, dan een **check** om te kijken of
     | **script** | programmaatje | Een bestand met JavaScript, zoals `script.js`. |
     | **error** | fout, foutmelding | Een rode melding in de Console. Je JavaScript stopt daar. |
     | **log** | opschrijven | Komt voor in `console.log`: een bericht in de Console zetten. |
-    | **`defer`** | uitstellen | De browser voert je script pas uit als de hele pagina geladen is. |
+    | **defer** | uitstellen | De browser voert je script pas uit als de hele pagina geladen is. |
 
 ## De Console: hier zie je wat je JavaScript doet
 
@@ -187,7 +187,7 @@ script.js
 console.log("Hallo vanuit script.js!");
 ```
 
-```demo titel="In de Console zie je het bericht uit script.js"
+```demo titel="In de Console zie je het bericht uit `script.js`"
 <style>
 .dt{font-family:Consolas,monospace;font-size:13px;border:1px solid #c9ccd8;border-radius:6px;overflow:hidden;background:#fff}
 .dt .tabs{background:#f1f3f4;border-bottom:1px solid #c9ccd8;padding:5px 8px;font-family:Arial,sans-serif;font-size:12px;color:#5f6368}
@@ -199,7 +199,7 @@ console.log("Hallo vanuit script.js!");
 </style><div class="dt"><div class="tabs">Elements <b>Console</b> Sources</div><div class="r"><span>Hallo vanuit script.js!</span><u>script.js:1</u></div></div>
 ```
 
-!!! tip "console.log is je controle"
+!!! tip "`console.log` is je controle"
     Met `console.log("...")` schrijf je een bericht in de Console. Zo kun je altijd even controleren of je script werkt. Bezoekers van je site zien dit niet.
 
 ??? check "Check: kennismaken"
@@ -222,7 +222,7 @@ console.log("Hallo vanuit script.js!");
 
         **2. A – Er is een error in je JavaScript.** Rood betekent een error: daar stopt je JavaScript. Een gewoon bericht van `console.log` is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).
 
-!!! opdracht "1. Maak je spelpagina en koppel script.js"
+!!! opdracht "1. Maak je spelpagina en koppel `script.js`"
     Ongeveer 15 minuten · Je werkt in: `opdracht-1`
     {: .meta}
 
@@ -249,8 +249,8 @@ console.log("Hallo vanuit script.js!");
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
     | **variable** | variabele | Een naam voor een waarde die je later weer gebruikt. |
-    | **`const`** (constant) | vast | Een variabele waarvan de waarde hetzelfde blijft. |
-    | **`let`** | laten | Een variabele waarvan de waarde mag veranderen. |
+    | **const** (constant) | vast | Een variabele waarvan de waarde hetzelfde blijft. |
+    | **let** | laten | Een variabele waarvan de waarde mag veranderen. |
     | **string** | tekst | Tekst tussen aanhalingstekens, zoals `"Sam"`. |
     | **number** | getal | Een getal waarmee je kunt rekenen, zoals `42`. |
     | **camelCase** | kameelschrift | Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter: `raadKnop`. |
@@ -344,7 +344,7 @@ console.log("5" + 5);
 </style><div class="dt"><div class="tabs">Elements <b>Console</b> Sources</div><div class="r"><span>18</span><u>script.js:4</u></div><div class="r"><span>Hoi Sam</span><u>script.js:5</u></div><div class="r"><span>55</span><u>script.js:6</u></div></div>
 ```
 
-!!! let-op ""5" + 5 is geen 10"
+!!! let-op "`"5" + 5` is geen `10`"
     Is één van de twee een string, dan wordt het samen een string. "5" + 5 wordt dan "55". Dit kom je in blok 6 weer tegen bij een input.
 
 ??? check "Check: variabelen"
@@ -393,11 +393,11 @@ console.log("5" + 5);
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **`function`** | functie | Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt. |
-    | **`document`** | document | De hele pagina, zoals JavaScript hem ziet. |
-    | **`querySelector`** | zoeken met een selector | Zoekt een element op je pagina. |
-    | **`textContent`** | tekstinhoud | De tekst die in een element staat. |
-    | **`null`** | niets | Dit krijg je als `querySelector` niets heeft gevonden. |
+    | **function** | functie | Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt. |
+    | **document** | document | De hele pagina, zoals JavaScript hem ziet. |
+    | **querySelector** | zoeken met een selector | Zoekt een element op je pagina. |
+    | **textContent** | tekstinhoud | De tekst die in een element staat. |
+    | **null** | niets | Dit krijg je als `querySelector` niets heeft gevonden. |
 
 ## Een element vinden
 
@@ -505,7 +505,7 @@ small{color:#5b6075}
 <div><p class="label">Met JavaScript</p><div class="card"><p><b>Raad maar!</b></p></div></div></div>
 ```
 
-!!! let-op "null in de Console?"
+!!! let-op "`null` in de Console?"
     Staat er `null` of een rode error met `null` erin? Dan heeft `querySelector` niets gevonden. Kijk of de `id` in je HTML precies hetzelfde is, en of je het hekje `#` niet bent vergeten.
 
 ??? check "Check: vind en verander"
@@ -555,7 +555,7 @@ small{color:#5b6075}
     | **event** | gebeurtenis | Iets wat op je pagina gebeurt, zoals een klik. |
     | **click event** | klik | Het event als iemand op een element klikt. |
     | **event listener** | luisteraar | Code die wacht op een event en daarna iets doet. |
-    | **`<button>`** | knop | Een element waar de bezoeker op klikt. |
+    | **button** | knop | Een element waar de bezoeker op klikt. |
 
 ## Wachten op een klik
 
@@ -606,7 +606,7 @@ small{color:#5b6075}
 <script>document.querySelector("#raad").addEventListener("click", function () { document.querySelector("#melding").textContent = "Je hebt geklikt!"; });</script>
 ```
 
-!!! let-op "Sluit goed af met });"
+!!! let-op "Sluit goed af met `});`"
     De `function` sluit je af met `}`. Daarna sluit je `addEventListener` af met `)`. De puntkomma maakt de regel af. Samen: `});`
 
 ## Het recept: vind, wacht, verander
@@ -651,7 +651,7 @@ small{color:#5b6075}
 </style><div style="display:flex;gap:8px"><div style="flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px"><b style="font-size:16px">1. Vind</b><div style="font-size:14px;margin-top:4px">querySelector zoekt de knop en de melding</div></div><div style="font-size:26px;color:#2965F1;align-self:center">&#10140;</div><div style="flex:1;background:#ffe0d6;border-radius:10px;padding:10px 12px"><b style="font-size:16px">2. Wacht</b><div style="font-size:14px;margin-top:4px">addEventListener wacht op een klik</div></div><div style="font-size:26px;color:#2965F1;align-self:center">&#10140;</div><div style="flex:1;background:#e9f8ee;border-radius:10px;padding:10px 12px"><b style="font-size:16px">3. Verander</b><div style="font-size:14px;margin-top:4px">textContent of classList verandert de pagina</div></div></div>
 ```
 
-!!! onthoud "// is een comment"
+!!! onthoud "`//` is een comment"
     Een regel die begint met // is een comment. JavaScript slaat die over. Zo kun je in je eigen woorden opschrijven wat je code doet. Dat helpt je ook bij het examen.
 
 ??? check "Check: een knop die werkt"
@@ -705,9 +705,9 @@ small{color:#5b6075}
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **`classList`** | lijst met classes | Hiermee zet je met JavaScript een class aan of uit. |
-    | **`toggle`** | wisselen, aan en uit | Zet een class aan als hij uit staat, en uit als hij aan staat. |
-    | **`hidden`** | verborgen | De naam van de class waarmee je een element verbergt. |
+    | **classList** | lijst met classes | Hiermee zet je met JavaScript een class aan of uit. |
+    | **toggle** | wisselen, aan en uit | Zet een class aan als hij uit staat, en uit als hij aan staat. |
+    | **hidden** | verborgen | De naam van de class waarmee je een element verbergt. |
     | **dark mode** | donkere modus | Een donkere versie van je pagina. |
 
 ## Een class toevoegen en weghalen
@@ -776,7 +776,7 @@ melding.classList.add("wrong");
 </div>
 </div>
 
-!!! let-op "Geen punt in classList"
+!!! let-op "Geen punt in `classList`"
     In CSS schrijf je `.correct` met een punt. In `classList` schrijf je `"correct"` zonder punt. JavaScript weet al dat het om een class gaat.
 
 ## Aan en uit met `toggle`
@@ -880,8 +880,8 @@ small{color:#5b6075}
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **`<input>`** | invoerveld, invoer | Een veld waarin de bezoeker iets typt. |
-    | **`value`** | waarde | Bij een input: wat de bezoeker heeft ingevuld. |
+    | **input** | invoerveld, invoer | Een veld waarin de bezoeker iets typt. |
+    | **value** | waarde | Bij een input: wat de bezoeker heeft ingevuld. |
     | **placeholder** | tijdelijke hulptekst | De grijze tekst in een lege input. |
 
 ## Een input
@@ -963,7 +963,7 @@ small{color:#5b6075}
 <script>const invoer = document.querySelector("#gok"); document.querySelector("#raad").addEventListener("click", function () { const gok = Number(invoer.value); document.querySelector("#melding").textContent = "Jij raadt " + gok; });</script>
 ```
 
-!!! let-op "Vergeet Number() niet"
+!!! let-op "Vergeet `Number()` niet"
     Zonder `Number()` is de input een string. Typt iemand 50, dan wordt `invoer.value + 1` niet `51` maar `"501"`. Net als `"5" + 5` in blok 2.
 
 ??? check "Check: input lezen"
@@ -1012,9 +1012,9 @@ small{color:#5b6075}
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **`if` / `else`** | als / anders | Hiermee kiest je code wat er gebeurt. |
+    | **if / else** | als / anders | Hiermee kiest je code wat er gebeurt. |
     | **condition** | voorwaarde | Wat tussen de haakjes van `if` staat. Het is waar of niet waar. |
-    | **`true` / `false`** | waar / niet waar | De uitkomst van een condition. |
+    | **true / false** | waar / niet waar | De uitkomst van een condition. |
     | **validation** | controle van de invoer | Controleren of de bezoeker iets goeds heeft ingevuld. |
 
 ## Kiezen met `if` en `else`
@@ -1193,7 +1193,7 @@ let geheim = Math.floor(Math.random() * 100) + 1;
 console.log(geheim);
 ```
 
-```demo titel="Stap voor stap van Math.random() naar een getal van 1 tot 100"
+```demo titel="Stap voor stap van `Math.random()` naar een getal van 1 tot 100"
 <style>
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
@@ -1289,7 +1289,7 @@ document.querySelector("#opnieuw").addEventListener("click", function () {
 </script>
 ```
 
-!!! let-op "let pogingen buiten de function"
+!!! let-op "`let pogingen` buiten de `function`"
     Staat `let pogingen = 0;` binnen de `function`, dan begint de counter bij elke klik weer bij 0. Daarom staat hij erbuiten, bovenaan je script.
 
 ??? check "Check: random, counter en reset"
@@ -1494,16 +1494,16 @@ Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar 
     | **script** | programmaatje | Een bestand met JavaScript, zoals `script.js`. |
     | **error** | fout, foutmelding | Een rode melding in de Console. Je JavaScript stopt daar. |
     | **variable** | variabele | Een naam voor een waarde die je later weer gebruikt. |
-    | **`const`** (constant) | vast | Een variabele waarvan de waarde hetzelfde blijft. |
-    | **`let`** | laten | Een variabele waarvan de waarde mag veranderen. |
+    | **const** (constant) | vast | Een variabele waarvan de waarde hetzelfde blijft. |
+    | **let** | laten | Een variabele waarvan de waarde mag veranderen. |
     | **string** | tekst | Tekst tussen aanhalingstekens, zoals `"Sam"`. |
     | **number** | getal | Een getal waarmee je kunt rekenen, zoals `42`. |
-    | **`function`** | functie | Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt. |
+    | **function** | functie | Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt. |
     | **event** | gebeurtenis | Iets wat op je pagina gebeurt, zoals een klik. |
     | **event listener** | luisteraar | Code die wacht op een event en daarna iets doet. |
-    | **`toggle`** | wisselen, aan en uit | Zet een class aan als hij uit staat, en uit als hij aan staat. |
-    | **`<input>`** | invoerveld, invoer | Een veld waarin de bezoeker iets typt. |
-    | **`if` / `else`** | als / anders | Hiermee kiest je code wat er gebeurt. |
+    | **toggle** | wisselen, aan en uit | Zet een class aan als hij uit staat, en uit als hij aan staat. |
+    | **input** | invoerveld, invoer | Een veld waarin de bezoeker iets typt. |
+    | **if / else** | als / anders | Hiermee kiest je code wat er gebeurt. |
     | **condition** | voorwaarde | Wat tussen de haakjes van `if` staat. Het is waar of niet waar. |
     | **validation** | controle van de invoer | Controleren of de bezoeker iets goeds heeft ingevuld. |
     | **counter** | teller | Een variabele die telt hoe vaak iets gebeurt. |
@@ -1517,21 +1517,21 @@ Deze termen kom je in module 5 ook tegen. Je hoeft ze niet uit je hoofd te leren
 | Vakterm | Vertaling | Uitleg |
 |---|---|---|
 | **log** | opschrijven | Komt voor in `console.log`: een bericht in de Console zetten. |
-| **`defer`** | uitstellen | De browser voert je script pas uit als de hele pagina geladen is. |
+| **defer** | uitstellen | De browser voert je script pas uit als de hele pagina geladen is. |
 | **camelCase** | kameelschrift | Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter: `raadKnop`. |
-| **`document`** | document | De hele pagina, zoals JavaScript hem ziet. |
-| **`querySelector`** | zoeken met een selector | Zoekt een element op je pagina. |
-| **`textContent`** | tekstinhoud | De tekst die in een element staat. |
-| **`null`** | niets | Dit krijg je als `querySelector` niets heeft gevonden. |
+| **document** | document | De hele pagina, zoals JavaScript hem ziet. |
+| **querySelector** | zoeken met een selector | Zoekt een element op je pagina. |
+| **textContent** | tekstinhoud | De tekst die in een element staat. |
+| **null** | niets | Dit krijg je als `querySelector` niets heeft gevonden. |
 | **click event** | klik | Het event als iemand op een element klikt. |
-| **`<button>`** | knop | Een element waar de bezoeker op klikt. |
-| **`classList`** | lijst met classes | Hiermee zet je met JavaScript een class aan of uit. |
-| **`hidden`** | verborgen | De naam van de class waarmee je een element verbergt. |
+| **button** | knop | Een element waar de bezoeker op klikt. |
+| **classList** | lijst met classes | Hiermee zet je met JavaScript een class aan of uit. |
+| **hidden** | verborgen | De naam van de class waarmee je een element verbergt. |
 | **dark mode** | donkere modus | Een donkere versie van je pagina. |
-| **`value`** | waarde | Bij een input: wat de bezoeker heeft ingevuld. |
+| **value** | waarde | Bij een input: wat de bezoeker heeft ingevuld. |
 | **placeholder** | tijdelijke hulptekst | De grijze tekst in een lege input. |
-| **`true` / `false`** | waar / niet waar | De uitkomst van een condition. |
+| **true / false** | waar / niet waar | De uitkomst van een condition. |
 | **random** | willekeurig | Een getal dat de computer zomaar kiest, met `Math.random`. |
 | **floor** | vloer, naar beneden | Komt voor in `Math.floor`: haalt alles na de komma weg. |
-| **`click`** | klik | De naam van het event in `addEventListener("click", ...)`. |
-| **`undefined`** | niet bepaald | Iets zonder waarde, of iets wat niet bestaat. |
+| **click** | klik | De naam van het event in `addEventListener("click", ...)`. |
+| **undefined** | niet bepaald | Iets zonder waarde, of iets wat niet bestaat. |

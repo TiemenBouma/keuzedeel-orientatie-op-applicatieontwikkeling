@@ -59,27 +59,27 @@
 <td>Extra informatie in een opening tag, zoals <code>href</code> of <code>src</code>.</td>
 </tr>
 <tr>
-<td><strong>link</strong> (<code>&lt;a&gt;</code>)</td>
+<td><strong>link</strong> (&lt;a&gt;)</td>
 <td>koppeling</td>
 <td>Een tekst of knop waarmee je naar een andere pagina gaat.</td>
 </tr>
 <tr>
-<td><strong><code>href</code></strong> (hypertext reference)</td>
+<td><strong>href</strong> (hypertext reference)</td>
 <td>adres van de link</td>
 <td>Het attribute dat zegt waar een link naartoe gaat.</td>
 </tr>
 <tr>
-<td><strong>image</strong> (<code>&lt;img&gt;</code>)</td>
+<td><strong>image</strong> (&lt;img&gt;)</td>
 <td>afbeelding, plaatje</td>
 <td>Een foto of tekening op je pagina.</td>
 </tr>
 <tr>
-<td><strong><code>src</code></strong> (source)</td>
+<td><strong>src</strong> (source)</td>
 <td>bron</td>
 <td>Het attribute dat zegt waar je image staat.</td>
 </tr>
 <tr>
-<td><strong><code>alt</code></strong> (alternative text)</td>
+<td><strong>alt</strong> (alternative text)</td>
 <td>vervangende tekst</td>
 <td>Het attribute met een beschrijving van je image.</td>
 </tr>
@@ -96,18 +96,18 @@
 
 <span class="p">&lt;</span><span class="nt">img</span> <span class="na">src</span><span class="o">=</span><span class="s">"foto.jpg"</span> <span class="na">alt</span><span class="o">=</span><span class="s">"Foto van Sam"</span><span class="p">&gt;</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Een link, en een foto die niet gevonden wordt: dan zie je de alt-tekst</div><iframe class="demo-frame" loading="lazy" title="Een link, en een foto die niet gevonden wordt: dan zie je de alt-tekst" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;a href=&quot;#&quot;&gt;Naar het nieuws&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+<figure class="demo"><div class="demo-titel">Een link, en een foto die niet gevonden wordt: dan zie je de <code>alt</code>-tekst</div><iframe class="demo-frame" loading="lazy" title="Een link, en een foto die niet gevonden wordt: dan zie je de alt-tekst" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;a href=&quot;#&quot;&gt;Naar het nieuws&lt;/a&gt;&lt;br&gt;&lt;br&gt;
 &lt;img src=&quot;bestaat-niet.jpg&quot; alt=&quot;Foto van Sam&quot; style=&quot;border:1px dashed #b8bddc;padding:20px&quot;&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">Let op: dezelfde map</p>
 <p>Je foto moet in dezelfde map staan als je <code>index.html</code>. Staat hij ergens anders, dan blijft de plek op je pagina leeg.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom alt-tekst?</p>
+<p class="admonition-title">Waarom <code>alt</code>-tekst?</p>
 <p>Blinde bezoekers laten de tekst voorlezen door hun computer. En als je foto kapot is, zie je de alt-tekst staan.</p>
 </div>
 <details class="check">
-<summary>Check: links en images</summary>
+<summary><span>Check: links en images</span></summary>
 <p><strong>1. Welk attribute geef je een <code>&lt;img&gt;</code> mee, zodat de browser weet waar de image staat?</strong></p>
 <ul>
 <li>A. <code>href</code></li>
@@ -123,7 +123,7 @@
 <li>D. <code>&lt;link href="https://nu.nl"&gt;Nieuws&lt;/link&gt;</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>src</code>.</strong> <code>src</code> betekent source, oftewel bron. <code>href</code> gebruik je bij een link, niet bij een image. <code>link</code> en <code>file</code> bestaan niet als attribute van <code>&lt;img&gt;</code>.</p>
 <p><strong>2. B.</strong> Een link is een <code>&lt;a&gt;</code> met het adres in <code>href</code>. Bij A staat <code>src</code>: dat is voor images. Bij C mist <code>href</code>, dus de browser weet niet waar hij heen moet. D gebruikt <code>&lt;link&gt;</code>: dat is een andere tag, die zet je in blok 6 in de <code>&lt;head&gt;</code> om je CSS te koppelen.</p>
 </details>
@@ -140,7 +140,7 @@
 <li>Klik in je browser op je link. Kom je op de goede site?</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"https://..."</span><span class="p">&gt;</span>Tekst om op te klikken<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
 
 <span class="p">&lt;</span><span class="nt">img</span> <span class="na">src</span><span class="o">=</span><span class="s">"logo.png"</span> <span class="na">alt</span><span class="o">=</span><span class="s">"..."</span><span class="p">&gt;</span>

@@ -53,17 +53,17 @@
 </thead>
 <tbody>
 <tr>
-<td><strong><code>max-width</code></strong></td>
+<td><strong>max-width</strong></td>
 <td>maximale breedte</td>
 <td>Een element wordt nooit breder dan deze maat.</td>
 </tr>
 <tr>
-<td><strong><code>width</code></strong></td>
+<td><strong>width</strong></td>
 <td>breedte</td>
 <td>Hoe breed een element is.</td>
 </tr>
 <tr>
-<td><strong><code>center</code></strong></td>
+<td><strong>center</strong></td>
 <td>midden</td>
 <td>Iets in het midden zetten. In het Nederlands zeg je ook wel centreren.</td>
 </tr>
@@ -77,7 +77,7 @@
 <li><strong><code>max-width</code>.</strong> Nooit breder dan dit, bijvoorbeeld <code>max-width: 800px</code>. Op een klein scherm wordt hij smaller. In deze module gebruik je alleen <code>max-width</code>.</li>
 <li><strong>Procenten.</strong> <code>width: 50%</code> is de helft van de container waar het element in staat.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">Boven: zo breed als het scherm. Onder: max-width, de rest blijft leeg.</div><iframe class="demo-frame" loading="lazy" title="Boven: zo breed als het scherm. Onder: max-width, de rest blijft leeg." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{background:#E8EAF6;border-radius:6px;padding:8px;margin-bottom:8px;font-size:13px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Boven: zo breed als het scherm. Onder: <code>max-width</code>, de rest blijft leeg.</div><iframe class="demo-frame" loading="lazy" title="Boven: zo breed als het scherm. Onder: max-width, de rest blijft leeg." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{background:#E8EAF6;border-radius:6px;padding:8px;margin-bottom:8px;font-size:13px}&lt;/style&gt;
 &lt;div&gt;Zonder max-width: zo breed als het scherm&lt;/div&gt;
 &lt;div style=&quot;max-width:60%&quot;&gt;Met max-width: stopt bij een vaste breedte&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
@@ -100,14 +100,14 @@
 <span class="w">  </span><span class="k">max-width</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="kt">%</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">main met max-width en margin: 0 auto</div><iframe class="demo-frame" loading="lazy" title="main met max-width en margin: 0 auto" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#f6f7fc}main{max-width:60%;margin:0 auto;background:#E8EAF6;border-radius:6px;padding:12px;text-align:center}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel"><code>&lt;main&gt;</code> met <code>max-width</code> en <code>margin: 0 auto</code></div><iframe class="demo-frame" loading="lazy" title="&lt;main&gt; met max-width en margin: 0 auto" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#f6f7fc}main{max-width:60%;margin:0 auto;background:#E8EAF6;border-radius:6px;padding:12px;text-align:center}&lt;/style&gt;
 &lt;main&gt;main staat in het midden&lt;/main&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">Niet hetzelfde als text-align</p>
+<p class="admonition-title">Niet hetzelfde als <code>text-align</code></p>
 <p><code>text-align: center</code> zet de tekst in het midden. <code>margin: 0 auto</code> zet het hele element in het midden.</p>
 </div>
 <details class="check">
-<summary>Check: breedte en centreren</summary>
+<summary><span>Check: breedte en centreren</span></summary>
 <p><strong>1. Een element heeft <code>max-width: 800px</code> en staat links op de pagina. Welke declaration zet het element in het midden?</strong></p>
 <ul>
 <li>A. <code>margin: 0 auto;</code></li>
@@ -123,7 +123,7 @@
 <li>D. Het element wordt smaller</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. A – <code>margin: 0 auto;</code></strong> <code>auto</code> verdeelt de lege ruimte links en rechts gelijk. <code>text-align: center</code> zet alleen de tekst in het midden, niet het element.</p>
 <p><strong>2. D – het element wordt smaller.</strong> <code>max-width</code> is een grens, geen vaste maat. Is het scherm smaller, dan wordt het element gewoon mee smaller. Met <code>width: 800px</code> zou het wel uitsteken.</p>
 </details>
@@ -140,7 +140,7 @@
 <li>Druk in de DevTools op Ctrl + Shift + M en kies bovenin een telefoon.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="nt">footer</span><span class="w"> </span><span class="nt">p</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">max-width</span><span class="p">:</span><span class="w"> </span><span class="mi">400</span><span class="kt">px</span><span class="p">;</span>
 <span class="w">  </span><span class="k">margin</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="kc">auto</span><span class="p">;</span>

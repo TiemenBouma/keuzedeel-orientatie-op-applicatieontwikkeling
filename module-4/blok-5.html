@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 5</div>
-    <h2 class="paginatitel">align-items</h2>
+    <h2 class="paginatitel"><code>align-items</code></h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -63,7 +63,7 @@
 <td>Komt voor in <code>align-items</code>: de items goed zetten op de cross axis.</td>
 </tr>
 <tr>
-<td><strong><code>stretch</code></strong></td>
+<td><strong>stretch</strong></td>
 <td>uitrekken</td>
 <td>Alle items worden even hoog.</td>
 </tr>
@@ -115,7 +115,7 @@
 <p>Zonder <code>align-items</code> is de value <code>stretch</code>. Daarom zijn je cards sinds opdracht 2 even hoog.</p>
 </div>
 <details class="check">
-<summary>Check: align-items</summary>
+<summary><span>Check: <code>align-items</code></span></summary>
 <p><strong>1. Cards staan met <code>display: flex</code> naast elkaar in een rij. Ze zijn allemaal even hoog, ook de card met weinig tekst. Hoe komt dat?</strong></p>
 <ul>
 <li>A. Door <code>gap</code></li>
@@ -131,7 +131,7 @@
 <li>D. <code>margin: 0 auto;</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – door <code>stretch</code>.</strong> <code>align-items: stretch</code> is de default. De items rekken uit tot het hoogste item. <code>gap</code> en <code>justify-content</code> gaan over de ruimte in de rij, niet over de hoogte.</p>
 <p><strong>2. C – <code>align-items: center;</code></strong> <code>align-items</code> werkt in de hoogte. <code>justify-content: center</code> zet de items in het midden van links naar rechts, en <code>text-align</code> zet alleen de tekst in het midden.</p>
 </details>
@@ -148,7 +148,7 @@
 <li>Zet in de DevTools <code>align-items: flex-start</code> op <code>.cards</code>. Wat zie je? Haal het daarna weer weg.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">row</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="w">  </span><span class="k">align-items</span><span class="p">:</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>

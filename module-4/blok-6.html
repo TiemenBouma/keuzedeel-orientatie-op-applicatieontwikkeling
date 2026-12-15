@@ -53,12 +53,12 @@
 </thead>
 <tbody>
 <tr>
-<td><strong><code>wrap</code></strong></td>
+<td><strong>wrap</strong></td>
 <td>laten doorlopen</td>
 <td>Items die niet meer passen, gaan naar een nieuwe regel.</td>
 </tr>
 <tr>
-<td><strong><code>min-width</code></strong></td>
+<td><strong>min-width</strong></td>
 <td>minimale breedte</td>
 <td>Een element wordt nooit smaller dan deze maat.</td>
 </tr>
@@ -79,9 +79,9 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Zonder wrap: te smal</div><iframe class="demo-frame" loading="lazy" title="Zonder wrap: te smal" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{background:#E8EAF6;padding:10px 0;min-width:0;flex:1;text-align:center;border-radius:6px;font-weight:bold}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Zonder <code>wrap</code>: te smal</div><iframe class="demo-frame" loading="lazy" title="Zonder wrap: te smal" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{background:#E8EAF6;padding:10px 0;min-width:0;flex:1;text-align:center;border-radius:6px;font-weight:bold}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;div&gt;4&lt;/div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">Met wrap: door naar de volgende regel</div><iframe class="demo-frame" loading="lazy" title="Met wrap: door naar de volgende regel" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-wrap:wrap;gap:8px}.k div{background:#E8EAF6;padding:10px 0;width:28%;text-align:center;border-radius:6px;font-weight:bold}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Met <code>wrap</code>: door naar de volgende regel</div><iframe class="demo-frame" loading="lazy" title="Met wrap: door naar de volgende regel" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-wrap:wrap;gap:8px}.k div{background:#E8EAF6;padding:10px 0;width:28%;text-align:center;border-radius:6px;font-weight:bold}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;div&gt;4&lt;/div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
@@ -100,7 +100,7 @@
 <span class="w">  </span><span class="k">min-width</span><span class="p">:</span><span class="w"> </span><span class="mi">200</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Boven: alle drie flex: 1. Onder: de eerste flex: 2</div><iframe class="demo-frame" loading="lazy" title="Boven: alle drie flex: 1. Onder: de eerste flex: 2" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:8px;margin-bottom:8px}.r div{background:#E8EAF6;padding:8px;text-align:center;border-radius:6px;font-family:Consolas,monospace;font-size:13px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Boven: alle drie <code>flex: 1</code>. Onder: de eerste <code>flex: 2</code></div><iframe class="demo-frame" loading="lazy" title="Boven: alle drie flex: 1. Onder: de eerste flex: 2" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:8px;margin-bottom:8px}.r div{background:#E8EAF6;padding:8px;text-align:center;border-radius:6px;font-family:Consolas,monospace;font-size:13px}&lt;/style&gt;
 &lt;div class=&quot;r&quot;&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;/div&gt;
 &lt;div class=&quot;r&quot;&gt;&lt;div style=&quot;flex:2;background:#ffe0d6&quot;&gt;flex: 2&lt;/div&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
@@ -108,7 +108,7 @@
 <p><code>display</code>, <code>gap</code>, <code>justify-content</code>, <code>align-items</code> en <code>flex-wrap</code> zet je op de container. <code>flex</code> en <code>min-width</code> zet je op het item.</p>
 </div>
 <details class="check">
-<summary>Check: cards in een rij</summary>
+<summary><span>Check: cards in een rij</span></summary>
 <p><strong>1. Wat doet <code>flex-wrap: wrap</code> op een flex container?</strong></p>
 <ul>
 <li>A. Alle items worden even breed</li>
@@ -124,7 +124,7 @@
 <li>D. Zo breed als het scherm</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – Items die niet meer passen, gaan naar een nieuwe regel.</strong> wrap betekent: laat het doorlopen. Items die niet meer passen, gaan naar de volgende regel. Even breed maken doe je met <code>flex: 1</code>, een rand met <code>border</code>.</p>
 <p><strong>2. A – allemaal even breed.</strong> <code>flex: 1</code> betekent: neem een even groot deel van de ruimte. Het is geen maat in pixels.</p>
 </details>
@@ -141,7 +141,7 @@
 <li>Maak je browservenster smaller en kijk op <code>hobbys.html</code> hoe de cards doorschuiven.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">photo</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">flex</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <span class="w">  </span><span class="k">min-width</span><span class="p">:</span><span class="w"> </span><span class="mi">150</span><span class="kt">px</span><span class="p">;</span>

@@ -53,7 +53,7 @@
 </thead>
 <tbody>
 <tr>
-<td><strong><code>if</code> / <code>else</code></strong></td>
+<td><strong>if / else</strong></td>
 <td>als / anders</td>
 <td>Hiermee kiest je code wat er gebeurt.</td>
 </tr>
@@ -63,7 +63,7 @@
 <td>Wat tussen de haakjes van <code>if</code> staat. Het is waar of niet waar.</td>
 </tr>
 <tr>
-<td><strong><code>true</code> / <code>false</code></strong></td>
+<td><strong>true / false</strong></td>
 <td>waar / niet waar</td>
 <td>De uitkomst van een condition.</td>
 </tr>
@@ -161,7 +161,7 @@ small{color:#5b6075}
 <p>Test je spel vier keer: met een lege input, te hoog, te laag en precies goed. Zo weet je zeker dat elk stuk van je <code>if</code> werkt. Dit lijstje kun je straks ook gebruiken voor het testrapport van je eindopdracht in module 6.</p>
 </div>
 <details class="check">
-<summary>Check: hoger of lager</summary>
+<summary><span>Check: hoger of lager</span></summary>
 <p><strong>1. De variabele <code>geheim</code> is <code>42</code> en de variabele <code>gok</code> is <code>30</code>. Welke melding geeft deze code?</strong></p>
 <div class="code"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">gok</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="nx">geheim</span><span class="p">)</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Lager</span><span class="o">!</span>
 <span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">gok</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="nx">geheim</span><span class="p">)</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Hoger</span><span class="o">!</span>
@@ -181,7 +181,7 @@ small{color:#5b6075}
 <li>D. <code>if (gok =&gt; geheim)</code></li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – Hoger!.</strong> <code>30 &gt; 42</code> is niet waar, dus Lager! komt er niet. Dan kijkt JavaScript naar <code>30 &lt; 42</code>: dat is waar, dus Hoger!. Bij <code>else</code> komt hij niet meer, want er klopte al een condition.</p>
 <p><strong>2. B – <code>if (gok === geheim)</code>.</strong> <code>===</code> vergelijkt. Eén <code>=</code> geeft <code>gok</code> de waarde van <code>geheim</code>, en dan klopt je spel niet meer. <code>is</code> bestaat niet in JavaScript, en <code>=&gt;</code> betekent iets heel anders.</p>
 </details>
@@ -198,7 +198,7 @@ small{color:#5b6075}
 <li>Test vier keer: leeg, 10, 90 en 42. Klopt elke melding en elke kleur?</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <div class="code"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">leeftijd</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mf">17</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="nx">uitslag</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"..."</span><span class="p">;</span>
 <span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>

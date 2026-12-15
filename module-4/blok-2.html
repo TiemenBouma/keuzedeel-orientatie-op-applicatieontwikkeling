@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 2</div>
-    <h2 class="paginatitel">display: flex</h2>
+    <h2 class="paginatitel"><code>display: flex</code></h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -92,13 +92,13 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Zonder flex</div><iframe class="demo-frame" loading="lazy" title="Zonder flex" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.card{background:#E8EAF6;padding:8px 12px;border-radius:6px;margin:4px;font-weight:bold}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Zonder <code>flex</code></div><iframe class="demo-frame" loading="lazy" title="Zonder flex" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.card{background:#E8EAF6;padding:8px 12px;border-radius:6px;margin:4px;font-weight:bold}&lt;/style&gt;
 &lt;div class=&quot;cards&quot;&gt;&lt;div class=&quot;card&quot;&gt;Gamen&lt;/div&gt;&lt;div class=&quot;card&quot;&gt;Fietsen&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">Met display: flex</div><iframe class="demo-frame" loading="lazy" title="Met display: flex" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.cards{display:flex}.card{background:#E8EAF6;padding:8px 12px;border-radius:6px;margin:4px;font-weight:bold}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Met <code>display: flex</code></div><iframe class="demo-frame" loading="lazy" title="Met display: flex" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.cards{display:flex}.card{background:#E8EAF6;padding:8px 12px;border-radius:6px;margin:4px;font-weight:bold}&lt;/style&gt;
 &lt;div class=&quot;cards&quot;&gt;&lt;div class=&quot;card&quot;&gt;Gamen&lt;/div&gt;&lt;div class=&quot;card&quot;&gt;Fietsen&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition onthoud">
-<p class="admonition-title">Onthoud: flex zet je op de parent</p>
+<p class="admonition-title">Onthoud: <code>flex</code> zet je op de parent</p>
 <p>Het element met <code>display: flex</code> is de container. Wat er direct in staat, zijn de items.</p>
 </div>
 <h2>Alleen de children doen mee</h2>
@@ -108,14 +108,14 @@
 <li><strong>Wat dieper staat, verandert niet.</strong> De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> in een card zijn geen items. Die staan nog gewoon onder elkaar.</li>
 <li><strong>Vanzelf even hoog.</strong> Items worden even hoog als het hoogste item. Handig voor cards met veel en weinig tekst.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">.cards is de container, de cards zijn de items. De h2 en p in een card doen niet mee.</div><iframe class="demo-frame" loading="lazy" title=".cards is de container, de cards zijn de items. De h2 en p in een card doen niet mee." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.cards{display:flex;gap:10px;border:2px dashed #2965F1;padding:8px;border-radius:8px}.card{flex:1;background:#E8EAF6;border:2px solid #E44D26;padding:8px;border-radius:6px}h2{font-size:15px;margin:0 0 4px}p{margin:0;font-size:13px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel"><code>.cards</code> is de container, de cards zijn de items. De <code>&lt;h2&gt;</code> en <code>&lt;p&gt;</code> in een card doen niet mee.</div><iframe class="demo-frame" loading="lazy" title=".cards is de container, de cards zijn de items. De &lt;h2&gt; en &lt;p&gt; in een card doen niet mee." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.cards{display:flex;gap:10px;border:2px dashed #2965F1;padding:8px;border-radius:8px}.card{flex:1;background:#E8EAF6;border:2px solid #E44D26;padding:8px;border-radius:6px}h2{font-size:15px;margin:0 0 4px}p{margin:0;font-size:13px}&lt;/style&gt;
 &lt;div class=&quot;cards&quot;&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Gamen&lt;/h2&gt;&lt;p&gt;Elke vrijdag met vrienden online.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Fietsen&lt;/h2&gt;&lt;p&gt;Kort.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Zie je het label flex?</p>
 <p>In Elements staat nu <code>flex</code> achter je container. Klik erop: je ziet paarse lijnen om elk item.</p>
 </div>
 <details class="check">
-<summary>Check: display: flex</summary>
+<summary><span>Check: <code>display: flex</code></span></summary>
 <p><strong>1. Je wilt drie cards naast elkaar zetten. De cards staan samen in één <code>&lt;div&gt;</code>. Waar zet je <code>display: flex</code>?</strong></p>
 <ul>
 <li>A. Op elke card</li>
@@ -131,7 +131,7 @@
 <li>D. Over elkaar</li>
 </ul>
 <details class="antwoord">
-<summary>Bekijk de antwoorden</summary>
+<summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – op de <code>&lt;div&gt;</code> om de cards.</strong> Flex zet je op de parent, de container. Die zet zijn children naast elkaar. Zet je het op een card, dan komt de inhoud van díe card naast elkaar.</p>
 <p><strong>2. B – onder elkaar.</strong> Alleen de cards zijn items. De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> staan een laag dieper, dus daar verandert niets.</p>
 </details>
@@ -148,7 +148,7 @@
 <li>Klik in de DevTools op het label <code>flex</code> achter je <code>&lt;div&gt;</code>.</li>
 </ol>
 <details class="hint">
-<summary>Codehint (niet het antwoord)</summary>
+<summary><span>Codehint (niet het antwoord)</span></summary>
 <p><div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">footer</span> <span class="na">class</span><span class="o">=</span><span class="s">"row"</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>

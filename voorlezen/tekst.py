@@ -110,8 +110,22 @@ def stukjes(element):
     return uit
 
 
+def in_nederlands(s):
+    """Spelling van een Engels woord midden in een Nederlandse alinea."""
+    for woord, klank in U["engels_in_nederlands"].items():
+        s = re.sub(rf"(?<!\w){re.escape(woord)}(?!\w)", klank, s, flags=re.I)
+    return s
+
+
 def maak_ssml(tekst, delen, stem):
-    """Geeft de SSML en per deel waar het in de SSML staat."""
+    """Geeft de SSML en per deel waar het in de SSML staat.
+
+    Een alinea met Nederlandse woorden gaat in zijn geheel als Nederlands naar de
+    stem. Wisselen van taal per woord maakt dat ook het Nederlands ernaast Engels
+    gaat klinken. Alleen een alinea met uitsluitend Engels krijgt de taal Engels.
+    """
+    if any(taal == "nl" and re.search(r"[^\W\d_]", s) for _, _, spraak in delen for taal, s in spraak):
+        delen = [(a, b, [("nl", in_nederlands(s) if taal == "en" else s) for taal, s in spraak]) for a, b, spraak in delen]
     runs, plekken, vorige, open_ = [], [], 0, ""
     for i, (a, b, spraak) in enumerate(delen):
         tussen = " " if re.search(r"\s", tekst[vorige:a]) else ""

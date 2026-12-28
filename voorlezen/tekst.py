@@ -22,7 +22,7 @@ DELEN = re.compile(
     rf"(?P<code></?[a-z][a-z0-9]*>|[a-z]+=\"[^\"]*\"|\B\.[a-z][a-z-]*\b(?!\.))"
     r"|(?P<adres>[a-z]+(?:\.[a-z]+)+(?![\w.]*[a-z]*-))"
     rf"|(?<!\w)(?P<en>{ENGELS})(?!\w)"
-    r"|(?P<los>t/m|(?<=\s)!(?=\s))"
+    r"|(?P<los>t/m|//|>>|(?<![\d.])\d+\.\d+(?![\d.])|(?<=\s)!(?=\s))"
     rf"|(?P<woord>[\w'’]+(?:-(?!(?:{ENGELS})(?!\w))[\w'’]+)*)"
     r"|(?P<rest>\.\.\.|[^\w\s])", re.I)
 
@@ -53,6 +53,13 @@ def los_woord(w):
     """querySelector -> query selector, max-width -> max width"""
     w = KLINK.get(w, w)
     return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", w.replace("-", " ").replace("_", " ")).lower() if w not in KLINK.values() else w
+
+
+def in_nederlands(s):
+    """Spelling van een Engels woord midden in een Nederlandse alinea."""
+    for woord, klank in U["engels_in_nederlands"].items():
+        s = re.sub(rf"(?<!\w){re.escape(woord)}(?!\w)", klank, s, flags=re.I)
+    return s
 
 
 def lees_code(c):
@@ -95,12 +102,12 @@ def lees_code(c):
     uit = re.sub(r"\s+", " ", uit)
     uit = re.sub(r"(?:\s*,)+", ",", uit)
     uit = re.sub(r",(?= (?:keer|plus|min|is|groter|kleiner|drie|twee) )", "", uit)
-    return nl(uit.strip(" ,"))
+    return nl(in_nederlands(uit.strip(" ,")))
 
 
 def css_waarde(w):
     """'12px 24px' -> Nederlands, 'blue' -> Engels."""
-    if re.search(r"[(\"/+*=<>:@.]|[a-z][A-Z]", w) or re.search(r"\d\s*s\b", w):
+    if re.search(r"[(\"/+*=<>:@.{]|[a-z][A-Z]", w) or re.search(r"\d\s*s\b", w):
         return lees_code(w)
     if re.search(r"\d", w) and not w.startswith("#"):
         w = re.sub(r"(\d)px\b", r"\1 pixels", re.sub(r"\b1px\b", "1 pixel", w)).replace("%", " procent")
@@ -113,11 +120,17 @@ def css_waarde(w):
     return en(" ".join(KLINK.get(x, x.replace("-", " ")) for x in w.split(" ")))
 
 
+def uitzondering(w, alinea):
+    for patroon, stuk, regel in U["als"]:
+        if w == stuk and re.search(patroon, alinea):
+            return uit_regel(regel)
+    return None
+
+
 def spreek_code(c, alinea=""):
     c = c.strip()
-    for patroon, code, regel in U["als"]:
-        if c == code and re.search(patroon, alinea):
-            return uit_regel(regel)
+    if (s := uitzondering(c, alinea)) is not None:
+        return s
     if c in U["code"]:
         return uit_regel(U["code"][c])
     if m := re.fullmatch(r"<(/?)([a-z][a-z0-9]*)>", c):
@@ -152,14 +165,24 @@ def stukjes(element):
             continue
         tekst = str(knoop)
         if knoop.find_parent("code"):
-            uit.append((plek, plek + len(tekst), spreek_code(tekst, alinea)))
+            s = spreek_code(tekst, alinea)
+            net = " ".join(x for _, _, d in uit[-4:] for _, x in d if re.search(r"\w", x)).lower()
+            if not re.search(r"\w", tekst) and s and net.endswith(" " + "".join(x for _, x in s).lower()):
+                s = nl("")  # "een punt (.)": niet twee keer "punt" zeggen
+            if tekst.strip().endswith(";") and re.match(r"\s+\w", element.get_text()[plek + len(tekst):]):
+                s = s + nl(",")  # korte pauze na een regel code
+            uit.append((plek, plek + len(tekst), s))
         else:
             for m in DELEN.finditer(tekst):
                 w = m[0]
                 if m["code"]:
                     s = spreek_code(w, alinea)
+                elif (s := uitzondering(w, alinea)) is not None:
+                    pass
                 elif m["los"] == "!":
                     s = nl("uitroepteken")
+                elif m["los"] and w[0].isdigit():
+                    s = nl(w.replace(".", ","))
                 elif w in U["tekst"]:
                     s = uit_regel(U["tekst"][w])
                 elif m["en"]:
@@ -169,13 +192,6 @@ def stukjes(element):
                 uit.append((plek + m.start(), plek + m.end(), s))
         plek += len(tekst)
     return uit
-
-
-def in_nederlands(s):
-    """Spelling van een Engels woord midden in een Nederlandse alinea."""
-    for woord, klank in U["engels_in_nederlands"].items():
-        s = re.sub(rf"(?<!\w){re.escape(woord)}(?!\w)", klank, s, flags=re.I)
-    return s
 
 
 def maak_ssml(tekst, delen, stem):

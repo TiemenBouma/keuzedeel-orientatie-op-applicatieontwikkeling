@@ -1,0 +1,12 @@
+[
+ {"zin": "Wat je als laatste opent, sluit je als eerste."},
+ {"zin": "Het element met {display: flex|display flex} is de {container}. Wat er direct in staat, zijn de {items}."},
+ {"zin": "Geef {header} en {footer} in {style.css|style}[ punt CSS] een achtergrondkleur en {padding}."},
+ {"zin": "{index.html|index}[ punt HTML] is je {homepage}. Die naam is geen toeval: een {browser} opent {index.html|index}[ punt HTML] automatisch als eerste."},
+ {"zin": "Een {image}: {<img>|image tag}. {src|source} is de bestandsnaam van je foto. {alt} beschrijft wat erop staat."},
+ {"zin": "Met {justify-content|justify content} bepaal je waar de lege ruimte in de rij komt."},
+ {"zin": "De {browser} leest eerst de {<head>|head}. Zo weet hij meteen welke {styling} hij moet gebruiken."},
+ {"zin": "Wacht met {addEventListener|add event listener} tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een {event}. Een klik is een {click event}."},
+ {"zin": "{Toggle} je een {class} {dark} op de {<body>|body}, dan kan je hele pagina donker worden."},
+ {"zin": "Pas bij een smal venster zie je {wrap} aan het werk. Sleep je browservenster smaller en kijk hoe de {cards} doorschuiven."}
+]

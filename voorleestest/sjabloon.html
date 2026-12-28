@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luistertest voorleestool</title>
+<meta name="claude:search" content="Luistertest met tien zinnen uit een cursus webdevelopment, ingesproken door negen computerstemmen. Je kiest een stem, luistert naar een zin en ziet het gesproken woord oplichten. Klik op een woord om alleen dat woord te horen. Text-to-speech, karaoke, uitspraak Nederlands en Engels.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14172b);--ink:light-dark(#1b1f3b,#eef0fb);--sub:light-dark(#5b6075,#aab0d0);--lijn:light-dark(#b8bddc,#454b78);--vlak:light-dark(#e8eaf6,#232849);--blauw:light-dark(#2965f1,#8fb0ff);--opblauw:light-dark(#fff,#14172b);--geel:light-dark(#ffd84d,#ffd84d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;overflow-x:clip}
+.in{max-width:1140px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.1;margin:0 0 8px}h2{font-size:17px;margin:0 0 8px}p{margin:0;max-width:68ch}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border:2px solid var(--lijn);border-radius:10px;background:var(--bg)}
+button:focus-visible,.w:focus-visible{outline:3px solid var(--blauw);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.kop{background:var(--vlak);padding:32px 0 24px}
+.groepen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:22px}
+.groep p{font-size:15px;color:var(--sub);margin-bottom:10px}
+.knoppen{display:flex;flex-wrap:wrap;gap:8px}
+.knoppen button{padding:6px 14px}
+[aria-pressed=true]{background:var(--blauw);border-color:var(--blauw);color:var(--opblauw);font-weight:600}
+</style>
+<header class="kop"><div class="in">
+<h1>Welke stem leest het best voor?</h1>
+<p>Kies een stem en speel een zin af. Klik daarna op een andere stem om dezelfde zin te vergelijken. Let op de klemtoon en op de Engelse vaktermen.</p>
+<div class="groepen" id="groepen"></div>
+</div></header>
+<style>
+.balk{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:18px 0 6px}
+.balk .rechts{display:flex;gap:8px;margin-left:auto}.balk button{padding:6px 14px}
+#uitleg{color:var(--sub);font-size:15px;flex:1 1 280px}
+ol{list-style:none;margin:0;padding:0 0 32px}
+li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--lijn)}
+.speel{width:52px;height:52px;border-radius:50%;padding:0;display:grid;place-items:center;background:var(--blauw);border-color:var(--blauw);color:var(--opblauw)}
+.speel svg{width:22px;height:22px;fill:currentColor}
+.zin{font-size:clamp(18px,2.6vw,22px);line-height:1.7;max-width:none}
+.w{border-radius:5px;padding:2px 1px;cursor:pointer}.w:hover{background:var(--vlak)}
+.en{font-weight:600;color:var(--blauw)}
+.w.nu{background:var(--geel);color:#1b1f3b}
+footer{padding:0 0 40px;color:var(--sub);font-size:15px}
+</style>
+<main class="in">
+<div class="balk"><p id="uitleg" aria-live="polite"></p><div class="rechts"><button id="traag" aria-pressed="false">Langzamer</button><button id="alles">Speel alles</button></div></div>
+<ol id="lijst"></ol>
+<footer><p>Alle stemmen zijn computerstemmen van Microsoft Azure. Blauwe woorden zijn Engelse vaktermen.</p></footer>
+</main>
+<script>
+{
+const D=/*DATA*/null;
+const G=[["Nederlandse stemmen","Spreken Nederlands. Engelse woorden krijgen geen aparte instelling.",[["fenna","Fenna"],["colette","Colette"],["maarten","Maarten"]]],
+["Meertalige stemmen","Oorspronkelijk Engelse stemmen die ook Nederlands spreken.",[["ava","Ava"],["ava-wissel","Ava, Engels apart ingesteld"],["andrew-wissel","Andrew, Engels apart ingesteld"]]],
+["Nieuwe Nederlandse stemmen","Nog in de testfase bij Microsoft. Zonder highlighting.",[["fenna-nieuw","Fenna nieuw"],["harper-nieuw","Harper nieuw"],["sander-nieuw","Sander nieuw"]]]];
+const $=i=>document.getElementById(i),a=new Audio();a.preservesPitch=true;
+const P='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>',S='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+const cache={};let bezig="",stem="fenna",zin=-1,stop=0,rij=false,beurt=0,los=false;
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+$("groepen").innerHTML=G.map(([t,u,v])=>`<div class="groep"><h2>${t}</h2><p>${u}</p><div class="knoppen">${v.map(([k,n])=>`<button data-s="${k}">${n}</button>`).join("")}</div></div>`).join("");
+$("lijst").innerHTML=D.zinnen.map((z,i)=>`<li><button class="speel" data-z="${i}" aria-label="Speel zin ${i+1}">${P}</button><p class="zin">${z.map(([t,e],j)=>/\w/.test(t)?`<span class="w${e?" en":""}" data-i="${i}" data-j="${j}">${esc(t)}</span>`:esc(t)).join("")}</p></li>`).join("");
+const W=D.zinnen.map((_,i)=>[...document.querySelectorAll(`.w[data-i="${i}"]`)]);
+function toon(){
+ document.querySelectorAll("[data-s]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===stem));
+ $("uitleg").textContent=D.tijden[stem][0]?"Klik op een woord om alleen dat woord te horen.":"Deze stem geeft geen tijden per woord. Daarom licht er niets op en kun je geen los woord afspelen.";
+}
+function knoppen(){document.querySelectorAll(".speel").forEach((b,i)=>{const aan=i===zin&&!a.paused;b.innerHTML=aan?S:P;b.setAttribute("aria-label",(aan?"Pauzeer zin ":"Speel zin ")+(i+1))});$("alles").textContent=rij?"Stop":"Speel alles"}
+function licht(){
+ W.forEach((r,i)=>r.forEach(w=>{const t=i===zin&&!a.paused&&D.tijden[stem][i]&&D.tijden[stem][i][w.dataset.j];w.classList.toggle("nu",!!t&&a.currentTime>=t[0]-.03&&a.currentTime<t[1]+.02)}));
+ if(stop&&a.currentTime>=stop){stop=0;a.pause()}
+ if(!a.paused)requestAnimationFrame(licht);
+}
+async function speel(i,van=0,tot=0){
+ const b=++beurt,bron=`audio/${stem}-${String(i+1).padStart(2,"0")}.mp3`;
+ zin=i;stop=0;los=tot>0;a.pause();
+ try{if(bezig!==bron){const u=cache[bron]??=await fetch(bron).then(x=>{if(!x.ok)throw Error(x.status);return x.blob()}).then(x=>URL.createObjectURL(x));if(b!==beurt)return;a.src=u;bezig=bron}
+  a.playbackRate=a.defaultPlaybackRate=$("traag").getAttribute("aria-pressed")==="true"?.8:1;
+  if(a.readyState<1)await new Promise((ok,nee)=>{a.addEventListener("loadedmetadata",ok,{once:true});a.addEventListener("error",nee,{once:true});a.load()});
+  if(b!==beurt)return;a.currentTime=van;stop=tot;await a.play();licht()}
+ catch(e){if(b===beurt&&e.name!=="AbortError"){rij=false;$("uitleg").textContent="De audio kon niet worden afgespeeld. Probeer het nog een keer."}}
+ knoppen();
+}
+a.addEventListener("play",knoppen);a.addEventListener("pause",()=>{knoppen();licht()});
+a.addEventListener("ended",()=>{licht();if(rij&&zin<D.zinnen.length-1)speel(zin+1);else{rij=false;knoppen()}});
+document.addEventListener("click",e=>{
+ const s=e.target.closest("[data-s]"),z=e.target.closest(".speel"),w=e.target.closest(".w");
+ if(s){stem=s.dataset.s;toon();if(zin>=0)speel(zin)}
+ else if(z){rij=false;const i=+z.dataset.z;if(i===zin&&!a.paused){beurt++;a.pause()}else speel(i,i===zin&&!a.ended&&!los&&a.currentTime<a.duration-.1?a.currentTime:0)}
+ else if(w){rij=false;const i=+w.dataset.i,t=D.tijden[stem][i]&&D.tijden[stem][i][w.dataset.j];if(t)speel(i,Math.max(0,t[0]-.02),t[1]+.04)}
+});
+$("traag").onclick=()=>{const v=$("traag").getAttribute("aria-pressed")!=="true";$("traag").setAttribute("aria-pressed",v);a.playbackRate=a.defaultPlaybackRate=v?.8:1};
+$("alles").onclick=()=>{if(rij){rij=false;beurt++;a.pause();knoppen()}else{rij=true;speel(0)}};
+toon();
+}
+</script>
+</body>
+</html>

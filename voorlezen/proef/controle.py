@@ -9,7 +9,7 @@ import numpy as np
 from faster_whisper import WhisperModel
 
 HIER = Path(__file__).resolve().parent
-model = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4)
+model = WhisperModel(sys.argv[3] if len(sys.argv) > 3 else "small", device="cpu", compute_type="int8", cpu_threads=4)
 
 
 def geluid(pad):

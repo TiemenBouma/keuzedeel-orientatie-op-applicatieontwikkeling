@@ -1,7 +1,7 @@
 name: Voorleesproef
 on:
   push:
-    branches: [voorlezen-proef]
+    branches: [voorlezen-proef, voorlezen-proef2, voorlezen-proef3]
     paths: ["voorlezen/proef/**"]
 permissions:
   contents: write

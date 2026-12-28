@@ -1,0 +1,1372 @@
+[
+{
+"pagina": "module-1/index",
+"code": "3847e608f0b5",
+"tekst": "Een heading met je naam",
+"mp3": "assets/voorlezen/audio/3847e608f0b5.mp3",
+"spraak": "Een heading met je naam",
+"nl": null,
+"stukken": [],
+"gehoord": "Een heading met je naam."
+},
+{
+"pagina": "module-1/index",
+"code": "3875c6aa83a8",
+"tekst": "In deze cursus gebruik je de Engelse vaktermen die webdevelopers in hun werk ook gebruiken.",
+"mp3": "assets/voorlezen/audio/3875c6aa83a8.mp3",
+"spraak": "In deze cursus gebruik je de Engelse vaktermen die webdevelopers in hun werk ook gebruiken.",
+"nl": null,
+"stukken": [],
+"gehoord": "In deze cursus gebruik je de Engelse vaktermen die webdevelopers in hun werk ook gebruiken."
+},
+{
+"pagina": "module-1/index",
+"code": "b0296ec13a0b",
+"tekst": "Je ziet de vaktermen overal. Ze staan in VS Code, in de DevTools, in foutmeldingen en op websites met uitleg.",
+"mp3": "assets/voorlezen/audio/b0296ec13a0b.mp3",
+"spraak": "Je ziet de vaktermen overal. Ze staan in VS Code, in de DevTools, in foutmeldingen en op websites met uitleg.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je ziet de vaktermen overal. Ze staan in VS-code, in de dev-tools, in foutmeldingen en op websites met uitleg."
+},
+{
+"pagina": "module-1/index",
+"code": "a94606bdadc0",
+"tekst": "Elk blok werkt hetzelfde: eerst de uitleg, dan een check om te kijken of je het snapt, en daarna een mini-opdracht die je meteen in VS Code maakt.",
+"mp3": "assets/voorlezen/audio/a94606bdadc0.mp3",
+"spraak": "Elk blok werkt hetzelfde: eerst de uitleg, dan een check om te kijken of je het snapt, en daarna een mini-opdracht die je meteen in VS Code maakt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Elk blok werkt hetzelfde. Eerst de uitleg, dan een check om te kijken of je het snapt en daarna een mini-opdracht die je meteen in VS-code maakt."
+},
+{
+"pagina": "module-1/index",
+"code": "5c3fe8c7bca0",
+"tekst": "We doen er meerdere lessen over. Snap je iets niet? Zeg het meteen. Werk je zelfstandig? Kijk dan in het menu bij Naslag (alle code op een rij), bij Vaktermen (alle termen met uitleg) en bij Debugging (veelgemaakte fouten).",
+"mp3": "assets/voorlezen/audio/5c3fe8c7bca0.mp3",
+"spraak": "We doen er meerdere lessen over. Snap je iets niet? Zeg het meteen. Werk je zelfstandig? Kijk dan in het menu bij Naslag (alle code op een rij), bij Vaktermen (alle termen met uitleg) en bij Debugging (veelgemaakte fouten).",
+"nl": null,
+"stukken": [],
+"gehoord": "We doen er meerdere lessen over. Snap je iets niet? Zeg het meteen. Werk je zelfstandig. Kijk dan in het menu bij Naslag alle code op een rij, bij vaktermen alle termen met uitleg en bij Debugging veelgemaakte fouten."
+},
+{
+"pagina": "module-1/index",
+"code": "346b4ff62f08",
+"tekst": "Aan de slag: VS Code en Live Server installeren",
+"mp3": "assets/voorlezen/audio/346b4ff62f08.mp3",
+"spraak": "Aan de slag: VS Code en Live Server installeren",
+"nl": null,
+"stukken": [],
+"gehoord": "Aan de slag VS Code en Live Server installeren."
+},
+{
+"pagina": "module-1/index",
+"code": "6a778c1a595a",
+"tekst": "De boilerplate: <head> en <body>",
+"mp3": "assets/voorlezen/audio/6a778c1a595a.mp3",
+"spraak": "De boilerplate: head en body",
+"nl": null,
+"stukken": [],
+"gehoord": "The boilerplate, head and body."
+},
+{
+"pagina": "module-1/index",
+"code": "b126e87945f0",
+"tekst": "Headings en lijstjes",
+"mp3": "assets/voorlezen/audio/b126e87945f0.mp3",
+"spraak": "Headings en lijstjes",
+"nl": null,
+"stukken": [],
+"gehoord": "Headings en lijstjes"
+},
+{
+"pagina": "module-1/index",
+"code": "900a72145cc8",
+"tekst": "Links en images",
+"mp3": "assets/voorlezen/audio/900a72145cc8.mp3",
+"spraak": "Links en images",
+"nl": null,
+"stukken": [],
+"gehoord": "Links en images."
+},
+{
+"pagina": "module-1/index",
+"code": "c8cdcb8acf25",
+"tekst": "Selectors: tagnaam en class",
+"mp3": "assets/voorlezen/audio/c8cdcb8acf25.mp3",
+"spraak": "Selectors: tag naam en klass",
+"nl": null,
+"stukken": [],
+"gehoord": "Selectes, decknaam en class."
+},
+{
+"pagina": "module-1/index",
+"code": "c477018e6d81",
+"tekst": "Box model: padding, border en margin",
+"mp3": "assets/voorlezen/audio/c477018e6d81.mp3",
+"spraak": "Box model: padding, border en margin",
+"nl": null,
+"stukken": [],
+"gehoord": "Boxmodel, padding, border and margin."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "4dc3505944ba",
+"tekst": "HTML (HyperText Markup Language)",
+"mp3": "assets/voorlezen/audio/4dc3505944ba.mp3",
+"spraak": "HTML (HyperText Markup Language)",
+"nl": null,
+"stukken": [],
+"gehoord": "HTML, Hypertext Markup Language"
+},
+{
+"pagina": "module-1/blok-1",
+"code": "06dc5b8d53ed",
+"tekst": "CSS (Cascading Style Sheets)",
+"mp3": "assets/voorlezen/audio/06dc5b8d53ed.mp3",
+"spraak": "CSS (Cascading Style Sheets)",
+"nl": null,
+"stukken": [],
+"gehoord": "CSS Cascading Style Sheets"
+},
+{
+"pagina": "module-1/blok-1",
+"code": "cb9150a4636c",
+"tekst": "Het programma dat je code leest en je pagina laat zien, zoals Chrome of Edge.",
+"mp3": "assets/voorlezen/audio/cb9150a4636c.mp3",
+"spraak": "Het programma dat je code leest en je pagina laat zien, zoals Chrome of Edge.",
+"nl": null,
+"stukken": [],
+"gehoord": "Het programma dat je code leest en je pagina laat zien, zoals Chrome of Edge."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "fbde05e7ee0d",
+"tekst": "Een extra onderdeel dat je aan VS Code toevoegt, zoals Live Server.",
+"mp3": "assets/voorlezen/audio/fbde05e7ee0d.mp3",
+"spraak": "Een extra onderdeel dat je aan VS Code toevoegt, zoals Live Server.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een extra onderdeel dat je aan VS-code toevoegt, zoals Live Server."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "b8aa39421bb1",
+"tekst": "Bijvoorbeeld index.html. In VS Code maak je er een met New File.",
+"mp3": "assets/voorlezen/audio/b8aa39421bb1.mp3",
+"spraak": "Bijvoorbeeld index punt HTML. In VS Code maak je er een met Njoe File.",
+"nl": null,
+"stukken": [],
+"gehoord": "Bijvoorbeeld index.html. In VS code maak je er één met nieuw file."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "f015f29e646b",
+"tekst": "Een plek waar je bestanden bewaart. In VS Code maak je er een met New Folder.",
+"mp3": "assets/voorlezen/audio/f015f29e646b.mp3",
+"spraak": "Een plek waar je bestanden bewaart. In VS Code maak je er een met Njoe Folder.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een plek waar je bestanden bewaart. In VS Code maak je er één met nieuw folder."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "7cd522c0a39b",
+"tekst": "Headings, tekst, images",
+"mp3": "assets/voorlezen/audio/7cd522c0a39b.mp3",
+"spraak": "Headings, tekst, images",
+"nl": null,
+"stukken": [],
+"gehoord": "Headings, Text, Images."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "721856950771",
+"tekst": "De styling: hoe ziet het eruit?",
+"mp3": "assets/voorlezen/audio/721856950771.mp3",
+"spraak": "De styling: hoe ziet het eruit?",
+"nl": null,
+"stukken": [],
+"gehoord": "De styling, hoe ziet het eruit?"
+},
+{
+"pagina": "module-1/blok-1",
+"code": "debc5ac56e1b",
+"tekst": "Kleuren, ruimte, fonts",
+"mp3": "assets/voorlezen/audio/debc5ac56e1b.mp3",
+"spraak": "Kleuren, ruimte, fonts",
+"nl": null,
+"stukken": [],
+"gehoord": "Kleuren, Ruimte, Fonds."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "e3dcddb1ec47",
+"tekst": "Chrome, Edge of Firefox",
+"mp3": "assets/voorlezen/audio/e3dcddb1ec47.mp3",
+"spraak": "Chrome, Edge of Firefox",
+"nl": null,
+"stukken": [],
+"gehoord": "Chrome, Edge of Firefox."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "66610a13d65a",
+"tekst": "Welke browser gebruik je?",
+"mp3": "assets/voorlezen/audio/66610a13d65a.mp3",
+"spraak": "Welke browser gebruik je?",
+"nl": null,
+"stukken": [],
+"gehoord": "Welke browser gebruik je?"
+},
+{
+"pagina": "module-1/blok-1",
+"code": "5f451bf53613",
+"tekst": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden:",
+"mp3": "assets/voorlezen/audio/5f451bf53613.mp3",
+"spraak": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden:",
+"nl": null,
+"stukken": [],
+"gehoord": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "0fdba2da7e2b",
+"tekst": "Microsoft Edge. Die staat al op elke Windows-laptop.",
+"mp3": "assets/voorlezen/audio/0fdba2da7e2b.mp3",
+"spraak": "Microsoft Edge. Die staat al op elke Windows-laptop.",
+"nl": null,
+"stukken": [],
+"gehoord": "Microsoft Edge. Die staat al op elke Windows-laptop."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "a14ab69632fd",
+"tekst": "Google Chrome. De meest gebruikte browser ter wereld.",
+"mp3": "assets/voorlezen/audio/a14ab69632fd.mp3",
+"spraak": "Google Chrome. De meest gebruikte browser ter wereld.",
+"nl": null,
+"stukken": [],
+"gehoord": "Doodle Chrome, de meest gebruikte browser ter wereld."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "63b49c5068f6",
+"tekst": "Mozilla Firefox. Een gratis browser van een organisatie die niet op winst uit is.",
+"mp3": "assets/voorlezen/audio/63b49c5068f6.mp3",
+"spraak": "Mozilla Firefox. Een gratis browser van een organisatie die niet op winst uit is.",
+"nl": null,
+"stukken": [],
+"gehoord": "Mozilla Firefox. Een gratis browser van een organisatie die niet op winst uit is."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "c355f0ed36b7",
+"tekst": "Safari. De browser op een iPhone, iPad en Mac.",
+"mp3": "assets/voorlezen/audio/c355f0ed36b7.mp3",
+"spraak": "Safari. De browser op een iPhone, iPad en Mac.",
+"nl": null,
+"stukken": [],
+"gehoord": "Safari. De browser op een iPhone, iPad en Mac."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "5c8cfb535881",
+"tekst": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg.",
+"mp3": "assets/voorlezen/audio/5c8cfb535881.mp3",
+"spraak": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg.",
+"nl": null,
+"stukken": [],
+"gehoord": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "18b3fa79ac5f",
+"tekst": "Waarom moet je als webdeveloper meerdere browsers kennen? Niet al je bezoekers gebruiken dezelfde browser. Elke browser tekent je pagina op zijn eigen manier, en soms ziet een pagina er in de ene browser net iets anders uit dan in de andere. Daarom test een webdeveloper zijn site altijd in meer dan één browser. Bekijk je eigen pagina dus af en toe ook in een andere browser.",
+"mp3": "assets/voorlezen/audio/18b3fa79ac5f.mp3",
+"spraak": "Waarom moet je als webdeveloper meerdere browsers kennen? Niet al je bezoekers gebruiken dezelfde browser. Elke browser tekent je pagina op zijn eigen manier, en soms ziet een pagina er in de ene browser net iets anders uit dan in de andere. Daarom test een webdeveloper zijn site altijd in meer dan één browser. Bekijk je eigen pagina dus af en toe ook in een andere browser.",
+"nl": null,
+"stukken": [],
+"gehoord": "Waarom moet je als webdeveloper meerdere browsers kennen? Niet al je bezoekers gebruiken dezelfde browser. Elke browser tekent je pagina op zijn eigen manier. En soms ziet een pagina er in de ene browser net iets anders uit dan in de andere. Daarom test een webdeveloper zijn site altijd in meer dan één browser. Bekijk je eigen pagina dus af en toe ook in een andere browser."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "694a4a4ec231",
+"tekst": "Live Server en je browser. Live Server opent je pagina in je standaardbrowser. Dat is de browser die Windows altijd gebruikt als je een link opent. Wil je je pagina in een andere browser bekijken? Kopieer dan het adres bovenin, bijvoorbeeld http://127.0.0.1:5500/opdracht-1/index.html, en plak het in die andere browser.",
+"mp3": "assets/voorlezen/audio/694a4a4ec231.mp3",
+"spraak": "Live Server en je browser. Live Server opent je pagina in je standaardbrowser. Dat is de browser die Windows altijd gebruikt als je een link opent. Wil je je pagina in een andere browser bekijken? Kopieer dan het adres bovenin, bijvoorbeeld het adres van opdracht 1, en plak het in die andere browser.",
+"nl": null,
+"stukken": [],
+"gehoord": "Live server en je browser. Live server opent je pagina in je standaardbrowser. Dat is de browser die Windows altijd gebruikt als je een link opent. Wil je je pagina in een andere browser bekijken? Kopieer dan het adres bovenin, bijvoorbeeld het adres van opdracht 1, en plak het in die andere browser."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "766329e3a3b6",
+"tekst": "Stap 1: VS Code installeren",
+"mp3": "assets/voorlezen/audio/766329e3a3b6.mp3",
+"spraak": "Stap 1: VS Code installeren",
+"nl": null,
+"stukken": [],
+"gehoord": "Stap 1. VS-code installeren."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "fb95c6bf8656",
+"tekst": "Ga naar code.visualstudio.com. Typ dit adres in je browser. Geen www ervoor nodig.",
+"mp3": "assets/voorlezen/audio/fb95c6bf8656.mp3",
+"spraak": "Ga naar code.visualstudio.com. Typ dit adres in je browser. Geen www ervoor nodig.",
+"nl": null,
+"stukken": [],
+"gehoord": "Ga naar codepuntvizzelstudio.com. Typ dit adres in je browser. Geen www ervoor nodig."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "c90c6b4a81f4",
+"tekst": "Open het gedownloade bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net downloadde.",
+"mp3": "assets/voorlezen/audio/c90c6b4a81f4.mp3",
+"spraak": "Open het gedaunloode bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net daunloodde.",
+"nl": null,
+"stukken": [],
+"gehoord": "Open het gedownloaden bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net downloadde."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "d165f630119e",
+"tekst": "Start VS Code. Je ziet een welkomstscherm. Dat mag je wegklikken.",
+"mp3": "assets/voorlezen/audio/d165f630119e.mp3",
+"spraak": "Start VS Code. Je ziet een welkomstscherm. Dat mag je wegklikken.",
+"nl": null,
+"stukken": [],
+"gehoord": "Start VS Code. Je ziet een welkomstscherm. Dat mag je wegklikken."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "8d9c28ba7159",
+"tekst": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.",
+"mp3": "assets/voorlezen/audio/8d9c28ba7159.mp3",
+"spraak": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.",
+"nl": null,
+"stukken": [],
+"gehoord": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "18e92d82facd",
+"tekst": "Stap 2: Live Server-extensie installeren in VS Code",
+"mp3": "assets/voorlezen/audio/18e92d82facd.mp3",
+"spraak": "Stap 2: Live Server-extensie installeren in VS Code",
+"nl": null,
+"stukken": [],
+"gehoord": "Stap 2. Live server extensie installeren in VS Code."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "afaa15a47f8d",
+"tekst": "Open VS Code. Kijk in de balk helemaal links.",
+"mp3": "assets/voorlezen/audio/afaa15a47f8d.mp3",
+"spraak": "Open VS Code. Kijk in de balk helemaal links.",
+"nl": null,
+"stukken": [],
+"gehoord": "Open VS Code. Kijk in de balk helemaal links."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "76cf29052dee",
+"tekst": "Klik op het blokjes-icoon. Dat is Extensions. Sneltoets: Ctrl + Shift + X.",
+"mp3": "assets/voorlezen/audio/76cf29052dee.mp3",
+"spraak": "Klik op het blokjes-icoon. Dat is Extensions. Sneltoets: Control plus Shift plus X.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik op het blokjes-icaan. Dat is Extensions. Snel toets. Ctrl plus Shift plus X."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "fbcf483612b4",
+"tekst": "Zoek op: Live Server. Typ het in het zoekvak bovenaan.",
+"mp3": "assets/voorlezen/audio/fbcf483612b4.mp3",
+"spraak": "Zoek op: Live Server. Typ het in het zoekvak bovenaan.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoek op Live Server. Typ het in het zoekvak bovenaan."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "f3c408ac94c0",
+"tekst": "Kies die van Ritwick Dey. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick Dey onder staat.",
+"mp3": "assets/voorlezen/audio/f3c408ac94c0.mp3",
+"spraak": "Kies die van Ritwick Dey. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick Dey onder staat.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kies die van Ritwick D. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick D onder staat."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "656cc56befb4",
+"tekst": "Klik op Install. Klaar. Je hoeft niets in te stellen.",
+"mp3": "assets/voorlezen/audio/656cc56befb4.mp3",
+"spraak": "Klik op Install. Klaar. Je hoeft niets in te stellen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik op install. Klaar. Je hoeft niets in te stellen."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "b7cc123a4f60",
+"tekst": "Zo start je Live Server",
+"mp3": "assets/voorlezen/audio/b7cc123a4f60.mp3",
+"spraak": "Zo start je Live Server",
+"nl": null,
+"stukken": [],
+"gehoord": "Zo start je live server."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "cca8ee8532ed",
+"tekst": "Rechtsklik op je bestand index.html en kies Open with Live Server. Je pagina opent in je standaardbrowser en ververst zichzelf zodra je opslaat met Ctrl + S.",
+"mp3": "assets/voorlezen/audio/cca8ee8532ed.mp3",
+"spraak": "Rechtsklik op je bestand index punt HTML en kies Open with Live Server. Je pagina opent in je standaardbrowser en ververst zichzelf zodra je opslaat met Control plus S.",
+"nl": null,
+"stukken": [],
+"gehoord": "Rechtsklik op je bestand index.html en kies Open with Live Server. Je pagina opent in je standaardbrowser en ververs zichzelf zodra je opslaat met Ctrl plus S."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "3fbe99fa8e48",
+"tekst": "Elke module krijgt een eigen map. Voor deze module is dat module1-jouwnaam, met je eigen naam. Bijvoorbeeld module1-sam.",
+"mp3": "assets/voorlezen/audio/3fbe99fa8e48.mp3",
+"spraak": "Elke module krijgt een eigen map. Voor deze module is dat module 1 jouwnaam, met je eigen naam. Bijvoorbeeld module 1 Sam.",
+"nl": null,
+"stukken": [],
+"gehoord": "Elke module krijgt een eigen map. Voor deze module is dat module 1 jouw naam, met je eigen naam. Bijvoorbeeld module 1 Sam."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "4c9418efb643",
+"tekst": "Vind je snel terug, in de Verkenner en in VS Code",
+"mp3": "assets/voorlezen/audio/4c9418efb643.mp3",
+"spraak": "Vind je snel terug, in de Verkenner en in VS Code",
+"nl": null,
+"stukken": [],
+"gehoord": "Vind je snel terug in de Verkenner en in VS Code."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "239b4fc9845c",
+"tekst": "VS Code zet mappen op volgorde van het alfabet. De e van eindopdracht komt voor de o van opdracht.",
+"mp3": "assets/voorlezen/audio/239b4fc9845c.mp3",
+"spraak": "VS Code zet mappen op volgorde van het alfabet. De e van eindopdracht komt voor de o van opdracht.",
+"nl": null,
+"stukken": [],
+"gehoord": "VS code Z mappen op volgorde van het alfabet. De E van eindopdracht komt voor de O van opdracht."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "5c39d9f45e34",
+"tekst": "Stap 4: Mappen en bestanden maken in VS Code",
+"mp3": "assets/voorlezen/audio/5c39d9f45e34.mp3",
+"spraak": "Stap 4: Mappen en bestanden maken in VS Code",
+"nl": null,
+"stukken": [],
+"gehoord": "Stap 4. Mappen en bestanden maken in VS Code."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "217b2a7afe8e",
+"tekst": "Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op de goede plek staat.",
+"mp3": "assets/voorlezen/audio/217b2a7afe8e.mp3",
+"spraak": "Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op de goede plek staat.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op de goede plek staat."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "b263822e7409",
+"tekst": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets: Ctrl + Shift + E.",
+"mp3": "assets/voorlezen/audio/b263822e7409.mp3",
+"spraak": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets: Control plus Shift plus E.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Snel toets, Ctrl plus Shift plus E."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "ea47397b2121",
+"tekst": "Ga met je muis over de naam van je map. Er verschijnen vier icoontjes. Het eerste is New File (nieuw bestand), het tweede is New Folder (nieuwe map).",
+"mp3": "assets/voorlezen/audio/ea47397b2121.mp3",
+"spraak": "Ga met je muis over de naam van je map. Er verschijnen vier icoontjes. Het eerste is Njoe File (nieuw bestand), het tweede is Njoe Folder (nieuwe map).",
+"nl": null,
+"stukken": [],
+"gehoord": "Ga met je muis over de naam van je map. Er verschijnen vier icoontjes. Het eerste is New File, Nieuw Bestand. Het tweede is Nieuw Folder, Nieuwe Map."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "49582265df5b",
+"tekst": "Open VS Code en kies File > Open Folder. Klik links in het venster op Documenten.",
+"mp3": "assets/voorlezen/audio/49582265df5b.mp3",
+"spraak": "Open VS Code en kies File, Open Folder. Klik links in het venster op Documenten.",
+"nl": null,
+"stukken": [],
+"gehoord": "Open VS Code en kies File. Open folder. Klik links in het venster op Documenten."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "991303227a42",
+"tekst": "Klik één keer op je nieuwe map en daarna op Map selecteren. Vraagt VS Code of je de makers vertrouwt? Klik op Yes, I trust the authors.",
+"mp3": "assets/voorlezen/audio/991303227a42.mp3",
+"spraak": "Klik één keer op je nieuwe map en daarna op Map selecteren. Vraagt VS Code of je de makers vertrouwt? Klik op Yes, aai trust die othors.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik één keer op je nieuwe map en daarna op Map selecteren. Vraag VS Code of je de makers vertrouwt. Klik op Yes, I trust the authors."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "2cea3ae889db",
+"tekst": "Maak met New Folder de mappen opdracht-1 tot en met opdracht-9 en de map eindopdracht.",
+"mp3": "assets/voorlezen/audio/2cea3ae889db.mp3",
+"spraak": "Maak met Njoe Folder de mappen opdracht 1 tot en met opdracht 9 en de map eindopdracht.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak met nieuw folder de mappen opdracht 1 tot en met opdracht 9 en de map eindopdracht."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "162c7f883c21",
+"tekst": "Klik op opdracht-1 en maak met New File het bestand index.html. Typ de regel uit de codehint en sla op met Ctrl + S.",
+"mp3": "assets/voorlezen/audio/162c7f883c21.mp3",
+"spraak": "Klik op opdracht 1 en maak met Njoe File het bestand index punt HTML. Typ de regel uit de codehint en sla op met Control plus S.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik op opdracht 1 en maak met new file het bestandindex.html. Typ de regel uit de codehint en sla op met ctrl plus s."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "ce07e130380c",
+"tekst": "Rechtsklik op index.html > Open with Live Server.",
+"mp3": "assets/voorlezen/audio/ce07e130380c.mp3",
+"spraak": "Rechtsklik op index punt HTML, Open with Live Server.",
+"nl": null,
+"stukken": [],
+"gehoord": "Rechtsklik op index.html, open Wit Live Server."
+},
+{
+"pagina": "module-1/blok-1",
+"code": "54916f287162",
+"tekst": "Links in VS Code zie je module1-jouwnaam met 10 mappen erin, en index.html staat in opdracht-1. In je browser zie je de tekst 'Hallo, ik ben ...'. Verander de tekst, sla op, en kijk of de pagina meteen verandert.",
+"mp3": "assets/voorlezen/audio/54916f287162.mp3",
+"spraak": "Links in VS Code zie je module 1 jouwnaam met 10 mappen erin, en index punt HTML staat in opdracht 1. In je browser zie je de tekst 'Hallo, ik ben.'. Verander de tekst, sla op, en kijk of de pagina meteen verandert.",
+"nl": null,
+"stukken": [],
+"gehoord": "Links in VS-code zie je module 1 jouw naam met 10 mappen erin en index.html staat in opdracht 1. In je browser zie je de tekst Hallo, ik ben. Verander de tekst, sla op en kijk of de pagina meteen verandert."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "0054f015faeb",
+"tekst": "Een stukje HTML tussen < en >, zoals <h1>.",
+"mp3": "assets/voorlezen/audio/0054f015faeb.mp3",
+"spraak": "Een stukje HTML tussen kleiner dan en groter dan, zoals h1.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een stukje HTML tussen kleiner dan en groter dan, zoals H1."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "4647d09b1c9b",
+"tekst": "De tag waarmee een element begint, zoals <h1>.",
+"mp3": "assets/voorlezen/audio/4647d09b1c9b.mp3",
+"spraak": "De tag waarmee een element begint, zoals h1.",
+"nl": null,
+"stukken": [],
+"gehoord": "De tag waarmee een element begint, zoals H1."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "f5e3e0ca8c9f",
+"tekst": "De tag waarmee een element eindigt, met een / erin, zoals </h1>.",
+"mp3": "assets/voorlezen/audio/f5e3e0ca8c9f.mp3",
+"spraak": "De tag waarmee een element eindigt, met een slash erin, zoals slash h1.",
+"nl": null,
+"stukken": [],
+"gehoord": "De tag waarmee een element eindigt met een slash erin, zoals slash H1."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "d9f56aa3d003",
+"tekst": "Een opening tag, de inhoud en een closing tag samen.",
+"mp3": "assets/voorlezen/audio/d9f56aa3d003.mp3",
+"spraak": "Een opening tag, de inhoud en een closing tag samen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een opening tag, de inhoud en een closing tag samen."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "f9266eeb2ef7",
+"tekst": "heading (<h1> tot en met <h6>)",
+"mp3": "assets/voorlezen/audio/f9266eeb2ef7.mp3",
+"spraak": "heading (h1 tot en met h6)",
+"nl": null,
+"stukken": [],
+"gehoord": "Heading H1 tot N met H6."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "335cc944dd30",
+"tekst": "HTML werkt met tags",
+"mp3": "assets/voorlezen/audio/335cc944dd30.mp3",
+"spraak": "HTML werkt met tags",
+"nl": null,
+"stukken": [],
+"gehoord": "HTML werkt met tags."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "454621f4b05b",
+"tekst": "Met een tag vertel je de browser wat voor soort tekst het is, bijvoorbeeld een heading, een alinea of een lijstje.",
+"mp3": "assets/voorlezen/audio/454621f4b05b.mp3",
+"spraak": "Met een tag vertel je de browser wat voor soort tekst het is, bijvoorbeeld een heading, een alinea of een lijstje.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met een tag vertel je de browser wat voor soort tekst het is, bijvoorbeeld een heading, een alinea of een lijstje."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "207f3a79e49b",
+"tekst": "Elke tag staat tussen punthaken. < typ je met Shift + komma, > met Shift + punt.",
+"mp3": "assets/voorlezen/audio/207f3a79e49b.mp3",
+"spraak": "Elke tag staat tussen punthaken. kleiner dan typ je met Shift plus komma, groter dan met Shift plus punt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Elke tekst staat tussen punthaken. Kleiner dan typ je met shift plus comma, groter dan met shift plus punt."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "b0f8e02e7130",
+"tekst": "Openen en sluiten hoort bij elkaar. De closing tag is dezelfde tag, met een / direct na de <. Dus <h1> wordt </h1>.",
+"mp3": "assets/voorlezen/audio/b0f8e02e7130.mp3",
+"spraak": "Openen en sluiten hoort bij elkaar. De closing tag is dezelfde tag, met een slash direct na de kleiner dan. Dus h1 wordt slash h1.",
+"nl": null,
+"stukken": [],
+"gehoord": "Openen en sluiten hoort bij elkaar. De closing tag is dezelfde tag met een slash direct naar de kleiner dan. Dus H1 wordt slash H1."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "bdce1823a042",
+"tekst": "Wat ertussen staat, zie je op de pagina. De tags zelf zie je niet in de browser.",
+"mp3": "assets/voorlezen/audio/bdce1823a042.mp3",
+"spraak": "Wat ertussen staat, zie je op de pagina. De tags zelf zie je niet in de browser.",
+"nl": null,
+"stukken": [],
+"gehoord": "Wat ertussen staat, zie je op de pagina. De tekst zelf zie je niet in de browser."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "0e323a3dc547",
+"tekst": "Drie tags om mee te beginnen",
+"mp3": "assets/voorlezen/audio/0e323a3dc547.mp3",
+"spraak": "Drie tags om mee te beginnen",
+"nl": null,
+"stukken": [],
+"gehoord": "Drie tekst om mee te beginnen."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "8333f3b660ce",
+"tekst": "Een grote heading. Gebruik je één keer, voor je naam bovenaan.",
+"mp3": "assets/voorlezen/audio/8333f3b660ce.mp3",
+"spraak": "Een grote heading. Gebruik je één keer, voor je naam bovenaan.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een grote heading. Gebruik je één keer voor je naam bovenaan."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "a88bef83a5f3",
+"tekst": "<h1>Sam Jansen</h1>",
+"mp3": "assets/voorlezen/audio/a88bef83a5f3.mp3",
+"spraak": "h1, Sam Jansen, slash h1",
+"nl": null,
+"stukken": [],
+"gehoord": "H1 Sam Janssen slash H1"
+},
+{
+"pagina": "module-1/blok-2",
+"code": "62612e59f0fe",
+"tekst": "Een stukje tekst, een alinea. <p> staat voor paragraph.",
+"mp3": "assets/voorlezen/audio/62612e59f0fe.mp3",
+"spraak": "Een stukje tekst, een alinea. P staat voor paragraph.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een stukje tekst, een alinea. P staat voor paragraph."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "d2a11549ff83",
+"tekst": "<p>Ik woon in Utrecht.</p>",
+"mp3": "assets/voorlezen/audio/d2a11549ff83.mp3",
+"spraak": "P, Ik woon in Utrecht, slash P",
+"nl": null,
+"stukken": [],
+"gehoord": "P. Ik woon in Utrecht. Slash P."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "a51da563c54f",
+"tekst": "Een kleinere heading, voor boven een stukje tekst.",
+"mp3": "assets/voorlezen/audio/a51da563c54f.mp3",
+"spraak": "Een kleinere heading, voor boven een stukje tekst.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een kleinere heading voor boven een stukje tekst."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "6ea1d8935512",
+"tekst": "<h2>Mijn hobby's</h2>",
+"mp3": "assets/voorlezen/audio/6ea1d8935512.mp3",
+"spraak": "h2, Mijn hobby's, slash h2",
+"nl": null,
+"stukken": [],
+"gehoord": "H2, mijn hobby's, slash H2."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "50ed2c81a5a0",
+"tekst": "Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg voor je eerste pagina.",
+"mp3": "assets/voorlezen/audio/50ed2c81a5a0.mp3",
+"spraak": "Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg voor je eerste pagina.",
+"nl": null,
+"stukken": [],
+"gehoord": "Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg voor je eerste pagina."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "5028c8072710",
+"tekst": "Check: tags",
+"mp3": "assets/voorlezen/audio/5028c8072710.mp3",
+"spraak": "Check: tags",
+"nl": null,
+"stukken": [],
+"gehoord": "Check Dex."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "2e05551b7060",
+"tekst": "1. Hoe sluit je <h1> af?",
+"mp3": "assets/voorlezen/audio/2e05551b7060.mp3",
+"spraak": "1. Hoe sluit je h1 af?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. Hoe sluit je haar 1 af?"
+},
+{
+"pagina": "module-1/blok-2",
+"code": "efcf31b11fdf",
+"tekst": "A. </h1>",
+"mp3": "assets/voorlezen/audio/efcf31b11fdf.mp3",
+"spraak": "A. slash h1",
+"nl": null,
+"stukken": [],
+"gehoord": "A-slash-ha-een."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "9220a4fff23a",
+"tekst": "B. <h1/>",
+"mp3": "assets/voorlezen/audio/9220a4fff23a.mp3",
+"spraak": "B. h1 slash",
+"nl": null,
+"stukken": [],
+"gehoord": "BH1 Slash"
+},
+{
+"pagina": "module-1/blok-2",
+"code": "c40fa46fe180",
+"tekst": "C. /h1",
+"mp3": "assets/voorlezen/audio/c40fa46fe180.mp3",
+"spraak": "C. slash h1 zonder punthaken",
+"nl": null,
+"stukken": [],
+"gehoord": "C slash H1 zonder punthaken."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "7b66ba39b689",
+"tekst": "D. <stop>",
+"mp3": "assets/voorlezen/audio/7b66ba39b689.mp3",
+"spraak": "D. stop",
+"nl": null,
+"stukken": [],
+"gehoord": "D-stop."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "fe57216648a1",
+"tekst": "2. De titel bovenaan je pagina staat in een <h1>. Welke tag gebruik je voor een heading daaronder?",
+"mp3": "assets/voorlezen/audio/fe57216648a1.mp3",
+"spraak": "2. De titel bovenaan je pagina staat in een h1. Welke tag gebruik je voor een heading daaronder?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. De titel bovenaan je pagina staat in een H1. Welke tag gebruik je voor een heading daaronder?"
+},
+{
+"pagina": "module-1/blok-2",
+"code": "46535241adaa",
+"tekst": "A. <p>",
+"mp3": "assets/voorlezen/audio/46535241adaa.mp3",
+"spraak": "A. P",
+"nl": null,
+"stukken": [],
+"gehoord": "Apey."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "8bd215c71751",
+"tekst": "B. <h2>",
+"mp3": "assets/voorlezen/audio/8bd215c71751.mp3",
+"spraak": "B. h2",
+"nl": null,
+"stukken": [],
+"gehoord": "BH2"
+},
+{
+"pagina": "module-1/blok-2",
+"code": "5c48569839c7",
+"tekst": "C. <h6>",
+"mp3": "assets/voorlezen/audio/5c48569839c7.mp3",
+"spraak": "C. h6",
+"nl": null,
+"stukken": [],
+"gehoord": "Sheiha Zesh"
+},
+{
+"pagina": "module-1/blok-2",
+"code": "4a1b663c8187",
+"tekst": "1. A – </h1>. De closing tag is dezelfde tag als de opening tag, maar met een schuine streep erin.",
+"mp3": "assets/voorlezen/audio/4a1b663c8187.mp3",
+"spraak": "1. A, slash h1. De closing tag is dezelfde tag als de opening tag, maar met een schuine streep erin.",
+"nl": null,
+"stukken": [],
+"gehoord": "1 A-H1 De closing tag is dezelfde tag als de opening tag, maar met een schuine streep erin."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "6585aebb801b",
+"tekst": "2. B – <h2>. <h1> is de grootste heading en gebruik je één keer, bovenaan. Daaronder gebruik je <h2>. <h6> bestaat wel, maar is de kleinste. <kop> bestaat niet.",
+"mp3": "assets/voorlezen/audio/6585aebb801b.mp3",
+"spraak": "2. B, h2. h1 is de grootste heading en gebruik je één keer, bovenaan. Daaronder gebruik je h2. h6 bestaat wel, maar is de kleinste. kop bestaat niet.",
+"nl": null,
+"stukken": [],
+"gehoord": "2-B-H2. H1 is de grootste heading en gebruik je één keer bovenaan. Daaronder gebruik je H2. H6 bestaat wel, maar is de kleinste. Kop bestaat niet."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "e39f6530ba13",
+"tekst": "Maak in je map opdracht-2 een nieuw bestand index.html.",
+"mp3": "assets/voorlezen/audio/e39f6530ba13.mp3",
+"spraak": "Maak in je map opdracht 2 een nieuw bestand index punt HTML.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak in je mapopdracht 2 een nieuw bestand index.html."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "3fa0f8b76cc5",
+"tekst": "Maak een <h1> met je eigen naam erin.",
+"mp3": "assets/voorlezen/audio/3fa0f8b76cc5.mp3",
+"spraak": "Maak een h1 met je eigen naam erin.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak een H1 met je eigen naam erin."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "4093098fca14",
+"tekst": "Zet daaronder een <p> met een zin over jezelf.",
+"mp3": "assets/voorlezen/audio/4093098fca14.mp3",
+"spraak": "Zet daaronder een P met een zin over jezelf.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet daaronder een P met een zin over jezelf."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "1703d04f6e57",
+"tekst": "Maak nog een <p> met je favoriete game of sport.",
+"mp3": "assets/voorlezen/audio/1703d04f6e57.mp3",
+"spraak": "Maak nog een P met je favoriete game of sport.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak nog een P met je favoriete game of sport."
+},
+{
+"pagina": "module-1/blok-2",
+"code": "137a55e6d0f6",
+"tekst": "Sla op met Ctrl + S en bekijk het met Live Server.",
+"mp3": "assets/voorlezen/audio/137a55e6d0f6.mp3",
+"spraak": "Sla op met Control plus S en bekijk het met Live Server.",
+"nl": null,
+"stukken": [],
+"gehoord": "Sla op met Ctrl plus S en bekijk het met Live Server."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "99ced6c6da15",
+"tekst": "De boilerplate",
+"mp3": "assets/voorlezen/audio/99ced6c6da15.mp3",
+"spraak": "De boilerplate",
+"nl": null,
+"stukken": [],
+"gehoord": "De boilerplate."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "3abcd80cacbf",
+"tekst": "De tekst in het tabblad van je browser.",
+"mp3": "assets/voorlezen/audio/3abcd80cacbf.mp3",
+"spraak": "De tekst in het tabblad van je browser.",
+"nl": null,
+"stukken": [],
+"gehoord": "De tekst in het tabblad van je browser."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "c116c5afe98a",
+"tekst": "Elke pagina heeft dezelfde boilerplate",
+"mp3": "assets/voorlezen/audio/c116c5afe98a.mp3",
+"spraak": "Elke pagina heeft dezelfde boilerplate",
+"nl": null,
+"stukken": [],
+"gehoord": "Elke pagina heeft dezelfde boilerplate."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "0a9b23f06c50",
+"tekst": "<!DOCTYPE html>",
+"mp3": "assets/voorlezen/audio/0a9b23f06c50.mp3",
+"spraak": "doctype HTML",
+"nl": null,
+"stukken": [],
+"gehoord": "Doctype HTML."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "8c9325fcfd8b",
+"tekst": "Zegt tegen de browser: dit is een moderne webpagina.",
+"mp3": "assets/voorlezen/audio/8c9325fcfd8b.mp3",
+"spraak": "Zegt tegen de browser: dit is een moderne webpagina.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zegt tegen de browser, dit is een moderne webpagina."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "1ac70184fcaf",
+"tekst": "De boilerplate in één keer typen",
+"mp3": "assets/voorlezen/audio/1ac70184fcaf.mp3",
+"spraak": "De boilerplate in één keer typen",
+"nl": null,
+"stukken": [],
+"gehoord": "De boilerplate in één keer typen."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "5d976f8794e3",
+"tekst": "Typ in een leeg .html-bestand een uitroepteken (!) en druk op Tab. De hele boilerplate verschijnt vanzelf.",
+"mp3": "assets/voorlezen/audio/5d976f8794e3.mp3",
+"spraak": "Typ in een leeg punt HTML-bestand een uitroepteken () en druk op Tab. De hele boilerplate verschijnt vanzelf.",
+"nl": null,
+"stukken": [],
+"gehoord": "Typ in een leegpunt HTML-bestand een uitroepteken en druk op Tab. De hele boilerplate verschijnt vanzelf."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "8d5ed45bbaf0",
+"tekst": "<head> of <body>: waar hoort het?",
+"mp3": "assets/voorlezen/audio/8d5ed45bbaf0.mp3",
+"spraak": "head of body: waar hoort het?",
+"nl": null,
+"stukken": [],
+"gehoord": "Het of body? Waar hoort het?"
+},
+{
+"pagina": "module-1/blok-3",
+"code": "f579e0cb259c",
+"tekst": "Het verschil zie je meteen in de browser.",
+"mp3": "assets/voorlezen/audio/f579e0cb259c.mp3",
+"spraak": "Het verschil zie je meteen in de browser.",
+"nl": null,
+"stukken": [],
+"gehoord": "Het verschil zie je meteen in de browser."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "328fdcc87491",
+"tekst": "Al je tekst, headings, lijstjes, links en images.",
+"mp3": "assets/voorlezen/audio/328fdcc87491.mp3",
+"spraak": "Al je tekst, headings, lijstjes, links en images.",
+"nl": null,
+"stukken": [],
+"gehoord": "Al je tekst, headings, lijstjes, links en images."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "4a8dce4f2e17",
+"tekst": "<title>Sam Jansen</title>",
+"mp3": "assets/voorlezen/audio/4a8dce4f2e17.mp3",
+"spraak": "title, Sam Jansen, slash title",
+"nl": null,
+"stukken": [],
+"gehoord": "Titel Sam Janssen slash title."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "be77a251b7ea",
+"tekst": "Check: de boilerplate",
+"mp3": "assets/voorlezen/audio/be77a251b7ea.mp3",
+"spraak": "Check: de boilerplate",
+"nl": null,
+"stukken": [],
+"gehoord": "Check the boilerplate."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "01d64fe77582",
+"tekst": "A. In de <head>",
+"mp3": "assets/voorlezen/audio/01d64fe77582.mp3",
+"spraak": "A. In de head",
+"nl": null,
+"stukken": [],
+"gehoord": "Ah, in the head."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "91c4871eb59a",
+"tekst": "B. In de <body>",
+"mp3": "assets/voorlezen/audio/91c4871eb59a.mp3",
+"spraak": "B. In de body",
+"nl": null,
+"stukken": [],
+"gehoord": "Bay in de body."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "3c7af6c7cae8",
+"tekst": "C. In de <title>",
+"mp3": "assets/voorlezen/audio/3c7af6c7cae8.mp3",
+"spraak": "C. In de title",
+"nl": null,
+"stukken": [],
+"gehoord": "C in de titel."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "fa1331ae23f8",
+"tekst": "D. In de <meta>",
+"mp3": "assets/voorlezen/audio/fa1331ae23f8.mp3",
+"spraak": "D. In de meta",
+"nl": null,
+"stukken": [],
+"gehoord": "D in de meta."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "9a6c399269a6",
+"tekst": "2. Je hebt in VS Code een leeg bestand index.html. Wat typ je om in één keer de HTML-boilerplate (de basiscode van een pagina) te krijgen?",
+"mp3": "assets/voorlezen/audio/9a6c399269a6.mp3",
+"spraak": "2. Je hebt in VS Code een leeg bestand index punt HTML. Wat typ je om in één keer de HTML-boilerplate (de basiscode van een pagina) te krijgen?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. Je hebt in VS code een leegbestandindex.html. Wat typ je om in één keer de HTML boilerplate, de basiscode van een pagina, te krijgen?"
+},
+{
+"pagina": "module-1/blok-3",
+"code": "453a2b6ed48a",
+"tekst": "1. B – in de <body>. In de <head> staat alleen informatie over de pagina, zoals de titel van het tabblad.",
+"mp3": "assets/voorlezen/audio/453a2b6ed48a.mp3",
+"spraak": "1. B, in de body. In de head staat alleen informatie over de pagina, zoals de titel van het tabblad.",
+"nl": null,
+"stukken": [],
+"gehoord": "1. B. In the body. In de Het staat alleen informatie over de pagina, zoals de titel van het tabblad."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "e30e52bbe3b3",
+"tekst": "3. Zet je pagina netjes in de boilerplate",
+"mp3": "assets/voorlezen/audio/e30e52bbe3b3.mp3",
+"spraak": "3. Zet je pagina netjes in de boilerplate",
+"nl": null,
+"stukken": [],
+"gehoord": "3. Zet je pagina netjes in de boilerplate."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "f516e6c3f1fd",
+"tekst": "Maak in je map opdracht-3 een leeg bestand index.html.",
+"mp3": "assets/voorlezen/audio/f516e6c3f1fd.mp3",
+"spraak": "Maak in je map opdracht 3 een leeg bestand index punt HTML.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak in je mapopdracht 3 een leegbestandindex.html"
+},
+{
+"pagina": "module-1/blok-3",
+"code": "a989b5bb862d",
+"tekst": "Zet tussen <title> en </title> jouw naam.",
+"mp3": "assets/voorlezen/audio/a989b5bb862d.mp3",
+"spraak": "Zet tussen title en slash title jouw naam.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet tussen title en slash title jouw naam."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "3dbabe78a6ef",
+"tekst": "Open je index.html uit opdracht-2. Daar maakte je in blok 2 je <h1> en twee keer een <p>. Kopieer die regels.",
+"mp3": "assets/voorlezen/audio/3dbabe78a6ef.mp3",
+"spraak": "Open je index punt HTML uit opdracht 2. Daar maakte je in blok 2 je h1 en twee keer een P. Kopieer die regels.",
+"nl": null,
+"stukken": [],
+"gehoord": "Open je index.html uit opdracht 2. Daar maakte je in blok 2 je H1 en 2 keer een P. Kopieer die regels."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "8b3eaec28cf9",
+"tekst": "Plak ze in je nieuwe bestand tussen <body> en </body>. Sla op met Ctrl + S.",
+"mp3": "assets/voorlezen/audio/8b3eaec28cf9.mp3",
+"spraak": "Plak ze in je nieuwe bestand tussen body en slash body. Sla op met Control plus S.",
+"nl": null,
+"stukken": [],
+"gehoord": "Plak ze in je nieuwe bestand tussen body en slash body. Sla op met Ctrl plus S."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "9bba16b14376",
+"tekst": "Open met Live Server en kijk naar het tabblad bovenin je browser.",
+"mp3": "assets/voorlezen/audio/9bba16b14376.mp3",
+"spraak": "Open met Live Server en kijk naar het tabblad bovenin je browser.",
+"nl": null,
+"stukken": [],
+"gehoord": "Open met Live Server en kijk naar het tabblad bovenin je browser."
+},
+{
+"pagina": "module-1/blok-3",
+"code": "5607603c5d79",
+"tekst": "In het tabblad van je browser staat jouw naam. Op de pagina zelf staat je tekst.",
+"mp3": "assets/voorlezen/audio/5607603c5d79.mp3",
+"spraak": "In het tabblad van je browser staat jouw naam. Op de pagina zelf staat je tekst.",
+"nl": null,
+"stukken": [],
+"gehoord": "In het tabblad van je browser staat jouw naam. Op de pagina zelf staat je tekst."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "76fd9cf73ea0",
+"tekst": "Headings: <h1> tot en met <h6>. <h1> is de grootste, <h6> de kleinste. Gebruik <h1> voor de titel van je pagina en <h2> voor de headings daaronder.",
+"mp3": "assets/voorlezen/audio/76fd9cf73ea0.mp3",
+"spraak": "Headings: h1 tot en met h6. h1 is de grootste, h6 de kleinste. Gebruik h1 voor de titel van je pagina en h2 voor de headings daaronder.",
+"nl": null,
+"stukken": [],
+"gehoord": "Headings H1 tot N met H6. H1 is de grootste, H6 de kleinste. Gebruik H1 voor de titel van je pagina en H2 voor de headings daaronder."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "8356857ab219",
+"tekst": "Lijstje: <ul> met <li> erin. De <ul> is de lijst zelf. Elke <li> is één list item: een regel met een bolletje ervoor.",
+"mp3": "assets/voorlezen/audio/8356857ab219.mp3",
+"spraak": "Lijstje: U L met L I erin. De U L is de lijst zelf. Elke L I is één list item: een regel met een bolletje ervoor.",
+"nl": null,
+"stukken": [],
+"gehoord": "Lijstje UL met LI erin. De UL is de lijst zelf. Elke LI is één list item. Een regel met een bolletje ervoor."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "c2e042ccdc0e",
+"tekst": "Nummers in plaats van bolletjes? Gebruik dan <ol> in plaats van <ul>. De <li>-regels erin verander je niet.",
+"mp3": "assets/voorlezen/audio/c2e042ccdc0e.mp3",
+"spraak": "Nummers in plaats van bolletjes? Gebruik dan O L in plaats van U L. De L I-regels erin verander je niet.",
+"nl": null,
+"stukken": [],
+"gehoord": "Nummers in plaats van bolletjes. Gebruik dan OL in plaats van UL. De LI-regels erin verander je niet."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "5460187eff9c",
+"tekst": "Check: headings en lijstjes",
+"mp3": "assets/voorlezen/audio/5460187eff9c.mp3",
+"spraak": "Check: headings en lijstjes",
+"nl": null,
+"stukken": [],
+"gehoord": "Check Headings & Lijsjes."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "fcc89f31ea25",
+"tekst": "1. Welke tag maakt een lijstje met bolletjes?",
+"mp3": "assets/voorlezen/audio/fcc89f31ea25.mp3",
+"spraak": "1. Welke tag maakt een lijstje met bolletjes?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. Welke tag maakt een lijstje met bolletjes?"
+},
+{
+"pagina": "module-1/blok-4",
+"code": "f07d6c1a9dbc",
+"tekst": "A. <ol>",
+"mp3": "assets/voorlezen/audio/f07d6c1a9dbc.mp3",
+"spraak": "A. O L",
+"nl": null,
+"stukken": [],
+"gehoord": "A O L"
+},
+{
+"pagina": "module-1/blok-4",
+"code": "5e4e7c5e0812",
+"tekst": "B. <li>",
+"mp3": "assets/voorlezen/audio/5e4e7c5e0812.mp3",
+"spraak": "B. L I",
+"nl": null,
+"stukken": [],
+"gehoord": "B. L. E."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "78a5807050cd",
+"tekst": "C. <ul>",
+"mp3": "assets/voorlezen/audio/78a5807050cd.mp3",
+"spraak": "C. U L",
+"nl": null,
+"stukken": [],
+"gehoord": "J.U.L."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "dd7fb52689b5",
+"tekst": "D. <list>",
+"mp3": "assets/voorlezen/audio/dd7fb52689b5.mp3",
+"spraak": "D. list",
+"nl": null,
+"stukken": [],
+"gehoord": "Deelischt"
+},
+{
+"pagina": "module-1/blok-4",
+"code": "c8d2d57ed3a8",
+"tekst": "2. Onder je <h1> wil je een heading zetten. Welke tag gebruik je?",
+"mp3": "assets/voorlezen/audio/c8d2d57ed3a8.mp3",
+"spraak": "2. Onder je h1 wil je een heading zetten. Welke tag gebruik je?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. Onder je H1 wil je een heading zetten. Welke tag gebruik je?"
+},
+{
+"pagina": "module-1/blok-4",
+"code": "a7a8f6eece57",
+"tekst": "A. <h0>",
+"mp3": "assets/voorlezen/audio/a7a8f6eece57.mp3",
+"spraak": "A. h0",
+"nl": null,
+"stukken": [],
+"gehoord": "Aha, nul."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "9d40ef7d37af",
+"tekst": "C. <head>",
+"mp3": "assets/voorlezen/audio/9d40ef7d37af.mp3",
+"spraak": "C. head",
+"nl": null,
+"stukken": [],
+"gehoord": "Shayhet"
+},
+{
+"pagina": "module-1/blok-4",
+"code": "268081bf2a83",
+"tekst": "D. <li>",
+"mp3": "assets/voorlezen/audio/268081bf2a83.mp3",
+"spraak": "D. L I",
+"nl": null,
+"stukken": [],
+"gehoord": "D.L.E."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "d21e6ded5590",
+"tekst": "1. C – <ul>. <ul> is de lijst met bolletjes. <ol> geeft nummers. <li> is één regel in de lijst, niet de lijst zelf. <list> bestaat niet.",
+"mp3": "assets/voorlezen/audio/d21e6ded5590.mp3",
+"spraak": "1. C, U L. U L is de lijst met bolletjes. O L geeft nummers. L I is één regel in de lijst, niet de lijst zelf. list bestaat niet.",
+"nl": null,
+"stukken": [],
+"gehoord": "1-C-U-L U-L is de lijst met bolletjes. O-L geeft nummers. L-I is één regel in de lijst, niet de lijst zelf. List bestaat niet."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "ef32745d8e59",
+"tekst": "2. B – <h2>. Onder de <h1> komen de <h2>'s. <h0> bestaat niet: de headings gaan van <h1> tot en met <h6>. <head> is het deel van je pagina dat je niet ziet. <li> is een regel in een lijstje.",
+"mp3": "assets/voorlezen/audio/ef32745d8e59.mp3",
+"spraak": "2. B, h2. Onder de h1 komen de h2's. h0 bestaat niet: de headings gaan van h1 tot en met h6. head is het deel van je pagina dat je niet ziet. L I is een regel in een lijstje.",
+"nl": null,
+"stukken": [],
+"gehoord": "2, B, H2. Onder de H1 komen de H2S. H0 bestaat niet. De headings gaan van H1 tot en met H6. Het is het deel van je pagina dat je niet ziet. LI is een regel in een lijstje."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "e0b9946348da",
+"tekst": "4. Headings en lijstjes",
+"mp3": "assets/voorlezen/audio/e0b9946348da.mp3",
+"spraak": "4. Headings en lijstjes",
+"nl": null,
+"stukken": [],
+"gehoord": "4 headings en lijstjes"
+},
+{
+"pagina": "module-1/blok-4",
+"code": "efcb872ca7fe",
+"tekst": "Maak in je map opdracht-4 een nieuw index.html: ! en dan Tab.",
+"mp3": "assets/voorlezen/audio/efcb872ca7fe.mp3",
+"spraak": "Maak in je map opdracht 4 een nieuw index punt HTML: uitroepteken en dan Tab.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak in je mapopdracht via newindex.html, uitroepteken en dan tap."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "c8bca49d2718",
+"tekst": "Kopieer uit je index.html in opdracht-3 alles tussen <body> en </body>. Plak het in je nieuwe bestand tussen <body> en </body>.",
+"mp3": "assets/voorlezen/audio/c8bca49d2718.mp3",
+"spraak": "Kopieer uit je index punt HTML in opdracht 3 alles tussen body en slash body. Plak het in je nieuwe bestand tussen body en slash body.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer uit je index.html in opdracht 3 alles tussen body en slash body. Plak het in je nieuwe bestand tussen body en slash body."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "5fff8b1678f5",
+"tekst": "Zet onder je alinea's een <h2> met Mijn hobby's.",
+"mp3": "assets/voorlezen/audio/5fff8b1678f5.mp3",
+"spraak": "Zet onder je alinea's een h2 met Mijn hobby's.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet onder je Alinea's een H2 met mijn hobby's."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "29840c0401a8",
+"tekst": "Zet er nog een <h2> onder met een eigen heading, bijvoorbeeld Dit wil ik leren.",
+"mp3": "assets/voorlezen/audio/29840c0401a8.mp3",
+"spraak": "Zet er nog een h2 onder met een eigen heading, bijvoorbeeld Dit wil ik leren.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet er nog een H2 onder met een eigen hedding, bijvoorbeeld dit wil ik leren."
+},
+{
+"pagina": "module-1/blok-4",
+"code": "30a4217c537f",
+"tekst": "Je pagina heeft een <h1>, je tekst, een heading met een lijstje met bolletjes en een heading met een lijstje met nummers.",
+"mp3": "assets/voorlezen/audio/30a4217c537f.mp3",
+"spraak": "Je pagina heeft een h1, je tekst, een heading met een lijstje met bolletjes en een heading met een lijstje met nummers.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je pagina heeft een H1, je tekst, een heading met een lijstje met bolletjes en een heading met een lijstje met nummers."
+}
+]

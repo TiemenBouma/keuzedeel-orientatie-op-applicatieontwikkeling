@@ -22,6 +22,10 @@ VARIANTEN = [
     ("ava", "en-US-AvaMultilingualNeural", "gewoon"),
     ("ava-wissel", "en-US-AvaMultilingualNeural", "wissel"),
     ("andrew-wissel", "en-US-AndrewMultilingualNeural", "wissel"),
+    # nieuwe Nederlandse stemmen, bij Microsoft nog in de testfase (preview)
+    ("fenna-nieuw", "nl-NL-Fenna:DragonLatestNeural", "gewoon"),
+    ("harper-nieuw", "nl-NL-Harper:MAI-Voice-2.1-Flash", "gewoon"),
+    ("sander-nieuw", "nl-NL-Sander:MAI-Voice-2.1-Flash", "gewoon"),
 ]
 
 
@@ -67,11 +71,16 @@ def main():
     zinnen = json.load(open(os.path.join(HIER, "zinnen.json"), encoding="utf8"))
     config = sdk.SpeechConfig(subscription=SLEUTEL, region=REGIO)
     config.set_speech_synthesis_output_format(sdk.SpeechSynthesisOutputFormat.Audio24Khz48KBitRateMonoMp3)
-    resultaat, fouten, tekens = [], 0, 0
+    vorige = os.path.join(HIER, "resultaat.json")
+    resultaat = json.load(open(vorige, encoding="utf8")) if os.path.exists(vorige) else []
+    af = {(x["variant"], x["zin"], x["ssml"]) for x in resultaat}
+    fouten, tekens = 0, 0
     for naam, stem, manier in VARIANTEN:
         for nr, z in enumerate(zinnen, 1):
             delen = list(stukken(z["zin"]))
             ssml = maak_ssml(stem, manier, delen)
+            if (naam, nr, ssml) in af:
+                continue  # al ingesproken, niet nog een keer betalen
             woorden = []
             maker = sdk.SpeechSynthesizer(speech_config=config, audio_config=None)
             maker.synthesis_word_boundary.connect(lambda e: woorden.append({

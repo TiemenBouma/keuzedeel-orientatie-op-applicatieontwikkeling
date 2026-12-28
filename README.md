@@ -28,3 +28,13 @@ De HTML-pagina's in de mappen `module-1` t/m `module-6` worden daaruit gemaakt. 
 - Uitklapvelden: `??? check "Titel"`, `??? antwoord`, `??? hint`.
 - Verwijst de tekst buiten de kolom Vakterm naar iets uit de code, zet dat dan tussen backticks. Dat werkt ook in titels van pagina's, kaders en voorbeelden.
 - Een echt voorbeeld dat in de pagina getekend wordt: een codeblok met ```` ```demo titel="..." ````.
+
+## Voorlezen
+
+Pagina's met de knop **Lees voor** worden voorgelezen door een computerstem van Microsoft Azure. Het woord dat je hoort, wordt gemarkeerd.
+
+- Pas je tekst aan en push je naar GitHub, dan maakt de workflow `Voorleesaudio` alleen de gewijzigde alinea's opnieuw. Tot de nieuwe audio er is, slaat de speler die alinea over.
+- `voorlezen/instellingen.json`: welke modules een voorleesknop krijgen, welke stem er leest en hoeveel tekens er per keer maximaal ingesproken worden. Dat maximum voorkomt onverwachte kosten. Zet het tijdelijk hoger voor een nieuwe module.
+- `voorlezen/uitspraak.json`: welke woorden Engels klinken en hoe code wordt uitgesproken.
+- Bekijk vooraf wat een wijziging kost: `python voorlezen/maak_audio.py --tel` (eenmalig eerst `pip install beautifulsoup4`).
+- De sleutel staat als secret in GitHub (`AZURE_SPEECH_KEY` en `AZURE_SPEECH_REGION`), nooit in de bestanden.

@@ -1,6 +1,11 @@
 {
  "modules": [1, 2, 3, 4, 5, 6],
  "stem": "en-US-AvaMultilingualNeural",
- "max_tekens_per_keer": 5000,
+ "twee_stemmen": {
+  "modules": [5],
+  "nederlands": "nl-NL-FennaNeural",
+  "volume_engels": 1.25
+ },
+ "max_tekens_per_keer": 42000,
  "dollar_per_miljoen_tekens": 15
 }

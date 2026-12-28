@@ -102,7 +102,7 @@ def lees_code(c):
     uit = re.sub(r"\s+", " ", uit)
     uit = re.sub(r"(?:\s*,)+", ",", uit)
     uit = re.sub(r",(?= (?:keer|plus|min|is|groter|kleiner|drie|twee) )", "", uit)
-    return nl(in_nederlands(uit.strip(" ,")))
+    return [("code", uit.strip(" ,"))]
 
 
 def css_waarde(w):
@@ -201,6 +201,7 @@ def maak_ssml(tekst, delen, stem):
     stem. Wisselen van taal per woord maakt dat ook het Nederlands ernaast Engels
     gaat klinken. Alleen een alinea met uitsluitend Engels krijgt de taal Engels.
     """
+    delen = [(a, b, [("nl", in_nederlands(s)) if taal == "code" else (taal, s) for taal, s in spraak]) for a, b, spraak in delen]
     if any(taal == "nl" and re.search(r"[^\W\d_]", s) for _, _, spraak in delen for taal, s in spraak):
         delen = [(a, b, [("nl", in_nederlands(s) if taal == "en" else s) for taal, s in spraak]) for a, b, spraak in delen]
     runs, plekken, vorige, open_ = [], [], 0, ""
@@ -231,6 +232,63 @@ def maak_ssml(tekst, delen, stem):
             plekken.append((begin, len(ssml), i))
         ssml += "</lang>"
     return ssml + "</voice></speak>", plekken
+
+
+# ---------- twee stemmen: Nederlands en Engels elk met een eigen stem ----------
+
+NL_IN_CODE = set(U["nederlands_in_code"])
+
+
+def splits_code(s):
+    """Verdeelt uitgesproken code in Nederlandse en Engelse stukken."""
+    delen = []
+    for m in re.finditer(r"([\w'’]+(?:-[\w'’]+)*)|\s+|[^\w\s]+", s):
+        t = m[0]
+        if m[1]:
+            taal = "nl" if t.lower() in NL_IN_CODE or re.fullmatch(r"[\d,]+", t) else "en"
+            delen.append([taal, t])
+        elif delen:
+            delen[-1][1] += t
+    # classList.add: de punt tussen twee namen hoeft niet gezegd te worden
+    uit = []
+    for i, (taal, t) in enumerate(delen):
+        volgt = delen[i + 1] if i + 1 < len(delen) else None
+        if t.strip() == "punt" and uit and uit[-1][1].strip()[-1:] != "," and volgt and volgt[0] == "en":
+            continue
+        uit.append((taal, t))
+    return uit
+
+
+def twee_stemmen(tekst, delen):
+    """[(taal, uitspraak, [(begin, eind, deel), ...]), ...] voor een alinea."""
+    runs, vorige, open_ = [], 0, ""
+    heel = tekst.strip().lower()
+    for i, (a, b, spraak) in enumerate(delen):
+        tussen = " " if re.search(r"\s", tekst[vorige:a]) else ""
+        stuk = []
+        for taal, s in spraak:
+            code = taal == "code" or (taal == "en" and (tekst[a:b].strip() != s or s.lower() in NL_IN_CODE))
+            stuk += splits_code(s) if code and s.strip() else [(taal, s)]
+        for j, (taal, s) in enumerate(stuk):
+            if s.strip().lower() == "let" and tekst[b:].lower().startswith(" op"):
+                taal = "nl"
+            if taal == "en" and s.strip().lower() in U["nederlands_in_zin"] and heel != s.strip().lower():
+                taal = "nl"
+            if j == 0 and not re.match(r"[,.]", s):
+                s = tussen + s
+            if s.strip() in ("(", "[", "‘", "“", '"', "'") and tussen:
+                open_ += s
+                continue
+            s, open_ = open_ + s, ""
+            if not re.search(r"\w", s) and runs:
+                taal = runs[-1][0]
+            if not runs or runs[-1][0] != taal:
+                runs.append([taal, "", []])
+            r = runs[-1]
+            r[2].append((len(r[1]), len(r[1]) + len(s), i))
+            r[1] += s
+        vorige = b
+    return [(t, s, p) for t, s, p in runs if re.search(r"\w", s)]
 
 
 def lees_pagina(pad):

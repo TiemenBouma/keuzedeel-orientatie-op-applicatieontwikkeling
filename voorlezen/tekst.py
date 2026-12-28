@@ -13,7 +13,8 @@ U = json.loads((HIER / "uitspraak.json").read_text(encoding="utf-8"))
 LEES = "h2, h3, h4, p, li, td, summary > span"
 NIET = "pre, figure, .code, .bestandsnaam, .vorige-volgende, nav"
 
-KLINK = {"ul": "U L", "ol": "O L", "li": "L I", "a": "A", "p": "P", "img": "image", "href": "H ref", "src": "source"}
+KLINK = {"ul": "U L", "ol": "O L", "li": "L I", "a": "A", "p": "P", "img": "image", "href": "H ref", "src": "source",
+         "id": "I D", "rgba": "R G B A"}
 BESTAND = {"html": "HTML", "css": "CSS", "js": "JS", "jpg": "J P G", "jpeg": "J P E G", "png": "P N G", "zip": "zip"}
 
 ENGELS = "|".join(re.escape(w) for w in sorted(U["engels"], key=len, reverse=True))
@@ -39,17 +40,77 @@ def uit_regel(regel):
     return [("en", d[1:-1]) if d[0] == "{" else ("nl", d) for d in re.findall(r"\{[^}]*\}|[^{]+", regel)]
 
 
+CODE_DELEN = re.compile(
+    r'(?P<attribuut>="(?=.)|="$)|(?P<leeg>"")|"(?P<cijfers>\d+)"|(?P<tag></?[a-zA-Z][\w-]*)|(?P<getal>\d+(?:\.\d+)?)(?P<eenheid>px|s|%)?(?![\w])'
+    r'|(?P<woord>[A-Za-zÀ-ÿ_][\wÀ-ÿ]*(?:-[A-Za-z][\w]*)*)|(?P<teken>===|==|=>|\.\.\.|\.\./|//|/\*|\*/|\S)|(?P<wit>\s+)')
+# hoe een teken klinkt midden in een stuk code; ontbreekt het, dan wordt het niet gelezen
+IN_CODE = {"===": " drie keer is ", "==": " twee keer is ", "=>": " is groter dan ", "=": " is ", "<": " kleiner dan ", ">": " groter dan ",
+           "+": " plus ", "*": " keer ", "-": " min ", "#": " hekje ", "%": " procent ", "@": " apenstaartje ", "\\": " backslash ",
+           "/": " slash ", "//": " slash slash ", "../": " punt punt slash ", ":": ", ", "(": ", ", ")": ", ", ",": ", ", "...": ""}
+
+
+def los_woord(w):
+    """querySelector -> query selector, max-width -> max width"""
+    w = KLINK.get(w, w)
+    return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", w.replace("-", " ").replace("_", " ")).lower() if w not in KLINK.values() else w
+
+
+def lees_code(c):
+    """Leest een langer stuk code woord voor woord."""
+    uit, in_tag, vorige = "", False, ""
+    c = re.sub(r"\s*;\s*$", "", c)
+    for m in CODE_DELEN.finditer(c):
+        t = m[0]
+        if m["attribuut"]:
+            s = " "
+        elif m["leeg"]:
+            s = " leeg "
+        elif m["cijfers"]:
+            s = f" {m['cijfers']} tussen aanhalingstekens "
+        elif m["tag"] and not re.match(r"<\s", t):
+            in_tag, naam = True, t.strip("</")
+            s = (" slash " if t[1] == "/" else " ") + los_woord(naam)
+        elif m["getal"]:
+            eenheid = {"px": " pixel" if m["getal"] == "1" else " pixels", "s": " seconden", "%": " procent", None: ""}[m["eenheid"]]
+            s = " " + m["getal"].replace(".", ",") + eenheid
+        elif m["woord"]:
+            s = " " + BESTAND[t] if vorige == "." and t in BESTAND else " " + los_woord(t)
+        elif m["wit"]:
+            s = " "
+        elif t == ".":
+            s = " punt "
+        elif t == ">" and in_tag:
+            s, in_tag = ", ", False
+        elif t == "=" and in_tag:
+            s = " "
+        elif t == ":" and re.match(r"\s", c[m.end():] or " "):
+            s = " "
+        elif t == ":":
+            s = ", dubbele punt "
+        else:
+            s = IN_CODE.get(t, "")
+        uit += s
+        if t.strip():
+            vorige = t
+    uit = re.sub(r"\s+", " ", uit)
+    uit = re.sub(r"(?:\s*,)+", ",", uit)
+    uit = re.sub(r",(?= (?:keer|plus|min|is|groter|kleiner|drie|twee) )", "", uit)
+    return nl(uit.strip(" ,"))
+
+
 def css_waarde(w):
     """'12px 24px' -> Nederlands, 'blue' -> Engels."""
+    if re.search(r"[(\"/+*=<>:@.]|[a-z][A-Z]", w) or re.search(r"\d\s*s\b", w):
+        return lees_code(w)
     if re.search(r"\d", w) and not w.startswith("#"):
-        w = re.sub(r"(\d)px\b", r"\1 pixels", w).replace("%", " procent")
+        w = re.sub(r"(\d)px\b", r"\1 pixels", re.sub(r"\b1px\b", "1 pixel", w)).replace("%", " procent")
         uit = []
-        for deel in re.findall(r"\d+(?: pixels| procent)?|[a-z]+|\s+", w):
+        for deel in re.findall(r"\d+(?: pixels?| procent)?|[a-z]+|\s+", w):
             uit += en(deel) if re.match(r"[a-z]", deel) else nl(deel)
         return uit
     if w.startswith("#"):
         return nl("hekje " + " ".join(w[1:]))
-    return en(w.replace("-", " "))
+    return en(" ".join(KLINK.get(x, x.replace("-", " ")) for x in w.split(" ")))
 
 
 def spreek_code(c, alinea=""):
@@ -62,9 +123,9 @@ def spreek_code(c, alinea=""):
     if m := re.fullmatch(r"<(/?)([a-z][a-z0-9]*)>", c):
         naam = KLINK.get(m[2], m[2])
         return en(("slash " if m[1] else "") + naam)
-    if m := re.fullmatch(r"([a-z]+)=\"([^\"]*)\"", c):
+    if m := re.fullmatch(r"([a-z]+)=\"([\w -]*)\"", c):
         return en(f"{KLINK.get(m[1], m[1])} {m[2]}")
-    if m := re.fullmatch(r"(.*?)\.(html|css|js|jpe?g|png|zip)(?:\.(jpg))?", c, re.I):
+    if m := re.fullmatch(r"([\w -]*?)\.(html|css|js|jpe?g|png|zip)(?:\.(jpg))?", c, re.I):
         naam, ext = m[1].replace("-", " "), " punt " + BESTAND[m[2].lower()] + (" punt J P G" if m[3] else "")
         naam = re.sub(r"([a-z])(\d)", r"\1 \2", naam)
         return (en(naam) if naam.lower() in ("index", "style", "script") else nl(naam)) + nl(ext if naam else ext.strip())
@@ -74,7 +135,7 @@ def spreek_code(c, alinea=""):
         teken = {".": "punt ", "#": "hekje ", "*": "sterretje ", "": ""}[m[1]]
         uit = (nl(teken) if teken else []) + en(KLINK.get(m[2], m[2].replace("-", " ")))
         return uit + (nl(", ") + spreek_code(m[3]) if m[3] else [])
-    if m := re.fullmatch(r"([a-z-]+):\s*(.*?);?", c):
+    if m := re.fullmatch(r"([a-z-]+):(?:\s+(.*?))?;?", c):
         return en(m[1].replace("-", " ")) + (nl(" ") + css_waarde(m[2]) if m[2] else [])
     return css_waarde(c)
 

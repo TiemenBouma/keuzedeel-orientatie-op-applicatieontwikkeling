@@ -1,3 +1,3 @@
 set -e
-python voorlezen/proef/varianten.py
-python voorlezen/proef/controle.py /tmp/k.json voorlezen/proef/uitslag-2.json small
+python voorlezen/proef/woorden.py
+python voorlezen/proef/controle.py /tmp/k.json voorlezen/proef/uitslag-3.json large-v3-turbo

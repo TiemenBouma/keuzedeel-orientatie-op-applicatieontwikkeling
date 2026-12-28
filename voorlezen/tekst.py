@@ -19,6 +19,7 @@ BESTAND = {"html": "HTML", "css": "CSS", "js": "JS", "jpg": "J P G", "jpeg": "J 
 ENGELS = "|".join(re.escape(w) for w in sorted(U["engels"], key=len, reverse=True))
 DELEN = re.compile(
     rf"(?P<code></?[a-z][a-z0-9]*>|[a-z]+=\"[^\"]*\"|\B\.[a-z][a-z-]*\b(?!\.))"
+    r"|(?P<adres>[a-z]+(?:\.[a-z]+)+(?![\w.]*[a-z]*-))"
     rf"|(?<!\w)(?P<en>{ENGELS})(?!\w)"
     r"|(?P<los>t/m|(?<=\s)!(?=\s))"
     rf"|(?P<woord>[\w'’]+(?:-(?!(?:{ENGELS})(?!\w))[\w'’]+)*)"

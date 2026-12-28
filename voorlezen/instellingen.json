@@ -1,6 +1,6 @@
 {
  "modules": [1],
  "stem": "en-US-AvaMultilingualNeural",
- "max_tekens_per_keer": 40000,
+ "max_tekens_per_keer": 3000,
  "dollar_per_miljoen_tekens": 15
 }

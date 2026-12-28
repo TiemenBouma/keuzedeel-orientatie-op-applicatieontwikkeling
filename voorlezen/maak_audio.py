@@ -13,6 +13,7 @@ import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from tekst import lees_pagina, maak_ssml
@@ -50,6 +51,19 @@ def verzamel():
     return paginas
 
 
+def koppel(gehoord, stuk):
+    """Zoekt bij elk gehoord woord de plek in de SSML: (plek, start, duur)."""
+    ssml = stuk["ssml"]
+    if all(ssml[g[1]:].startswith(html.escape(g[0], quote=False)) for g in gehoord):
+        return [(g[1], g[2], g[3]) for g in gehoord]
+    # Azure geeft soms een verkeerde plek: leg dan de woorden op volgorde naast elkaar
+    print("plekken hersteld:", stuk["tekst"][:60].strip(), [(g[0], g[1]) for g in gehoord])
+    wil = [(m[0].lower(), a + m.start()) for a, b, _ in stuk["plekken"] for m in re.finditer(r"\w+", html.unescape(ssml[a:b]))]
+    heb = [(w.lower(), g) for g in gehoord for w in re.findall(r"\w+", g[0])]
+    paren = SequenceMatcher(None, [w for w, _ in wil], [w for w, _ in heb], autojunk=False).get_matching_blocks()
+    return [(wil[p.a + k][1], heb[p.b + k][1][2], heb[p.b + k][1][3]) for p in paren for k in range(p.size)]
+
+
 def spreek_in(stuk, sdk, config):
     """Geeft (mp3, duur, tijden); tijden = [[begin, eind, van, tot], ...] per woord."""
     for poging in range(3):
@@ -64,16 +78,8 @@ def spreek_in(stuk, sdk, config):
         fout = f"{d.reason} {d.error_details}".replace(os.environ["AZURE_SPEECH_KEY"].strip(), "***")
     else:
         raise RuntimeError(f"{stuk['tekst'][:50]!r}: {fout}")
-    tijden, zoek = {}, 0
-    for woord, plek, start, duur, soort in gehoord:
-        if soort != "Word":
-            continue
-        w = html.escape(woord, quote=False)
-        if stuk["ssml"][plek:plek + len(w)] != w:
-            plek = stuk["ssml"].find(w, zoek)
-            if plek < 0:
-                continue
-        zoek = plek
+    tijden = {}
+    for plek, start, duur in koppel([g for g in gehoord if g[4] == "Word"], stuk):
         for a, b, i in stuk["plekken"]:
             if a <= plek < b:
                 van, tot = tijden.get(i, (start, 0))
@@ -137,7 +143,7 @@ def main():
                    for s in rij if s["code"] in bekend]
         gebruikt |= {s["code"] for s in stukken}
         pad = UIT / f"{naam}.json"
-        if not stukken:
+        if len(stukken) < 0.8 * len(rij):  # nog niet klaar: dan geen voorleesknop
             pad.unlink(missing_ok=True)
             continue
         pad.parent.mkdir(exist_ok=True)

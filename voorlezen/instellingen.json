@@ -6,6 +6,6 @@
   "nederlands": "nl-NL-FennaNeural",
   "volume_engels": 1.25
  },
- "max_tekens_per_keer": 42000,
+ "max_tekens_per_keer": 5000,
  "dollar_per_miljoen_tekens": 15
 }

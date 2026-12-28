@@ -138,7 +138,7 @@ Dit is het programma waarin je je code typt.
 !!! tip "Gratis en veilig"
     VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.
 
-## Stap 2: Live Server erbij zetten
+## Stap 2: Live Server-extensie installeren in VS Code
 
 Hiermee zie je meteen wat je typt, zonder steeds te verversen.
 {: .sub}

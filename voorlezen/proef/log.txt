@@ -1,0 +1,140 @@
+201 alinea's
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0.01 Start.
+1.0 Dit ga je maken.
+1.0 Aan het eind van deze module heb je je eigen profielpagina.
+0.29 Een heading met je naam.
+0.48 html
+1.0 Een lijstje met je hobby's.
+1.0 Kleuren en een nette knop.
+0.02 Xe-a-s-esh.
+1.0 Netjes uitgeleid met ruimte.
+1.0 Leer de Engelse vaktermen.
+1.0 In deze cursus gebruik je de Engelse vaktermen die webdevelopers in hun werk ook gebruiken.
+1.0 Je ziet de vaktermen overal. Ze staan in VS Code, in de devtools, in foutmeldingen en op websites met uitleg.
+1.0 Onthoud de Engelse term, niet alleen de vertaling. Als je de vakterm kent, vind je sneller een oplossing op internet. Je
+1.0 Elke nieuwe term wordt uitgelegd. Komt er een nieuwe term, dan zie je bovenaan de pagina een paars kader. Daarin staan d
+1.0 Alle termen van een module staan bij elkaar op de pagina vaktermen. Die vind je onderaan in het menu van elke module.
+1.0 Zo werk je.
+1.0 Elk blok werd hetzelfde. Eerst de uitleg, dan een check om te kijken of je het snapt en daarna een mini-opdracht die je 
+1.0 Er is geen haast.
+1.0 We doen er meerdere lessen over. Snap je iets niet? Zeg het meteen. Werk je zelfstandig. Kijk dan in het menu bij naslag
+0.0 1.
+0.86 Aan de slag, VS Code & Live Server installeren.
+0.34 2.
+0.0 Tags. H1, H2, P.
+0.89 3
+0.0 De boilerplate. Head and body.
+0.0 Fear
+0.0 Headings & Lashes
+0.01 5.
+0.0 Links & Images
+0.07 Zesh.
+1.0 CSS koppelen.
+0.91 7.
+0.0 Selectors, Tufnom en Class.
+0.18 8.
+0.04 Kleur en Text.
+1.0 9.
+0.0 Box model, padding, border, and margin.
+1.0 Eén map per opdracht.
+1.0 Elke opdracht maak je in een eigen map. Zo kun je altijd terugkijken en zo lever je het aan het eind van de module in.
+1.0 In elke opdrachtmap staan je bestanden bij voorbeeld.
+1.0 Regel voor alle namen van mappen en bestanden.
+1.0 Gebruik alleen kleine letters en geen spaties. Wil je twee woorden? Zet er een streepje tussen.
+0.0 Tip
+1.0 Alle mappen maak je in opdracht één in één keer. Bij elke volgende opdracht werk je in de volgende map. Vaak begin je da
+0.99 Aan de slag!
+0.88 Nieuwe vaktermen.
+0.0 HotML Hypertext Markup Language
+1.0 Opmaak taal voor webpagina's.
+1.0 De code die zegt wat er op je pagina staat.
+0.0 Sheeshesh, Cascading Style Sheets
+1.0 Opmaak bladen.
+1.0 De code die zegt hoe je pagina eruit ziet.
+0.0 Styling
+1.0 Opmaak vormgeving.
+1.0 Hoe je pagina eruit ziet, bijvoorbeeld de kleuren en de ruimte. Dat maak je met CSS.
+0.0 Browser
+0.05 Web Browser
+0.99 Het programma dat je code leest en je pagina laat zien, zoals Chrome of Edge.
+0.0 Extension
+0.05 Albreiding
+1.0 Een extra onderdeel dat je aan VS Code toevoegt, zoals Live Server.
+0.0 File
+0.99 Bestand.
+1.0 Bijvoorbeeld index.html. In VS Code maak je er één met new file.
+0.0 Folder
+0.04 Map.
+1.0 Een plek waar je bestanden bewaart. In VS Code maak je er één met nieuw folder.
+1.0 Hoe werkt een webpagina?
+1.0 Drie dingen werken samen om een webpagina op je scherm te krijgen.
+1.0 De structuur. Wat staat er op de pagina?
+0.0 Headings Text Images
+0.33 De styling, hoe ziet het eruit.
+0.44 Kleuren, ruimte, faans.
+0.0 Browser
+1.0 Laat het zien. Lees jouw code en teken de pagina.
+0.0 Chrome, Edge of Firefox
+1.0 Vergelijk het met een huis.
+1.0 HTML zijn de muren. CSS is de verf en de inrichting. Zonder CSS staat je huis er wel, maar ziet het er kaal uit.
+1.0 Welke browser gebruik je?
+1.0 Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden.
+1.0 Microsoft Edge. Die staat al op elke Windows laptop.
+1.0 Google Chrome, de meest gebruikte browser ter wereld.
+1.0 Mojila Firefox, een gratis browser van een organisatie die niet op winsttijd is.
+1.0 Shafari, de browser op een iPhone, iPad en Mac.
+1.0 In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, b
+1.0 Waarom moet je als webdeveloper meerdere browsers kennen? Niet al je bezoekers gebruiken dezelfde browser. Elke browser 
+1.0 Live Server opent je pagina in je standaardbrowser. Dat is de browser die Windows altijd gebruikt als je een link opent.
+0.97 Stop 1 VS Code installeren.
+1.0 Dit is het programma waarin je je code typt.
+1.0 Ga naar code.vizelstudio.com. Typ dit adres in je browser. Geen www ervoor nodig.
+1.0 Klik op de grote blauwe knop. Je krijgt vanzelf de versie voor Windows.
+1.0 Open het gedownloaden bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net donodte.
+1.0 Klik steeds op volgende. Accepteer de voorwaarden. De standaardinstellingen zijn prima.
+1.0 Start vs. Code Je ziet een welkomsscherm. Dat mag je wegklikken.
+1.0 Gratis en veilig.
+1.0 VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.
+1.0 Stap 2. Live server erbij zetten.
+1.0 Hiermee zie je meteen wat je typt, zonder steeds te verversen.
+0.9 Open VS Code. Kijk in de balk helemaal links.
+0.91 Klik op het blokjes-icaan. Dat is Extensions. Sneltoets. Ctrl-Shift-X.
+0.96 Shook op. Live server. Typ het in het shookvat bovenaan.
+0.93 Kies die van Ritwick D. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick D onder staat.
+0.98 Klik op Install. Klaar. Je hoeft niets in te stellen.
+0.0 Showstert your live server.
+1.0 Rechtsklik op je bestandindex.html en kies Open with Live Server. Je pagina opent in je standaardbrowser en ververst zic
+1.0 Stap 3. Een vaste plek voor je werk.
+1.0 Kies één plek op je laptop. Dan vind je werk altijd terug.
+1.0 Je bewaart alles in documenten. Daar kun je makkelijk bij. Open de Verkenner met Windows Toets Plus E links in de balk s
+1.0 Elke module krijgt een eigen map. Voor deze module is dat module 1 jouw naam, met je eigen naam. Bijvoorbeeld module 1 S
+1.0 In die map komt een map voor elke opdracht. Die maak je allemaal in opdracht 1.
+0.8 Documenten
+0.03 Ja.
+1.0 Vind je snel terug in de verkenner en in VS Code.
+0.0 Downloads
+0.02 Nee.
+1.0 Daar komt van alles in. Je gooit het makkelijk per ongeluk weg.
+0.02 Büroblad
+0.01 Lee for neat.
+1.0 Word snel rommelig.
+0.01 USB-Stick
+1.0 Stik kwijt of vergeten. Dan kun je niet verder.
+1.0 Waarom staat eindopdracht bovenaan?
+1.0 VS Code Z mappen op volgorde van het alfabet. De E van eindopdracht komt voor de O van opdracht.
+0.97 Stap 4. Mappen en bestanden maken in VS Code.
+1.0 Je maakt je mappen en bestanden in VS Code zelf. Dan zie je meteen of alles op de goede plek staat.
+1.0 Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets, Ctrl plus Shift plus E
+1.0 Ga met je muis over de naam van je map. Er verschijnen vier icoontjes. Het eerste is New File, Nieuw Bestand. Het tweede
+1.0 Typ de naam en druk op Enter. Kleine letters, geen spaties.
+1.0 Let op waar je nieuwe map komt.
+1.0 Een nieuwe map komt in de map die je net hebt aangeklikt. Klik je eerst op opdracht 1, dan komt je nieuwe map daarin. Wi
+0.99 Verkeerde naam.
+1.0 Klik op de map of het bestand en druk op F2. Nu kun je de naam veranderen.
+1.0 1. Maak je mappen voor module 1.
+1.0 Ongeveer 15 minuten. Je werkt in module 1 jouw naam.
+0.71 Open VS Code en kies File, Open folder. Klik links in het venster op Documenten.
+1.0 Klik bovenin op Nieuwe map. Noem hem module 1 streepje met je eigen naam erachter en druk op Enter.
+0.99 Klik één keer op je nieuwe map en daarna op Map selecteren. Vraag VS Code of je de makers vertrouwt. Click op Yes, I tru
+1.0 Maak met nieuw folder de mappen opdracht 1 tot en met opdracht 9 en de map eindopdracht.

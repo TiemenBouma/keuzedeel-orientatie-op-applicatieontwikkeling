@@ -1,26 +1,24 @@
 name: Voorleesproef
 on:
   push:
-    branches: [voorlezen-proef, voorlezen-proef2, voorlezen-proef3]
+    branches: [voorlezen-proef3]
     paths: ["voorlezen/proef/**"]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  proef:
+  luister:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: { deel: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q beautifulsoup4 azure-cognitiveservices-speech faster-whisper numpy && (which ffmpeg || sudo apt-get install -y -q ffmpeg)
-      - name: Proef
-        run: bash voorlezen/proef/doe.sh 2>&1 | tee voorlezen/proef/log.txt
-        env:
-          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
-          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
-      - if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add voorlezen/proef && git commit -qm "Uitslag proef" && git push || true
+      - run: pip install -q faster-whisper numpy && (which ffmpeg || sudo apt-get install -y -q ffmpeg)
+      - run: |
+          python -c "import json;json.dump(json.load(open('voorlezen/proef/klus-alles.json'))[${{ matrix.deel }}::10],open('/tmp/k.json','w'),ensure_ascii=False)"
+          python voorlezen/proef/controle.py /tmp/k.json uitslag-${{ matrix.deel }}.json large-v3-turbo
+      - uses: actions/upload-artifact@v4
+        with: { name: "uitslag-${{ matrix.deel }}", path: "uitslag-*.json" }

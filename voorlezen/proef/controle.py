@@ -32,7 +32,7 @@ for k in klussen:
     for t, tekst, a, b in k["runs"]:
         s = x[int(max(0, a - .05) * 16000):int((b + .08) * 16000)]
         stukken.append([t, tekst, round(b - a, 2), taal(s) if len(s) > 8000 else None])
-    segs, _ = model.transcribe(x, language="nl", beam_size=3, condition_on_previous_text=False)
+    segs, _ = model.transcribe(x, language="nl", beam_size=1, condition_on_previous_text=False)
     uit.append({**{n: k[n] for n in k if n != "runs"}, "nl": None, "stukken": stukken, "gehoord": " ".join(s.text.strip() for s in segs)})
     print(uit[-1]["gehoord"][:120], flush=True)
 json.dump(uit, open(sys.argv[2], "w", encoding="utf8"), ensure_ascii=False, indent=0)

@@ -1,31 +1,113 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-1.0 Open het gedonloaden bestand.
-1.0 Open het gedownloaden bestand.
-1.0 Open het gedownloaden bestand.
-1.0 Open het gedownloaden bestand.
-1.0 Open het gedownloaden bestand.
-0.99 Klik op het bestand dat je net downloadte.
-1.0 Klik op het bestand dat je net downloadde.
-1.0 Klik op het bestand dat je net downloadde.
-1.0 Klik op het bestand dat je net downloadde.
-1.0 Klik op het bestand dat je net downloadde.
-1.0 Naast de tagnaam en de Klaas bestaat er ook nog een ID.
-1.0 Naast de teknaam en de Klaas bestaat er ook nog een ID.
-1.0 Naast de teknaam en de class bestaat er ook nog een ID.
-1.0 Naast de tagnamen en de klaas bestaat er ook nog een ID.
-1.0 Naast de technaam en de class bestaat er ook nog een ID.
-0.01 Teknam
-0.01 Teknam
-0.01 TECNAM
-1.0 Stap 2. Live server extensie installeren in VS Code.
-1.0 Stap 2. Live server extensie installeren in VS Code.
-0.98 Stap 2. De Live Server extensie installeren in VS Code.
-1.0 Stap 2. Live server extensie installeren in VS Code.
-1.0 Dus H1 wordt slash H1.
-1.0 Zet daaronder een P met een zin over jezelf.
-1.0 Elke LI is één list item. Een regel met een bolletje ervoor.
-1.0 De closing tag is dezelfde tag, met een slash direct naar de kleiner dan.
-1.0 Een image, image tag. Source is de bestandsnaam van uw foto. Alt beschrijft wat erop staat.
-1.0 Geef de body een achtergrondkleur met background color en je H1 een andere tekstkleur met color.
-1.0 Kies de rol met de juiste value en property.
-0.95 Je heading heeft een margin, een border en padding.
+Hier gebruik je de Accept op je eigen pagina.
+Hier gebruik je de Align op je eigen pagina.
+Hier gebruik je de alt op je eigen pagina.
+Hier gebruik je de alternative tekst op je eigen pagina.
+Hier gebruik je de anchor op je eigen pagina.
+Hier gebruik je de attribute op je eigen pagina.
+Hier gebruik je de attributes op je eigen pagina.
+Hier gebruik je de background op je eigen pagina.
+Hier gebruik je de Background Color op je eigen pagina.
+Hier gebruik je de body op je eigen pagina.
+Hier gebruik je de boilerplate op je eigen pagina.
+Hier gebruik je de border op je eigen pagina.
+Hier gebruik je de borders op je eigen pagina.
+Hier gebruik je de Border Radius op je eigen pagina.
+Hier gebruik je de box op je eigen pagina.
+Hier gebruik je de box model op je eigen pagina.
+Hier gebruik je de browser op je eigen pagina.
+Hier gebruik je de browsers op je eigen pagina.
+Hier gebruik je de browsers op je eigen pagina.
+Hier gebruik je de Cascading Style Sheets op je eigen pagina.
+Hier gebruik je de Chrome op je eigen pagina.
+Hier gebruik je de Klaas op je eigen pagina.
+Hier gebruik je de classes op je eigen pagina.
+Hier gebruik je de closing tag op je eigen pagina.
+Hier gebruik je de closing tags op je eigen pagina.
+Hier gebruik je de Color op je eigen pagina.
+Hier gebruik je de Computed op je eigen pagina.
+Hier gebruik je de debugging op je eigen pagina.
+Hier gebruik je de declaration op je eigen pagina.
+Hier gebruik je de declarations op je eigen pagina.
+Hier gebruik je de decoration op je eigen pagina.
+Hier gebruik je de developer tools op je eigen pagina.
+Hier gebruik je de DevTools op je eigen pagina.
+Hier gebruik je de ads op je eigen pagina.
+Hier gebruik je de elements op je eigen pagina.
+Hier gebruik je de Explorer op je eigen pagina.
+Hier gebruik je de extension op je eigen pagina.
+Hier gebruik je de extensions op je eigen pagina.
+Hier gebruik je de file op je eigen pagina.
+Hier gebruik je de Firefox op je eigen pagina.
+Hier gebruik je de folder op je eigen pagina.
+Hier gebruik je de font op je eigen pagina.
+Hier gebruik je de fonds op je eigen pagina.
+Hier gebruik je de head op je eigen pagina.
+Hier gebruik je de heading op je eigen pagina.
+Hier gebruik je de headings op je eigen pagina.
+Hier gebruik je de hexcode op je eigen pagina.
+Hier gebruik je de Hypertext Markup Language op je eigen pagina.
+Hier gebruik je de Hypertext Reverence op je eigen pagina.
+Hier gebruik je de image op je eigen pagina.
+Hier gebruik je de images op je eigen pagina.
+Hier gebruik je de install op je eigen pagina.
+Hier gebruik je de eTruste otters op je eigen pagina.
+Hier gebruik je de layout op je eigen pagina.
+Hier gebruik je de list item op je eigen pagina.
+Hier gebruik je de Live Server op je eigen pagina.
+Hier gebruik je de margin op je eigen pagina.
+Hier gebruik je de margins op je eigen pagina.
+Hier gebruik je de nieuw file op je eigen pagina.
+Hier gebruik je de nieuw folder op je eigen pagina.
+Hier gebruik je de Nun op je eigen pagina.
+Hier gebruik je de opening tag op je eigen pagina.
+Hier gebruik je de opening text op je eigen pagina.
+Hier gebruik je de OpenWid Live Server op je eigen pagina.
+Hier gebruik je de ordered list op je eigen pagina.
+Hier gebruik je de padding op je eigen pagina.
+Hier gebruik je de paragraph op je eigen pagina.
+Hier gebruik je de property op je eigen pagina.
+Hier gebruik je de properties op je eigen pagina.
+Hier gebruik je de radius op je eigen pagina.
+Hier gebruik je de rule op je eigen pagina.
+Hier gebruik je de rules op je eigen pagina.
+Hier gebruik je de save op je eigen pagina.
+Hier gebruik je de selector op je eigen pagina.
+Hier gebruik je de selectors op je eigen pagina.
+Hier gebruik je de size op je eigen pagina.
+Hier gebruik je de Solid op je eigen pagina.
+Hier gebruik je de source op je eigen pagina.
+Hier gebruik je de style op je eigen pagina.
+Hier gebruik je de styles op je eigen pagina.
+Hier gebruik je de stylesheet op je eigen pagina.
+Hier gebruik je de styling op je eigen pagina.
+Hier gebruik je de tag op je eigen pagina.
+Hier gebruik je de tekst op je eigen pagina.
+Hier gebruik je de title op je eigen pagina.
+Hier gebruik je de unordered list op je eigen pagina.
+Hier gebruik je de value op je eigen pagina.
+Hier gebruik je de values op je eigen pagina.
+Hier gebruik je de VS-code op je eigen pagina.
+Hier gebruik je de webdeveloper op je eigen pagina.
+Hier gebruik je de webdevelopers op je eigen pagina.
+Hier gebruik je de open folder op je eigen pagina.
+Schrijf een rule in je bestand.
+Schrijf een rule in je bestand.
+Schrijf een rule in je bestand.
+Geef je link de klaarsputten.
+Geef je link de Clash button.
+Geef je link de KLS-button.
+Geef je link de klasbutton.
+Geef je link de klaarsputten.
+Klik op Yes, je trust de otters.
+Klik op Yes, I trust the authors.
+Rechtsklik op je bestand index.html en kies OpenWid Live Server.
+HTML, Hypertext Markup Language
+CSS Cascading Style Sheets
+SRC SORS
+Ga naar Downloads.
+Typ in de property font size en value.
+Je ziet href en source in de opening tag.
+UL is de lijst met bolletjes. OL geeft nummers. LI is één regel in de lijst.
+Zet er display inline blok bij.
+Geef punt, button en boorden radius van 8 pixels.

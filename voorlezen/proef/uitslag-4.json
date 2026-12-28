@@ -1,0 +1,898 @@
+[
+{
+"woord": "term",
+"tekst": "Hier gebruik je de accept op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-0.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Accept op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de align op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-1.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Align op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de alt op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-2.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de alt op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de alternative text op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-3.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de alternative tekst op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de anchor op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-4.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de anchor op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de attribute op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-5.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de attribute op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de attributes op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-6.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de attributes op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de background op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-7.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de background op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de background color op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-8.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Background Color op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de body op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-9.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de body op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de boilerplate op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-10.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de boilerplate op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de border op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-11.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de border op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de borders op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-12.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de borders op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de border radius op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-13.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Border Radius op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de box op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-14.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de box op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de box model op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-15.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de box model op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de browser op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-16.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de browser op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de browsers op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-17.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de browsers op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de browser's op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-18.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de browsers op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de cascading style sheets op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-19.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Cascading Style Sheets op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de Chrome op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-20.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Chrome op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de class op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-21.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Klaas op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de classes op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-22.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de classes op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de closing tag op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-23.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de closing tag op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de closing tags op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-24.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de closing tags op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de color op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-25.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Color op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de computed op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-26.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Computed op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de debugging op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-27.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de debugging op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de declaration op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-28.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de declaration op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de declarations op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-29.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de declarations op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de decoration op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-30.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de decoration op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de developer tools op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-31.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de developer tools op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de DevTools op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-32.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de DevTools op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de Edge op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-33.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de ads op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de Elements op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-34.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de elements op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de Explorer op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-35.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Explorer op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de extension op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-36.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de extension op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de extensions op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-37.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de extensions op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de file op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-38.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de file op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de Firefox op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-39.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Firefox op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de folder op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-40.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de folder op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de font op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-41.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de font op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de fonts op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-42.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de fonds op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de head op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-43.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de head op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de heading op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-44.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de heading op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de headings op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-45.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de headings op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de hex code op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-46.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de hexcode op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de hypertext markup language op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-47.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Hypertext Markup Language op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de hypertext reference op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-48.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Hypertext Reverence op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de image op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-49.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de image op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de images op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-50.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de images op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de install op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-51.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de install op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de I trust the authors op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-52.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de eTruste otters op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de layout op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-53.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de layout op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de list item op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-54.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de list item op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de Live Server op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-55.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Live Server op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de margin op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-56.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de margin op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de margins op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-57.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de margins op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de New File op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-58.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de nieuw file op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de New Folder op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-59.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de nieuw folder op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de none op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-60.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Nun op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de opening tag op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-61.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de opening tag op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de opening tags op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-62.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de opening text op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de Open with Live Server op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-63.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de OpenWid Live Server op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de ordered list op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-64.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de ordered list op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de padding op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-65.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de padding op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de paragraph op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-66.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de paragraph op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de property op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-67.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de property op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de properties op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-68.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de properties op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de radius op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-69.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de radius op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de rule op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-70.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de rule op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de rules op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-71.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de rules op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de save op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-72.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de save op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de selector op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-73.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de selector op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de selectors op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-74.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de selectors op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de size op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-75.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de size op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de solid op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-76.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de Solid op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de source op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-77.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de source op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de style op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-78.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de style op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de styles op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-79.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de styles op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de style sheet op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-80.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de stylesheet op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de styling op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-81.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de styling op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de tag op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-82.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de tag op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de tags op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-83.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de tekst op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de title op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-84.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de title op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de unordered list op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-85.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de unordered list op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de value op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-86.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de value op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de values op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-87.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de values op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de VS Code op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-88.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de VS-code op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de webdeveloper op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-89.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de webdeveloper op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de webdevelopers op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-90.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de webdevelopers op je eigen pagina."
+},
+{
+"woord": "term",
+"tekst": "Hier gebruik je de Open Folder op je eigen pagina.",
+"mp3": "voorlezen/proef/audio/w-term-91.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Hier gebruik je de open folder op je eigen pagina."
+},
+{
+"woord": "spel",
+"tekst": "Schrijf een rule in je bestand.",
+"mp3": "voorlezen/proef/audio/w-spel-0.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Schrijf een rule in je bestand."
+},
+{
+"woord": "spel",
+"tekst": "Schrijf een roel in je bestand.",
+"mp3": "voorlezen/proef/audio/w-spel-1.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Schrijf een rule in je bestand."
+},
+{
+"woord": "spel",
+"tekst": "Schrijf een roewl in je bestand.",
+"mp3": "voorlezen/proef/audio/w-spel-2.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Schrijf een rule in je bestand."
+},
+{
+"woord": "spel",
+"tekst": "Geef je link de class button.",
+"mp3": "voorlezen/proef/audio/w-spel-3.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef je link de klaarsputten."
+},
+{
+"woord": "spel",
+"tekst": "Geef je link de kles button.",
+"mp3": "voorlezen/proef/audio/w-spel-4.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef je link de Clash button."
+},
+{
+"woord": "spel",
+"tekst": "Geef je link de klès button.",
+"mp3": "voorlezen/proef/audio/w-spel-5.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef je link de KLS-button."
+},
+{
+"woord": "spel",
+"tekst": "Geef je link de klass button.",
+"mp3": "voorlezen/proef/audio/w-spel-6.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef je link de klasbutton."
+},
+{
+"woord": "spel",
+"tekst": "Geef je link de klahs button.",
+"mp3": "voorlezen/proef/audio/w-spel-7.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef je link de klaarsputten."
+},
+{
+"woord": "spel",
+"tekst": "Klik op Yes, I trust the authors.",
+"mp3": "voorlezen/proef/audio/w-spel-8.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik op Yes, je trust de otters."
+},
+{
+"woord": "spel",
+"tekst": "Klik op Yes, aai trust die othors.",
+"mp3": "voorlezen/proef/audio/w-spel-9.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik op Yes, I trust the authors."
+},
+{
+"woord": "spel",
+"tekst": "Rechtsklik op je bestand index punt HTML en kies Open with Live Server.",
+"mp3": "voorlezen/proef/audio/w-spel-10.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Rechtsklik op je bestand index.html en kies OpenWid Live Server."
+},
+{
+"woord": "spel",
+"tekst": "HTML (HyperText Markup Language)",
+"mp3": "voorlezen/proef/audio/w-spel-11.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "HTML, Hypertext Markup Language"
+},
+{
+"woord": "spel",
+"tekst": "CSS (Cascading Style Sheets)",
+"mp3": "voorlezen/proef/audio/w-spel-12.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "CSS Cascading Style Sheets"
+},
+{
+"woord": "spel",
+"tekst": "src (source)",
+"mp3": "voorlezen/proef/audio/w-spel-13.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "SRC SORS"
+},
+{
+"woord": "spel",
+"tekst": "Ga naar Downloads.",
+"mp3": "voorlezen/proef/audio/w-spel-14.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Ga naar Downloads."
+},
+{
+"woord": "spel",
+"tekst": "Typ in de property font-size een value.",
+"mp3": "voorlezen/proef/audio/w-spel-15.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Typ in de property font size en value."
+},
+{
+"woord": "spel",
+"tekst": "Je ziet H ref en source in de opening tag.",
+"mp3": "voorlezen/proef/audio/w-spel-16.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Je ziet href en source in de opening tag."
+},
+{
+"woord": "spel",
+"tekst": "U L is de lijst met bolletjes. O L geeft nummers. L I is één regel in de lijst.",
+"mp3": "voorlezen/proef/audio/w-spel-17.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "UL is de lijst met bolletjes. OL geeft nummers. LI is één regel in de lijst."
+},
+{
+"woord": "spel",
+"tekst": "Zet er display inline block bij.",
+"mp3": "voorlezen/proef/audio/w-spel-18.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet er display inline blok bij."
+},
+{
+"woord": "spel",
+"tekst": "Geef punt button een border radius van 8 pixels.",
+"mp3": "voorlezen/proef/audio/w-spel-19.mp3",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef punt, button en boorden radius van 8 pixels."
+}
+]

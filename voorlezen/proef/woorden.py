@@ -6,161 +6,22 @@ sys.path[:0] = [str(HIER.parent), str(HIER)]
 import maak_audio as M
 import azure.cognitiveservices.speech as sdk
 STEM = M.INST["stem"]
-T = {
- "term": [
-  "Hier gebruik je de indentation op je eigen pagina.",
-  "Hier gebruik je de container op je eigen pagina.",
-  "Hier gebruik je de containers op je eigen pagina.",
-  "Hier gebruik je de card op je eigen pagina.",
-  "Hier gebruik je de cards op je eigen pagina.",
-  "Hier gebruik je de nesting op je eigen pagina.",
-  "Hier gebruik je de semantic HTML op je eigen pagina.",
-  "Hier gebruik je de header op je eigen pagina.",
-  "Hier gebruik je de footer op je eigen pagina.",
-  "Hier gebruik je de homepage op je eigen pagina.",
-  "Hier gebruik je de path op je eigen pagina.",
-  "Hier gebruik je de navbar op je eigen pagina.",
-  "Hier gebruik je de navigation bar op je eigen pagina.",
-  "Hier gebruik je de hover op je eigen pagina.",
-  "Hier gebruik je de format op je eigen pagina.",
-  "Hier gebruik je de div op je eigen pagina.",
-  "Hier gebruik je de division op je eigen pagina.",
-  "Hier gebruik je de nav op je eigen pagina.",
-  "Hier gebruik je de navigation op je eigen pagina.",
-  "Hier gebruik je de main op je eigen pagina.",
-  "Hier gebruik je de section op je eigen pagina.",
-  "Hier gebruik je de screen reader op je eigen pagina.",
-  "Hier gebruik je de anchor link op je eigen pagina.",
-  "Hier gebruik je de subfolder op je eigen pagina.",
-  "Hier gebruik je de active op je eigen pagina.",
-  "Hier gebruik je de list-style op je eigen pagina.",
-  "Hier gebruik je de inline-block op je eigen pagina.",
-  "Hier gebruik je de shadow op je eigen pagina.",
-  "Hier gebruik je de override op je eigen pagina.",
-  "Hier gebruik je de Console op je eigen pagina.",
-  "Hier gebruik je de fallback op je eigen pagina.",
-  "Hier gebruik je de color palette op je eigen pagina.",
-  "Hier gebruik je de contrast op je eigen pagina.",
-  "Hier gebruik je de opacity op je eigen pagina.",
-  "Hier gebruik je de comment op je eigen pagina.",
-  "Hier gebruik je de background image op je eigen pagina.",
-  "Hier gebruik je de gradient op je eigen pagina.",
-  "Hier gebruik je de overlay op je eigen pagina.",
-  "Hier gebruik je de max-width op je eigen pagina.",
-  "Hier gebruik je de transition op je eigen pagina.",
-  "Hier gebruik je de not found op je eigen pagina.",
-  "Hier gebruik je de inspect op je eigen pagina.",
-  "Hier gebruik je de sans-serif op je eigen pagina.",
-  "Hier gebruik je de weight op je eigen pagina.",
-  "Hier gebruik je de italic op je eigen pagina.",
-  "Hier gebruik je de line-height op je eigen pagina.",
-  "Hier gebruik je de embed code op je eigen pagina.",
-  "Hier gebruik je de cover op je eigen pagina.",
-  "Hier gebruik je de repeat op je eigen pagina.",
-  "Hier gebruik je de blur op je eigen pagina.",
-  "Hier gebruik je de width op je eigen pagina.",
-  "Hier gebruik je de center op je eigen pagina.",
-  "Hier gebruik je de transform op je eigen pagina.",
-  "Hier gebruik je de font-family op je eigen pagina.",
-  "Hier gebruik je de contrast ratio op je eigen pagina.",
-  "Hier gebruik je de uniform resource locator op je eigen pagina.",
-  "Hier gebruik je de position op je eigen pagina.",
-  "Hier gebruik je de linear op je eigen pagina.",
-  "Hier gebruik je de auto op je eigen pagina.",
-  "Hier gebruik je de translate op je eigen pagina.",
-  "Hier gebruik je de scale op je eigen pagina.",
-  "Hier gebruik je de flexbox op je eigen pagina.",
-  "Hier gebruik je de flexible box op je eigen pagina.",
-  "Hier gebruik je de block op je eigen pagina.",
-  "Hier gebruik je de inline op je eigen pagina.",
-  "Hier gebruik je de parent op je eigen pagina.",
-  "Hier gebruik je de child op je eigen pagina.",
-  "Hier gebruik je de children op je eigen pagina.",
-  "Hier gebruik je de gap op je eigen pagina.",
-  "Hier gebruik je de row op je eigen pagina.",
-  "Hier gebruik je de column op je eigen pagina.",
-  "Hier gebruik je de default op je eigen pagina.",
-  "Hier gebruik je de wrap op je eigen pagina.",
-  "Hier gebruik je de responsive op je eigen pagina.",
-  "Hier gebruik je de media query op je eigen pagina.",
-  "Hier gebruik je de breakpoint op je eigen pagina.",
-  "Hier gebruik je de direction op je eigen pagina.",
-  "Hier gebruik je de main axis op je eigen pagina.",
-  "Hier gebruik je de justify op je eigen pagina.",
-  "Hier gebruik je de space-between op je eigen pagina.",
-  "Hier gebruik je de cross axis op je eigen pagina.",
-  "Hier gebruik je de stretch op je eigen pagina.",
-  "Hier gebruik je de min-width op je eigen pagina.",
-  "Hier gebruik je de viewport op je eigen pagina.",
-  "Hier gebruik je de device mode op je eigen pagina.",
-  "Hier gebruik je de display op je eigen pagina.",
-  "Hier gebruik je de end op je eigen pagina.",
-  "Hier gebruik je de JavaScript op je eigen pagina.",
-  "Hier gebruik je de error op je eigen pagina.",
-  "Hier gebruik je de variable op je eigen pagina.",
-  "Hier gebruik je de const op je eigen pagina.",
-  "Hier gebruik je de constant op je eigen pagina.",
-  "Hier gebruik je de let op je eigen pagina.",
-  "Hier gebruik je de string op je eigen pagina.",
-  "Hier gebruik je de number op je eigen pagina.",
-  "Hier gebruik je de function op je eigen pagina.",
-  "Hier gebruik je de event op je eigen pagina.",
-  "Hier gebruik je de event listener op je eigen pagina.",
-  "Hier gebruik je de toggle op je eigen pagina.",
-  "Hier gebruik je de condition op je eigen pagina.",
-  "Hier gebruik je de validation op je eigen pagina.",
-  "Hier gebruik je de counter op je eigen pagina.",
-  "Hier gebruik je de reset op je eigen pagina.",
-  "Hier gebruik je de log op je eigen pagina.",
-  "Hier gebruik je de defer op je eigen pagina.",
-  "Hier gebruik je de document op je eigen pagina.",
-  "Hier gebruik je de null op je eigen pagina.",
-  "Hier gebruik je de click event op je eigen pagina.",
-  "Hier gebruik je de hidden op je eigen pagina.",
-  "Hier gebruik je de dark mode op je eigen pagina.",
-  "Hier gebruik je de placeholder op je eigen pagina.",
-  "Hier gebruik je de random op je eigen pagina.",
-  "Hier gebruik je de floor op je eigen pagina.",
-  "Hier gebruik je de click op je eigen pagina.",
-  "Hier gebruik je de undefined op je eigen pagina.",
-  "Hier gebruik je de identifier op je eigen pagina.",
-  "Hier gebruik je de else op je eigen pagina."
- ],
- "code": [
-  "Dit is de code: query selector.",
-  "Dit is de code: add event listener, click.",
-  "Dit is de code: class list punt toggle, hidden.",
-  "Dit is de code: text content.",
-  "Dit is de code: console punt log.",
-  "Dit is de code: math punt floor, math punt random keer 10 plus 1.",
-  "Dit is de code: justify content center.",
-  "Dit is de code: flex direction column.",
-  "Dit is de code: align items stretch.",
-  "Dit is de code: background image url.",
-  "Dit is de code: apenstaartje media, max width 600 pixels.",
-  "Dit is de code: punt card, dubbele punt hover.",
-  "Dit is de code: transition all 0,3 seconden.",
-  "Dit is de code: R G B A, 0, 0, 0, 0,5.",
-  "Dit is de code: div class card.",
-  "Dit is de code: H ref hekje contact.",
-  "Dit is de code: punt punt slash images slash foto punt J P G.",
-  "Dit is de code: invoer punt value drie keer is leeg."
- ],
- "zin": [
-  "Als je skrolt, blijft het menu staan.",
-  "Zo kun je je link stailen.",
-  "Toggle je een klass dark op de body, dan kan je hele pagina donker worden.",
-  "Met else if controleer je een tweede condition."
- ]
-}
+T = ['functie', 'marge', 'rand', 'aanwijzer', 'opmaakblad', 'programmaatje', 'doos, vak', 'versiering', 'tussenruimte', 'menubalk', 'omslagpunt', 'submap', 'deel, sectie', 'kolom', 'Hoe vaak?', 'De hoofdinhoud', 'Onthoud', 'C. hekje card', 'A. font size', 'C. In de head', 'B. padding', 'B. nav', 'C. alleen links', 'D. Een div', 'niets']
+DRAAG = {"kaal": "", "nederlands": "In het Nederlands zeg je: ", "luister": "Luister goed naar het volgende antwoord: "}
 config = sdk.SpeechConfig(subscription=os.environ["AZURE_SPEECH_KEY"].strip(), region=os.environ["AZURE_SPEECH_REGION"].strip())
 config.set_speech_synthesis_output_format(sdk.SpeechSynthesisOutputFormat.Audio24Khz48KBitRateMonoMp3)
 (HIER / "audio").mkdir(exist_ok=True)
+import subprocess, shutil
 def doe(k):
-    n, i, t = k
-    ssml = f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US"><voice name="{STEM}"><lang xml:lang="nl-NL">{t}</lang></voice></speak>'
-    r = M.spreek_in({"ssml": ssml, "tekst": t, "delen": [], "plekken": []}, sdk, config)
-    f = f"voorlezen/proef/audio/w-{n}-{i}.mp3"; (M.ROOT / f).write_bytes(r[0])
-    return {"woord": n, "tekst": t, "mp3": f, "runs": []}
+    d, i, t = k
+    kop = f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US"><voice name="{STEM}"><lang xml:lang="nl-NL">{DRAAG[d]}'
+    ssml = kop + t + "</lang></voice></speak>"
+    r = M.spreek_in({"ssml": ssml, "tekst": t, "delen": [(0, len(t), 0)], "plekken": [(len(kop), len(kop) + len(t), 0)]}, sdk, config)
+    van = r[2][0][2] if DRAAG[d] else 0
+    ruw = f"/tmp/{d}-{i}.mp3"; open(ruw, "wb").write(r[0])
+    f = f"voorlezen/proef/audio/k-{d}-{i:02d}.mp3"
+    if van: subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(max(0, van - .06)), "-i", ruw, "-af", "afade=t=in:d=0.03", "-b:a", "48k", str(M.ROOT / f)], check=True)
+    else: shutil.copy(ruw, M.ROOT / f)
+    return {"woord": d, "tekst": t, "mp3": f, "runs": []}
 with ThreadPoolExecutor(4) as p:
-    json.dump(list(p.map(doe, [(n, i, t) for n, l in T.items() for i, t in enumerate(l)])), open("/tmp/k.json", "w"), ensure_ascii=False)
+    json.dump(list(p.map(doe, [(d, i, t) for d in DRAAG for i, t in enumerate(T)])), open("/tmp/k.json", "w"), ensure_ascii=False)

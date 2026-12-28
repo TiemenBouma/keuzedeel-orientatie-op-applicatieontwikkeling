@@ -1,140 +1,76 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Hier gebruik je de indentation op je eigen pagina.
-Hier gebruik je de container op je eigen pagina.
-Hier gebruik je de containers op je eigen pagina.
-Hier gebruik je de kaart op je eigen pagina.
-Hier gebruik je de kaats op je eigen pagina.
-Hier gebruik je de nesting op je eigen pagina.
-Hier gebruik je de Semantic HTML op je eigen pagina.
-Hier gebruik je de header op je eigen pagina.
-Hier gebruik je de footer op je eigen pagina.
-Hier gebruik je de homepage op je eigen pagina.
-Hier gebruik je de paad op je eigen pagina.
-Hier gebruik je de NAF-bar op je eigen pagina.
-Hier gebruik je de Navigation Bar op je eigen pagina.
-Hier gebruik je de hover op je eigen pagina.
-Hier gebruik je de format op je eigen pagina.
-Hier gebruik je de DIV op je eigen pagina.
-Hier gebruik je de division op je eigen pagina.
-Hier gebruik je de NAF op je eigen pagina.
-Hier gebruik je de navigation op je eigen pagina.
-Hier gebruik je de mijn op je eigen pagina.
-Hier gebruik je de section op je eigen pagina.
-Hier gebruik je de screenreader op je eigen pagina.
-Hier gebruik je de Anchor link op je eigen pagina.
-Hier gebruik je de subfolder op je eigen pagina.
-Hier gebruik je de Active op je eigen pagina.
-Hier gebruik je de ListStyle op je eigen pagina.
-Hier gebruik je de inline-blok op je eigen pagina.
-Hier gebruik je de Shadow op je eigen pagina.
-Hier gebruik je de override op je eigen pagina.
-Hier gebruik je de console op je eigen pagina.
-Hier gebruik je de fallback op je eigen pagina.
-Hier gebruik je de color paletten op je eigen pagina.
-Hier gebruik je de contrast op je eigen pagina.
-Hier gebruik je de Opacity op je eigen pagina.
-Hier gebruik je de comment op je eigen pagina.
-Hier gebruik je de backdrop image op je eigen pagina.
-Hier gebruik je de gradient op je eigen pagina.
-Hier gebruik je de overlay op je eigen pagina.
-Hier gebruik je de MaxWit op je eigen pagina.
-Hier gebruik je de transition op je eigen pagina.
-Hier gebruik je de Not Found op je eigen pagina.
-Hier gebruik je de Inspect op je eigen pagina.
-Hier gebruik je de So Serif op je eigen pagina.
-Hier gebruik je de wait op je eigen pagina.
-Hier gebruik je de Italic op je eigen pagina.
-Hier gebruik je de line height op je eigen pagina.
-Hier gebruik je de embedcode op je eigen pagina.
-Hier gebruik je de koffer op je eigen pagina.
-Hier gebruik je de repeat op je eigen pagina.
-Hier gebruik je de blur op je eigen pagina.
-Hier gebruik je de Wit op je eigen pagina.
-Hier gebruik je de center op je eigen pagina.
-Hier gebruik je de Transform op je eigen pagina.
-Hier gebruik je de FontFamily op je eigen pagina.
-Hier gebruik je de contrastratio op je eigen pagina.
-Hier gebruik je de Uniform Racers Locator op je eigen pagina.
-Hier gebruik je de position op je eigen pagina.
-Hier gebruik je de Linear op je eigen pagina.
-Hier gebruik je de auto op je eigen pagina.
-Hier gebruik je de translator op je eigen pagina.
-Hier gebruik je de skill op je eigen pagina.
-Hier gebruik je de Flexbox op je eigen pagina.
-Hier gebruik je de Flexible Box op je eigen pagina.
-Hier gebruik je de blok op je eigen pagina.
-Hier gebruik je de inline op je eigen pagina.
-Hier gebruik je de parent op je eigen pagina.
-Hier gebruik je de Child op je eigen pagina.
-Hier gebruik je de Children op je eigen pagina.
-Hier gebruik je de GAP op je eigen pagina.
-Hier gebruik je de row op je eigen pagina.
-Hier gebruik je de column op je eigen pagina.
-Hier gebruik je de default op je eigen pagina.
-Hier gebruik je de Rep op je eigen pagina.
-Hier gebruik je de Responsive op je eigen pagina.
-Hier gebruik je de Media Query op je eigen pagina.
-Hier gebruik je de Breaktint op je eigen pagina.
-Hier gebruik je de direction op je eigen pagina.
-Hier gebruik je de Mijn Acties op je eigen pagina.
-Hier gebruik je de Justify op je eigen pagina.
-Hier gebruik je de Space Between op je eigen pagina.
-Hier gebruik je de cross-acties op je eigen pagina.
-Hier gebruik je de stretch op je eigen pagina.
-Hier gebruik je de minwit op je eigen pagina.
-Hier gebruik je de Viewport op je eigen pagina.
-Hier gebruik je de device mode op je eigen pagina.
-Hier gebruik je de display op je eigen pagina.
-Hier gebruik je de end op je eigen pagina.
-Hier gebruik je de JavaScript op je eigen pagina.
-Hier gebruik je de error op je eigen pagina.
-Hier gebruik je de variable op je eigen pagina.
-Hier gebruik je de kans op je eigen pagina.
-Hier gebruik je de constant op je eigen pagina.
-Hier gebruik je de led op je eigen pagina.
-Hier gebruik je de string op je eigen pagina.
-Hier gebruik je de nummer op je eigen pagina.
-Hier gebruik je de function op je eigen pagina.
-Hier gebruik je de event op je eigen pagina.
-Hier gebruik je de event ListEner op je eigen pagina.
-Hier gebruik je de toggle op je eigen pagina.
-Hier gebruik je de condition op je eigen pagina.
-Hier gebruik je de validation op je eigen pagina.
-Hier gebruik je de counter op je eigen pagina.
-Hier gebruik je de reset op je eigen pagina.
-Hier gebruik je de log op je eigen pagina.
-Hier gebruik je de defer op je eigen pagina.
-Hier gebruik je de document op je eigen pagina.
-Hier gebruik je de nul op je eigen pagina.
-Hier gebruik je de Klik Event op je eigen pagina.
-Hier gebruik je de hidden op je eigen pagina.
-Hier gebruik je de dark mode op je eigen pagina.
-Hier gebruik je de placeholder op je eigen pagina.
-Hier gebruik je de random op je eigen pagina.
-Hier gebruik je de Floor op je eigen pagina.
-Hier gebruik je de klik op je eigen pagina.
-Hier gebruik je de Endeffend op je eigen pagina.
-Hier gebruik je de identifier op je eigen pagina.
-Hier gebruik je de ELSE op je eigen pagina.
-Dit is de code QuerySelector.
-Dit is de code, at event listainer, klik.
-Dit is de code classlist.togglehidden.
-Dit is de code TextContent.
-Dit is de code console.log
-Dit is de code met .floor met .random keer 10 plus 1.
-Dit is de code Justify Content Center.
-Dit is de code Flex Direction Column.
-Dit is de code AlignItemStretch.
-Dit is de code Backtrouhntimage URL.
-Dit is de code, Apenstaartje Media, max-widt 600 pixels.
-Dit is de code puntkaart dubbele puntholver.
-Dit is de code, transition all 0,3 seconden.
-Dit is de code RGBA00005.
-Dit is de code DIV Klaas Kaart.
-Dit is de code HREF-hekjecontact.
-Dit is de code.
-Dit is de code. Invoerpunt value drie keer is leeg.
-Als je scrolt, blijft het menu staan.
-Zo kun je je link stylen.
-Toggel je een klasdaak op de body, dan kan je hele pagina donker worden.
-Met ELSE IF controleer je een tweede condition.
+Fungxi
+Marcia
+Want...
+Om beisher.
+Opnoutblad.
+Pochlamadje.
+Doosh, fuck.
+Voor sheeting.
+Tusharijmte.
+Maynubulk
+Umschlagpunt
+SHIPMAP
+Dale, Shekshi.
+Cologne.
+Hufat.
+De hoeft in haalt.
+en haot.
+Shee hek je kaart.
+Avond Seys
+Sheet in de het.
+Baik bedding.
+Beenaf.
+Shay Alain links.
+De en de i fe.
+Nietzsche.
+Fungtie
+Marja.
+Rond.
+Ambeeser.
+Op maakblad.
+Proclamatie.
+Doos, vak.
+Versiering
+Tussenruimte
+Mijn Uubalk.
+Umschlagbind
+ShipMap
+sexy
+Colum.
+Hufak.
+de hoofdinhoud
+Onthoud.
+C-hekje kaart
+A Fonsais.
+Shea in de het.
+Bay bedding.
+Bé enough.
+Shay Alain Links
+De en De I Fé.
+Niets.
+Feng Shui
+Marja.
+Rand.
+Aanwijzer
+Op maakblad.
+Prochromatie
+Doge, fuck.
+Proceeding
+Dusche ruimte.
+Meneer Bulk
+Umschlagpunt
+SHIPMAP
+sexy
+Kolom.
+Wufak.
+de hoofdinhoud.
+En haut!
+C-hek je kaart.
+A. von Zeiss
+Shea in de het.
+Bay bedding.
+B-naf.
+Zeg alleen links.
+De en DIV.
+Nietzsche.

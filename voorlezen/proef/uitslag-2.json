@@ -1,0 +1,2802 @@
+[
+{
+"variant": "A-nu",
+"i": 0,
+"tekst": "Klik op het blokjes-icoon. Dat is Extensions. Sneltoets: Ctrl + Shift + X.",
+"duur": 6.84,
+"mp3": "voorlezen/proef/audio/A-nu-00.mp3",
+"nl": 0.8,
+"stukken": [
+[
+"nl",
+"Klik op het blokjes-icoon Dat is",
+2.3,
+0.02
+],
+[
+"en",
+"Extensions",
+0.81,
+0.0
+],
+[
+"nl",
+"Sneltoets Control plus Shift plus X",
+2.93,
+0.85
+]
+],
+"gehoord": "Klik op het blokje Schikon. Dat is Extensions. Schnel toets, Ctrl plus Shift plus X."
+},
+{
+"variant": "A-nu",
+"i": 1,
+"tekst": "Start VS Code. Je ziet een welkomstscherm. Dat mag je wegklikken.",
+"duur": 4.79,
+"mp3": "voorlezen/proef/audio/A-nu-01.mp3",
+"nl": 0.83,
+"stukken": [
+[
+"nl",
+"Start",
+0.47,
+0.0
+],
+[
+"en",
+"VS Code",
+0.76,
+0.0
+],
+[
+"nl",
+"Je ziet een welkomstscherm Dat mag je wegklikken",
+2.74,
+1.0
+]
+],
+"gehoord": "Start versus Code. Je ziet een welkomsscherm. Dat mag je wegklikken."
+},
+{
+"variant": "A-nu",
+"i": 2,
+"tekst": "Open VS Code. Kijk in de balk helemaal links.",
+"duur": 3.77,
+"mp3": "voorlezen/proef/audio/A-nu-02.mp3",
+"nl": 0.03,
+"stukken": [
+[
+"nl",
+"Open",
+0.4,
+0.0
+],
+[
+"en",
+"VS Code",
+0.79,
+0.0
+],
+[
+"nl",
+"Kijk in de balk helemaal links",
+1.64,
+0.8
+]
+],
+"gehoord": "Open VS Code. Kijk in de bulk helermal links."
+},
+{
+"variant": "A-nu",
+"i": 3,
+"tekst": "Klik op Install. Klaar. Je hoeft niets in te stellen.",
+"duur": 4.14,
+"mp3": "voorlezen/proef/audio/A-nu-03.mp3",
+"nl": 0.51,
+"stukken": [
+[
+"nl",
+"Klik op",
+0.59,
+0.0
+],
+[
+"en",
+"Install",
+0.63,
+0.0
+],
+[
+"nl",
+"Klaar Je hoeft niets in te stellen",
+2.12,
+0.97
+]
+],
+"gehoord": "Klik op install. Klar, je hoeft niets in te stellen."
+},
+{
+"variant": "A-nu",
+"i": 4,
+"tekst": "Kies die van Ritwick Dey. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick Dey onder staat.",
+"duur": 7.05,
+"mp3": "voorlezen/proef/audio/A-nu-04.mp3",
+"nl": 0.45,
+"stukken": [
+[
+"nl",
+"Kies die van Ritwick Dey Er zijn meer",
+2.22,
+0.83
+],
+[
+"en",
+"extensions",
+0.54,
+0.0
+],
+[
+"nl",
+"die",
+0.11,
+null
+],
+[
+"en",
+"Live Server",
+0.58,
+0.0
+],
+[
+"nl",
+"heten Kies de",
+1.11,
+0.01
+],
+[
+"en",
+"extension",
+0.54,
+0.0
+],
+[
+"nl",
+"waar Ritwick Dey onder staat",
+1.49,
+0.81
+]
+],
+"gehoord": "Kieshtie van Ritvictie. Er zijn meer extensions die Live Server heten. Kieshtie extension waar Ritvictie onder staat."
+},
+{
+"variant": "A-nu",
+"i": 5,
+"tekst": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets: Ctrl + Shift + E.",
+"duur": 8.78,
+"mp3": "voorlezen/proef/audio/A-nu-05.mp3",
+"nl": 0.93,
+"stukken": [
+[
+"nl",
+"Klik links op het icoon met de twee blaadjes Dat is",
+2.97,
+0.95
+],
+[
+"en",
+"Explorer",
+0.6,
+0.0
+],
+[
+"nl",
+"je mappen en bestanden Sneltoets Control plus Shift plus E",
+4.36,
+0.96
+]
+],
+"gehoord": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Snel doet Ctrl plus Shift plus E."
+},
+{
+"variant": "A-nu",
+"i": 6,
+"tekst": "Ga naar code.visualstudio.com. Typ dit adres in je browser. Geen www ervoor nodig.",
+"duur": 6.54,
+"mp3": "voorlezen/proef/audio/A-nu-06.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"Ga naar code.visualstudio.com Typ dit adres in je",
+3.62,
+0.97
+],
+[
+"en",
+"browser",
+0.56,
+0.0
+],
+[
+"nl",
+"Geen www ervoor nodig",
+1.57,
+0.94
+]
+],
+"gehoord": "Ga naar code.visselstudio.com. Tiep dit adres in je browser. Geen WWW ervoor nodig."
+},
+{
+"variant": "A-nu",
+"i": 7,
+"tekst": "Klik één keer op je nieuwe map en daarna op Map selecteren. Vraagt VS Code of je de makers vertrouwt? Klik op Yes, I trust the authors.",
+"duur": 8.62,
+"mp3": "voorlezen/proef/audio/A-nu-07.mp3",
+"nl": 0.52,
+"stukken": [
+[
+"nl",
+"Klik één keer op je nieuwe map en daarna op Map selecteren Vraagt",
+3.82,
+0.97
+],
+[
+"en",
+"VS Code",
+0.68,
+0.01
+],
+[
+"nl",
+"of je de makers vertrouwt Klik op",
+1.97,
+0.2
+],
+[
+"en",
+"Yes I trust the authors",
+1.73,
+0.0
+]
+],
+"gehoord": "Klik één keer op je nieuwe map en daarna op map selecteren. Vraag het WS Code of je de makers vertrouwt. Klik het WS, I trust the authors."
+},
+{
+"variant": "A-nu",
+"i": 8,
+"tekst": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden:",
+"duur": 5.54,
+"mp3": "voorlezen/proef/audio/A-nu-08.mp3",
+"nl": 0.95,
+"stukken": [
+[
+"nl",
+"Een",
+0.12,
+null
+],
+[
+"en",
+"browser",
+0.46,
+0.0
+],
+[
+"nl",
+"is het programma waarmee je websites bekijkt Er zijn er een paar die veel gebruikt worden",
+4.55,
+0.95
+]
+],
+"gehoord": "Een browser is een programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden."
+},
+{
+"variant": "A-nu",
+"i": 9,
+"tekst": "Google Chrome. De meest gebruikte browser ter wereld.",
+"duur": 3.75,
+"mp3": "voorlezen/proef/audio/A-nu-09.mp3",
+"nl": 0.88,
+"stukken": [
+[
+"nl",
+"Google",
+0.39,
+0.01
+],
+[
+"en",
+"Chrome",
+0.54,
+0.0
+],
+[
+"nl",
+"De meest gebruikte",
+0.87,
+0.99
+],
+[
+"en",
+"browser",
+0.46,
+0.0
+],
+[
+"nl",
+"ter wereld",
+0.71,
+0.07
+]
+],
+"gehoord": "Google Chrome. De meest gebruikte browser ter wereld."
+},
+{
+"variant": "A-nu",
+"i": 10,
+"tekst": "Zoek op: Live Server. Typ het in het zoekvak bovenaan.",
+"duur": 4.22,
+"mp3": "voorlezen/proef/audio/A-nu-10.mp3",
+"nl": 0.44,
+"stukken": [
+[
+"nl",
+"Zoek op",
+0.65,
+0.28
+],
+[
+"en",
+"Live Server",
+0.77,
+0.0
+],
+[
+"nl",
+"Typ het in het zoekvak bovenaan",
+1.6,
+0.78
+]
+],
+"gehoord": "Schuik op. Live server. Tip het in het schuikvak bovenaan."
+},
+{
+"variant": "A-nu",
+"i": 11,
+"tekst": "Stap 2: Live Server erbij zetten",
+"duur": 2.94,
+"mp3": "voorlezen/proef/audio/A-nu-11.mp3",
+"nl": 0.89,
+"stukken": [
+[
+"nl",
+"Stap 2",
+0.67,
+0.41
+],
+[
+"en",
+"Live Server",
+0.7,
+0.0
+],
+[
+"nl",
+"erbij zetten",
+0.76,
+0.04
+]
+],
+"gehoord": "Stap 2 Live Server erbij zetten."
+},
+{
+"variant": "A-nu",
+"i": 12,
+"tekst": "Open het gedownloade bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net downloadde.",
+"duur": 6.3,
+"mp3": "voorlezen/proef/audio/A-nu-12.mp3",
+"nl": 0.96,
+"stukken": [
+[
+"nl",
+"Open het gedownloade bestand Klik onderin of rechtsboven in je",
+3.57,
+0.99
+],
+[
+"en",
+"browser",
+0.5,
+0.01
+],
+[
+"nl",
+"op het bestand dat je net downloadde",
+1.82,
+0.83
+]
+],
+"gehoord": "Open het gedonnode bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net donoten."
+},
+{
+"variant": "A-nu",
+"i": 13,
+"tekst": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg.",
+"duur": 18.43,
+"mp3": "voorlezen/proef/audio/A-nu-13.mp3",
+"nl": 0.94,
+"stukken": [
+[
+"nl",
+"In deze cursus gebruik je",
+1.25,
+0.93
+],
+[
+"en",
+"Chrome",
+0.36,
+null
+],
+[
+"nl",
+"of",
+0.18,
+null
+],
+[
+"en",
+"Edge",
+0.41,
+0.0
+],
+[
+"nl",
+"Die twee zijn op dezelfde techniek gebouwd Alles wat je in de lessen leert bijvoorbeeld de",
+4.85,
+0.96
+],
+[
+"en",
+"DevTools",
+0.55,
+0.0
+],
+[
+"nl",
+"die je met F12 opent werkt in allebei bijna precies hetzelfde",
+3.61,
+0.9
+],
+[
+"en",
+"Firefox",
+0.59,
+0.0
+],
+[
+"nl",
+"werkt ook prima maar in de",
+1.43,
+0.33
+],
+[
+"en",
+"DevTools",
+0.49,
+0.0
+],
+[
+"nl",
+"van",
+0.14,
+null
+],
+[
+"en",
+"Firefox",
+0.58,
+0.0
+],
+[
+"nl",
+"heten en staan sommige knoppen anders dan in de uitleg",
+2.63,
+0.99
+]
+],
+"gehoord": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lesson leert, bijvoorbeeld de DevTools die je met F12 opent, werd in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg."
+},
+{
+"variant": "A-nu",
+"i": 14,
+"tekst": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.",
+"duur": 5.39,
+"mp3": "voorlezen/proef/audio/A-nu-14.mp3",
+"nl": 0.96,
+"stukken": [
+[
+"en",
+"VS Code",
+0.65,
+0.0
+],
+[
+"nl",
+"is gratis en wordt gemaakt door Microsoft Je hoeft geen account aan te maken",
+4.34,
+0.99
+]
+],
+"gehoord": "WS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken."
+},
+{
+"variant": "A-nu",
+"i": 15,
+"tekst": "Maak met New Folder de mappen opdracht-1 tot en met opdracht-9 en de map eindopdracht.",
+"duur": 5.12,
+"mp3": "voorlezen/proef/audio/A-nu-15.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"Maak met",
+0.4,
+0.05
+],
+[
+"en",
+"New Folder",
+0.56,
+0.0
+],
+[
+"nl",
+"de mappen opdracht 1 tot en met opdracht 9 en de map eindopdracht",
+3.74,
+0.98
+]
+],
+"gehoord": "Maak met Nu folder de mappenopdracht 1 tot en met opdracht 9 en de map eindopdracht."
+},
+{
+"variant": "B-nl-basis",
+"i": 0,
+"tekst": "Klik op het blokjes-icoon. Dat is Extensions. Sneltoets: Ctrl + Shift + X.",
+"duur": 7.0,
+"mp3": "voorlezen/proef/audio/B-nl-basis-00.mp3",
+"nl": 0.15,
+"stukken": [
+[
+"nl",
+"Klik op het blokjes-icoon Dat is",
+2.03,
+0.44
+],
+[
+"en",
+"Extensions",
+0.84,
+0.0
+],
+[
+"nl",
+"Sneltoets Control plus Shift plus X",
+3.36,
+0.0
+]
+],
+"gehoord": "Klik op het blokje die je kan, dat is Extensions, Snelto Ads, Control plus Shift plus Axe."
+},
+{
+"variant": "B-nl-basis",
+"i": 1,
+"tekst": "Start VS Code. Je ziet een welkomstscherm. Dat mag je wegklikken.",
+"duur": 4.79,
+"mp3": "voorlezen/proef/audio/B-nl-basis-01.mp3",
+"nl": 0.62,
+"stukken": [
+[
+"nl",
+"Start",
+0.34,
+null
+],
+[
+"en",
+"VS Code",
+0.78,
+0.0
+],
+[
+"nl",
+"Je ziet een welkomstscherm Dat mag je wegklikken",
+2.86,
+0.99
+]
+],
+"gehoord": "Start versus Code. Je ziet een welkomsscherm. Dat mag je wegklikken."
+},
+{
+"variant": "B-nl-basis",
+"i": 2,
+"tekst": "Open VS Code. Kijk in de balk helemaal links.",
+"duur": 3.69,
+"mp3": "voorlezen/proef/audio/B-nl-basis-02.mp3",
+"nl": 0.05,
+"stukken": [
+[
+"nl",
+"Open",
+0.39,
+0.0
+],
+[
+"en",
+"VS Code",
+0.85,
+0.0
+],
+[
+"nl",
+"Kijk in de balk helemaal links",
+1.57,
+0.94
+]
+],
+"gehoord": "Open VS Code. Kijk in de bulk helemaal links."
+},
+{
+"variant": "B-nl-basis",
+"i": 3,
+"tekst": "Klik op Install. Klaar. Je hoeft niets in te stellen.",
+"duur": 3.88,
+"mp3": "voorlezen/proef/audio/B-nl-basis-03.mp3",
+"nl": 0.74,
+"stukken": [
+[
+"nl",
+"Klik op",
+0.39,
+0.02
+],
+[
+"en",
+"Install",
+0.59,
+0.0
+],
+[
+"nl",
+"Klaar Je hoeft niets in te stellen",
+2.13,
+0.98
+]
+],
+"gehoord": "Klik op install. Klaar. Je hoeft met je in te stellen."
+},
+{
+"variant": "B-nl-basis",
+"i": 4,
+"tekst": "Kies die van Ritwick Dey. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick Dey onder staat.",
+"duur": 7.69,
+"mp3": "voorlezen/proef/audio/B-nl-basis-04.mp3",
+"nl": 0.05,
+"stukken": [
+[
+"nl",
+"Kies die van Ritwick Dey Er zijn meer",
+2.76,
+0.0
+],
+[
+"en",
+"extensions",
+0.56,
+0.0
+],
+[
+"nl",
+"die",
+0.11,
+null
+],
+[
+"en",
+"Live Server",
+0.59,
+0.0
+],
+[
+"nl",
+"heten Kies de",
+1.1,
+0.29
+],
+[
+"en",
+"extension",
+0.55,
+0.0
+],
+[
+"nl",
+"waar Ritwick Dey onder staat",
+1.54,
+0.4
+]
+],
+"gehoord": "Kies die van Ritvikkadei. Er zijn meer extensions die live server haten. Kies de extension van Ritvikkadei onder staat."
+},
+{
+"variant": "B-nl-basis",
+"i": 5,
+"tekst": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets: Ctrl + Shift + E.",
+"duur": 8.88,
+"mp3": "voorlezen/proef/audio/B-nl-basis-05.mp3",
+"nl": 0.81,
+"stukken": [
+[
+"nl",
+"Klik links op het icoon met de twee blaadjes Dat is",
+2.79,
+0.96
+],
+[
+"en",
+"Explorer",
+0.57,
+0.0
+],
+[
+"nl",
+"je mappen en bestanden Sneltoets Control plus Shift plus E",
+4.75,
+0.02
+]
+],
+"gehoord": "Klik links op het icon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets. Control plus Shift plus U."
+},
+{
+"variant": "B-nl-basis",
+"i": 6,
+"tekst": "Ga naar code.visualstudio.com. Typ dit adres in je browser. Geen www ervoor nodig.",
+"duur": 6.76,
+"mp3": "voorlezen/proef/audio/B-nl-basis-06.mp3",
+"nl": 0.97,
+"stukken": [
+[
+"nl",
+"Ga naar code.visualstudio.com Typ dit adres in je",
+3.86,
+0.9
+],
+[
+"en",
+"browser",
+0.59,
+0.0
+],
+[
+"nl",
+"Geen www ervoor nodig",
+1.51,
+0.94
+]
+],
+"gehoord": "Ga naar code, visualstudio.com, typ dit adres in je browser. Geen WWW ervoor nodig."
+},
+{
+"variant": "B-nl-basis",
+"i": 7,
+"tekst": "Klik één keer op je nieuwe map en daarna op Map selecteren. Vraagt VS Code of je de makers vertrouwt? Klik op Yes, I trust the authors.",
+"duur": 8.59,
+"mp3": "voorlezen/proef/audio/B-nl-basis-07.mp3",
+"nl": 0.43,
+"stukken": [
+[
+"nl",
+"Klik één keer op je nieuwe map en daarna op Map selecteren Vraagt",
+3.82,
+0.93
+],
+[
+"en",
+"VS Code",
+0.69,
+0.03
+],
+[
+"nl",
+"of je de makers vertrouwt Klik op",
+1.97,
+0.02
+],
+[
+"en",
+"Yes I trust the authors",
+1.7,
+0.0
+]
+],
+"gehoord": "Klik één keer op je nieuwe map en daarna op map selecteren. Vraag het WS Code of je de makers vertrouwt. Klik op Yes, I trust the authors."
+},
+{
+"variant": "B-nl-basis",
+"i": 8,
+"tekst": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden:",
+"duur": 5.28,
+"mp3": "voorlezen/proef/audio/B-nl-basis-08.mp3",
+"nl": 0.97,
+"stukken": [
+[
+"nl",
+"Een",
+0.12,
+null
+],
+[
+"en",
+"browser",
+0.46,
+0.0
+],
+[
+"nl",
+"is het programma waarmee je websites bekijkt Er zijn er een paar die veel gebruikt worden",
+4.32,
+0.95
+]
+],
+"gehoord": "Een browser is een programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden."
+},
+{
+"variant": "B-nl-basis",
+"i": 9,
+"tekst": "Google Chrome. De meest gebruikte browser ter wereld.",
+"duur": 3.61,
+"mp3": "voorlezen/proef/audio/B-nl-basis-09.mp3",
+"nl": 0.9,
+"stukken": [
+[
+"nl",
+"Google",
+0.29,
+null
+],
+[
+"en",
+"Chrome",
+0.49,
+0.0
+],
+[
+"nl",
+"De meest gebruikte",
+0.88,
+0.98
+],
+[
+"en",
+"browser",
+0.49,
+0.0
+],
+[
+"nl",
+"ter wereld",
+0.69,
+0.09
+]
+],
+"gehoord": "Google Chrome. De meest gebruikte browser ter wereld."
+},
+{
+"variant": "B-nl-basis",
+"i": 10,
+"tekst": "Zoek op: Live Server. Typ het in het zoekvak bovenaan.",
+"duur": 4.03,
+"mp3": "voorlezen/proef/audio/B-nl-basis-10.mp3",
+"nl": 0.64,
+"stukken": [
+[
+"nl",
+"Zoek op",
+0.5,
+0.35
+],
+[
+"en",
+"Live Server",
+0.77,
+0.0
+],
+[
+"nl",
+"Typ het in het zoekvak bovenaan",
+1.6,
+0.57
+]
+],
+"gehoord": "Jouk op Live Server. Tip het in het zoekfakt bovenaan."
+},
+{
+"variant": "B-nl-basis",
+"i": 11,
+"tekst": "Stap 2: Live Server erbij zetten",
+"duur": 2.89,
+"mp3": "voorlezen/proef/audio/B-nl-basis-11.mp3",
+"nl": 0.84,
+"stukken": [
+[
+"nl",
+"Stap 2",
+0.66,
+0.05
+],
+[
+"en",
+"Live Server",
+0.65,
+0.0
+],
+[
+"nl",
+"erbij zetten",
+0.75,
+0.09
+]
+],
+"gehoord": "Stop 2. Live server erbij shetten."
+},
+{
+"variant": "B-nl-basis",
+"i": 12,
+"tekst": "Open het gedownloade bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net downloadde.",
+"duur": 6.19,
+"mp3": "voorlezen/proef/audio/B-nl-basis-12.mp3",
+"nl": 0.97,
+"stukken": [
+[
+"nl",
+"Open het gedownloade bestand Klik onderin of rechtsboven in je",
+3.52,
+0.99
+],
+[
+"en",
+"browser",
+0.52,
+0.0
+],
+[
+"nl",
+"op het bestand dat je net downloadde",
+1.74,
+0.9
+]
+],
+"gehoord": "Op het gedonelode bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net donoten."
+},
+{
+"variant": "B-nl-basis",
+"i": 13,
+"tekst": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg.",
+"duur": 18.64,
+"mp3": "voorlezen/proef/audio/B-nl-basis-13.mp3",
+"nl": 0.93,
+"stukken": [
+[
+"nl",
+"In deze cursus gebruik je",
+1.34,
+0.96
+],
+[
+"en",
+"Chrome",
+0.37,
+null
+],
+[
+"nl",
+"of",
+0.18,
+null
+],
+[
+"en",
+"Edge",
+0.44,
+0.0
+],
+[
+"nl",
+"Die twee zijn op dezelfde techniek gebouwd Alles wat je in de lessen leert bijvoorbeeld de",
+4.73,
+0.99
+],
+[
+"en",
+"DevTools",
+0.53,
+0.0
+],
+[
+"nl",
+"die je met F12 opent werkt in allebei bijna precies hetzelfde",
+3.73,
+0.84
+],
+[
+"en",
+"Firefox",
+0.6,
+0.0
+],
+[
+"nl",
+"werkt ook prima maar in de",
+1.42,
+0.76
+],
+[
+"en",
+"DevTools",
+0.52,
+0.0
+],
+[
+"nl",
+"van",
+0.15,
+null
+],
+[
+"en",
+"Firefox",
+0.57,
+0.0
+],
+[
+"nl",
+"heten en staan sommige knoppen anders dan in de uitleg",
+2.72,
+0.98
+]
+],
+"gehoord": "In deze cursus gebruik je Chrome of Edge. Daar je twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg."
+},
+{
+"variant": "B-nl-basis",
+"i": 14,
+"tekst": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.",
+"duur": 5.36,
+"mp3": "voorlezen/proef/audio/B-nl-basis-14.mp3",
+"nl": 0.96,
+"stukken": [
+[
+"en",
+"VS Code",
+0.66,
+0.0
+],
+[
+"nl",
+"is gratis en wordt gemaakt door Microsoft Je hoeft geen account aan te maken",
+4.3,
+0.99
+]
+],
+"gehoord": "WS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken."
+},
+{
+"variant": "B-nl-basis",
+"i": 15,
+"tekst": "Maak met New Folder de mappen opdracht-1 tot en met opdracht-9 en de map eindopdracht.",
+"duur": 5.08,
+"mp3": "voorlezen/proef/audio/B-nl-basis-15.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"Maak met",
+0.36,
+null
+],
+[
+"en",
+"New Folder",
+0.52,
+0.0
+],
+[
+"nl",
+"de mappen opdracht 1 tot en met opdracht 9 en de map eindopdracht",
+3.81,
+0.97
+]
+],
+"gehoord": "Maak metnieuw folder de map een opdracht 1 tot en met opdracht 9 en de map eind opdracht."
+},
+{
+"variant": "C-genest",
+"i": 0,
+"tekst": "Klik op het blokjes-icoon. Dat is Extensions. Sneltoets: Ctrl + Shift + X.",
+"duur": 6.78,
+"mp3": "voorlezen/proef/audio/C-genest-00.mp3",
+"nl": 0.79,
+"stukken": [
+[
+"nl",
+"Klik op het blokjes-icoon Dat is",
+2.18,
+0.11
+],
+[
+"en",
+"Extensions",
+0.84,
+0.0
+],
+[
+"nl",
+"Sneltoets Control plus Shift plus X",
+2.99,
+0.77
+]
+],
+"gehoord": "Klik op het blokje Schikon. Dat is Extensions. Schnell toets, Ctrl plus Shift plus X."
+},
+{
+"variant": "C-genest",
+"i": 1,
+"tekst": "Start VS Code. Je ziet een welkomstscherm. Dat mag je wegklikken.",
+"duur": 4.85,
+"mp3": "voorlezen/proef/audio/C-genest-01.mp3",
+"nl": 0.72,
+"stukken": [
+[
+"nl",
+"Start",
+0.43,
+0.0
+],
+[
+"en",
+"VS Code",
+0.8,
+0.0
+],
+[
+"nl",
+"Je ziet een welkomstscherm Dat mag je wegklikken",
+2.8,
+1.0
+]
+],
+"gehoord": "Start vs Code. Je ziet een welkomsscherm. Dat mag je wegklikken."
+},
+{
+"variant": "C-genest",
+"i": 2,
+"tekst": "Open VS Code. Kijk in de balk helemaal links.",
+"duur": 3.74,
+"mp3": "voorlezen/proef/audio/C-genest-02.mp3",
+"nl": 0.03,
+"stukken": [
+[
+"nl",
+"Open",
+0.38,
+0.0
+],
+[
+"en",
+"VS Code",
+0.81,
+0.0
+],
+[
+"nl",
+"Kijk in de balk helemaal links",
+1.6,
+0.75
+]
+],
+"gehoord": "Open VS Code. Kijk in de Balk Halemaal links."
+},
+{
+"variant": "C-genest",
+"i": 3,
+"tekst": "Klik op Install. Klaar. Je hoeft niets in te stellen.",
+"duur": 4.17,
+"mp3": "voorlezen/proef/audio/C-genest-03.mp3",
+"nl": 0.21,
+"stukken": [
+[
+"nl",
+"Klik op",
+0.63,
+0.0
+],
+[
+"en",
+"Install",
+0.63,
+0.0
+],
+[
+"nl",
+"Klaar Je hoeft niets in te stellen",
+2.15,
+0.76
+]
+],
+"gehoord": "Klik op install. Klaar. Je hoeft meetje in te stellen."
+},
+{
+"variant": "C-genest",
+"i": 4,
+"tekst": "Kies die van Ritwick Dey. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick Dey onder staat.",
+"duur": 7.24,
+"mp3": "voorlezen/proef/audio/C-genest-04.mp3",
+"nl": 0.73,
+"stukken": [
+[
+"nl",
+"Kies die van Ritwick Dey Er zijn meer",
+2.25,
+0.89
+],
+[
+"en",
+"extensions",
+0.58,
+0.0
+],
+[
+"nl",
+"die",
+0.12,
+null
+],
+[
+"en",
+"Live Server",
+0.61,
+0.0
+],
+[
+"nl",
+"heten Kies de",
+1.13,
+0.3
+],
+[
+"en",
+"extension",
+0.57,
+0.0
+],
+[
+"nl",
+"waar Ritwick Dey onder staat",
+1.55,
+0.87
+]
+],
+"gehoord": "Kieshtie van Ritvictie. Er zijn meer extensions die live server heten. Kieshtie extension waar Ritvictie onder staat."
+},
+{
+"variant": "C-genest",
+"i": 5,
+"tekst": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets: Ctrl + Shift + E.",
+"duur": 8.68,
+"mp3": "voorlezen/proef/audio/C-genest-05.mp3",
+"nl": 0.91,
+"stukken": [
+[
+"nl",
+"Klik links op het icoon met de twee blaadjes Dat is",
+2.77,
+0.93
+],
+[
+"en",
+"Explorer",
+0.61,
+0.0
+],
+[
+"nl",
+"je mappen en bestanden Sneltoets Control plus Shift plus E",
+4.46,
+0.98
+]
+],
+"gehoord": "Klik links op het icon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Snel doet Ctrl plus Shift plus A."
+},
+{
+"variant": "C-genest",
+"i": 6,
+"tekst": "Ga naar code.visualstudio.com. Typ dit adres in je browser. Geen www ervoor nodig.",
+"duur": 6.51,
+"mp3": "voorlezen/proef/audio/C-genest-06.mp3",
+"nl": 0.97,
+"stukken": [
+[
+"nl",
+"Ga naar code.visualstudio.com Typ dit adres in je",
+3.55,
+0.97
+],
+[
+"en",
+"browser",
+0.59,
+0.0
+],
+[
+"nl",
+"Geen www ervoor nodig",
+1.54,
+0.94
+]
+],
+"gehoord": "Ga naar code.visselstudio.com. Tip dit adres in je browser. Geen BWW ervoor nodig."
+},
+{
+"variant": "C-genest",
+"i": 7,
+"tekst": "Klik één keer op je nieuwe map en daarna op Map selecteren. Vraagt VS Code of je de makers vertrouwt? Klik op Yes, I trust the authors.",
+"duur": 8.89,
+"mp3": "voorlezen/proef/audio/C-genest-07.mp3",
+"nl": 0.46,
+"stukken": [
+[
+"nl",
+"Klik één keer op je nieuwe map en daarna op Map selecteren Vraagt",
+3.83,
+0.95
+],
+[
+"en",
+"VS Code",
+0.71,
+0.02
+],
+[
+"nl",
+"of je de makers vertrouwt Klik op",
+2.04,
+0.02
+],
+[
+"en",
+"Yes I trust the authors",
+1.89,
+0.0
+]
+],
+"gehoord": "Klik één keer op je nieuwe map en daarna op map selecteren. Vraag het WS Code of je de makers vertrouwt. Klik op ja's, I trust the authors."
+},
+{
+"variant": "C-genest",
+"i": 8,
+"tekst": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden:",
+"duur": 5.47,
+"mp3": "voorlezen/proef/audio/C-genest-08.mp3",
+"nl": 0.96,
+"stukken": [
+[
+"nl",
+"Een",
+0.13,
+null
+],
+[
+"en",
+"browser",
+0.51,
+0.0
+],
+[
+"nl",
+"is het programma waarmee je websites bekijkt Er zijn er een paar die veel gebruikt worden",
+4.41,
+0.97
+]
+],
+"gehoord": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden."
+},
+{
+"variant": "C-genest",
+"i": 9,
+"tekst": "Google Chrome. De meest gebruikte browser ter wereld.",
+"duur": 3.7,
+"mp3": "voorlezen/proef/audio/C-genest-09.mp3",
+"nl": 0.89,
+"stukken": [
+[
+"nl",
+"Google",
+0.33,
+null
+],
+[
+"en",
+"Chrome",
+0.51,
+0.0
+],
+[
+"nl",
+"De meest gebruikte",
+0.9,
+0.98
+],
+[
+"en",
+"browser",
+0.49,
+0.0
+],
+[
+"nl",
+"ter wereld",
+0.73,
+0.06
+]
+],
+"gehoord": "Google Chrome. De meest gebruikte browser ter wereld."
+},
+{
+"variant": "C-genest",
+"i": 10,
+"tekst": "Zoek op: Live Server. Typ het in het zoekvak bovenaan.",
+"duur": 4.19,
+"mp3": "voorlezen/proef/audio/C-genest-10.mp3",
+"nl": 0.52,
+"stukken": [
+[
+"nl",
+"Zoek op",
+0.6,
+0.12
+],
+[
+"en",
+"Live Server",
+0.73,
+0.0
+],
+[
+"nl",
+"Typ het in het zoekvak bovenaan",
+1.56,
+0.85
+]
+],
+"gehoord": "Schuik op. Live server. Tip het in het schuikvak bovenaan."
+},
+{
+"variant": "C-genest",
+"i": 11,
+"tekst": "Stap 2: Live Server erbij zetten",
+"duur": 2.9,
+"mp3": "voorlezen/proef/audio/C-genest-11.mp3",
+"nl": 0.54,
+"stukken": [
+[
+"nl",
+"Stap 2",
+0.65,
+0.12
+],
+[
+"en",
+"Live Server",
+0.7,
+0.0
+],
+[
+"nl",
+"erbij zetten",
+0.8,
+0.06
+]
+],
+"gehoord": "Stop 2 Live Server erbij zetten."
+},
+{
+"variant": "C-genest",
+"i": 12,
+"tekst": "Open het gedownloade bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net downloadde.",
+"duur": 6.39,
+"mp3": "voorlezen/proef/audio/C-genest-12.mp3",
+"nl": 0.96,
+"stukken": [
+[
+"nl",
+"Open het gedownloade bestand Klik onderin of rechtsboven in je",
+3.62,
+0.99
+],
+[
+"en",
+"browser",
+0.49,
+0.01
+],
+[
+"nl",
+"op het bestand dat je net downloadde",
+1.87,
+0.97
+]
+],
+"gehoord": "Open het gedonnode bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net donoten."
+},
+{
+"variant": "C-genest",
+"i": 13,
+"tekst": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg.",
+"duur": 18.36,
+"mp3": "voorlezen/proef/audio/C-genest-13.mp3",
+"nl": 0.94,
+"stukken": [
+[
+"nl",
+"In deze cursus gebruik je",
+1.35,
+0.98
+],
+[
+"en",
+"Chrome",
+0.3,
+null
+],
+[
+"nl",
+"of",
+0.17,
+null
+],
+[
+"en",
+"Edge",
+0.41,
+0.0
+],
+[
+"nl",
+"Die twee zijn op dezelfde techniek gebouwd Alles wat je in de lessen leert bijvoorbeeld de",
+4.82,
+0.96
+],
+[
+"en",
+"DevTools",
+0.53,
+0.0
+],
+[
+"nl",
+"die je met F12 opent werkt in allebei bijna precies hetzelfde",
+3.69,
+0.91
+],
+[
+"en",
+"Firefox",
+0.6,
+0.0
+],
+[
+"nl",
+"werkt ook prima maar in de",
+1.39,
+0.84
+],
+[
+"en",
+"DevTools",
+0.51,
+0.0
+],
+[
+"nl",
+"van",
+0.14,
+null
+],
+[
+"en",
+"Firefox",
+0.55,
+0.0
+],
+[
+"nl",
+"heten en staan sommige knoppen anders dan in de uitleg",
+2.65,
+0.99
+]
+],
+"gehoord": "In deze cursus gebruik je Chrome or Edge, die twee zijn op dezelfde techniek gebouwd. Alles wat je in de les leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg."
+},
+{
+"variant": "C-genest",
+"i": 14,
+"tekst": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.",
+"duur": 5.53,
+"mp3": "voorlezen/proef/audio/C-genest-14.mp3",
+"nl": 0.96,
+"stukken": [
+[
+"en",
+"VS Code",
+0.66,
+0.0
+],
+[
+"nl",
+"is gratis en wordt gemaakt door Microsoft Je hoeft geen account aan te maken",
+4.46,
+0.96
+]
+],
+"gehoord": "WS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken."
+},
+{
+"variant": "C-genest",
+"i": 15,
+"tekst": "Maak met New Folder de mappen opdracht-1 tot en met opdracht-9 en de map eindopdracht.",
+"duur": 4.92,
+"mp3": "voorlezen/proef/audio/C-genest-15.mp3",
+"nl": 0.99,
+"stukken": [
+[
+"nl",
+"Maak met",
+0.4,
+0.01
+],
+[
+"en",
+"New Folder",
+0.51,
+0.0
+],
+[
+"nl",
+"de mappen opdracht 1 tot en met opdracht 9 en de map eindopdracht",
+3.6,
+0.97
+]
+],
+"gehoord": "Maak met nu folder de map een opdracht 1 tot en met opdracht 9 en de map eind opdracht."
+},
+{
+"variant": "D-los",
+"i": 0,
+"tekst": "Klik op het blokjes-icoon. Dat is Extensions. Sneltoets: Ctrl + Shift + X.",
+"duur": 7.19,
+"mp3": "voorlezen/proef/audio/D-los-00.mp3",
+"nl": 0.71,
+"stukken": [
+[
+"nl",
+"Klik op het blokjes-icoon Dat is",
+2.33,
+0.46
+],
+[
+"en",
+"Extensions",
+0.89,
+0.0
+],
+[
+"nl",
+"Sneltoets Control plus Shift plus X",
+2.84,
+0.75
+]
+],
+"gehoord": "Klik op het blokje schikkaan, dat is Extensions. Schnell toets, Ctrl plus Shift plus X."
+},
+{
+"variant": "D-los",
+"i": 1,
+"tekst": "Start VS Code. Je ziet een welkomstscherm. Dat mag je wegklikken.",
+"duur": 5.26,
+"mp3": "voorlezen/proef/audio/D-los-01.mp3",
+"nl": 0.87,
+"stukken": [
+[
+"nl",
+"Start",
+0.46,
+0.01
+],
+[
+"en",
+"VS Code",
+0.94,
+0.0
+],
+[
+"nl",
+"Je ziet een welkomstscherm Dat mag je wegklikken",
+2.76,
+1.0
+]
+],
+"gehoord": "Start VS Code. Je ziet een welkomsscherm. Dat mag je wegklikken."
+},
+{
+"variant": "D-los",
+"i": 2,
+"tekst": "Open VS Code. Kijk in de balk helemaal links.",
+"duur": 4.11,
+"mp3": "voorlezen/proef/audio/D-los-02.mp3",
+"nl": 0.12,
+"stukken": [
+[
+"nl",
+"Open",
+0.45,
+0.0
+],
+[
+"en",
+"VS Code",
+0.94,
+0.0
+],
+[
+"nl",
+"Kijk in de balk helemaal links",
+1.6,
+0.77
+]
+],
+"gehoord": "Open VS Code. Kijk in de Balk Halemaal links."
+},
+{
+"variant": "D-los",
+"i": 3,
+"tekst": "Klik op Install. Klaar. Je hoeft niets in te stellen.",
+"duur": 4.54,
+"mp3": "voorlezen/proef/audio/D-los-03.mp3",
+"nl": 0.85,
+"stukken": [
+[
+"nl",
+"Klik op",
+0.61,
+0.05
+],
+[
+"en",
+"Install",
+0.71,
+0.0
+],
+[
+"nl",
+"Klaar Je hoeft niets in te stellen",
+2.13,
+0.97
+]
+],
+"gehoord": "Klik op install, klaar. Je hoeft Nietje in te stellen."
+},
+{
+"variant": "D-los",
+"i": 4,
+"tekst": "Kies die van Ritwick Dey. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick Dey onder staat.",
+"duur": 10.7,
+"mp3": "voorlezen/proef/audio/D-los-04.mp3",
+"nl": 0.82,
+"stukken": [
+[
+"nl",
+"Kies die van Ritwick Dey Er zijn meer",
+2.32,
+0.94
+],
+[
+"en",
+"extensions",
+0.91,
+0.0
+],
+[
+"nl",
+"die",
+0.32,
+null
+],
+[
+"en",
+"Live Server",
+0.88,
+0.0
+],
+[
+"nl",
+"heten Kies de",
+1.27,
+0.13
+],
+[
+"en",
+"extension",
+0.75,
+0.0
+],
+[
+"nl",
+"waar Ritwick Dey onder staat",
+1.55,
+0.97
+]
+],
+"gehoord": "Kies die van Ritvigtee. Er zijn meer. Extensions. Die. Live server. Hate'em. Kies de. Extension. Waar Ritvigtee onder staat."
+},
+{
+"variant": "D-los",
+"i": 5,
+"tekst": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets: Ctrl + Shift + E.",
+"duur": 9.38,
+"mp3": "voorlezen/proef/audio/D-los-05.mp3",
+"nl": 0.95,
+"stukken": [
+[
+"nl",
+"Klik links op het icoon met de twee blaadjes Dat is",
+3.11,
+0.98
+],
+[
+"en",
+"Explorer",
+0.63,
+0.0
+],
+[
+"nl",
+"je mappen en bestanden Sneltoets Control plus Shift plus E",
+4.47,
+0.98
+]
+],
+"gehoord": "Klik links op het icon met de twee blaadjes. Dat is Explore je mappen en bestanden. Snel doet Ctrl plus Shift plus E."
+},
+{
+"variant": "D-los",
+"i": 6,
+"tekst": "Ga naar code.visualstudio.com. Typ dit adres in je browser. Geen www ervoor nodig.",
+"duur": 7.01,
+"mp3": "voorlezen/proef/audio/D-los-06.mp3",
+"nl": 0.91,
+"stukken": [
+[
+"nl",
+"Ga naar code.visualstudio.com Typ dit adres in je",
+3.72,
+0.98
+],
+[
+"en",
+"browser",
+0.58,
+0.0
+],
+[
+"nl",
+"Geen www ervoor nodig",
+1.53,
+0.93
+]
+],
+"gehoord": "Ga naar code.visselstudio.com. Tip dit adres in je. Browser. Geen WWW ervoor nodig."
+},
+{
+"variant": "D-los",
+"i": 7,
+"tekst": "Klik één keer op je nieuwe map en daarna op Map selecteren. Vraagt VS Code of je de makers vertrouwt? Klik op Yes, I trust the authors.",
+"duur": 10.62,
+"mp3": "voorlezen/proef/audio/D-los-07.mp3",
+"nl": 0.52,
+"stukken": [
+[
+"nl",
+"Klik één keer op je nieuwe map en daarna op Map selecteren Vraagt",
+4.06,
+0.99
+],
+[
+"en",
+"VS Code",
+0.87,
+0.0
+],
+[
+"nl",
+"of je de makers vertrouwt Klik op",
+2.19,
+0.66
+],
+[
+"en",
+"Yes I trust the authors",
+1.99,
+0.0
+]
+],
+"gehoord": "Klik één keer op je nieuwe map en daarna op map selecteren. Vraag het. The S Code. Of je de makers vertrouwt. Klik op. Yes, I trust the authors."
+},
+{
+"variant": "D-los",
+"i": 8,
+"tekst": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden:",
+"duur": 6.44,
+"mp3": "voorlezen/proef/audio/D-los-08.mp3",
+"nl": 0.96,
+"stukken": [
+[
+"nl",
+"Een",
+0.23,
+null
+],
+[
+"en",
+"browser",
+0.62,
+0.0
+],
+[
+"nl",
+"is het programma waarmee je websites bekijkt Er zijn er een paar die veel gebruikt worden",
+4.38,
+0.98
+]
+],
+"gehoord": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden."
+},
+{
+"variant": "D-los",
+"i": 9,
+"tekst": "Google Chrome. De meest gebruikte browser ter wereld.",
+"duur": 5.28,
+"mp3": "voorlezen/proef/audio/D-los-09.mp3",
+"nl": 0.83,
+"stukken": [
+[
+"nl",
+"Google",
+0.44,
+0.0
+],
+[
+"en",
+"Chrome",
+0.48,
+0.0
+],
+[
+"nl",
+"De meest gebruikte",
+1.08,
+0.99
+],
+[
+"en",
+"browser",
+0.62,
+0.0
+],
+[
+"nl",
+"ter wereld",
+0.74,
+0.01
+]
+],
+"gehoord": "Google, Chrome, de meest gebruikte browser ter wereld."
+},
+{
+"variant": "D-los",
+"i": 10,
+"tekst": "Zoek op: Live Server. Typ het in het zoekvak bovenaan.",
+"duur": 4.19,
+"mp3": "voorlezen/proef/audio/D-los-10.mp3",
+"nl": 0.07,
+"stukken": [
+[
+"nl",
+"Zoek op",
+0.54,
+0.11
+],
+[
+"en",
+"Live Server",
+0.84,
+0.0
+],
+[
+"nl",
+"Typ het in het zoekvak bovenaan",
+1.64,
+0.91
+]
+],
+"gehoord": "Schuukulp. Live server. Tip het in het schuukvak bovenaan."
+},
+{
+"variant": "D-los",
+"i": 11,
+"tekst": "Stap 2: Live Server erbij zetten",
+"duur": 3.59,
+"mp3": "voorlezen/proef/audio/D-los-11.mp3",
+"nl": 0.02,
+"stukken": [
+[
+"nl",
+"Stap 2",
+0.78,
+0.28
+],
+[
+"en",
+"Live Server",
+0.87,
+0.0
+],
+[
+"nl",
+"erbij zetten",
+0.8,
+0.09
+]
+],
+"gehoord": "Stoptwee. Live server. Erbij schet hem."
+},
+{
+"variant": "D-los",
+"i": 12,
+"tekst": "Open het gedownloade bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net downloadde.",
+"duur": 7.54,
+"mp3": "voorlezen/proef/audio/D-los-12.mp3",
+"nl": 0.95,
+"stukken": [
+[
+"nl",
+"Open het gedownloade bestand Klik onderin of rechtsboven in je",
+3.87,
+0.99
+],
+[
+"en",
+"browser",
+0.62,
+0.0
+],
+[
+"nl",
+"op het bestand dat je net downloadde",
+1.88,
+0.99
+]
+],
+"gehoord": "Open het gedonelode bestand, klik onderin of rechtsboven in je browser op het bestand dat je net donelote."
+},
+{
+"variant": "D-los",
+"i": 13,
+"tekst": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg.",
+"duur": 24.68,
+"mp3": "voorlezen/proef/audio/D-los-13.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"In deze cursus gebruik je",
+1.51,
+0.99
+],
+[
+"en",
+"Chrome",
+0.47,
+0.0
+],
+[
+"nl",
+"of",
+0.31,
+null
+],
+[
+"en",
+"Edge",
+0.46,
+0.0
+],
+[
+"nl",
+"Die twee zijn op dezelfde techniek gebouwd Alles wat je in de lessen leert bijvoorbeeld de",
+5.08,
+0.98
+],
+[
+"en",
+"DevTools",
+0.79,
+0.0
+],
+[
+"nl",
+"die je met F12 opent werkt in allebei bijna precies hetzelfde",
+3.65,
+0.94
+],
+[
+"en",
+"Firefox",
+0.73,
+0.0
+],
+[
+"nl",
+"werkt ook prima maar in de",
+1.8,
+0.88
+],
+[
+"en",
+"DevTools",
+0.79,
+0.0
+],
+[
+"nl",
+"van",
+0.4,
+0.0
+],
+[
+"en",
+"Firefox",
+0.72,
+0.0
+],
+[
+"nl",
+"heten en staan sommige knoppen anders dan in de uitleg",
+2.82,
+1.0
+]
+],
+"gehoord": "In deze cursus gebruik je Chrome of Edge, die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lesson leert, bijvoorbeeld de DevTools, die met F12 open werd in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox. Heeten en staan sommige knoppen anders dan in de uitleg."
+},
+{
+"variant": "D-los",
+"i": 14,
+"tekst": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.",
+"duur": 6.05,
+"mp3": "voorlezen/proef/audio/D-los-14.mp3",
+"nl": 0.92,
+"stukken": [
+[
+"en",
+"VS Code",
+0.88,
+0.0
+],
+[
+"nl",
+"is gratis en wordt gemaakt door Microsoft Je hoeft geen account aan te maken",
+4.4,
+0.99
+]
+],
+"gehoord": "DS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken."
+},
+{
+"variant": "D-los",
+"i": 15,
+"tekst": "Maak met New Folder de mappen opdracht-1 tot en met opdracht-9 en de map eindopdracht.",
+"duur": 6.4,
+"mp3": "voorlezen/proef/audio/D-los-15.mp3",
+"nl": 0.95,
+"stukken": [
+[
+"nl",
+"Maak met",
+0.64,
+0.0
+],
+[
+"en",
+"New Folder",
+0.79,
+0.0
+],
+[
+"nl",
+"de mappen opdracht 1 tot en met opdracht 9 en de map eindopdracht",
+3.84,
+0.99
+]
+],
+"gehoord": "Maak met new folder, de map een opdracht 1 tot en met opdracht 9 en de map eind opdracht."
+},
+{
+"variant": "E-gewoon",
+"i": 0,
+"tekst": "Klik op het blokjes-icoon. Dat is Extensions. Sneltoets: Ctrl + Shift + X.",
+"duur": 6.59,
+"mp3": "voorlezen/proef/audio/E-gewoon-00.mp3",
+"nl": 0.9,
+"stukken": [
+[
+"nl",
+"Klik op het blokjes-icoon Dat is",
+1.98,
+0.64
+],
+[
+"en",
+"Extensions",
+0.82,
+0.0
+],
+[
+"nl",
+"Sneltoets Control plus Shift plus X",
+2.98,
+0.81
+]
+],
+"gehoord": "Klik op het blokjes-icon. Dat is Extensions. Snel toets. Ctrl plus Shift plus X."
+},
+{
+"variant": "E-gewoon",
+"i": 1,
+"tekst": "Start VS Code. Je ziet een welkomstscherm. Dat mag je wegklikken.",
+"duur": 4.88,
+"mp3": "voorlezen/proef/audio/E-gewoon-01.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"Start",
+0.37,
+0.05
+],
+[
+"en",
+"VS Code",
+0.83,
+0.79
+],
+[
+"nl",
+"Je ziet een welkomstscherm Dat mag je wegklikken",
+2.88,
+0.99
+]
+],
+"gehoord": "Start VS Code. Je ziet een welkomsscherm. Dat mag je wegklikken."
+},
+{
+"variant": "E-gewoon",
+"i": 2,
+"tekst": "Open VS Code. Kijk in de balk helemaal links.",
+"duur": 3.66,
+"mp3": "voorlezen/proef/audio/E-gewoon-02.mp3",
+"nl": 0.75,
+"stukken": [
+[
+"nl",
+"Open",
+0.32,
+null
+],
+[
+"en",
+"VS Code",
+0.93,
+0.77
+],
+[
+"nl",
+"Kijk in de balk helemaal links",
+1.63,
+0.62
+]
+],
+"gehoord": "Open VS Code. Kijk in de balk helemaal links."
+},
+{
+"variant": "E-gewoon",
+"i": 3,
+"tekst": "Klik op Install. Klaar. Je hoeft niets in te stellen.",
+"duur": 3.92,
+"mp3": "voorlezen/proef/audio/E-gewoon-03.mp3",
+"nl": 0.96,
+"stukken": [
+[
+"nl",
+"Klik op",
+0.38,
+0.03
+],
+[
+"en",
+"Install",
+0.58,
+0.0
+],
+[
+"nl",
+"Klaar Je hoeft niets in te stellen",
+2.16,
+0.98
+]
+],
+"gehoord": "Klik op install, klaar. Je hoeft niets in te stellen."
+},
+{
+"variant": "E-gewoon",
+"i": 4,
+"tekst": "Kies die van Ritwick Dey. Er zijn meer extensions die Live Server heten. Kies de extension waar Ritwick Dey onder staat.",
+"duur": 7.24,
+"mp3": "voorlezen/proef/audio/E-gewoon-04.mp3",
+"nl": 0.72,
+"stukken": [
+[
+"nl",
+"Kies die van Ritwick Dey Er zijn meer",
+2.14,
+0.87
+],
+[
+"en",
+"extensions",
+0.63,
+0.01
+],
+[
+"nl",
+"die",
+0.14,
+null
+],
+[
+"en",
+"Live Server",
+0.7,
+0.0
+],
+[
+"nl",
+"heten Kies de",
+1.13,
+0.02
+],
+[
+"en",
+"extension",
+0.53,
+0.12
+],
+[
+"nl",
+"waar Ritwick Dey onder staat",
+1.51,
+0.95
+]
+],
+"gehoord": "Kies die van Ritvicti. Er zijn meer extensions die live-server heten. Kies de extension waar Ritvicti onder staat."
+},
+{
+"variant": "E-gewoon",
+"i": 5,
+"tekst": "Klik links op het icoon met de twee blaadjes. Dat is Explorer, je mappen en bestanden. Sneltoets: Ctrl + Shift + E.",
+"duur": 8.81,
+"mp3": "voorlezen/proef/audio/E-gewoon-05.mp3",
+"nl": 0.95,
+"stukken": [
+[
+"nl",
+"Klik links op het icoon met de twee blaadjes Dat is",
+2.9,
+0.95
+],
+[
+"en",
+"Explorer",
+0.69,
+0.18
+],
+[
+"nl",
+"je mappen en bestanden Sneltoets Control plus Shift plus E",
+4.41,
+0.98
+]
+],
+"gehoord": "Klik links op het icoon met de twee bladjes. Dat is Explorer, je mappen en bestanden. Snel toets Ctrl plus Shift plus E."
+},
+{
+"variant": "E-gewoon",
+"i": 6,
+"tekst": "Ga naar code.visualstudio.com. Typ dit adres in je browser. Geen www ervoor nodig.",
+"duur": 6.36,
+"mp3": "voorlezen/proef/audio/E-gewoon-06.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"Ga naar code.visualstudio.com Typ dit adres in je",
+3.44,
+0.96
+],
+[
+"en",
+"browser",
+0.57,
+0.01
+],
+[
+"nl",
+"Geen www ervoor nodig",
+1.54,
+0.95
+]
+],
+"gehoord": "Ga naar code.visselstudio.com. Tip dit adres in je browser. Geen WWW ervoor nodig."
+},
+{
+"variant": "E-gewoon",
+"i": 7,
+"tekst": "Klik één keer op je nieuwe map en daarna op Map selecteren. Vraagt VS Code of je de makers vertrouwt? Klik op Yes, I trust the authors.",
+"duur": 8.6,
+"mp3": "voorlezen/proef/audio/E-gewoon-07.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"Klik één keer op je nieuwe map en daarna op Map selecteren Vraagt",
+3.79,
+0.95
+],
+[
+"en",
+"VS Code",
+0.79,
+0.9
+],
+[
+"nl",
+"of je de makers vertrouwt Klik op",
+1.9,
+0.11
+],
+[
+"en",
+"Yes I trust the authors",
+1.69,
+0.93
+]
+],
+"gehoord": "Klik één keer op je nieuwe map en daarna op map selecteren. Vraag het VS Code of je de makers vertrouwt. Klik op Yes, Iets ruste otters."
+},
+{
+"variant": "E-gewoon",
+"i": 8,
+"tekst": "Een browser is het programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden:",
+"duur": 5.33,
+"mp3": "voorlezen/proef/audio/E-gewoon-08.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"Een",
+0.14,
+null
+],
+[
+"en",
+"browser",
+0.45,
+0.08
+],
+[
+"nl",
+"is het programma waarmee je websites bekijkt Er zijn er een paar die veel gebruikt worden",
+4.31,
+0.98
+]
+],
+"gehoord": "Een browser is een programma waarmee je websites bekijkt. Er zijn er een paar die veel gebruikt worden."
+},
+{
+"variant": "E-gewoon",
+"i": 9,
+"tekst": "Google Chrome. De meest gebruikte browser ter wereld.",
+"duur": 3.54,
+"mp3": "voorlezen/proef/audio/E-gewoon-09.mp3",
+"nl": 0.95,
+"stukken": [
+[
+"nl",
+"Google",
+0.29,
+null
+],
+[
+"en",
+"Chrome",
+0.45,
+0.0
+],
+[
+"nl",
+"De meest gebruikte",
+0.83,
+0.98
+],
+[
+"en",
+"browser",
+0.47,
+0.0
+],
+[
+"nl",
+"ter wereld",
+0.71,
+0.01
+]
+],
+"gehoord": "Doodle Chrome. De meest gebruikte browser ter wereld."
+},
+{
+"variant": "E-gewoon",
+"i": 10,
+"tekst": "Zoek op: Live Server. Typ het in het zoekvak bovenaan.",
+"duur": 3.91,
+"mp3": "voorlezen/proef/audio/E-gewoon-10.mp3",
+"nl": 0.94,
+"stukken": [
+[
+"nl",
+"Zoek op",
+0.48,
+0.46
+],
+[
+"en",
+"Live Server",
+0.89,
+0.0
+],
+[
+"nl",
+"Typ het in het zoekvak bovenaan",
+1.59,
+0.88
+]
+],
+"gehoord": "Zoek op Live Server. Tip het in het zoekvak bovenaan."
+},
+{
+"variant": "E-gewoon",
+"i": 11,
+"tekst": "Stap 2: Live Server erbij zetten",
+"duur": 2.81,
+"mp3": "voorlezen/proef/audio/E-gewoon-11.mp3",
+"nl": 0.94,
+"stukken": [
+[
+"nl",
+"Stap 2",
+0.65,
+0.26
+],
+[
+"en",
+"Live Server",
+0.72,
+0.0
+],
+[
+"nl",
+"erbij zetten",
+0.77,
+0.11
+]
+],
+"gehoord": "Stop 2 Live Server erbij zetten."
+},
+{
+"variant": "E-gewoon",
+"i": 12,
+"tekst": "Open het gedownloade bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net downloadde.",
+"duur": 6.25,
+"mp3": "voorlezen/proef/audio/E-gewoon-12.mp3",
+"nl": 0.98,
+"stukken": [
+[
+"nl",
+"Open het gedownloade bestand Klik onderin of rechtsboven in je",
+3.63,
+0.98
+],
+[
+"en",
+"browser",
+0.46,
+0.03
+],
+[
+"nl",
+"op het bestand dat je net downloadde",
+1.77,
+0.84
+]
+],
+"gehoord": "Open het gedonelode bestand. Klik onderin of rechtsboven in je browser op het bestand dat je net doonnoten."
+},
+{
+"variant": "E-gewoon",
+"i": 13,
+"tekst": "In deze cursus gebruik je Chrome of Edge. Die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg.",
+"duur": 18.64,
+"mp3": "voorlezen/proef/audio/E-gewoon-13.mp3",
+"nl": 0.97,
+"stukken": [
+[
+"nl",
+"In deze cursus gebruik je",
+1.31,
+0.99
+],
+[
+"en",
+"Chrome",
+0.43,
+0.01
+],
+[
+"nl",
+"of",
+0.2,
+null
+],
+[
+"en",
+"Edge",
+0.47,
+0.0
+],
+[
+"nl",
+"Die twee zijn op dezelfde techniek gebouwd Alles wat je in de lessen leert bijvoorbeeld de",
+4.66,
+0.97
+],
+[
+"en",
+"DevTools",
+0.51,
+0.03
+],
+[
+"nl",
+"die je met F12 opent werkt in allebei bijna precies hetzelfde",
+3.74,
+0.94
+],
+[
+"en",
+"Firefox",
+0.56,
+0.09
+],
+[
+"nl",
+"werkt ook prima maar in de",
+1.43,
+0.83
+],
+[
+"en",
+"DevTools",
+0.46,
+0.0
+],
+[
+"nl",
+"van",
+0.16,
+null
+],
+[
+"en",
+"Firefox",
+0.58,
+0.16
+],
+[
+"nl",
+"heten en staan sommige knoppen anders dan in de uitleg",
+2.79,
+0.99
+]
+],
+"gehoord": "In deze cursus gebruik je Chrome of Edge, die twee zijn op dezelfde techniek gebouwd. Alles wat je in de lessen leert, bijvoorbeeld de DevTools die je met F12 opent, werkt in allebei bijna precies hetzelfde. Firefox werkt ook prima, maar in de DevTools van Firefox heten en staan sommige knoppen anders dan in de uitleg."
+},
+{
+"variant": "E-gewoon",
+"i": 14,
+"tekst": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken.",
+"duur": 5.3,
+"mp3": "voorlezen/proef/audio/E-gewoon-14.mp3",
+"nl": 0.97,
+"stukken": [
+[
+"en",
+"VS Code",
+0.68,
+0.11
+],
+[
+"nl",
+"is gratis en wordt gemaakt door Microsoft Je hoeft geen account aan te maken",
+4.2,
+0.99
+]
+],
+"gehoord": "VS Code is gratis en wordt gemaakt door Microsoft. Je hoeft geen account aan te maken."
+},
+{
+"variant": "E-gewoon",
+"i": 15,
+"tekst": "Maak met New Folder de mappen opdracht-1 tot en met opdracht-9 en de map eindopdracht.",
+"duur": 5.12,
+"mp3": "voorlezen/proef/audio/E-gewoon-15.mp3",
+"nl": 0.97,
+"stukken": [
+[
+"nl",
+"Maak met",
+0.39,
+0.01
+],
+[
+"en",
+"New Folder",
+0.59,
+0.0
+],
+[
+"nl",
+"de mappen opdracht 1 tot en met opdracht 9 en de map eindopdracht",
+3.72,
+0.96
+]
+],
+"gehoord": "Maak met new folder de map een opdracht 1 tot en met opdracht 9 en de map eind opdracht."
+}
+]

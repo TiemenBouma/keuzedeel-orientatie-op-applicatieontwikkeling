@@ -26,13 +26,14 @@ def runs(stuk, woorden):
 
 if __name__ == "__main__":
     P, gezien, lijst = M.verzamel(), set(), []
+    nieuw = set((Path(__file__).parent / "nieuw.txt").read_text().split())
     for naam in sys.argv[2:]:
         tijden = {s["code"]: s for s in json.loads((M.UIT / f"{naam}.json").read_text())["stukken"]}
         for s in P[naam]:
-            if s["code"] in gezien or s["code"] not in tijden:
+            if s["code"] in gezien or s["code"] not in tijden or s["code"] not in nieuw:
                 continue
             gezien.add(s["code"])
             lijst.append({"pagina": naam, "code": s["code"], "tekst": re.sub(r"\s+", " ", s["tekst"]).strip(),
-                          "mp3": f"assets/voorlezen/audio/{s['code']}.mp3", "runs": runs(s, tijden[s["code"]]["woorden"])})
+                          "mp3": f"assets/voorlezen/audio/{s['code']}.mp3", "spraak": re.sub("<[^>]+>", "", s["ssml"]), "runs": []})
     json.dump(lijst, open(sys.argv[1], "w", encoding="utf8"), ensure_ascii=False)
     print(len(lijst), "alinea's")

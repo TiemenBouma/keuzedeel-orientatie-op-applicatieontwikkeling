@@ -1,0 +1,8474 @@
+[
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 1,
+  "bestand": "fenna-01.mp3",
+  "duur": 3.962,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">Wat je als laatste opent, sluit je als eerste.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wat",
+    "start": 0.05,
+    "duur": 0.2375,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.3,
+    "duur": 0.075,
+    "plek": 118,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 0.3875,
+    "duur": 0.2,
+    "plek": 121,
+    "soort": "Word"
+   },
+   {
+    "tekst": "laatste",
+    "start": 0.6,
+    "duur": 0.5,
+    "plek": 125,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 1.1125,
+    "duur": 0.5125,
+    "plek": 133,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.725,
+    "duur": 0.1,
+    "plek": 138,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "sluit",
+    "start": 1.825,
+    "duur": 0.3875,
+    "plek": 140,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.225,
+    "duur": 0.075,
+    "plek": 146,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 2.3125,
+    "duur": 0.2625,
+    "plek": 149,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 2.5875,
+    "duur": 0.5625,
+    "plek": 153,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.1625,
+    "duur": 0.1,
+    "plek": 159,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 2,
+  "bestand": "fenna-02.mp3",
+  "duur": 7.337,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">Het element met display flex is de container. Wat er direct in staat, zijn de items.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Het",
+    "start": 0.05,
+    "duur": 0.25,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "element",
+    "start": 0.3125,
+    "duur": 0.5375,
+    "plek": 118,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.8625,
+    "duur": 0.15,
+    "plek": 126,
+    "soort": "Word"
+   },
+   {
+    "tekst": "display",
+    "start": 1.025,
+    "duur": 0.45,
+    "plek": 130,
+    "soort": "Word"
+   },
+   {
+    "tekst": "flex",
+    "start": 1.4875,
+    "duur": 0.4375,
+    "plek": 138,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.9375,
+    "duur": 0.175,
+    "plek": 143,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.125,
+    "duur": 0.0875,
+    "plek": 146,
+    "soort": "Word"
+   },
+   {
+    "tekst": "container",
+    "start": 2.225,
+    "duur": 0.7375,
+    "plek": 149,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.975,
+    "duur": 0.1,
+    "plek": 158,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Wat",
+    "start": 3.825,
+    "duur": 0.2625,
+    "plek": 160,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 4.1,
+    "duur": 0.0875,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "direct",
+    "start": 4.2,
+    "duur": 0.4125,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 4.625,
+    "duur": 0.125,
+    "plek": 174,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 4.7625,
+    "duur": 0.5125,
+    "plek": 177,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 5.375,
+    "duur": 0.1125,
+    "plek": 182,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "zijn",
+    "start": 5.4875,
+    "duur": 0.25,
+    "plek": 184,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 5.75,
+    "duur": 0.125,
+    "plek": 189,
+    "soort": "Word"
+   },
+   {
+    "tekst": "items",
+    "start": 5.8875,
+    "duur": 0.6375,
+    "plek": 192,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.5375,
+    "duur": 0.1,
+    "plek": 197,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 3,
+  "bestand": "fenna-03.mp3",
+  "duur": 5.275,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">Geef header en footer in style punt CSS een achtergrondkleur en padding.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Geef",
+    "start": 0.05,
+    "duur": 0.3125,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "header",
+    "start": 0.375,
+    "duur": 0.3375,
+    "plek": 119,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 0.725,
+    "duur": 0.125,
+    "plek": 126,
+    "soort": "Word"
+   },
+   {
+    "tekst": "footer",
+    "start": 0.8625,
+    "duur": 0.4,
+    "plek": 129,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 1.275,
+    "duur": 0.125,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": "style",
+    "start": 1.4125,
+    "duur": 0.3375,
+    "plek": 139,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 1.7625,
+    "duur": 0.25,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "CSS",
+    "start": 2.025,
+    "duur": 0.625,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 2.6625,
+    "duur": 0.2,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "achtergrondkleur",
+    "start": 2.875,
+    "duur": 0.95,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 3.8375,
+    "duur": 0.1125,
+    "plek": 175,
+    "soort": "Word"
+   },
+   {
+    "tekst": "padding",
+    "start": 3.9625,
+    "duur": 0.5,
+    "plek": 178,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.475,
+    "duur": 0.1,
+    "plek": 185,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 4,
+  "bestand": "fenna-04.mp3",
+  "duur": 10.3,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">index punt HTML is je homepage. Die naam is geen toeval: een browser opent index punt HTML automatisch als eerste.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "index",
+    "start": 0.05,
+    "duur": 0.475,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 0.5375,
+    "duur": 0.3375,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 0.8875,
+    "duur": 0.725,
+    "plek": 125,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.625,
+    "duur": 0.225,
+    "plek": 130,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.8625,
+    "duur": 0.35,
+    "plek": 133,
+    "soort": "Word"
+   },
+   {
+    "tekst": "homepage",
+    "start": 2.225,
+    "duur": 0.7625,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.0,
+    "duur": 0.1,
+    "plek": 144,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Die",
+    "start": 3.85,
+    "duur": 0.2,
+    "plek": 146,
+    "soort": "Word"
+   },
+   {
+    "tekst": "naam",
+    "start": 4.0625,
+    "duur": 0.3125,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 4.3875,
+    "duur": 0.175,
+    "plek": 155,
+    "soort": "Word"
+   },
+   {
+    "tekst": "geen",
+    "start": 4.575,
+    "duur": 0.3,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "toeval",
+    "start": 4.8875,
+    "duur": 0.525,
+    "plek": 163,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 5.5125,
+    "duur": 0.0,
+    "plek": 169,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "een",
+    "start": 5.525,
+    "duur": 0.125,
+    "plek": 171,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 5.6625,
+    "duur": 0.525,
+    "plek": 175,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 6.2,
+    "duur": 0.3375,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": "index",
+    "start": 6.55,
+    "duur": 0.4375,
+    "plek": 189,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 7.0,
+    "duur": 0.225,
+    "plek": 195,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 7.2375,
+    "duur": 0.7,
+    "plek": 200,
+    "soort": "Word"
+   },
+   {
+    "tekst": "automatisch",
+    "start": 7.95,
+    "duur": 0.7375,
+    "plek": 205,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 8.7,
+    "duur": 0.2375,
+    "plek": 217,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 8.95,
+    "duur": 0.5375,
+    "plek": 221,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 9.5,
+    "duur": 0.1,
+    "plek": 227,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 5,
+  "bestand": "fenna-05.mp3",
+  "duur": 8.325,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">Een image: image tag. source is de bestandsnaam van je foto. alt beschrijft wat erop staat.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Een",
+    "start": 0.05,
+    "duur": 0.2125,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "image",
+    "start": 0.275,
+    "duur": 0.475,
+    "plek": 118,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 0.85,
+    "duur": 0.0,
+    "plek": 123,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "image",
+    "start": 0.8625,
+    "duur": 0.375,
+    "plek": 125,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tag",
+    "start": 1.25,
+    "duur": 0.5,
+    "plek": 131,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.7625,
+    "duur": 0.1,
+    "plek": 134,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "source",
+    "start": 2.6125,
+    "duur": 0.45,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 3.075,
+    "duur": 0.1875,
+    "plek": 143,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 3.275,
+    "duur": 0.0875,
+    "plek": 146,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bestandsnaam",
+    "start": 3.375,
+    "duur": 0.7375,
+    "plek": 149,
+    "soort": "Word"
+   },
+   {
+    "tekst": "van",
+    "start": 4.125,
+    "duur": 0.175,
+    "plek": 162,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 4.3125,
+    "duur": 0.0875,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": "foto",
+    "start": 4.4125,
+    "duur": 0.6375,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.0625,
+    "duur": 0.1,
+    "plek": 173,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "alt",
+    "start": 5.9125,
+    "duur": 0.175,
+    "plek": 175,
+    "soort": "Word"
+   },
+   {
+    "tekst": "beschrijft",
+    "start": 6.1,
+    "duur": 0.5,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 6.6125,
+    "duur": 0.15,
+    "plek": 190,
+    "soort": "Word"
+   },
+   {
+    "tekst": "erop",
+    "start": 6.775,
+    "duur": 0.2375,
+    "plek": 194,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 7.025,
+    "duur": 0.4875,
+    "plek": 199,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.525,
+    "duur": 0.1,
+    "plek": 204,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 6,
+  "bestand": "fenna-06.mp3",
+  "duur": 4.812,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">Met justify content bepaal je waar de lege ruimte in de rij komt.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Met",
+    "start": 0.05,
+    "duur": 0.2375,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "justify",
+    "start": 0.3,
+    "duur": 0.575,
+    "plek": 118,
+    "soort": "Word"
+   },
+   {
+    "tekst": "content",
+    "start": 0.8875,
+    "duur": 0.5875,
+    "plek": 126,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bepaal",
+    "start": 1.4875,
+    "duur": 0.4,
+    "plek": 134,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.9,
+    "duur": 0.1125,
+    "plek": 141,
+    "soort": "Word"
+   },
+   {
+    "tekst": "waar",
+    "start": 2.025,
+    "duur": 0.15,
+    "plek": 144,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.1875,
+    "duur": 0.0625,
+    "plek": 149,
+    "soort": "Word"
+   },
+   {
+    "tekst": "lege",
+    "start": 2.2625,
+    "duur": 0.35,
+    "plek": 152,
+    "soort": "Word"
+   },
+   {
+    "tekst": "ruimte",
+    "start": 2.625,
+    "duur": 0.45,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 3.0875,
+    "duur": 0.125,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 3.225,
+    "duur": 0.0625,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "rij",
+    "start": 3.3,
+    "duur": 0.225,
+    "plek": 170,
+    "soort": "Word"
+   },
+   {
+    "tekst": "komt",
+    "start": 3.5375,
+    "duur": 0.4625,
+    "plek": 174,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.0125,
+    "duur": 0.1,
+    "plek": 178,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 7,
+  "bestand": "fenna-07.mp3",
+  "duur": 6.35,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">De browser leest eerst de head. Zo weet hij meteen welke styling hij moet gebruiken.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "De",
+    "start": 0.05,
+    "duur": 0.125,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 0.1875,
+    "duur": 0.4875,
+    "plek": 117,
+    "soort": "Word"
+   },
+   {
+    "tekst": "leest",
+    "start": 0.6875,
+    "duur": 0.375,
+    "plek": 125,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerst",
+    "start": 1.075,
+    "duur": 0.2875,
+    "plek": 131,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.375,
+    "duur": 0.0625,
+    "plek": 137,
+    "soort": "Word"
+   },
+   {
+    "tekst": "head",
+    "start": 1.45,
+    "duur": 0.4,
+    "plek": 140,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.8625,
+    "duur": 0.1,
+    "plek": 144,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Zo",
+    "start": 2.7125,
+    "duur": 0.25,
+    "plek": 146,
+    "soort": "Word"
+   },
+   {
+    "tekst": "weet",
+    "start": 2.975,
+    "duur": 0.2125,
+    "plek": 149,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 3.2,
+    "duur": 0.125,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "meteen",
+    "start": 3.3375,
+    "duur": 0.4625,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "welke",
+    "start": 3.8125,
+    "duur": 0.2625,
+    "plek": 165,
+    "soort": "Word"
+   },
+   {
+    "tekst": "styling",
+    "start": 4.0875,
+    "duur": 0.4125,
+    "plek": 171,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 4.5125,
+    "duur": 0.1375,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "moet",
+    "start": 4.6625,
+    "duur": 0.175,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebruiken",
+    "start": 4.85,
+    "duur": 0.6875,
+    "plek": 188,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.55,
+    "duur": 0.1,
+    "plek": 197,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 8,
+  "bestand": "fenna-08.mp3",
+  "duur": 10.012,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">Wacht met add event listener tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wacht",
+    "start": 0.05,
+    "duur": 0.375,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.4375,
+    "duur": 0.2,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "add",
+    "start": 0.65,
+    "duur": 0.1625,
+    "plek": 124,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 0.825,
+    "duur": 0.3,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "listener",
+    "start": 1.1375,
+    "duur": 0.4125,
+    "plek": 134,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tot",
+    "start": 1.5625,
+    "duur": 0.15,
+    "plek": 143,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 1.725,
+    "duur": 0.0875,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "iets",
+    "start": 1.825,
+    "duur": 0.1625,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 2.0,
+    "duur": 0.525,
+    "plek": 155,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.625,
+    "duur": 0.125,
+    "plek": 162,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "meestal",
+    "start": 2.7625,
+    "duur": 0.4875,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 3.2625,
+    "duur": 0.1,
+    "plek": 172,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 3.375,
+    "duur": 0.425,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.8125,
+    "duur": 0.1,
+    "plek": 180,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Iets",
+    "start": 4.6625,
+    "duur": 0.2125,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 4.8875,
+    "duur": 0.1625,
+    "plek": 187,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 5.0625,
+    "duur": 0.5625,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 5.725,
+    "duur": 0.075,
+    "plek": 198,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "heet",
+    "start": 5.8,
+    "duur": 0.2375,
+    "plek": 200,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 6.05,
+    "duur": 0.1125,
+    "plek": 205,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 6.175,
+    "duur": 0.575,
+    "plek": 209,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.7625,
+    "duur": 0.1,
+    "plek": 214,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Een",
+    "start": 7.6125,
+    "duur": 0.15,
+    "plek": 216,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 7.775,
+    "duur": 0.3,
+    "plek": 220,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 8.0875,
+    "duur": 0.1375,
+    "plek": 225,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 8.2375,
+    "duur": 0.1,
+    "plek": 228,
+    "soort": "Word"
+   },
+   {
+    "tekst": "click",
+    "start": 8.35,
+    "duur": 0.2875,
+    "plek": 232,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 8.65,
+    "duur": 0.55,
+    "plek": 238,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 9.2125,
+    "duur": 0.1,
+    "plek": 243,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 9,
+  "bestand": "fenna-09.mp3",
+  "duur": 5.2,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">Toggle je een class dark op de body, dan kan je hele pagina donker worden.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Toggle",
+    "start": 0.05,
+    "duur": 0.3,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.3625,
+    "duur": 0.15,
+    "plek": 121,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.525,
+    "duur": 0.1125,
+    "plek": 124,
+    "soort": "Word"
+   },
+   {
+    "tekst": "class",
+    "start": 0.65,
+    "duur": 0.375,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "dark",
+    "start": 1.0375,
+    "duur": 0.275,
+    "plek": 134,
+    "soort": "Word"
+   },
+   {
+    "tekst": "op",
+    "start": 1.325,
+    "duur": 0.125,
+    "plek": 139,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.4625,
+    "duur": 0.075,
+    "plek": 142,
+    "soort": "Word"
+   },
+   {
+    "tekst": "body",
+    "start": 1.55,
+    "duur": 0.525,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.175,
+    "duur": 0.125,
+    "plek": 149,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "dan",
+    "start": 2.3,
+    "duur": 0.1625,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kan",
+    "start": 2.475,
+    "duur": 0.175,
+    "plek": 155,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.6625,
+    "duur": 0.075,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hele",
+    "start": 2.75,
+    "duur": 0.3375,
+    "plek": 162,
+    "soort": "Word"
+   },
+   {
+    "tekst": "pagina",
+    "start": 3.1,
+    "duur": 0.4625,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "donker",
+    "start": 3.575,
+    "duur": 0.3625,
+    "plek": 174,
+    "soort": "Word"
+   },
+   {
+    "tekst": "worden",
+    "start": 3.95,
+    "duur": 0.4375,
+    "plek": 181,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.4,
+    "duur": 0.1,
+    "plek": 187,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "fenna",
+  "stem": "nl-NL-FennaNeural",
+  "manier": "gewoon",
+  "zin": 10,
+  "bestand": "fenna-10.mp3",
+  "duur": 8.125,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-FennaNeural\">Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Pas",
+    "start": 0.05,
+    "duur": 0.2375,
+    "plek": 114,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bij",
+    "start": 0.3,
+    "duur": 0.1875,
+    "plek": 118,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.5,
+    "duur": 0.1125,
+    "plek": 122,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smal",
+    "start": 0.625,
+    "duur": 0.35,
+    "plek": 126,
+    "soort": "Word"
+   },
+   {
+    "tekst": "venster",
+    "start": 0.9875,
+    "duur": 0.475,
+    "plek": 131,
+    "soort": "Word"
+   },
+   {
+    "tekst": "zie",
+    "start": 1.475,
+    "duur": 0.15,
+    "plek": 139,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.6375,
+    "duur": 0.1,
+    "plek": 143,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wrap",
+    "start": 1.75,
+    "duur": 0.2875,
+    "plek": 146,
+    "soort": "Word"
+   },
+   {
+    "tekst": "aan",
+    "start": 2.05,
+    "duur": 0.1,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "het",
+    "start": 2.1625,
+    "duur": 0.075,
+    "plek": 155,
+    "soort": "Word"
+   },
+   {
+    "tekst": "werk",
+    "start": 2.25,
+    "duur": 0.45,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.7125,
+    "duur": 0.1,
+    "plek": 163,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Sleep",
+    "start": 3.5625,
+    "duur": 0.3875,
+    "plek": 165,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 3.9625,
+    "duur": 0.075,
+    "plek": 171,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browservenster",
+    "start": 4.05,
+    "duur": 0.8125,
+    "plek": 174,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smaller",
+    "start": 4.875,
+    "duur": 0.525,
+    "plek": 189,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 5.4125,
+    "duur": 0.1375,
+    "plek": 197,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kijk",
+    "start": 5.5625,
+    "duur": 0.3125,
+    "plek": 200,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hoe",
+    "start": 5.8875,
+    "duur": 0.1125,
+    "plek": 205,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 6.0125,
+    "duur": 0.1,
+    "plek": 209,
+    "soort": "Word"
+   },
+   {
+    "tekst": "cards",
+    "start": 6.125,
+    "duur": 0.3125,
+    "plek": 212,
+    "soort": "Word"
+   },
+   {
+    "tekst": "doorschuiven",
+    "start": 6.45,
+    "duur": 0.8625,
+    "plek": 218,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.325,
+    "duur": 0.1,
+    "plek": 230,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 1,
+  "bestand": "colette-01.mp3",
+  "duur": 4.075,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">Wat je als laatste opent, sluit je als eerste.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wat",
+    "start": 0.05,
+    "duur": 0.2375,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.3,
+    "duur": 0.1125,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 0.425,
+    "duur": 0.2625,
+    "plek": 123,
+    "soort": "Word"
+   },
+   {
+    "tekst": "laatste",
+    "start": 0.7,
+    "duur": 0.4875,
+    "plek": 127,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 1.2125,
+    "duur": 0.475,
+    "plek": 135,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.85,
+    "duur": 0.025,
+    "plek": 140,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "sluit",
+    "start": 1.9875,
+    "duur": 0.4125,
+    "plek": 142,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.4,
+    "duur": 0.0875,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 2.4875,
+    "duur": 0.1875,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 2.6875,
+    "duur": 0.4625,
+    "plek": 155,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.175,
+    "duur": 0.05,
+    "plek": 161,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 2,
+  "bestand": "colette-02.mp3",
+  "duur": 7.587,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">Het element met display flex is de container. Wat er direct in staat, zijn de items.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Het",
+    "start": 0.05,
+    "duur": 0.1625,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "element",
+    "start": 0.25,
+    "duur": 0.5625,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.8625,
+    "duur": 0.1875,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "display",
+    "start": 1.05,
+    "duur": 0.525,
+    "plek": 132,
+    "soort": "Word"
+   },
+   {
+    "tekst": "flex",
+    "start": 1.5875,
+    "duur": 0.475,
+    "plek": 140,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 2.125,
+    "duur": 0.1,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.2875,
+    "duur": 0.0875,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "container",
+    "start": 2.3875,
+    "duur": 0.7,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.1,
+    "duur": 0.0625,
+    "plek": 160,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Wat",
+    "start": 4.0375,
+    "duur": 0.225,
+    "plek": 162,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 4.2875,
+    "duur": 0.1125,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": "direct",
+    "start": 4.4,
+    "duur": 0.45,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 4.8875,
+    "duur": 0.1375,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 5.025,
+    "duur": 0.4375,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 5.575,
+    "duur": 0.0125,
+    "plek": 184,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "zijn",
+    "start": 5.7,
+    "duur": 0.275,
+    "plek": 186,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 5.975,
+    "duur": 0.0625,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "items",
+    "start": 6.0375,
+    "duur": 0.675,
+    "plek": 194,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.725,
+    "duur": 0.025,
+    "plek": 199,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 3,
+  "bestand": "colette-03.mp3",
+  "duur": 5.537,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">Geef header en footer in style punt CSS een achtergrondkleur en padding.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Geef",
+    "start": 0.05,
+    "duur": 0.35,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "header",
+    "start": 0.4125,
+    "duur": 0.275,
+    "plek": 121,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 0.775,
+    "duur": 0.1,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "footer",
+    "start": 0.875,
+    "duur": 0.35,
+    "plek": 131,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 1.2875,
+    "duur": 0.125,
+    "plek": 138,
+    "soort": "Word"
+   },
+   {
+    "tekst": "style",
+    "start": 1.4125,
+    "duur": 0.4375,
+    "plek": 141,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 1.8625,
+    "duur": 0.2625,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "CSS",
+    "start": 2.1375,
+    "duur": 0.6625,
+    "plek": 152,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 2.9125,
+    "duur": 0.1,
+    "plek": 156,
+    "soort": "Word"
+   },
+   {
+    "tekst": "achtergrondkleur",
+    "start": 3.1,
+    "duur": 0.9125,
+    "plek": 160,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 4.1625,
+    "duur": 0.0875,
+    "plek": 177,
+    "soort": "Word"
+   },
+   {
+    "tekst": "padding",
+    "start": 4.2625,
+    "duur": 0.4,
+    "plek": 180,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.6875,
+    "duur": 0.025,
+    "plek": 187,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 4,
+  "bestand": "colette-04.mp3",
+  "duur": 10.525,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">index punt HTML is je homepage. Die naam is geen toeval: een browser opent index punt HTML automatisch als eerste.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "index",
+    "start": 0.05,
+    "duur": 0.525,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 0.6,
+    "duur": 0.2625,
+    "plek": 122,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 0.8625,
+    "duur": 0.8,
+    "plek": 127,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.775,
+    "duur": 0.125,
+    "plek": 132,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.9375,
+    "duur": 0.1,
+    "plek": 135,
+    "soort": "Word"
+   },
+   {
+    "tekst": "homepage",
+    "start": 2.0375,
+    "duur": 0.7625,
+    "plek": 138,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.8125,
+    "duur": 0.025,
+    "plek": 146,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Die",
+    "start": 3.7125,
+    "duur": 0.15,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "naam",
+    "start": 3.9,
+    "duur": 0.375,
+    "plek": 152,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 4.3,
+    "duur": 0.175,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "geen",
+    "start": 4.475,
+    "duur": 0.225,
+    "plek": 160,
+    "soort": "Word"
+   },
+   {
+    "tekst": "toeval",
+    "start": 4.7,
+    "duur": 0.5625,
+    "plek": 165,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 5.3125,
+    "duur": 0.0125,
+    "plek": 171,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "een",
+    "start": 5.5375,
+    "duur": 0.1,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 5.7,
+    "duur": 0.4375,
+    "plek": 177,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 6.25,
+    "duur": 0.375,
+    "plek": 185,
+    "soort": "Word"
+   },
+   {
+    "tekst": "index",
+    "start": 6.675,
+    "duur": 0.4375,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 7.15,
+    "duur": 0.2125,
+    "plek": 197,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 7.375,
+    "duur": 0.675,
+    "plek": 202,
+    "soort": "Word"
+   },
+   {
+    "tekst": "automatisch",
+    "start": 8.1,
+    "duur": 0.8,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 9.0,
+    "duur": 0.125,
+    "plek": 219,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 9.1375,
+    "duur": 0.475,
+    "plek": 223,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 9.6375,
+    "duur": 0.05,
+    "plek": 229,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 5,
+  "bestand": "colette-05.mp3",
+  "duur": 9.225,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">Een image: image tag. source is de bestandsnaam van je foto. alt beschrijft wat erop staat.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Een",
+    "start": 0.05,
+    "duur": 0.125,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "image",
+    "start": 0.225,
+    "duur": 0.6,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 0.85,
+    "duur": 0.0375,
+    "plek": 125,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "image",
+    "start": 1.0875,
+    "duur": 0.5125,
+    "plek": 127,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tag",
+    "start": 1.6125,
+    "duur": 0.2875,
+    "plek": 133,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.9375,
+    "duur": 0.0625,
+    "plek": 136,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "source",
+    "start": 2.9,
+    "duur": 0.5125,
+    "plek": 138,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 3.475,
+    "duur": 0.125,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 3.675,
+    "duur": 0.0875,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bestandsnaam",
+    "start": 3.7875,
+    "duur": 0.8125,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "van",
+    "start": 4.6,
+    "duur": 0.175,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 4.775,
+    "duur": 0.0875,
+    "plek": 168,
+    "soort": "Word"
+   },
+   {
+    "tekst": "foto",
+    "start": 4.8625,
+    "duur": 0.55,
+    "plek": 171,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.4375,
+    "duur": 0.05,
+    "plek": 175,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "alt",
+    "start": 6.3875,
+    "duur": 0.225,
+    "plek": 177,
+    "soort": "Word"
+   },
+   {
+    "tekst": "beschrijft",
+    "start": 6.6375,
+    "duur": 0.625,
+    "plek": 181,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 7.3,
+    "duur": 0.1875,
+    "plek": 192,
+    "soort": "Word"
+   },
+   {
+    "tekst": "erop",
+    "start": 7.5,
+    "duur": 0.325,
+    "plek": 196,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 7.825,
+    "duur": 0.4125,
+    "plek": 201,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 8.325,
+    "duur": 0.05,
+    "plek": 206,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 6,
+  "bestand": "colette-06.mp3",
+  "duur": 4.975,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">Met justify content bepaal je waar de lege ruimte in de rij komt.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Met",
+    "start": 0.05,
+    "duur": 0.2125,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "justify",
+    "start": 0.275,
+    "duur": 0.7375,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "content",
+    "start": 1.0375,
+    "duur": 0.525,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bepaal",
+    "start": 1.6,
+    "duur": 0.475,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.075,
+    "duur": 0.075,
+    "plek": 143,
+    "soort": "Word"
+   },
+   {
+    "tekst": "waar",
+    "start": 2.15,
+    "duur": 0.1875,
+    "plek": 146,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.35,
+    "duur": 0.0875,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "lege",
+    "start": 2.4375,
+    "duur": 0.3375,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "ruimte",
+    "start": 2.775,
+    "duur": 0.475,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 3.2625,
+    "duur": 0.15,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 3.425,
+    "duur": 0.0375,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": "rij",
+    "start": 3.4625,
+    "duur": 0.2,
+    "plek": 172,
+    "soort": "Word"
+   },
+   {
+    "tekst": "komt",
+    "start": 3.6625,
+    "duur": 0.3375,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.1375,
+    "duur": 0.0125,
+    "plek": 180,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 7,
+  "bestand": "colette-07.mp3",
+  "duur": 7.187,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">De browser leest eerst de head. Zo weet hij meteen welke styling hij moet gebruiken.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "De",
+    "start": 0.05,
+    "duur": 0.075,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 0.1875,
+    "duur": 0.6125,
+    "plek": 119,
+    "soort": "Word"
+   },
+   {
+    "tekst": "leest",
+    "start": 0.9,
+    "duur": 0.3875,
+    "plek": 127,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerst",
+    "start": 1.4,
+    "duur": 0.3625,
+    "plek": 133,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.775,
+    "duur": 0.0875,
+    "plek": 139,
+    "soort": "Word"
+   },
+   {
+    "tekst": "head",
+    "start": 1.8625,
+    "duur": 0.2125,
+    "plek": 142,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.1875,
+    "duur": 0.05,
+    "plek": 146,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Zo",
+    "start": 3.125,
+    "duur": 0.275,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "weet",
+    "start": 3.425,
+    "duur": 0.25,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 3.675,
+    "duur": 0.1625,
+    "plek": 156,
+    "soort": "Word"
+   },
+   {
+    "tekst": "meteen",
+    "start": 3.85,
+    "duur": 0.5,
+    "plek": 160,
+    "soort": "Word"
+   },
+   {
+    "tekst": "welke",
+    "start": 4.375,
+    "duur": 0.35,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "styling",
+    "start": 4.725,
+    "duur": 0.5375,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 5.2625,
+    "duur": 0.15,
+    "plek": 181,
+    "soort": "Word"
+   },
+   {
+    "tekst": "moet",
+    "start": 5.4375,
+    "duur": 0.2,
+    "plek": 185,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebruiken",
+    "start": 5.6375,
+    "duur": 0.6125,
+    "plek": 190,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.3625,
+    "duur": 0.0125,
+    "plek": 199,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 8,
+  "bestand": "colette-08.mp3",
+  "duur": 10.862,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">Wacht met add event listener tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wacht",
+    "start": 0.05,
+    "duur": 0.3875,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.45,
+    "duur": 0.175,
+    "plek": 122,
+    "soort": "Word"
+   },
+   {
+    "tekst": "add",
+    "start": 0.65,
+    "duur": 0.125,
+    "plek": 126,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 0.8,
+    "duur": 0.4,
+    "plek": 130,
+    "soort": "Word"
+   },
+   {
+    "tekst": "listener",
+    "start": 1.25,
+    "duur": 0.625,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tot",
+    "start": 1.9,
+    "duur": 0.175,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 2.1,
+    "duur": 0.0625,
+    "plek": 149,
+    "soort": "Word"
+   },
+   {
+    "tekst": "iets",
+    "start": 2.2,
+    "duur": 0.2375,
+    "plek": 152,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 2.4375,
+    "duur": 0.375,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.9625,
+    "duur": 0.0125,
+    "plek": 164,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "meestal",
+    "start": 3.175,
+    "duur": 0.55,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 3.725,
+    "duur": 0.075,
+    "plek": 174,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 3.8,
+    "duur": 0.3375,
+    "plek": 178,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.2,
+    "duur": 0.0875,
+    "plek": 182,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Iets",
+    "start": 5.15,
+    "duur": 0.2375,
+    "plek": 184,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 5.4,
+    "duur": 0.1625,
+    "plek": 189,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 5.5625,
+    "duur": 0.45,
+    "plek": 193,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 6.1125,
+    "duur": 0.0375,
+    "plek": 200,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "heet",
+    "start": 6.2625,
+    "duur": 0.2375,
+    "plek": 202,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 6.5125,
+    "duur": 0.125,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 6.6375,
+    "duur": 0.4375,
+    "plek": 211,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.1875,
+    "duur": 0.05,
+    "plek": 216,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Een",
+    "start": 8.1375,
+    "duur": 0.1125,
+    "plek": 218,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 8.3125,
+    "duur": 0.35,
+    "plek": 222,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 8.775,
+    "duur": 0.175,
+    "plek": 227,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 8.9625,
+    "duur": 0.0875,
+    "plek": 230,
+    "soort": "Word"
+   },
+   {
+    "tekst": "click",
+    "start": 9.0625,
+    "duur": 0.3,
+    "plek": 234,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 9.4,
+    "duur": 0.45,
+    "plek": 240,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 9.975,
+    "duur": 0.05,
+    "plek": 245,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 9,
+  "bestand": "colette-09.mp3",
+  "duur": 5.275,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">Toggle je een class dark op de body, dan kan je hele pagina donker worden.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Toggle",
+    "start": 0.05,
+    "duur": 0.3625,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.4125,
+    "duur": 0.1125,
+    "plek": 123,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.525,
+    "duur": 0.1,
+    "plek": 126,
+    "soort": "Word"
+   },
+   {
+    "tekst": "class",
+    "start": 0.6375,
+    "duur": 0.4375,
+    "plek": 130,
+    "soort": "Word"
+   },
+   {
+    "tekst": "dark",
+    "start": 1.075,
+    "duur": 0.3125,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": "op",
+    "start": 1.4,
+    "duur": 0.1375,
+    "plek": 141,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.55,
+    "duur": 0.075,
+    "plek": 144,
+    "soort": "Word"
+   },
+   {
+    "tekst": "body",
+    "start": 1.625,
+    "duur": 0.3625,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.0375,
+    "duur": 0.0375,
+    "plek": 151,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "dan",
+    "start": 2.3,
+    "duur": 0.15,
+    "plek": 153,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kan",
+    "start": 2.5125,
+    "duur": 0.175,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.6875,
+    "duur": 0.0625,
+    "plek": 161,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hele",
+    "start": 2.75,
+    "duur": 0.3875,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "pagina",
+    "start": 3.1375,
+    "duur": 0.5375,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": "donker",
+    "start": 3.6875,
+    "duur": 0.325,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "worden",
+    "start": 4.0125,
+    "duur": 0.35,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.4125,
+    "duur": 0.05,
+    "plek": 189,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "colette",
+  "stem": "nl-NL-ColetteNeural",
+  "manier": "gewoon",
+  "zin": 10,
+  "bestand": "colette-10.mp3",
+  "duur": 8.737,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-ColetteNeural\">Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Pas",
+    "start": 0.05,
+    "duur": 0.225,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bij",
+    "start": 0.2875,
+    "duur": 0.2125,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.5375,
+    "duur": 0.075,
+    "plek": 124,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smal",
+    "start": 0.6125,
+    "duur": 0.3625,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "venster",
+    "start": 0.975,
+    "duur": 0.475,
+    "plek": 133,
+    "soort": "Word"
+   },
+   {
+    "tekst": "zie",
+    "start": 1.5,
+    "duur": 0.175,
+    "plek": 141,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.675,
+    "duur": 0.1,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wrap",
+    "start": 1.775,
+    "duur": 0.2875,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "aan",
+    "start": 2.1375,
+    "duur": 0.175,
+    "plek": 153,
+    "soort": "Word"
+   },
+   {
+    "tekst": "het",
+    "start": 2.3125,
+    "duur": 0.075,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "werk",
+    "start": 2.3875,
+    "duur": 0.3375,
+    "plek": 161,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.7875,
+    "duur": 0.125,
+    "plek": 165,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Sleep",
+    "start": 3.75,
+    "duur": 0.425,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 4.1875,
+    "duur": 0.1375,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browservenster",
+    "start": 4.3375,
+    "duur": 0.9125,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smaller",
+    "start": 5.25,
+    "duur": 0.4625,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 5.825,
+    "duur": 0.1,
+    "plek": 199,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kijk",
+    "start": 5.95,
+    "duur": 0.35,
+    "plek": 202,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hoe",
+    "start": 6.4125,
+    "duur": 0.1375,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 6.575,
+    "duur": 0.0875,
+    "plek": 211,
+    "soort": "Word"
+   },
+   {
+    "tekst": "cards",
+    "start": 6.6875,
+    "duur": 0.3875,
+    "plek": 214,
+    "soort": "Word"
+   },
+   {
+    "tekst": "doorschuiven",
+    "start": 7.0875,
+    "duur": 0.725,
+    "plek": 220,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.8875,
+    "duur": 0.0375,
+    "plek": 232,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 1,
+  "bestand": "maarten-01.mp3",
+  "duur": 3.812,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">Wat je als laatste opent, sluit je als eerste.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wat",
+    "start": 0.05,
+    "duur": 0.25,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.3,
+    "duur": 0.0625,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 0.3625,
+    "duur": 0.1875,
+    "plek": 123,
+    "soort": "Word"
+   },
+   {
+    "tekst": "laatste",
+    "start": 0.55,
+    "duur": 0.4625,
+    "plek": 127,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 1.0125,
+    "duur": 0.45,
+    "plek": 135,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.6,
+    "duur": 0.1875,
+    "plek": 140,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "sluit",
+    "start": 1.7875,
+    "duur": 0.4,
+    "plek": 142,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.1875,
+    "duur": 0.0875,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 2.275,
+    "duur": 0.2625,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 2.5375,
+    "duur": 0.4875,
+    "plek": 155,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.025,
+    "duur": 0.0875,
+    "plek": 161,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 2,
+  "bestand": "maarten-02.mp3",
+  "duur": 6.837,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">Het element met display flex is de container. Wat er direct in staat, zijn de items.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Het",
+    "start": 0.05,
+    "duur": 0.2625,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "element",
+    "start": 0.3125,
+    "duur": 0.4,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.7125,
+    "duur": 0.15,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "display",
+    "start": 0.8625,
+    "duur": 0.4,
+    "plek": 132,
+    "soort": "Word"
+   },
+   {
+    "tekst": "flex",
+    "start": 1.2625,
+    "duur": 0.55,
+    "plek": 140,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.8125,
+    "duur": 0.125,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.9375,
+    "duur": 0.075,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "container",
+    "start": 2.0125,
+    "duur": 0.65,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.6625,
+    "duur": 0.0875,
+    "plek": 160,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Wat",
+    "start": 3.5,
+    "duur": 0.275,
+    "plek": 162,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 3.775,
+    "duur": 0.0875,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": "direct",
+    "start": 3.8625,
+    "duur": 0.3875,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 4.25,
+    "duur": 0.1,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 4.35,
+    "duur": 0.475,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 4.9625,
+    "duur": 0.125,
+    "plek": 184,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "zijn",
+    "start": 5.0875,
+    "duur": 0.225,
+    "plek": 186,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 5.3125,
+    "duur": 0.1125,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "items",
+    "start": 5.425,
+    "duur": 0.625,
+    "plek": 194,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.05,
+    "duur": 0.0875,
+    "plek": 199,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 3,
+  "bestand": "maarten-03.mp3",
+  "duur": 4.912,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">Geef header en footer in style punt CSS een achtergrondkleur en padding.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Geef",
+    "start": 0.05,
+    "duur": 0.375,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "header",
+    "start": 0.425,
+    "duur": 0.2375,
+    "plek": 121,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 0.6625,
+    "duur": 0.1125,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "footer",
+    "start": 0.775,
+    "duur": 0.2875,
+    "plek": 131,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 1.0625,
+    "duur": 0.1125,
+    "plek": 138,
+    "soort": "Word"
+   },
+   {
+    "tekst": "style",
+    "start": 1.175,
+    "duur": 0.4125,
+    "plek": 141,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 1.5875,
+    "duur": 0.225,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "CSS",
+    "start": 1.8125,
+    "duur": 0.6125,
+    "plek": 152,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 2.425,
+    "duur": 0.1875,
+    "plek": 156,
+    "soort": "Word"
+   },
+   {
+    "tekst": "achtergrondkleur",
+    "start": 2.6125,
+    "duur": 0.9125,
+    "plek": 160,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 3.525,
+    "duur": 0.175,
+    "plek": 177,
+    "soort": "Word"
+   },
+   {
+    "tekst": "padding",
+    "start": 3.7,
+    "duur": 0.425,
+    "plek": 180,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.125,
+    "duur": 0.0875,
+    "plek": 187,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 4,
+  "bestand": "maarten-04.mp3",
+  "duur": 9.612,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">index punt HTML is je homepage. Die naam is geen toeval: een browser opent index punt HTML automatisch als eerste.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "index",
+    "start": 0.05,
+    "duur": 0.5125,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 0.5625,
+    "duur": 0.2125,
+    "plek": 122,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 0.775,
+    "duur": 0.85,
+    "plek": 127,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.625,
+    "duur": 0.175,
+    "plek": 132,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.8,
+    "duur": 0.0875,
+    "plek": 135,
+    "soort": "Word"
+   },
+   {
+    "tekst": "homepage",
+    "start": 1.8875,
+    "duur": 0.75,
+    "plek": 138,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.6375,
+    "duur": 0.0875,
+    "plek": 146,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Die",
+    "start": 3.475,
+    "duur": 0.175,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "naam",
+    "start": 3.65,
+    "duur": 0.275,
+    "plek": 152,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 3.925,
+    "duur": 0.1875,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "geen",
+    "start": 4.1125,
+    "duur": 0.25,
+    "plek": 160,
+    "soort": "Word"
+   },
+   {
+    "tekst": "toeval",
+    "start": 4.3625,
+    "duur": 0.425,
+    "plek": 165,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 4.925,
+    "duur": 0.15,
+    "plek": 171,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "een",
+    "start": 5.075,
+    "duur": 0.075,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 5.15,
+    "duur": 0.4125,
+    "plek": 177,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 5.5625,
+    "duur": 0.3375,
+    "plek": 185,
+    "soort": "Word"
+   },
+   {
+    "tekst": "index",
+    "start": 5.9,
+    "duur": 0.4625,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 6.3625,
+    "duur": 0.2,
+    "plek": 197,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 6.5625,
+    "duur": 0.6875,
+    "plek": 202,
+    "soort": "Word"
+   },
+   {
+    "tekst": "automatisch",
+    "start": 7.25,
+    "duur": 0.7875,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 8.0375,
+    "duur": 0.2875,
+    "plek": 219,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 8.325,
+    "duur": 0.5,
+    "plek": 223,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 8.825,
+    "duur": 0.0875,
+    "plek": 229,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 5,
+  "bestand": "maarten-05.mp3",
+  "duur": 8.937,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">Een image: image tag. source is de bestandsnaam van je foto. alt beschrijft wat erop staat.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Een",
+    "start": 0.05,
+    "duur": 0.25,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "image",
+    "start": 0.3,
+    "duur": 0.625,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 1.0625,
+    "duur": 0.2,
+    "plek": 125,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "image",
+    "start": 1.2625,
+    "duur": 0.55,
+    "plek": 127,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tag",
+    "start": 1.8125,
+    "duur": 0.4,
+    "plek": 133,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.2125,
+    "duur": 0.0875,
+    "plek": 136,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "source",
+    "start": 3.05,
+    "duur": 0.5875,
+    "plek": 138,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 3.6375,
+    "duur": 0.15,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 3.7875,
+    "duur": 0.075,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bestandsnaam",
+    "start": 3.8625,
+    "duur": 0.725,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "van",
+    "start": 4.5875,
+    "duur": 0.2125,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 4.8,
+    "duur": 0.1,
+    "plek": 168,
+    "soort": "Word"
+   },
+   {
+    "tekst": "foto",
+    "start": 4.9,
+    "duur": 0.625,
+    "plek": 171,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.5375,
+    "duur": 0.1,
+    "plek": 175,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "alt",
+    "start": 6.3875,
+    "duur": 0.2625,
+    "plek": 177,
+    "soort": "Word"
+   },
+   {
+    "tekst": "beschrijft",
+    "start": 6.65,
+    "duur": 0.5875,
+    "plek": 181,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 7.2375,
+    "duur": 0.175,
+    "plek": 192,
+    "soort": "Word"
+   },
+   {
+    "tekst": "erop",
+    "start": 7.4125,
+    "duur": 0.2,
+    "plek": 196,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 7.6125,
+    "duur": 0.5375,
+    "plek": 201,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 8.15,
+    "duur": 0.0875,
+    "plek": 206,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 6,
+  "bestand": "maarten-06.mp3",
+  "duur": 4.387,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">Met justify content bepaal je waar de lege ruimte in de rij komt.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Met",
+    "start": 0.05,
+    "duur": 0.25,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "justify",
+    "start": 0.3,
+    "duur": 0.525,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "content",
+    "start": 0.825,
+    "duur": 0.5875,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bepaal",
+    "start": 1.4125,
+    "duur": 0.3875,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.8,
+    "duur": 0.075,
+    "plek": 143,
+    "soort": "Word"
+   },
+   {
+    "tekst": "waar",
+    "start": 1.875,
+    "duur": 0.1125,
+    "plek": 146,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.9875,
+    "duur": 0.1125,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "lege",
+    "start": 2.1,
+    "duur": 0.35,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "ruimte",
+    "start": 2.45,
+    "duur": 0.3375,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 2.7875,
+    "duur": 0.0875,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.875,
+    "duur": 0.075,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": "rij",
+    "start": 2.95,
+    "duur": 0.1625,
+    "plek": 172,
+    "soort": "Word"
+   },
+   {
+    "tekst": "komt",
+    "start": 3.1125,
+    "duur": 0.4875,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.6,
+    "duur": 0.0875,
+    "plek": 180,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 7,
+  "bestand": "maarten-07.mp3",
+  "duur": 6.412,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">De browser leest eerst de head. Zo weet hij meteen welke styling hij moet gebruiken.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "De",
+    "start": 0.05,
+    "duur": 0.1625,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 0.2125,
+    "duur": 0.4625,
+    "plek": 119,
+    "soort": "Word"
+   },
+   {
+    "tekst": "leest",
+    "start": 0.675,
+    "duur": 0.45,
+    "plek": 127,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerst",
+    "start": 1.125,
+    "duur": 0.3,
+    "plek": 133,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.425,
+    "duur": 0.075,
+    "plek": 139,
+    "soort": "Word"
+   },
+   {
+    "tekst": "head",
+    "start": 1.5,
+    "duur": 0.4,
+    "plek": 142,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.9,
+    "duur": 0.0875,
+    "plek": 146,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Zo",
+    "start": 2.7375,
+    "duur": 0.3375,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "weet",
+    "start": 3.075,
+    "duur": 0.2,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 3.275,
+    "duur": 0.125,
+    "plek": 156,
+    "soort": "Word"
+   },
+   {
+    "tekst": "meteen",
+    "start": 3.4,
+    "duur": 0.525,
+    "plek": 160,
+    "soort": "Word"
+   },
+   {
+    "tekst": "welke",
+    "start": 3.925,
+    "duur": 0.4,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "styling",
+    "start": 4.325,
+    "duur": 0.4,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 4.725,
+    "duur": 0.0875,
+    "plek": 181,
+    "soort": "Word"
+   },
+   {
+    "tekst": "moet",
+    "start": 4.8125,
+    "duur": 0.1875,
+    "plek": 185,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebruiken",
+    "start": 5.0,
+    "duur": 0.625,
+    "plek": 190,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.625,
+    "duur": 0.0875,
+    "plek": 199,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 8,
+  "bestand": "maarten-08.mp3",
+  "duur": 10.375,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">Wacht met add event listener tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wacht",
+    "start": 0.05,
+    "duur": 0.4125,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.4625,
+    "duur": 0.1375,
+    "plek": 122,
+    "soort": "Word"
+   },
+   {
+    "tekst": "add",
+    "start": 0.6,
+    "duur": 0.15,
+    "plek": 126,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 0.75,
+    "duur": 0.4375,
+    "plek": 130,
+    "soort": "Word"
+   },
+   {
+    "tekst": "listener",
+    "start": 1.1875,
+    "duur": 0.6875,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tot",
+    "start": 1.875,
+    "duur": 0.175,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 2.05,
+    "duur": 0.05,
+    "plek": 149,
+    "soort": "Word"
+   },
+   {
+    "tekst": "iets",
+    "start": 2.1,
+    "duur": 0.15,
+    "plek": 152,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 2.25,
+    "duur": 0.45,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.8375,
+    "duur": 0.15,
+    "plek": 164,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "meestal",
+    "start": 2.9875,
+    "duur": 0.45,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 3.4375,
+    "duur": 0.075,
+    "plek": 174,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 3.5125,
+    "duur": 0.4375,
+    "plek": 178,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.95,
+    "duur": 0.0875,
+    "plek": 182,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Iets",
+    "start": 4.7875,
+    "duur": 0.25,
+    "plek": 184,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 5.0375,
+    "duur": 0.1625,
+    "plek": 189,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 5.2,
+    "duur": 0.525,
+    "plek": 193,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 5.8625,
+    "duur": 0.225,
+    "plek": 200,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "heet",
+    "start": 6.0875,
+    "duur": 0.275,
+    "plek": 202,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 6.3625,
+    "duur": 0.125,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 6.4875,
+    "duur": 0.6,
+    "plek": 211,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.0875,
+    "duur": 0.0875,
+    "plek": 216,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Een",
+    "start": 7.925,
+    "duur": 0.2,
+    "plek": 218,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 8.125,
+    "duur": 0.3875,
+    "plek": 222,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 8.5125,
+    "duur": 0.1625,
+    "plek": 227,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 8.675,
+    "duur": 0.1,
+    "plek": 230,
+    "soort": "Word"
+   },
+   {
+    "tekst": "click",
+    "start": 8.775,
+    "duur": 0.275,
+    "plek": 234,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 9.05,
+    "duur": 0.5375,
+    "plek": 240,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 9.5875,
+    "duur": 0.0875,
+    "plek": 245,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 9,
+  "bestand": "maarten-09.mp3",
+  "duur": 4.625,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">Toggle je een class dark op de body, dan kan je hele pagina donker worden.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Toggle",
+    "start": 0.05,
+    "duur": 0.3125,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.3625,
+    "duur": 0.1125,
+    "plek": 123,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.475,
+    "duur": 0.0875,
+    "plek": 126,
+    "soort": "Word"
+   },
+   {
+    "tekst": "class",
+    "start": 0.5625,
+    "duur": 0.325,
+    "plek": 130,
+    "soort": "Word"
+   },
+   {
+    "tekst": "dark",
+    "start": 0.8875,
+    "duur": 0.2875,
+    "plek": 136,
+    "soort": "Word"
+   },
+   {
+    "tekst": "op",
+    "start": 1.175,
+    "duur": 0.0875,
+    "plek": 141,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.2625,
+    "duur": 0.0875,
+    "plek": 144,
+    "soort": "Word"
+   },
+   {
+    "tekst": "body",
+    "start": 1.35,
+    "duur": 0.375,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.8625,
+    "duur": 0.1375,
+    "plek": 151,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "dan",
+    "start": 2.0,
+    "duur": 0.125,
+    "plek": 153,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kan",
+    "start": 2.125,
+    "duur": 0.1375,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.2625,
+    "duur": 0.1,
+    "plek": 161,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hele",
+    "start": 2.3625,
+    "duur": 0.35,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "pagina",
+    "start": 2.7125,
+    "duur": 0.425,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": "donker",
+    "start": 3.1375,
+    "duur": 0.3125,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "worden",
+    "start": 3.45,
+    "duur": 0.3875,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.8375,
+    "duur": 0.0875,
+    "plek": 189,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "maarten",
+  "stem": "nl-NL-MaartenNeural",
+  "manier": "gewoon",
+  "zin": 10,
+  "bestand": "maarten-10.mp3",
+  "duur": 7.625,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-MaartenNeural\">Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Pas",
+    "start": 0.05,
+    "duur": 0.25,
+    "plek": 116,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bij",
+    "start": 0.3,
+    "duur": 0.1625,
+    "plek": 120,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.4625,
+    "duur": 0.0625,
+    "plek": 124,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smal",
+    "start": 0.525,
+    "duur": 0.3125,
+    "plek": 128,
+    "soort": "Word"
+   },
+   {
+    "tekst": "venster",
+    "start": 0.8375,
+    "duur": 0.5125,
+    "plek": 133,
+    "soort": "Word"
+   },
+   {
+    "tekst": "zie",
+    "start": 1.35,
+    "duur": 0.225,
+    "plek": 141,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.575,
+    "duur": 0.15,
+    "plek": 145,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wrap",
+    "start": 1.725,
+    "duur": 0.275,
+    "plek": 148,
+    "soort": "Word"
+   },
+   {
+    "tekst": "aan",
+    "start": 2.0,
+    "duur": 0.075,
+    "plek": 153,
+    "soort": "Word"
+   },
+   {
+    "tekst": "het",
+    "start": 2.075,
+    "duur": 0.0875,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "werk",
+    "start": 2.1625,
+    "duur": 0.425,
+    "plek": 161,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.5875,
+    "duur": 0.0875,
+    "plek": 165,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Sleep",
+    "start": 3.425,
+    "duur": 0.3625,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 3.7875,
+    "duur": 0.0875,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browservenster",
+    "start": 3.875,
+    "duur": 0.7,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smaller",
+    "start": 4.575,
+    "duur": 0.4625,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 5.0375,
+    "duur": 0.1625,
+    "plek": 199,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kijk",
+    "start": 5.2,
+    "duur": 0.3375,
+    "plek": 202,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hoe",
+    "start": 5.5375,
+    "duur": 0.1,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 5.6375,
+    "duur": 0.0875,
+    "plek": 211,
+    "soort": "Word"
+   },
+   {
+    "tekst": "cards",
+    "start": 5.725,
+    "duur": 0.3125,
+    "plek": 214,
+    "soort": "Word"
+   },
+   {
+    "tekst": "doorschuiven",
+    "start": 6.0375,
+    "duur": 0.8,
+    "plek": 220,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.8375,
+    "duur": 0.0875,
+    "plek": 232,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 1,
+  "bestand": "ava-01.mp3",
+  "duur": 3.287,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Wat je als laatste opent, sluit je als eerste.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wat",
+    "start": 0.075,
+    "duur": 0.1375,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.225,
+    "duur": 0.0625,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 0.3,
+    "duur": 0.1875,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "laatste",
+    "start": 0.5,
+    "duur": 0.45,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 0.9625,
+    "duur": 0.4125,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.475,
+    "duur": 0.3,
+    "plek": 171,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "sluit",
+    "start": 1.775,
+    "duur": 0.3125,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.0875,
+    "duur": 0.0875,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 2.1875,
+    "duur": 0.25,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 2.45,
+    "duur": 0.525,
+    "plek": 186,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.9875,
+    "duur": 0.1,
+    "plek": 192,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 2,
+  "bestand": "ava-02.mp3",
+  "duur": 5.825,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Het element met display flex is de container. Wat er direct in staat, zijn de items.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Het",
+    "start": 0.1125,
+    "duur": 0.175,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "element",
+    "start": 0.2875,
+    "duur": 0.4375,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.7375,
+    "duur": 0.1875,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "display",
+    "start": 0.925,
+    "duur": 0.4375,
+    "plek": 163,
+    "soort": "Word"
+   },
+   {
+    "tekst": "flex",
+    "start": 1.375,
+    "duur": 0.4125,
+    "plek": 171,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.8,
+    "duur": 0.1125,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.925,
+    "duur": 0.075,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "container",
+    "start": 2.0125,
+    "duur": 0.675,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.7,
+    "duur": 0.1,
+    "plek": 191,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Wat",
+    "start": 3.1,
+    "duur": 0.15,
+    "plek": 193,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 3.25,
+    "duur": 0.075,
+    "plek": 197,
+    "soort": "Word"
+   },
+   {
+    "tekst": "direct",
+    "start": 3.325,
+    "duur": 0.3625,
+    "plek": 200,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 3.6875,
+    "duur": 0.125,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 3.825,
+    "duur": 0.4375,
+    "plek": 210,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 4.35,
+    "duur": 0.2875,
+    "plek": 215,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "zijn",
+    "start": 4.6375,
+    "duur": 0.1875,
+    "plek": 217,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 4.825,
+    "duur": 0.0875,
+    "plek": 222,
+    "soort": "Word"
+   },
+   {
+    "tekst": "items",
+    "start": 4.925,
+    "duur": 0.6,
+    "plek": 225,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.525,
+    "duur": 0.1,
+    "plek": 230,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 3,
+  "bestand": "ava-03.mp3",
+  "duur": 4.387,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Geef header en footer in style punt CSS een achtergrondkleur en padding.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Geef",
+    "start": 0.1125,
+    "duur": 0.2875,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "header",
+    "start": 0.4125,
+    "duur": 0.2625,
+    "plek": 152,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 0.6875,
+    "duur": 0.1375,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "footer",
+    "start": 0.8375,
+    "duur": 0.325,
+    "plek": 162,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 1.175,
+    "duur": 0.1375,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": "style",
+    "start": 1.325,
+    "duur": 0.3625,
+    "plek": 172,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 1.7,
+    "duur": 0.225,
+    "plek": 178,
+    "soort": "Word"
+   },
+   {
+    "tekst": "CSS",
+    "start": 1.9375,
+    "duur": 0.5875,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 2.5375,
+    "duur": 0.1375,
+    "plek": 187,
+    "soort": "Word"
+   },
+   {
+    "tekst": "achtergrondkleur",
+    "start": 2.675,
+    "duur": 0.85,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 3.5375,
+    "duur": 0.125,
+    "plek": 208,
+    "soort": "Word"
+   },
+   {
+    "tekst": "padding",
+    "start": 3.6625,
+    "duur": 0.4125,
+    "plek": 211,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.0875,
+    "duur": 0.1,
+    "plek": 218,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 4,
+  "bestand": "ava-04.mp3",
+  "duur": 7.987,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">index punt HTML is je homepage. Die naam is geen toeval: een browser opent index punt HTML automatisch als eerste.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "index",
+    "start": 0.1,
+    "duur": 0.3625,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 0.475,
+    "duur": 0.2,
+    "plek": 153,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 0.6875,
+    "duur": 0.625,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.325,
+    "duur": 0.1,
+    "plek": 163,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.4375,
+    "duur": 0.0625,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": "homepage",
+    "start": 1.5125,
+    "duur": 0.7375,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.2625,
+    "duur": 0.1,
+    "plek": 177,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Die",
+    "start": 2.6375,
+    "duur": 0.1,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "naam",
+    "start": 2.7375,
+    "duur": 0.275,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 3.0125,
+    "duur": 0.125,
+    "plek": 188,
+    "soort": "Word"
+   },
+   {
+    "tekst": "geen",
+    "start": 3.15,
+    "duur": 0.225,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "toeval",
+    "start": 3.375,
+    "duur": 0.4125,
+    "plek": 196,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 3.8875,
+    "duur": 0.4,
+    "plek": 202,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "een",
+    "start": 4.2875,
+    "duur": 0.0875,
+    "plek": 204,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 4.3875,
+    "duur": 0.4375,
+    "plek": 208,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 4.8375,
+    "duur": 0.275,
+    "plek": 216,
+    "soort": "Word"
+   },
+   {
+    "tekst": "index",
+    "start": 5.125,
+    "duur": 0.3625,
+    "plek": 222,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 5.4875,
+    "duur": 0.1875,
+    "plek": 228,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 5.6875,
+    "duur": 0.625,
+    "plek": 233,
+    "soort": "Word"
+   },
+   {
+    "tekst": "automatisch",
+    "start": 6.325,
+    "duur": 0.675,
+    "plek": 238,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 7.0125,
+    "duur": 0.2,
+    "plek": 250,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 7.225,
+    "duur": 0.4625,
+    "plek": 254,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.7,
+    "duur": 0.0875,
+    "plek": 260,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 5,
+  "bestand": "ava-05.mp3",
+  "duur": 6.662,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Een image: image tag. source is de bestandsnaam van je foto. alt beschrijft wat erop staat.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Een",
+    "start": 0.075,
+    "duur": 0.1125,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "image",
+    "start": 0.2,
+    "duur": 0.5625,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 0.85,
+    "duur": 0.1625,
+    "plek": 156,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "image",
+    "start": 1.025,
+    "duur": 0.425,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tag",
+    "start": 1.4625,
+    "duur": 0.375,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.85,
+    "duur": 0.0875,
+    "plek": 167,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "source",
+    "start": 2.2125,
+    "duur": 0.45,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 2.675,
+    "duur": 0.1,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.7875,
+    "duur": 0.075,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bestandsnaam",
+    "start": 2.875,
+    "duur": 0.65,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": "van",
+    "start": 3.5375,
+    "duur": 0.125,
+    "plek": 195,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 3.675,
+    "duur": 0.075,
+    "plek": 199,
+    "soort": "Word"
+   },
+   {
+    "tekst": "foto",
+    "start": 3.75,
+    "duur": 0.525,
+    "plek": 202,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.2875,
+    "duur": 0.1,
+    "plek": 206,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "alt",
+    "start": 4.6875,
+    "duur": 0.2,
+    "plek": 208,
+    "soort": "Word"
+   },
+   {
+    "tekst": "beschrijft",
+    "start": 4.9,
+    "duur": 0.525,
+    "plek": 212,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 5.4375,
+    "duur": 0.1625,
+    "plek": 223,
+    "soort": "Word"
+   },
+   {
+    "tekst": "erop",
+    "start": 5.6125,
+    "duur": 0.2125,
+    "plek": 227,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 5.8375,
+    "duur": 0.525,
+    "plek": 232,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.375,
+    "duur": 0.0875,
+    "plek": 237,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 6,
+  "bestand": "ava-06.mp3",
+  "duur": 3.762,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Met justify content bepaal je waar de lege ruimte in de rij komt.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Met",
+    "start": 0.0875,
+    "duur": 0.1375,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "justify",
+    "start": 0.225,
+    "duur": 0.525,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "content",
+    "start": 0.75,
+    "duur": 0.5375,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bepaal",
+    "start": 1.3,
+    "duur": 0.35,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.65,
+    "duur": 0.0875,
+    "plek": 174,
+    "soort": "Word"
+   },
+   {
+    "tekst": "waar",
+    "start": 1.75,
+    "duur": 0.1375,
+    "plek": 177,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.9,
+    "duur": 0.075,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": "lege",
+    "start": 1.9875,
+    "duur": 0.325,
+    "plek": 185,
+    "soort": "Word"
+   },
+   {
+    "tekst": "ruimte",
+    "start": 2.325,
+    "duur": 0.3375,
+    "plek": 190,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 2.6625,
+    "duur": 0.0875,
+    "plek": 197,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.75,
+    "duur": 0.0625,
+    "plek": 200,
+    "soort": "Word"
+   },
+   {
+    "tekst": "rij",
+    "start": 2.825,
+    "duur": 0.1625,
+    "plek": 203,
+    "soort": "Word"
+   },
+   {
+    "tekst": "komt",
+    "start": 3.0,
+    "duur": 0.4625,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.475,
+    "duur": 0.0875,
+    "plek": 211,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 7,
+  "bestand": "ava-07.mp3",
+  "duur": 4.9,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">De browser leest eerst de head. Zo weet hij meteen welke styling hij moet gebruiken.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "De",
+    "start": 0.1,
+    "duur": 0.0625,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 0.1625,
+    "duur": 0.45,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "leest",
+    "start": 0.625,
+    "duur": 0.3375,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerst",
+    "start": 0.9625,
+    "duur": 0.2375,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.2125,
+    "duur": 0.0875,
+    "plek": 170,
+    "soort": "Word"
+   },
+   {
+    "tekst": "head",
+    "start": 1.3,
+    "duur": 0.325,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.6375,
+    "duur": 0.1,
+    "plek": 177,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Zo",
+    "start": 2.025,
+    "duur": 0.2375,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "weet",
+    "start": 2.275,
+    "duur": 0.1875,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 2.4625,
+    "duur": 0.1,
+    "plek": 187,
+    "soort": "Word"
+   },
+   {
+    "tekst": "meteen",
+    "start": 2.575,
+    "duur": 0.4375,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "welke",
+    "start": 3.0125,
+    "duur": 0.25,
+    "plek": 198,
+    "soort": "Word"
+   },
+   {
+    "tekst": "styling",
+    "start": 3.275,
+    "duur": 0.3625,
+    "plek": 204,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 3.65,
+    "duur": 0.125,
+    "plek": 212,
+    "soort": "Word"
+   },
+   {
+    "tekst": "moet",
+    "start": 3.775,
+    "duur": 0.1875,
+    "plek": 216,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebruiken",
+    "start": 3.975,
+    "duur": 0.6125,
+    "plek": 221,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.6,
+    "duur": 0.1,
+    "plek": 230,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 8,
+  "bestand": "ava-08.mp3",
+  "duur": 8.3,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Wacht met add event listener tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wacht",
+    "start": 0.075,
+    "duur": 0.3,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.3875,
+    "duur": 0.25,
+    "plek": 153,
+    "soort": "Word"
+   },
+   {
+    "tekst": "add",
+    "start": 0.65,
+    "duur": 0.15,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 0.8125,
+    "duur": 0.3125,
+    "plek": 161,
+    "soort": "Word"
+   },
+   {
+    "tekst": "listener",
+    "start": 1.1375,
+    "duur": 0.5,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tot",
+    "start": 1.65,
+    "duur": 0.1375,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 1.8,
+    "duur": 0.0625,
+    "plek": 180,
+    "soort": "Word"
+   },
+   {
+    "tekst": "iets",
+    "start": 1.8625,
+    "duur": 0.15,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 2.025,
+    "duur": 0.45,
+    "plek": 188,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.575,
+    "duur": 0.25,
+    "plek": 195,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "meestal",
+    "start": 2.825,
+    "duur": 0.45,
+    "plek": 197,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 3.2875,
+    "duur": 0.075,
+    "plek": 205,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 3.375,
+    "duur": 0.4125,
+    "plek": 209,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.8,
+    "duur": 0.0875,
+    "plek": 213,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Iets",
+    "start": 4.1875,
+    "duur": 0.1625,
+    "plek": 215,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 4.3625,
+    "duur": 0.175,
+    "plek": 220,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 4.55,
+    "duur": 0.45,
+    "plek": 224,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 5.0875,
+    "duur": 0.25,
+    "plek": 231,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "heet",
+    "start": 5.3375,
+    "duur": 0.1875,
+    "plek": 233,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 5.5375,
+    "duur": 0.075,
+    "plek": 238,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 5.625,
+    "duur": 0.55,
+    "plek": 242,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.1875,
+    "duur": 0.1,
+    "plek": 247,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Een",
+    "start": 6.5625,
+    "duur": 0.1,
+    "plek": 249,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 6.675,
+    "duur": 0.275,
+    "plek": 253,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 6.9625,
+    "duur": 0.1,
+    "plek": 258,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 7.0625,
+    "duur": 0.1125,
+    "plek": 261,
+    "soort": "Word"
+   },
+   {
+    "tekst": "click",
+    "start": 7.175,
+    "duur": 0.275,
+    "plek": 265,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 7.4625,
+    "duur": 0.5375,
+    "plek": 271,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 8.0,
+    "duur": 0.1,
+    "plek": 276,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 9,
+  "bestand": "ava-09.mp3",
+  "duur": 4.35,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Toggle je een class dark op de body, dan kan je hele pagina donker worden.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Toggle",
+    "start": 0.0875,
+    "duur": 0.25,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.3375,
+    "duur": 0.1125,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.4625,
+    "duur": 0.1,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "class",
+    "start": 0.575,
+    "duur": 0.375,
+    "plek": 161,
+    "soort": "Word"
+   },
+   {
+    "tekst": "dark",
+    "start": 0.9625,
+    "duur": 0.275,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "op",
+    "start": 1.25,
+    "duur": 0.075,
+    "plek": 172,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.3375,
+    "duur": 0.075,
+    "plek": 175,
+    "soort": "Word"
+   },
+   {
+    "tekst": "body",
+    "start": 1.425,
+    "duur": 0.35,
+    "plek": 178,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.875,
+    "duur": 0.2625,
+    "plek": 182,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "dan",
+    "start": 2.1375,
+    "duur": 0.1375,
+    "plek": 184,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kan",
+    "start": 2.2875,
+    "duur": 0.15,
+    "plek": 188,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.45,
+    "duur": 0.0875,
+    "plek": 192,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hele",
+    "start": 2.55,
+    "duur": 0.3125,
+    "plek": 195,
+    "soort": "Word"
+   },
+   {
+    "tekst": "pagina",
+    "start": 2.875,
+    "duur": 0.45,
+    "plek": 200,
+    "soort": "Word"
+   },
+   {
+    "tekst": "donker",
+    "start": 3.325,
+    "duur": 0.325,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "worden",
+    "start": 3.6625,
+    "duur": 0.375,
+    "plek": 214,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.05,
+    "duur": 0.1,
+    "plek": 220,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "gewoon",
+  "zin": 10,
+  "bestand": "ava-10.mp3",
+  "duur": 6.362,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Pas",
+    "start": 0.1,
+    "duur": 0.1375,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bij",
+    "start": 0.25,
+    "duur": 0.1875,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.45,
+    "duur": 0.0875,
+    "plek": 155,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smal",
+    "start": 0.5375,
+    "duur": 0.3125,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "venster",
+    "start": 0.8625,
+    "duur": 0.4625,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "zie",
+    "start": 1.3375,
+    "duur": 0.1125,
+    "plek": 172,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.45,
+    "duur": 0.0875,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wrap",
+    "start": 1.5375,
+    "duur": 0.2375,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "aan",
+    "start": 1.7875,
+    "duur": 0.1,
+    "plek": 184,
+    "soort": "Word"
+   },
+   {
+    "tekst": "het",
+    "start": 1.9,
+    "duur": 0.0875,
+    "plek": 188,
+    "soort": "Word"
+   },
+   {
+    "tekst": "werk",
+    "start": 2.0,
+    "duur": 0.3875,
+    "plek": 192,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.4,
+    "duur": 0.0875,
+    "plek": 196,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Sleep",
+    "start": 2.775,
+    "duur": 0.3125,
+    "plek": 198,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 3.0875,
+    "duur": 0.1,
+    "plek": 204,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browservenster",
+    "start": 3.2,
+    "duur": 0.7,
+    "plek": 207,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smaller",
+    "start": 3.9,
+    "duur": 0.4375,
+    "plek": 222,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 4.35,
+    "duur": 0.1375,
+    "plek": 230,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kijk",
+    "start": 4.5,
+    "duur": 0.2625,
+    "plek": 233,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hoe",
+    "start": 4.775,
+    "duur": 0.0875,
+    "plek": 238,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 4.8625,
+    "duur": 0.075,
+    "plek": 242,
+    "soort": "Word"
+   },
+   {
+    "tekst": "cards",
+    "start": 4.9375,
+    "duur": 0.3125,
+    "plek": 245,
+    "soort": "Word"
+   },
+   {
+    "tekst": "doorschuiven",
+    "start": 5.2625,
+    "duur": 0.8,
+    "plek": 251,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.075,
+    "duur": 0.0875,
+    "plek": 263,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 1,
+  "bestand": "ava-wissel-01.mp3",
+  "duur": 3.287,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Wat je als laatste opent, sluit je als eerste.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wat",
+    "start": 0.075,
+    "duur": 0.1375,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.225,
+    "duur": 0.0625,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 0.3,
+    "duur": 0.1875,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "laatste",
+    "start": 0.5,
+    "duur": 0.45,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 0.9625,
+    "duur": 0.4125,
+    "plek": 166,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.475,
+    "duur": 0.3,
+    "plek": 171,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "sluit",
+    "start": 1.775,
+    "duur": 0.3125,
+    "plek": 173,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.0875,
+    "duur": 0.0875,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 2.1875,
+    "duur": 0.25,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 2.45,
+    "duur": 0.525,
+    "plek": 186,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.9875,
+    "duur": 0.1,
+    "plek": 192,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 2,
+  "bestand": "ava-wissel-02.mp3",
+  "duur": 5.662,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Het element met </lang><lang xml:lang=\"en-US\">display flex</lang><lang xml:lang=\"nl-NL\"> is de </lang><lang xml:lang=\"en-US\">container</lang><lang xml:lang=\"nl-NL\">. Wat er direct in staat, zijn de </lang><lang xml:lang=\"en-US\">items</lang>.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Het",
+    "start": 0.1,
+    "duur": 0.2,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "element",
+    "start": 0.3125,
+    "duur": 0.475,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.7875,
+    "duur": 0.125,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "display",
+    "start": 0.925,
+    "duur": 0.425,
+    "plek": 193,
+    "soort": "Word"
+   },
+   {
+    "tekst": "flex",
+    "start": 1.3625,
+    "duur": 0.375,
+    "plek": 201,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.75,
+    "duur": 0.1,
+    "plek": 236,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.8625,
+    "duur": 0.075,
+    "plek": 239,
+    "soort": "Word"
+   },
+   {
+    "tekst": "container",
+    "start": 1.95,
+    "duur": 0.6125,
+    "plek": 272,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.5625,
+    "duur": 0.1,
+    "plek": 311,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Wat",
+    "start": 2.95,
+    "duur": 0.125,
+    "plek": 313,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 3.075,
+    "duur": 0.0625,
+    "plek": 317,
+    "soort": "Word"
+   },
+   {
+    "tekst": "direct",
+    "start": 3.15,
+    "duur": 0.3875,
+    "plek": 320,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 3.55,
+    "duur": 0.1,
+    "plek": 327,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 3.6625,
+    "duur": 0.4375,
+    "plek": 330,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 4.1875,
+    "duur": 0.325,
+    "plek": 335,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "zijn",
+    "start": 4.5125,
+    "duur": 0.175,
+    "plek": 337,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 4.7,
+    "duur": 0.075,
+    "plek": 342,
+    "soort": "Word"
+   },
+   {
+    "tekst": "items",
+    "start": 4.7875,
+    "duur": 0.5625,
+    "plek": 375,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.3625,
+    "duur": 0.1,
+    "plek": 387,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 3,
+  "bestand": "ava-wissel-03.mp3",
+  "duur": 4.225,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Geef </lang><lang xml:lang=\"en-US\">header</lang><lang xml:lang=\"nl-NL\"> en </lang><lang xml:lang=\"en-US\">footer</lang><lang xml:lang=\"nl-NL\"> in </lang><lang xml:lang=\"en-US\">style</lang><lang xml:lang=\"nl-NL\"> punt CSS</lang><lang xml:lang=\"nl-NL\"> een achtergrondkleur en </lang><lang xml:lang=\"en-US\">padding</lang>.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Geef",
+    "start": 0.0875,
+    "duur": 0.275,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "header",
+    "start": 0.375,
+    "duur": 0.3,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 0.6875,
+    "duur": 0.1125,
+    "plek": 219,
+    "soort": "Word"
+   },
+   {
+    "tekst": "footer",
+    "start": 0.8125,
+    "duur": 0.2875,
+    "plek": 252,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 1.1,
+    "duur": 0.1125,
+    "plek": 289,
+    "soort": "Word"
+   },
+   {
+    "tekst": "style",
+    "start": 1.2125,
+    "duur": 0.325,
+    "plek": 322,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 1.55,
+    "duur": 0.225,
+    "plek": 358,
+    "soort": "Word"
+   },
+   {
+    "tekst": "CSS",
+    "start": 1.7875,
+    "duur": 0.5,
+    "plek": 363,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 2.3,
+    "duur": 0.1125,
+    "plek": 397,
+    "soort": "Word"
+   },
+   {
+    "tekst": "achtergrondkleur",
+    "start": 2.425,
+    "duur": 0.825,
+    "plek": 401,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 3.2625,
+    "duur": 0.1375,
+    "plek": 418,
+    "soort": "Word"
+   },
+   {
+    "tekst": "padding",
+    "start": 3.4125,
+    "duur": 0.5125,
+    "plek": 451,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.9375,
+    "duur": 0.0875,
+    "plek": 465,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 4,
+  "bestand": "ava-wissel-04.mp3",
+  "duur": 7.975,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"en-US\">index</lang><lang xml:lang=\"nl-NL\"> punt HTML</lang><lang xml:lang=\"nl-NL\"> is je </lang><lang xml:lang=\"en-US\">homepage</lang><lang xml:lang=\"nl-NL\">. Die naam is geen toeval: een </lang><lang xml:lang=\"en-US\">browser</lang><lang xml:lang=\"nl-NL\"> opent </lang><lang xml:lang=\"en-US\">index</lang><lang xml:lang=\"nl-NL\"> punt HTML</lang><lang xml:lang=\"nl-NL\"> automatisch als eerste.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "index",
+    "start": 0.0875,
+    "duur": 0.35,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 0.45,
+    "duur": 0.2125,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 0.675,
+    "duur": 0.625,
+    "plek": 188,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.3125,
+    "duur": 0.0875,
+    "plek": 223,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.4125,
+    "duur": 0.05,
+    "plek": 226,
+    "soort": "Word"
+   },
+   {
+    "tekst": "homepage",
+    "start": 1.475,
+    "duur": 0.6625,
+    "plek": 259,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.1375,
+    "duur": 0.0875,
+    "plek": 297,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Die",
+    "start": 2.5,
+    "duur": 0.125,
+    "plek": 299,
+    "soort": "Word"
+   },
+   {
+    "tekst": "naam",
+    "start": 2.6375,
+    "duur": 0.25,
+    "plek": 303,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 2.9,
+    "duur": 0.125,
+    "plek": 308,
+    "soort": "Word"
+   },
+   {
+    "tekst": "geen",
+    "start": 3.0375,
+    "duur": 0.2125,
+    "plek": 311,
+    "soort": "Word"
+   },
+   {
+    "tekst": "toeval",
+    "start": 3.25,
+    "duur": 0.4,
+    "plek": 316,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 3.75,
+    "duur": 0.45,
+    "plek": 322,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "een",
+    "start": 4.2,
+    "duur": 0.1,
+    "plek": 324,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 4.3125,
+    "duur": 0.4375,
+    "plek": 358,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 4.7625,
+    "duur": 0.275,
+    "plek": 396,
+    "soort": "Word"
+   },
+   {
+    "tekst": "index",
+    "start": 5.05,
+    "duur": 0.375,
+    "plek": 432,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 5.4375,
+    "duur": 0.2,
+    "plek": 468,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 5.6375,
+    "duur": 0.65,
+    "plek": 473,
+    "soort": "Word"
+   },
+   {
+    "tekst": "automatisch",
+    "start": 6.3,
+    "duur": 0.6625,
+    "plek": 508,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 6.975,
+    "duur": 0.2125,
+    "plek": 520,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 7.1875,
+    "duur": 0.475,
+    "plek": 524,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.675,
+    "duur": 0.1,
+    "plek": 530,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 5,
+  "bestand": "ava-wissel-05.mp3",
+  "duur": 6.35,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Een </lang><lang xml:lang=\"en-US\">image</lang>: <lang xml:lang=\"en-US\">image tag</lang>. <lang xml:lang=\"en-US\">source</lang><lang xml:lang=\"nl-NL\"> is de bestandsnaam van je foto. </lang><lang xml:lang=\"en-US\">alt</lang><lang xml:lang=\"nl-NL\"> beschrijft wat erop staat.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Een",
+    "start": 0.0625,
+    "duur": 0.125,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "image",
+    "start": 0.1875,
+    "duur": 0.4375,
+    "plek": 181,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 0.725,
+    "duur": 0.175,
+    "plek": 193,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "image",
+    "start": 0.9,
+    "duur": 0.3375,
+    "plek": 218,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tag",
+    "start": 1.2375,
+    "duur": 0.4625,
+    "plek": 224,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.7125,
+    "duur": 0.0875,
+    "plek": 234,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "source",
+    "start": 2.0875,
+    "duur": 0.3875,
+    "plek": 259,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 2.4875,
+    "duur": 0.1125,
+    "plek": 296,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.6125,
+    "duur": 0.0875,
+    "plek": 299,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bestandsnaam",
+    "start": 2.7125,
+    "duur": 0.6625,
+    "plek": 302,
+    "soort": "Word"
+   },
+   {
+    "tekst": "van",
+    "start": 3.3875,
+    "duur": 0.125,
+    "plek": 315,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 3.525,
+    "duur": 0.075,
+    "plek": 319,
+    "soort": "Word"
+   },
+   {
+    "tekst": "foto",
+    "start": 3.6,
+    "duur": 0.525,
+    "plek": 322,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.1375,
+    "duur": 0.1,
+    "plek": 326,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "alt",
+    "start": 4.5375,
+    "duur": 0.175,
+    "plek": 358,
+    "soort": "Word"
+   },
+   {
+    "tekst": "beschrijft",
+    "start": 4.725,
+    "duur": 0.5,
+    "plek": 392,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 5.225,
+    "duur": 0.125,
+    "plek": 403,
+    "soort": "Word"
+   },
+   {
+    "tekst": "erop",
+    "start": 5.35,
+    "duur": 0.2,
+    "plek": 407,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 5.5625,
+    "duur": 0.4875,
+    "plek": 412,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.0625,
+    "duur": 0.0875,
+    "plek": 417,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 6,
+  "bestand": "ava-wissel-06.mp3",
+  "duur": 3.65,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Met </lang><lang xml:lang=\"en-US\">justify content</lang><lang xml:lang=\"nl-NL\"> bepaal je waar de lege ruimte in de rij komt.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Met",
+    "start": 0.0875,
+    "duur": 0.1875,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "justify",
+    "start": 0.2875,
+    "duur": 0.475,
+    "plek": 181,
+    "soort": "Word"
+   },
+   {
+    "tekst": "content",
+    "start": 0.775,
+    "duur": 0.4875,
+    "plek": 189,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bepaal",
+    "start": 1.275,
+    "duur": 0.3375,
+    "plek": 227,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.625,
+    "duur": 0.0875,
+    "plek": 234,
+    "soort": "Word"
+   },
+   {
+    "tekst": "waar",
+    "start": 1.7125,
+    "duur": 0.1125,
+    "plek": 237,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.8375,
+    "duur": 0.075,
+    "plek": 242,
+    "soort": "Word"
+   },
+   {
+    "tekst": "lege",
+    "start": 1.925,
+    "duur": 0.3,
+    "plek": 245,
+    "soort": "Word"
+   },
+   {
+    "tekst": "ruimte",
+    "start": 2.2375,
+    "duur": 0.3375,
+    "plek": 250,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 2.5875,
+    "duur": 0.075,
+    "plek": 257,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.6625,
+    "duur": 0.0625,
+    "plek": 260,
+    "soort": "Word"
+   },
+   {
+    "tekst": "rij",
+    "start": 2.725,
+    "duur": 0.1375,
+    "plek": 263,
+    "soort": "Word"
+   },
+   {
+    "tekst": "komt",
+    "start": 2.875,
+    "duur": 0.4625,
+    "plek": 267,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.35,
+    "duur": 0.1,
+    "plek": 271,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 7,
+  "bestand": "ava-wissel-07.mp3",
+  "duur": 4.95,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">De </lang><lang xml:lang=\"en-US\">browser</lang><lang xml:lang=\"nl-NL\"> leest eerst de </lang><lang xml:lang=\"en-US\">head</lang><lang xml:lang=\"nl-NL\">. Zo weet hij meteen welke </lang><lang xml:lang=\"en-US\">styling</lang><lang xml:lang=\"nl-NL\"> hij moet gebruiken.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "De",
+    "start": 0.1,
+    "duur": 0.0625,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 0.175,
+    "duur": 0.475,
+    "plek": 180,
+    "soort": "Word"
+   },
+   {
+    "tekst": "leest",
+    "start": 0.6625,
+    "duur": 0.2875,
+    "plek": 218,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerst",
+    "start": 0.9625,
+    "duur": 0.2,
+    "plek": 224,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.1625,
+    "duur": 0.0625,
+    "plek": 230,
+    "soort": "Word"
+   },
+   {
+    "tekst": "head",
+    "start": 1.2375,
+    "duur": 0.35,
+    "plek": 263,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.6,
+    "duur": 0.0875,
+    "plek": 297,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Zo",
+    "start": 1.9875,
+    "duur": 0.25,
+    "plek": 299,
+    "soort": "Word"
+   },
+   {
+    "tekst": "weet",
+    "start": 2.2375,
+    "duur": 0.175,
+    "plek": 302,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 2.425,
+    "duur": 0.1,
+    "plek": 307,
+    "soort": "Word"
+   },
+   {
+    "tekst": "meteen",
+    "start": 2.5375,
+    "duur": 0.425,
+    "plek": 311,
+    "soort": "Word"
+   },
+   {
+    "tekst": "welke",
+    "start": 2.975,
+    "duur": 0.275,
+    "plek": 318,
+    "soort": "Word"
+   },
+   {
+    "tekst": "styling",
+    "start": 3.2625,
+    "duur": 0.4375,
+    "plek": 354,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 3.7125,
+    "duur": 0.1375,
+    "plek": 392,
+    "soort": "Word"
+   },
+   {
+    "tekst": "moet",
+    "start": 3.8625,
+    "duur": 0.175,
+    "plek": 396,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebruiken",
+    "start": 4.0375,
+    "duur": 0.6125,
+    "plek": 401,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.6625,
+    "duur": 0.0875,
+    "plek": 410,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 8,
+  "bestand": "ava-wissel-08.mp3",
+  "duur": 7.787,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Wacht met </lang><lang xml:lang=\"en-US\">add event listener</lang><lang xml:lang=\"nl-NL\"> tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een </lang><lang xml:lang=\"en-US\">event</lang><lang xml:lang=\"nl-NL\">. Een klik is een </lang><lang xml:lang=\"en-US\">click event</lang>.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wacht",
+    "start": 0.075,
+    "duur": 0.275,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.3625,
+    "duur": 0.2125,
+    "plek": 153,
+    "soort": "Word"
+   },
+   {
+    "tekst": "add",
+    "start": 0.5875,
+    "duur": 0.2125,
+    "plek": 187,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 0.8125,
+    "duur": 0.2375,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "listener",
+    "start": 1.0625,
+    "duur": 0.325,
+    "plek": 197,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tot",
+    "start": 1.4,
+    "duur": 0.15,
+    "plek": 236,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 1.5625,
+    "duur": 0.075,
+    "plek": 240,
+    "soort": "Word"
+   },
+   {
+    "tekst": "iets",
+    "start": 1.6375,
+    "duur": 0.1375,
+    "plek": 243,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 1.7875,
+    "duur": 0.425,
+    "plek": 248,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.3,
+    "duur": 0.3,
+    "plek": 255,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "meestal",
+    "start": 2.6,
+    "duur": 0.425,
+    "plek": 257,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 3.0375,
+    "duur": 0.0625,
+    "plek": 265,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 3.1,
+    "duur": 0.375,
+    "plek": 269,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.475,
+    "duur": 0.0875,
+    "plek": 273,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Iets",
+    "start": 3.85,
+    "duur": 0.15,
+    "plek": 275,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 4.0,
+    "duur": 0.1625,
+    "plek": 280,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 4.1625,
+    "duur": 0.45,
+    "plek": 284,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 4.7,
+    "duur": 0.2875,
+    "plek": 291,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "heet",
+    "start": 4.9875,
+    "duur": 0.225,
+    "plek": 293,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 5.225,
+    "duur": 0.075,
+    "plek": 298,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 5.3125,
+    "duur": 0.4625,
+    "plek": 332,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.7875,
+    "duur": 0.0875,
+    "plek": 367,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Een",
+    "start": 6.1625,
+    "duur": 0.125,
+    "plek": 369,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 6.3,
+    "duur": 0.3,
+    "plek": 373,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 6.6125,
+    "duur": 0.0875,
+    "plek": 378,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 6.7125,
+    "duur": 0.1,
+    "plek": 381,
+    "soort": "Word"
+   },
+   {
+    "tekst": "click",
+    "start": 6.825,
+    "duur": 0.225,
+    "plek": 415,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 7.0625,
+    "duur": 0.4375,
+    "plek": 421,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.5,
+    "duur": 0.0875,
+    "plek": 433,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 9,
+  "bestand": "ava-wissel-09.mp3",
+  "duur": 4.325,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"en-US\">Toggle</lang><lang xml:lang=\"nl-NL\"> je een </lang><lang xml:lang=\"en-US\">class</lang> <lang xml:lang=\"en-US\">dark</lang><lang xml:lang=\"nl-NL\"> op de </lang><lang xml:lang=\"en-US\">body</lang><lang xml:lang=\"nl-NL\">, dan kan je hele pagina donker worden.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Toggle",
+    "start": 0.0875,
+    "duur": 0.325,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.425,
+    "duur": 0.1375,
+    "plek": 184,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.575,
+    "duur": 0.0875,
+    "plek": 187,
+    "soort": "Word"
+   },
+   {
+    "tekst": "class",
+    "start": 0.675,
+    "duur": 0.3375,
+    "plek": 221,
+    "soort": "Word"
+   },
+   {
+    "tekst": "dark",
+    "start": 1.025,
+    "duur": 0.225,
+    "plek": 257,
+    "soort": "Word"
+   },
+   {
+    "tekst": "op",
+    "start": 1.2625,
+    "duur": 0.075,
+    "plek": 292,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.35,
+    "duur": 0.0625,
+    "plek": 295,
+    "soort": "Word"
+   },
+   {
+    "tekst": "body",
+    "start": 1.4125,
+    "duur": 0.3625,
+    "plek": 328,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.875,
+    "duur": 0.275,
+    "plek": 362,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "dan",
+    "start": 2.15,
+    "duur": 0.15,
+    "plek": 364,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kan",
+    "start": 2.3125,
+    "duur": 0.15,
+    "plek": 368,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.475,
+    "duur": 0.075,
+    "plek": 372,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hele",
+    "start": 2.5625,
+    "duur": 0.2875,
+    "plek": 375,
+    "soort": "Word"
+   },
+   {
+    "tekst": "pagina",
+    "start": 2.8625,
+    "duur": 0.4625,
+    "plek": 380,
+    "soort": "Word"
+   },
+   {
+    "tekst": "donker",
+    "start": 3.3375,
+    "duur": 0.275,
+    "plek": 387,
+    "soort": "Word"
+   },
+   {
+    "tekst": "worden",
+    "start": 3.625,
+    "duur": 0.3875,
+    "plek": 394,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.025,
+    "duur": 0.1,
+    "plek": 400,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "ava-wissel",
+  "stem": "en-US-AvaMultilingualNeural",
+  "manier": "wissel",
+  "zin": 10,
+  "bestand": "ava-wissel-10.mp3",
+  "duur": 6.55,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">Pas bij een smal venster zie je </lang><lang xml:lang=\"en-US\">wrap</lang><lang xml:lang=\"nl-NL\"> aan het werk. Sleep je browservenster smaller en kijk hoe de </lang><lang xml:lang=\"en-US\">cards</lang><lang xml:lang=\"nl-NL\"> doorschuiven.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Pas",
+    "start": 0.1,
+    "duur": 0.1625,
+    "plek": 147,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bij",
+    "start": 0.275,
+    "duur": 0.175,
+    "plek": 151,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.4625,
+    "duur": 0.0625,
+    "plek": 155,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smal",
+    "start": 0.525,
+    "duur": 0.3125,
+    "plek": 159,
+    "soort": "Word"
+   },
+   {
+    "tekst": "venster",
+    "start": 0.85,
+    "duur": 0.525,
+    "plek": 164,
+    "soort": "Word"
+   },
+   {
+    "tekst": "zie",
+    "start": 1.3875,
+    "duur": 0.125,
+    "plek": 172,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.525,
+    "duur": 0.1,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wrap",
+    "start": 1.6375,
+    "duur": 0.2625,
+    "plek": 209,
+    "soort": "Word"
+   },
+   {
+    "tekst": "aan",
+    "start": 1.9125,
+    "duur": 0.0875,
+    "plek": 244,
+    "soort": "Word"
+   },
+   {
+    "tekst": "het",
+    "start": 2.0125,
+    "duur": 0.1,
+    "plek": 248,
+    "soort": "Word"
+   },
+   {
+    "tekst": "werk",
+    "start": 2.125,
+    "duur": 0.375,
+    "plek": 252,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.5125,
+    "duur": 0.1,
+    "plek": 256,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Sleep",
+    "start": 2.9,
+    "duur": 0.35,
+    "plek": 258,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 3.25,
+    "duur": 0.1,
+    "plek": 264,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browservenster",
+    "start": 3.3625,
+    "duur": 0.7375,
+    "plek": 267,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smaller",
+    "start": 4.1125,
+    "duur": 0.425,
+    "plek": 282,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 4.5375,
+    "duur": 0.15,
+    "plek": 290,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kijk",
+    "start": 4.7,
+    "duur": 0.275,
+    "plek": 293,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hoe",
+    "start": 4.9875,
+    "duur": 0.1,
+    "plek": 298,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 5.1,
+    "duur": 0.075,
+    "plek": 302,
+    "soort": "Word"
+   },
+   {
+    "tekst": "cards",
+    "start": 5.1875,
+    "duur": 0.3,
+    "plek": 335,
+    "soort": "Word"
+   },
+   {
+    "tekst": "doorschuiven",
+    "start": 5.4875,
+    "duur": 0.7625,
+    "plek": 371,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.25,
+    "duur": 0.1,
+    "plek": 383,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 1,
+  "bestand": "andrew-wissel-01.mp3",
+  "duur": 3.312,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"nl-NL\">Wat je als laatste opent, sluit je als eerste.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wat",
+    "start": 0.1,
+    "duur": 0.0875,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.1875,
+    "duur": 0.075,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 0.275,
+    "duur": 0.15,
+    "plek": 157,
+    "soort": "Word"
+   },
+   {
+    "tekst": "laatste",
+    "start": 0.4375,
+    "duur": 0.525,
+    "plek": 161,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 0.9625,
+    "duur": 0.4625,
+    "plek": 169,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 1.525,
+    "duur": 0.275,
+    "plek": 174,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "sluit",
+    "start": 1.8,
+    "duur": 0.375,
+    "plek": 176,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.175,
+    "duur": 0.075,
+    "plek": 182,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 2.2625,
+    "duur": 0.225,
+    "plek": 185,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 2.5,
+    "duur": 0.5125,
+    "plek": 189,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 3.0125,
+    "duur": 0.1,
+    "plek": 195,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 2,
+  "bestand": "andrew-wissel-02.mp3",
+  "duur": 6.2,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"nl-NL\">Het element met </lang><lang xml:lang=\"en-US\">display flex</lang><lang xml:lang=\"nl-NL\"> is de </lang><lang xml:lang=\"en-US\">container</lang><lang xml:lang=\"nl-NL\">. Wat er direct in staat, zijn de </lang><lang xml:lang=\"en-US\">items</lang>.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Het",
+    "start": 0.1125,
+    "duur": 0.1375,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "element",
+    "start": 0.25,
+    "duur": 0.55,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.8125,
+    "duur": 0.15,
+    "plek": 162,
+    "soort": "Word"
+   },
+   {
+    "tekst": "display",
+    "start": 0.9625,
+    "duur": 0.4625,
+    "plek": 196,
+    "soort": "Word"
+   },
+   {
+    "tekst": "flex",
+    "start": 1.425,
+    "duur": 0.5375,
+    "plek": 204,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.975,
+    "duur": 0.125,
+    "plek": 239,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.1,
+    "duur": 0.075,
+    "plek": 242,
+    "soort": "Word"
+   },
+   {
+    "tekst": "container",
+    "start": 2.175,
+    "duur": 0.5875,
+    "plek": 275,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.7625,
+    "duur": 0.1,
+    "plek": 314,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Wat",
+    "start": 3.1625,
+    "duur": 0.1,
+    "plek": 316,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 3.2625,
+    "duur": 0.075,
+    "plek": 320,
+    "soort": "Word"
+   },
+   {
+    "tekst": "direct",
+    "start": 3.35,
+    "duur": 0.525,
+    "plek": 323,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 3.875,
+    "duur": 0.1125,
+    "plek": 330,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 4.0,
+    "duur": 0.5375,
+    "plek": 333,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 4.6375,
+    "duur": 0.325,
+    "plek": 338,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "zijn",
+    "start": 4.9625,
+    "duur": 0.1875,
+    "plek": 340,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 5.15,
+    "duur": 0.1,
+    "plek": 345,
+    "soort": "Word"
+   },
+   {
+    "tekst": "items",
+    "start": 5.25,
+    "duur": 0.65,
+    "plek": 378,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.9,
+    "duur": 0.1,
+    "plek": 390,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 3,
+  "bestand": "andrew-wissel-03.mp3",
+  "duur": 4.75,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"nl-NL\">Geef </lang><lang xml:lang=\"en-US\">header</lang><lang xml:lang=\"nl-NL\"> en </lang><lang xml:lang=\"en-US\">footer</lang><lang xml:lang=\"nl-NL\"> in </lang><lang xml:lang=\"en-US\">style</lang><lang xml:lang=\"nl-NL\"> punt CSS</lang><lang xml:lang=\"nl-NL\"> een achtergrondkleur en </lang><lang xml:lang=\"en-US\">padding</lang>.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Geef",
+    "start": 0.1,
+    "duur": 0.2375,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "header",
+    "start": 0.3375,
+    "duur": 0.275,
+    "plek": 185,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 0.6125,
+    "duur": 0.125,
+    "plek": 222,
+    "soort": "Word"
+   },
+   {
+    "tekst": "footer",
+    "start": 0.7375,
+    "duur": 0.425,
+    "plek": 255,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 1.1625,
+    "duur": 0.1,
+    "plek": 292,
+    "soort": "Word"
+   },
+   {
+    "tekst": "style",
+    "start": 1.2625,
+    "duur": 0.375,
+    "plek": 325,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 1.65,
+    "duur": 0.2875,
+    "plek": 361,
+    "soort": "Word"
+   },
+   {
+    "tekst": "CSS",
+    "start": 1.9375,
+    "duur": 0.6375,
+    "plek": 366,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 2.575,
+    "duur": 0.2,
+    "plek": 400,
+    "soort": "Word"
+   },
+   {
+    "tekst": "achtergrondkleur",
+    "start": 2.775,
+    "duur": 1.075,
+    "plek": 404,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 3.8625,
+    "duur": 0.1,
+    "plek": 421,
+    "soort": "Word"
+   },
+   {
+    "tekst": "padding",
+    "start": 3.9625,
+    "duur": 0.475,
+    "plek": 454,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.45,
+    "duur": 0.1,
+    "plek": 468,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 4,
+  "bestand": "andrew-wissel-04.mp3",
+  "duur": 9.65,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"en-US\">index</lang><lang xml:lang=\"nl-NL\"> punt HTML</lang><lang xml:lang=\"nl-NL\"> is je </lang><lang xml:lang=\"en-US\">homepage</lang><lang xml:lang=\"nl-NL\">. Die naam is geen toeval: een </lang><lang xml:lang=\"en-US\">browser</lang><lang xml:lang=\"nl-NL\"> opent </lang><lang xml:lang=\"en-US\">index</lang><lang xml:lang=\"nl-NL\"> punt HTML</lang><lang xml:lang=\"nl-NL\"> automatisch als eerste.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "index",
+    "start": 0.0875,
+    "duur": 0.3125,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 0.4,
+    "duur": 0.35,
+    "plek": 186,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 0.75,
+    "duur": 0.875,
+    "plek": 191,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 1.625,
+    "duur": 0.1,
+    "plek": 226,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.7375,
+    "duur": 0.0625,
+    "plek": 229,
+    "soort": "Word"
+   },
+   {
+    "tekst": "homepage",
+    "start": 1.8,
+    "duur": 0.7875,
+    "plek": 262,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.6,
+    "duur": 0.1,
+    "plek": 300,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Die",
+    "start": 3.0,
+    "duur": 0.1625,
+    "plek": 302,
+    "soort": "Word"
+   },
+   {
+    "tekst": "naam",
+    "start": 3.1625,
+    "duur": 0.3625,
+    "plek": 306,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 3.5375,
+    "duur": 0.1625,
+    "plek": 311,
+    "soort": "Word"
+   },
+   {
+    "tekst": "geen",
+    "start": 3.7125,
+    "duur": 0.4,
+    "plek": 314,
+    "soort": "Word"
+   },
+   {
+    "tekst": "toeval",
+    "start": 4.125,
+    "duur": 0.5125,
+    "plek": 319,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 4.7375,
+    "duur": 0.3375,
+    "plek": 325,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "een",
+    "start": 5.075,
+    "duur": 0.0875,
+    "plek": 327,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 5.1625,
+    "duur": 0.6,
+    "plek": 361,
+    "soort": "Word"
+   },
+   {
+    "tekst": "opent",
+    "start": 5.7625,
+    "duur": 0.3625,
+    "plek": 399,
+    "soort": "Word"
+   },
+   {
+    "tekst": "index",
+    "start": 6.1375,
+    "duur": 0.475,
+    "plek": 435,
+    "soort": "Word"
+   },
+   {
+    "tekst": "punt",
+    "start": 6.625,
+    "duur": 0.3375,
+    "plek": 471,
+    "soort": "Word"
+   },
+   {
+    "tekst": "HTML",
+    "start": 6.9625,
+    "duur": 0.8125,
+    "plek": 476,
+    "soort": "Word"
+   },
+   {
+    "tekst": "automatisch",
+    "start": 7.775,
+    "duur": 0.8,
+    "plek": 511,
+    "soort": "Word"
+   },
+   {
+    "tekst": "als",
+    "start": 8.575,
+    "duur": 0.2375,
+    "plek": 523,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerste",
+    "start": 8.825,
+    "duur": 0.5125,
+    "plek": 527,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 9.35,
+    "duur": 0.1,
+    "plek": 533,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 5,
+  "bestand": "andrew-wissel-05.mp3",
+  "duur": 6.537,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"nl-NL\">Een </lang><lang xml:lang=\"en-US\">image</lang>: <lang xml:lang=\"en-US\">image tag</lang>. <lang xml:lang=\"en-US\">source</lang><lang xml:lang=\"nl-NL\"> is de bestandsnaam van je foto. </lang><lang xml:lang=\"en-US\">alt</lang><lang xml:lang=\"nl-NL\"> beschrijft wat erop staat.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Een",
+    "start": 0.1,
+    "duur": 0.1125,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "image",
+    "start": 0.225,
+    "duur": 0.4375,
+    "plek": 184,
+    "soort": "Word"
+   },
+   {
+    "tekst": ":",
+    "start": 0.7625,
+    "duur": 0.125,
+    "plek": 196,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "image",
+    "start": 0.9,
+    "duur": 0.3125,
+    "plek": 221,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tag",
+    "start": 1.2125,
+    "duur": 0.425,
+    "plek": 227,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.6375,
+    "duur": 0.1,
+    "plek": 237,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "source",
+    "start": 2.0375,
+    "duur": 0.35,
+    "plek": 262,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 2.3875,
+    "duur": 0.1,
+    "plek": 299,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.4875,
+    "duur": 0.075,
+    "plek": 302,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bestandsnaam",
+    "start": 2.5625,
+    "duur": 0.7625,
+    "plek": 305,
+    "soort": "Word"
+   },
+   {
+    "tekst": "van",
+    "start": 3.325,
+    "duur": 0.1625,
+    "plek": 318,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 3.4875,
+    "duur": 0.0625,
+    "plek": 322,
+    "soort": "Word"
+   },
+   {
+    "tekst": "foto",
+    "start": 3.55,
+    "duur": 0.625,
+    "plek": 325,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.175,
+    "duur": 0.0875,
+    "plek": 329,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "alt",
+    "start": 4.5625,
+    "duur": 0.175,
+    "plek": 361,
+    "soort": "Word"
+   },
+   {
+    "tekst": "beschrijft",
+    "start": 4.7375,
+    "duur": 0.575,
+    "plek": 395,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 5.3125,
+    "duur": 0.1375,
+    "plek": 406,
+    "soort": "Word"
+   },
+   {
+    "tekst": "erop",
+    "start": 5.4625,
+    "duur": 0.225,
+    "plek": 410,
+    "soort": "Word"
+   },
+   {
+    "tekst": "staat",
+    "start": 5.6875,
+    "duur": 0.5375,
+    "plek": 415,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.2375,
+    "duur": 0.1,
+    "plek": 420,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 6,
+  "bestand": "andrew-wissel-06.mp3",
+  "duur": 4.412,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"nl-NL\">Met </lang><lang xml:lang=\"en-US\">justify content</lang><lang xml:lang=\"nl-NL\"> bepaal je waar de lege ruimte in de rij komt.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Met",
+    "start": 0.0875,
+    "duur": 0.2125,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "justify",
+    "start": 0.3125,
+    "duur": 0.5625,
+    "plek": 184,
+    "soort": "Word"
+   },
+   {
+    "tekst": "content",
+    "start": 0.875,
+    "duur": 0.55,
+    "plek": 192,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bepaal",
+    "start": 1.425,
+    "duur": 0.425,
+    "plek": 230,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.85,
+    "duur": 0.075,
+    "plek": 237,
+    "soort": "Word"
+   },
+   {
+    "tekst": "waar",
+    "start": 1.9375,
+    "duur": 0.15,
+    "plek": 240,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 2.1,
+    "duur": 0.1125,
+    "plek": 245,
+    "soort": "Word"
+   },
+   {
+    "tekst": "lege",
+    "start": 2.2125,
+    "duur": 0.4125,
+    "plek": 248,
+    "soort": "Word"
+   },
+   {
+    "tekst": "ruimte",
+    "start": 2.625,
+    "duur": 0.6,
+    "plek": 253,
+    "soort": "Word"
+   },
+   {
+    "tekst": "in",
+    "start": 3.2375,
+    "duur": 0.1375,
+    "plek": 260,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 3.375,
+    "duur": 0.0625,
+    "plek": 263,
+    "soort": "Word"
+   },
+   {
+    "tekst": "rij",
+    "start": 3.4375,
+    "duur": 0.2125,
+    "plek": 266,
+    "soort": "Word"
+   },
+   {
+    "tekst": "komt",
+    "start": 3.65,
+    "duur": 0.475,
+    "plek": 270,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.125,
+    "duur": 0.0875,
+    "plek": 274,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 7,
+  "bestand": "andrew-wissel-07.mp3",
+  "duur": 5.4,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"nl-NL\">De </lang><lang xml:lang=\"en-US\">browser</lang><lang xml:lang=\"nl-NL\"> leest eerst de </lang><lang xml:lang=\"en-US\">head</lang><lang xml:lang=\"nl-NL\">. Zo weet hij meteen welke </lang><lang xml:lang=\"en-US\">styling</lang><lang xml:lang=\"nl-NL\"> hij moet gebruiken.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "De",
+    "start": 0.1125,
+    "duur": 0.0625,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browser",
+    "start": 0.1875,
+    "duur": 0.525,
+    "plek": 183,
+    "soort": "Word"
+   },
+   {
+    "tekst": "leest",
+    "start": 0.7125,
+    "duur": 0.4375,
+    "plek": 221,
+    "soort": "Word"
+   },
+   {
+    "tekst": "eerst",
+    "start": 1.15,
+    "duur": 0.225,
+    "plek": 227,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.375,
+    "duur": 0.0625,
+    "plek": 233,
+    "soort": "Word"
+   },
+   {
+    "tekst": "head",
+    "start": 1.45,
+    "duur": 0.3375,
+    "plek": 266,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 1.8,
+    "duur": 0.1,
+    "plek": 300,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Zo",
+    "start": 2.2,
+    "duur": 0.2,
+    "plek": 302,
+    "soort": "Word"
+   },
+   {
+    "tekst": "weet",
+    "start": 2.4,
+    "duur": 0.2,
+    "plek": 305,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 2.6,
+    "duur": 0.0875,
+    "plek": 310,
+    "soort": "Word"
+   },
+   {
+    "tekst": "meteen",
+    "start": 2.6875,
+    "duur": 0.525,
+    "plek": 314,
+    "soort": "Word"
+   },
+   {
+    "tekst": "welke",
+    "start": 3.2125,
+    "duur": 0.4125,
+    "plek": 321,
+    "soort": "Word"
+   },
+   {
+    "tekst": "styling",
+    "start": 3.625,
+    "duur": 0.5125,
+    "plek": 357,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hij",
+    "start": 4.1375,
+    "duur": 0.15,
+    "plek": 395,
+    "soort": "Word"
+   },
+   {
+    "tekst": "moet",
+    "start": 4.3,
+    "duur": 0.2125,
+    "plek": 399,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebruiken",
+    "start": 4.5125,
+    "duur": 0.5875,
+    "plek": 404,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 5.1,
+    "duur": 0.1,
+    "plek": 413,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 8,
+  "bestand": "andrew-wissel-08.mp3",
+  "duur": 8.75,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"nl-NL\">Wacht met </lang><lang xml:lang=\"en-US\">add event listener</lang><lang xml:lang=\"nl-NL\"> tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een </lang><lang xml:lang=\"en-US\">event</lang><lang xml:lang=\"nl-NL\">. Een klik is een </lang><lang xml:lang=\"en-US\">click event</lang>.</voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Wacht",
+    "start": 0.1125,
+    "duur": 0.2375,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "met",
+    "start": 0.3625,
+    "duur": 0.1875,
+    "plek": 156,
+    "soort": "Word"
+   },
+   {
+    "tekst": "add",
+    "start": 0.5625,
+    "duur": 0.2625,
+    "plek": 190,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 0.825,
+    "duur": 0.2875,
+    "plek": 194,
+    "soort": "Word"
+   },
+   {
+    "tekst": "listener",
+    "start": 1.1125,
+    "duur": 0.475,
+    "plek": 200,
+    "soort": "Word"
+   },
+   {
+    "tekst": "tot",
+    "start": 1.6875,
+    "duur": 0.1625,
+    "plek": 239,
+    "soort": "Word"
+   },
+   {
+    "tekst": "er",
+    "start": 1.85,
+    "duur": 0.1125,
+    "plek": 243,
+    "soort": "Word"
+   },
+   {
+    "tekst": "iets",
+    "start": 1.975,
+    "duur": 0.2,
+    "plek": 246,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 2.1875,
+    "duur": 0.45,
+    "plek": 251,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.725,
+    "duur": 0.2875,
+    "plek": 258,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "meestal",
+    "start": 3.0125,
+    "duur": 0.4875,
+    "plek": 260,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 3.5125,
+    "duur": 0.075,
+    "plek": 268,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 3.5875,
+    "duur": 0.5,
+    "plek": 272,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.0875,
+    "duur": 0.1,
+    "plek": 276,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Iets",
+    "start": 4.475,
+    "duur": 0.15,
+    "plek": 278,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wat",
+    "start": 4.625,
+    "duur": 0.1375,
+    "plek": 283,
+    "soort": "Word"
+   },
+   {
+    "tekst": "gebeurt",
+    "start": 4.775,
+    "duur": 0.55,
+    "plek": 287,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 5.425,
+    "duur": 0.2625,
+    "plek": 294,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "heet",
+    "start": 5.6875,
+    "duur": 0.2375,
+    "plek": 296,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 5.925,
+    "duur": 0.1,
+    "plek": 301,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 6.025,
+    "duur": 0.5,
+    "plek": 335,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 6.525,
+    "duur": 0.1,
+    "plek": 370,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Een",
+    "start": 6.9125,
+    "duur": 0.125,
+    "plek": 372,
+    "soort": "Word"
+   },
+   {
+    "tekst": "klik",
+    "start": 7.05,
+    "duur": 0.4625,
+    "plek": 376,
+    "soort": "Word"
+   },
+   {
+    "tekst": "is",
+    "start": 7.525,
+    "duur": 0.125,
+    "plek": 381,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 7.6625,
+    "duur": 0.125,
+    "plek": 384,
+    "soort": "Word"
+   },
+   {
+    "tekst": "click",
+    "start": 7.7875,
+    "duur": 0.2625,
+    "plek": 418,
+    "soort": "Word"
+   },
+   {
+    "tekst": "event",
+    "start": 8.0625,
+    "duur": 0.375,
+    "plek": 424,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 8.45,
+    "duur": 0.1,
+    "plek": 436,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 9,
+  "bestand": "andrew-wissel-09.mp3",
+  "duur": 4.737,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"en-US\">Toggle</lang><lang xml:lang=\"nl-NL\"> je een </lang><lang xml:lang=\"en-US\">class</lang> <lang xml:lang=\"en-US\">dark</lang><lang xml:lang=\"nl-NL\"> op de </lang><lang xml:lang=\"en-US\">body</lang><lang xml:lang=\"nl-NL\">, dan kan je hele pagina donker worden.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Toggle",
+    "start": 0.1,
+    "duur": 0.3,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 0.4,
+    "duur": 0.075,
+    "plek": 187,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.475,
+    "duur": 0.1125,
+    "plek": 190,
+    "soort": "Word"
+   },
+   {
+    "tekst": "class",
+    "start": 0.5875,
+    "duur": 0.3875,
+    "plek": 224,
+    "soort": "Word"
+   },
+   {
+    "tekst": "dark",
+    "start": 0.9875,
+    "duur": 0.2625,
+    "plek": 260,
+    "soort": "Word"
+   },
+   {
+    "tekst": "op",
+    "start": 1.2625,
+    "duur": 0.075,
+    "plek": 295,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 1.3375,
+    "duur": 0.0875,
+    "plek": 298,
+    "soort": "Word"
+   },
+   {
+    "tekst": "body",
+    "start": 1.425,
+    "duur": 0.475,
+    "plek": 331,
+    "soort": "Word"
+   },
+   {
+    "tekst": ",",
+    "start": 2.0,
+    "duur": 0.3125,
+    "plek": 365,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "dan",
+    "start": 2.3125,
+    "duur": 0.1125,
+    "plek": 367,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kan",
+    "start": 2.4375,
+    "duur": 0.1625,
+    "plek": 371,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 2.6,
+    "duur": 0.075,
+    "plek": 375,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hele",
+    "start": 2.675,
+    "duur": 0.3625,
+    "plek": 378,
+    "soort": "Word"
+   },
+   {
+    "tekst": "pagina",
+    "start": 3.0375,
+    "duur": 0.6,
+    "plek": 383,
+    "soort": "Word"
+   },
+   {
+    "tekst": "donker",
+    "start": 3.6375,
+    "duur": 0.4,
+    "plek": 390,
+    "soort": "Word"
+   },
+   {
+    "tekst": "worden",
+    "start": 4.0375,
+    "duur": 0.3875,
+    "plek": 397,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 4.4375,
+    "duur": 0.1,
+    "plek": 403,
+    "soort": "Punctuation"
+   }
+  ]
+ },
+ {
+  "variant": "andrew-wissel",
+  "stem": "en-US-AndrewMultilingualNeural",
+  "manier": "wissel",
+  "zin": 10,
+  "bestand": "andrew-wissel-10.mp3",
+  "duur": 7.825,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><lang xml:lang=\"nl-NL\">Pas bij een smal venster zie je </lang><lang xml:lang=\"en-US\">wrap</lang><lang xml:lang=\"nl-NL\"> aan het werk. Sleep je browservenster smaller en kijk hoe de </lang><lang xml:lang=\"en-US\">cards</lang><lang xml:lang=\"nl-NL\"> doorschuiven.</lang></voice></speak>",
+  "woorden": [
+   {
+    "tekst": "Pas",
+    "start": 0.1125,
+    "duur": 0.125,
+    "plek": 150,
+    "soort": "Word"
+   },
+   {
+    "tekst": "bij",
+    "start": 0.2375,
+    "duur": 0.15,
+    "plek": 154,
+    "soort": "Word"
+   },
+   {
+    "tekst": "een",
+    "start": 0.3875,
+    "duur": 0.075,
+    "plek": 158,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smal",
+    "start": 0.475,
+    "duur": 0.375,
+    "plek": 162,
+    "soort": "Word"
+   },
+   {
+    "tekst": "venster",
+    "start": 0.85,
+    "duur": 0.6375,
+    "plek": 167,
+    "soort": "Word"
+   },
+   {
+    "tekst": "zie",
+    "start": 1.4875,
+    "duur": 0.2125,
+    "plek": 175,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 1.7125,
+    "duur": 0.1375,
+    "plek": 179,
+    "soort": "Word"
+   },
+   {
+    "tekst": "wrap",
+    "start": 1.8625,
+    "duur": 0.425,
+    "plek": 212,
+    "soort": "Word"
+   },
+   {
+    "tekst": "aan",
+    "start": 2.3,
+    "duur": 0.1,
+    "plek": 247,
+    "soort": "Word"
+   },
+   {
+    "tekst": "het",
+    "start": 2.4,
+    "duur": 0.1125,
+    "plek": 251,
+    "soort": "Word"
+   },
+   {
+    "tekst": "werk",
+    "start": 2.525,
+    "duur": 0.4,
+    "plek": 255,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 2.9375,
+    "duur": 0.1,
+    "plek": 259,
+    "soort": "Punctuation"
+   },
+   {
+    "tekst": "Sleep",
+    "start": 3.325,
+    "duur": 0.3,
+    "plek": 261,
+    "soort": "Word"
+   },
+   {
+    "tekst": "je",
+    "start": 3.625,
+    "duur": 0.0875,
+    "plek": 267,
+    "soort": "Word"
+   },
+   {
+    "tekst": "browservenster",
+    "start": 3.725,
+    "duur": 1.0875,
+    "plek": 270,
+    "soort": "Word"
+   },
+   {
+    "tekst": "smaller",
+    "start": 4.8125,
+    "duur": 0.625,
+    "plek": 285,
+    "soort": "Word"
+   },
+   {
+    "tekst": "en",
+    "start": 5.4375,
+    "duur": 0.125,
+    "plek": 293,
+    "soort": "Word"
+   },
+   {
+    "tekst": "kijk",
+    "start": 5.575,
+    "duur": 0.425,
+    "plek": 296,
+    "soort": "Word"
+   },
+   {
+    "tekst": "hoe",
+    "start": 6.0,
+    "duur": 0.1,
+    "plek": 301,
+    "soort": "Word"
+   },
+   {
+    "tekst": "de",
+    "start": 6.1,
+    "duur": 0.1125,
+    "plek": 305,
+    "soort": "Word"
+   },
+   {
+    "tekst": "cards",
+    "start": 6.225,
+    "duur": 0.425,
+    "plek": 338,
+    "soort": "Word"
+   },
+   {
+    "tekst": "doorschuiven",
+    "start": 6.65,
+    "duur": 0.8625,
+    "plek": 374,
+    "soort": "Word"
+   },
+   {
+    "tekst": ".",
+    "start": 7.525,
+    "duur": 0.1,
+    "plek": 386,
+    "soort": "Punctuation"
+   }
+  ]
+ }
+]

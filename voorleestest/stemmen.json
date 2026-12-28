@@ -1,0 +1,2851 @@
+[
+ {
+  "ShortName": "ar-EG-Hoda:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "ar-EG",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ar-SA-Hamed:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "ar-SA",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ar-SA-Rashid:DragonHDV3Neural",
+  "Gender": "Male",
+  "Locale": "ar-SA",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "bg-BG-Kalina:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "bg-BG",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ca-ES-Joana:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "ca-ES",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "cs-CZ-Vlasta:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "cs-CZ",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "da-DK-Christel:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "da-DK",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-AT-Ingrid:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "de-AT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-CH-Leni:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "de-CH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Seraphina:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "de-DE",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "de-DE-Florian:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "de-DE",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "de-DE-SeraphinaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "de-DE",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "de-DE-FlorianMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "de-DE",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "de-DE-Klaus:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "de-DE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Klaus:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "de-DE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Mia:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "de-DE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Mia:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "de-DE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Seraphina:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "de-DE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Klaus:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "de-DE",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Klaus:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "de-DE",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Mia:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "de-DE",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "de-DE-Mia:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "de-DE",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "el-GR-Athina:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "el-GR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-AU-WilliamMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-AU",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-AU-Isla:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "en-AU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-AU-Isla:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "en-AU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-AU-Isla:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "en-AU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-AU-Isla:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "en-AU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-CA-Emma:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-CA",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-CA-Richard:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-CA",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-GB-Ada:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-GB",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-GB-Ollie:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-GB",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-GB-AdaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-GB",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-GB-OllieMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-GB",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-GB-Ryan:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-GB",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-GB-Sonia:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-GB",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-GB-Sonia:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "en-GB",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-IE-Emily:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-IE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-IN-Diya:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-IN-Lavanya:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-IN-Meera:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-IN-Aarti:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-IN-Arjun:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-IN-Neerja:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-PH-Rosa:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-PH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Ava:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Andrew:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Adam:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Alloy:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Aria:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Bree:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Brian:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Davis:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Emma:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Jane:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Jenny:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Nova:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Phoebe:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Serena:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Steffan:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Ava:DragonHDOmniLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Andrew:DragonHDOmniLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Brian:DragonHDOmniLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Caleb:DragonHDOmniLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Dana:DragonHDOmniLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Lewis:DragonHDOmniLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Phoebe:DragonHDOmniLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Jelly:DragonHDOmniLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Emma:DragonHDOmniLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-AvaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-AndrewMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-AmandaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-AdamMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-EmmaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-PhoebeMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-AlloyTurboMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-EchoTurboMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-FableTurboMultilingualNeural",
+  "Gender": "Neutral",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-OnyxTurboMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-NovaTurboMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-ShimmerTurboMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-BrianMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-CoraMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-ChristopherMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-BrandonMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-DavisMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-DerekMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-DustinMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-EvelynMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-JennyMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-LewisMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-LolaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-NancyMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-RyanMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-SamuelMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-SerenaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-SteffanMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-AlloyMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Andrew:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Ava:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-EchoMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Ethan:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Ethan:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-FableMultilingualNeural",
+  "Gender": "Neutral",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Harper:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Harper:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-NovaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Olivia:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Olivia:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-OnyxMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-ShimmerMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Evelyn:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Jimmie:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Juno:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Tessa:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Tiana:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-Tyler:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "en-US-AlloyMultilingualNeuralHD",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Andrew:DragonHDOmniV2Neural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Andrew:DragonHDV3Neural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Ava:DragonHDOmniV2Neural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Ava:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Brian:DragonHDOmniV2Neural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Colin:DragonHDV3Neural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-EchoMultilingualNeuralHD",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Ethan:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Ethan:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-FableMultilingualNeuralHD",
+  "Gender": "Neutral",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Harper:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Harper:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Jenny:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-NovaMultilingualNeuralHD",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Olivia:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Olivia:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-OnyxMultilingualNeuralHD",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Paige:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-ShimmerMultilingualNeuralHD",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Tessa:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-US-Tyler:DragonHDV3Neural",
+  "Gender": "Male",
+  "Locale": "en-US",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "en-ZA-Leah:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "en-ZA",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-ES-Ximena:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "es-ES-Tristan:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "es-ES",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "es-ES-ArabellaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "es-ES-IsidoraMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "es-ES-TristanMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "es-ES",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "es-ES-XimenaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "es-ES-Arabella:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-ES-Marta:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-ES-Marta:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-ES-Marta:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-ES-Marta:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "es-ES",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-DaliaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "es-MX",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "es-MX-JorgeMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "es-MX",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "es-MX-Alejo:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "es-MX",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Alejo:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "es-MX",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Valeria:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "es-MX",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Valeria:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "es-MX",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Alejo:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "es-MX",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Alejo:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "es-MX",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Dalia:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "es-MX",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Jorge:DragonHDV3Neural",
+  "Gender": "Male",
+  "Locale": "es-MX",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Valeria:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "es-MX",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "es-MX-Valeria:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "es-MX",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "et-EE-Anu:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "et-EE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fa-IR-Dilara:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "fa-IR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fi-FI-Selma:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "fi-FI",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fil-PH-Angelo:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "fil-PH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fil-PH-Blessica:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "fil-PH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fil-PH-Angelo:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "fil-PH",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fil-PH-Blessica:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "fil-PH",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fil-PH-Blessica:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "fil-PH",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fil-PH-Mariela:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "fil-PH",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fil-PH-Mariela:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "fil-PH",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-BE-Anne:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "fr-BE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-CA-Sylvie:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "fr-CA",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fr-CA-Thierry:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "fr-CA",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fr-CA-Thierry:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "fr-CA",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Vivienne:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "fr-FR",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fr-FR-Remy:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "fr-FR",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fr-FR-VivienneMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fr-FR-RemyMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fr-FR-LucienMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "fr-FR-Denise:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Marc:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Marc:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Remy:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Soleil:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "fr-FR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Marc:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "fr-FR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Marc:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "fr-FR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Soleil:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "fr-FR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "fr-FR-Soleil:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "fr-FR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "he-IL-Hila:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "he-IL",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Arjun:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Arjun:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Dhruv:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Dhruv:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Diya:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Kavya:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Kavya:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Priya:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Priya:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Arjun:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "hi-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Arjun:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "hi-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Dhruv:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "hi-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Dhruv:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "hi-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Kavya:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Kavya:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Priya:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hi-IN-Priya:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "hi-IN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hr-HR-Gabrijela:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "hr-HR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Bence:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Bence:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Levente:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Levente:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Lilla:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Lilla:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Noemi:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-R\u00e9ka:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Reka:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Bence:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "hu-HU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Bence:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "hu-HU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Levente:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "hu-HU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Levente:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "hu-HU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Lilla:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Lilla:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-R\u00e9ka:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hu-HU-Reka:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "hu-HU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "hy-AM-Anahit:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "hy-AM",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "id-ID-Ardi:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "id-ID",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "id-ID-Gadis:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "id-ID",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "id-ID-Larasati:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "id-ID",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "id-ID-Larasati:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "id-ID",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "is-IS-Gudrun:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "is-IS",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Isabella:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "it-IT",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "it-IT-Alessio:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "it-IT-AlessioMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "it-IT-IsabellaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "it-IT-GiuseppeMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "it-IT-MarcelloMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "it-IT-Alessio:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Isabella:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Luca:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Luca:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Rosa:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Rosa:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "it-IT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Giuseppe:DragonHDV3Neural",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Isabella:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "it-IT",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Luca:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Luca:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "it-IT",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Rosa:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "it-IT",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "it-IT-Rosa:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "it-IT",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ja-JP-Nanami:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "ja-JP",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "ja-JP-Masaru:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "ja-JP",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "kn-IN-Sapna:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "kn-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ko-KR-SunHi:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "ko-KR",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "ko-KR-Hyunsu:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "ko-KR",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "ko-KR-HyunsuMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "ko-KR",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "ko-KR-Haena:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "ko-KR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ko-KR-Haena:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "ko-KR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ko-KR-Junho:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "ko-KR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ko-KR-Junho:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "ko-KR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ko-KR-Haena:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "ko-KR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ko-KR-Haena:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "ko-KR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ko-KR-Junho:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "ko-KR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ko-KR-Junho:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "ko-KR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "lt-LT-Ona:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "lt-LT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "lv-LV-Everita:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "lv-LV",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ms-MY-Osman:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "ms-MY",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "ms-MY-Yasmin:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "ms-MY",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "ms-MY-Nadira:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "ms-MY",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ms-MY-Nadira:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "ms-MY",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ms-MY-Yasmin:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "ms-MY",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nb-NO-Iselin:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "nb-NO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nb-NO-Pernille:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "nb-NO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-BE-DenaNeural",
+  "Gender": "Female",
+  "Locale": "nl-BE",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "nl-BE-ArnaudNeural",
+  "Gender": "Male",
+  "Locale": "nl-BE",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "nl-NL-FennaNeural",
+  "Gender": "Female",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "nl-NL-MaartenNeural",
+  "Gender": "Male",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "nl-NL-ColetteNeural",
+  "Gender": "Female",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "nl-NL-Fenna:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Fleur:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Grant:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Sander:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "nl-NL",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Fleur:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "nl-NL",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Grant:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "nl-NL",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Harper:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "nl-NL",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Sander:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "nl-NL",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "nl-NL-Sander:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "nl-NL",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pl-PL-Agnieszka:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "pl-PL",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Thalita:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "pt-BR-Macerio:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "pt-BR-MacerioMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "pt-BR-ThalitaMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "pt-BR-Caio:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Caio:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Francisca:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Luana:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Luana:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Macerio:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Pedro:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Pedro:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Rafael:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Rafael:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Caio:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Caio:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Luana:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Luana:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Pedro:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Pedro:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Rafael:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-BR-Rafael:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "pt-BR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-PT-Macerio:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "pt-PT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-PT-Rui:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "pt-PT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-PT-Rui:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "pt-PT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-PT-Sofia:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "pt-PT",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-PT-Rui:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "pt-PT",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "pt-PT-Rui:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "pt-PT",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Alina:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Andrei:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Andrei:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Elena:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Elena:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Ioana:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Ioana:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Radu:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Radu:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "ro-RO",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Andrei:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "ro-RO",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Andrei:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "ro-RO",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Elena:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Elena:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Ioana:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Ioana:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "ro-RO",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Radu:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "ro-RO",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ro-RO-Radu:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "ro-RO",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ru-RU-Lev:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "ru-RU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ru-RU-Lev:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "ru-RU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ru-RU-Masha:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "ru-RU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ru-RU-Masha:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "ru-RU",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ru-RU-Lev:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "ru-RU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ru-RU-Lev:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "ru-RU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ru-RU-Masha:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "ru-RU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ru-RU-Masha:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "ru-RU",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "sk-SK-Viktoria:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "sk-SK",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "sl-SI-Petra:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "sl-SI",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "sr-RS-Sophie:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "sr-RS",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "sv-SE-Sofie:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "sv-SE",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ta-IN-Valluvar:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "ta-IN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Krit:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Krit:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Nattapong:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Nattapong:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Pattara:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Premwadee:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "th-TH",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Krit:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Krit:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Nattapong:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "th-TH-Nattapong:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "th-TH",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Ahmet:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "tr-TR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Aydin:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "tr-TR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Ayd\u0131n:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "tr-TR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Elif:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "tr-TR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Elif:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "tr-TR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Seda:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "tr-TR",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Aydin:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "tr-TR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Ayd\u0131n:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "tr-TR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Elif:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "tr-TR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "tr-TR-Elif:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "tr-TR",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "ur-PK-Ghalib:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "ur-PK",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "vi-VN-HoaiMy:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "vi-VN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Xiaochen:DragonHDLatestNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-Yunfan:DragonHDLatestNeural",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-Xiaoyue:DragonHDOmniLatestNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-Yunqi:DragonHDOmniLatestNeural",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-XiaochenMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-XiaoshuangMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-XiaoxiaoMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-XiaoyouMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-XiaoyuMultilingualNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-YunfanMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-YunxiaoMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-YunyiMultilingualNeural",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "GA"
+ },
+ {
+  "ShortName": "zh-CN-Bo:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Bo:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Lan:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Lan:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Mei:MAI-Voice-2-Flash",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Mei:MAI-Voice-2.1-Flash",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Wei:MAI-Voice-2-Flash",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Wei:MAI-Voice-2.1-Flash",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Xiaoqi:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Xiaoshuang:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Xiaoyou:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Yunfan:DragonLatestNeural",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Bo:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Bo:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Lan:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Lan:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Mei:MAI-Voice-2",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Mei:MAI-Voice-2.1",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Wei:MAI-Voice-2",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Wei:MAI-Voice-2.1",
+  "Gender": "Male",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-CN-Xiaochen:DragonHDV3Neural",
+  "Gender": "Female",
+  "Locale": "zh-CN",
+  "VoiceType": "NeuralHD",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-HK-PerlaCourante:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "zh-HK",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ },
+ {
+  "ShortName": "zh-TW-HsiaoChen:DragonLatestNeural",
+  "Gender": "Female",
+  "Locale": "zh-TW",
+  "VoiceType": "Neural",
+  "Status": "Preview"
+ }
+]

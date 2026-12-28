@@ -9,6 +9,7 @@ gescheiden door een regel als:  === blok-2 | display: flex
 """
 
 import html
+import json
 import re
 import shutil
 from pathlib import Path
@@ -20,6 +21,17 @@ BRON = ROOT / "bron"
 
 SITE_TITEL = "Webdevelopment"
 SITE_ONDERTITEL = "Keuzedeel Oriëntatie op applicatieontwikkeling"
+
+
+# Modules met de voorleesknop. De audio wordt gemaakt door voorlezen/maak_audio.py.
+VOORLEES_MODULES = json.loads((ROOT / "voorlezen" / "instellingen.json").read_text(encoding="utf-8"))["modules"]
+
+
+def voorlees_html(map_, pagina):
+    return (
+        '<link rel="stylesheet" href="../assets/voorlezen/speler.css">\n'
+        f'<script defer src="../assets/voorlezen/speler.js" data-pagina="{map_}/{pagina}"></script>\n'
+    )
 
 
 # ---------- titels met code ----------
@@ -263,7 +275,8 @@ def bouw_module(m):
   </article>
 </div>"""
         titel = f"{titel_kaal(p['titel'])} · Module {m['nr']} · {SITE_TITEL}"
-        (map_ / p["bestand"]).write_text(pagina_html(titel, inhoud, 1), encoding="utf-8")
+        extra = voorlees_html(m["map"], Path(p["bestand"]).stem) if m["nr"] in VOORLEES_MODULES else ""
+        (map_ / p["bestand"]).write_text(pagina_html(titel, inhoud, 1, extra), encoding="utf-8")
 
 
 def bouw_assets():

@@ -1,0 +1,39 @@
+name: Voorleesaudio
+on:
+  push:
+    branches: [main, voorlezen]
+    paths: ["module-*/**", "voorlezen/**", ".github/workflows/voorlezen.yml"]
+concurrency:
+  group: voorlezen-${{ github.ref }}
+permissions:
+  contents: write
+  pages: write
+jobs:
+  inspreken:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install beautifulsoup4 azure-cognitiveservices-speech
+      - name: Nieuwe en gewijzigde alinea's inspreken
+        run: python voorlezen/maak_audio.py
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      - name: Audio opslaan
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets/voorlezen
+          git diff --cached --quiet && exit 0
+          git commit -m "Voorleesaudio bijgewerkt"
+          git pull --rebase
+          git push
+          # een push vanuit een workflow start GitHub Pages niet vanzelf
+          if [ "$GITHUB_REF_NAME" = main ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi

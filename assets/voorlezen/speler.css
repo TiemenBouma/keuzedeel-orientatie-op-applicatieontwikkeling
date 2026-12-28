@@ -1,0 +1,16 @@
+/* Voorleesspeler */
+.lees-start { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin: 4px 0 18px; padding: 8px 18px; border: 0; border-radius: 10px; background: var(--blauw); color: #fff; font-family: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.lees-start:hover { background: #1b4fd0; }
+.lees-start svg, .lees-balk svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.lees-start:focus-visible, .lees-balk button:focus-visible { outline: 3px solid var(--oranje); outline-offset: 2px; }
+.lees-balk { position: fixed; z-index: 20; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; align-items: center; gap: 6px; padding: 8px; background: var(--donker); color: #fff; border-radius: 14px; box-shadow: 0 8px 28px rgba(27,31,59,.35); max-width: calc(100vw - 16px); }
+.lees-balk[hidden], .lees-start[hidden] { display: none; }
+.lees-balk button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 10px; border: 0; border-radius: 9px; background: transparent; color: inherit; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.lees-balk button:hover { background: rgba(255,255,255,.14); }
+.lees-balk .lees-speel { background: var(--blauw); }
+.lees-balk .lees-traag[aria-pressed="true"] { background: #fff; color: var(--donker); }
+.lees-aan article { padding-bottom: 96px; }
+.lees-nu { background: #fff7d1; box-shadow: 0 0 0 5px #fff7d1; border-radius: 4px; color: var(--donker); }
+.lees-aan .lees-kan { cursor: pointer; }
+::highlight(lees-woord) { background-color: #ffd84d; color: #1b1f3b; }
+@media print { .lees-start, .lees-balk { display: none; } }

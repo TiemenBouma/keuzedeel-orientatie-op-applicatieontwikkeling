@@ -1,0 +1,4736 @@
+[
+{
+"code": "bdd553002b2b",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/bdd553002b2b.mp3",
+"verwacht": "Start",
+"nl": null,
+"stukken": [],
+"gehoord": "Start."
+},
+{
+"code": "977d470f7a1c",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/977d470f7a1c.mp3",
+"verwacht": "Dit ga je maken",
+"nl": null,
+"stukken": [],
+"gehoord": "Dit ga je maken."
+},
+{
+"code": "1dd191b434c8",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/1dd191b434c8.mp3",
+"verwacht": "Aan het eind van deze module staat er een nieuwe pagina spel punt HTML op je site, met een spel dat echt werkt. De computer kiest een geheim getal van 1 tot 100. Jij raadt, en de pagina zegt of het hoger of lager is.",
+"nl": null,
+"stukken": [],
+"gehoord": "Aan het eind van deze module staat er een nieuwe pagina spel.html op je site, met een spel dat echt werkt. De computer kiest een geheim getal van 1 tot 100. Jij raadt en de pagina zegt of het hoger of lager is."
+},
+{
+"code": "e7e28d583689",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/e7e28d583689.mp3",
+"verwacht": "Een input en een knop",
+"nl": null,
+"stukken": [],
+"gehoord": "Een input en een knop."
+},
+{
+"code": "ec79e78e2dad",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/ec79e78e2dad.mp3",
+"verwacht": "een input en add event listener",
+"nl": null,
+"stukken": [],
+"gehoord": "A. Input. A. Add event listener."
+},
+{
+"code": "5260feeb3e96",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/5260feeb3e96.mp3",
+"verwacht": "Hoger of lager",
+"nl": null,
+"stukken": [],
+"gehoord": "Hoger of lager?"
+},
+{
+"code": "804d1b3357ea",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/804d1b3357ea.mp3",
+"verwacht": "if, else if en else",
+"nl": null,
+"stukken": [],
+"gehoord": "If else if. En. Else."
+},
+{
+"code": "01eff51824e4",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/01eff51824e4.mp3",
+"verwacht": "Een geheim getal en een counter",
+"nl": null,
+"stukken": [],
+"gehoord": "Een geheim getal en een counter."
+},
+{
+"code": "6c958b7b2421",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/6c958b7b2421.mp3",
+"verwacht": "math random en let",
+"nl": null,
+"stukken": [],
+"gehoord": "Math Random and Let."
+},
+{
+"code": "a82792003ba5",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/a82792003ba5.mp3",
+"verwacht": "Groen bij goed, spelregels uitklappen",
+"nl": null,
+"stukken": [],
+"gehoord": "Groen bij goed, spelregels uitklappen."
+},
+{
+"code": "a51f83659f08",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/a51f83659f08.mp3",
+"verwacht": "class list",
+"nl": null,
+"stukken": [],
+"gehoord": "Class List"
+},
+{
+"code": "e94dad6e3a4e",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/e94dad6e3a4e.mp3",
+"verwacht": "Dit kun je al",
+"nl": null,
+"stukken": [],
+"gehoord": "Dit kun je al."
+},
+{
+"code": "fb360bc486c3",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/fb360bc486c3.mp3",
+"verwacht": "Alles in deze module bouwt verder op wat je al gemaakt hebt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Alles in deze module bouwt verder op wat je al gemaakt hebt."
+},
+{
+"code": "800d21c48ca0",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/800d21c48ca0.mp3",
+"verwacht": "HTML: Drie pagina's (index, hobbys en contact) met een menu, een header, cards en een footer. Je weet wat een I D en een class zijn.",
+"nl": null,
+"stukken": [],
+"gehoord": "HTML, drie pagina's, index, hobby's en contact met een menu, 1. Header, cards, NN, footer, je weet wat een ID, NN, class, zijn."
+},
+{
+"code": "a5d7c9443483",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/a5d7c9443483.mp3",
+"verwacht": "CSS: Kleuren, een font, shadow en dubbele punt hover. Met display flex en gap zet je elementen naast elkaar.",
+"nl": null,
+"stukken": [],
+"gehoord": "CSS, kleuren, 1, font shadow en dubbele punt, hover, met display flex en gap. Zet je elementen naast elkaar."
+},
+{
+"code": "4997b6d801bc",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/4997b6d801bc.mp3",
+"verwacht": "DevTools: Met Elements en Styles kijk je hoe je pagina gemaakt is. Het tabblad Console heb je al een keer gezien.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met elements en styles. Kijk je hoe je pagina gemaakt is. Het tabblad. Console. Heb je al een keer gezien."
+},
+{
+"code": "c13465dde9e2",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/c13465dde9e2.mp3",
+"verwacht": "Iets kwijt?",
+"nl": null,
+"stukken": [],
+"gehoord": "Iets kwijt?"
+},
+{
+"code": "69031c1d68ef",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/69031c1d68ef.mp3",
+"verwacht": "De naslag van module 1 tot en met 4 mag je er de hele tijd bij houden. Vooral de selectors heb je nodig: hekje voor een I D en punt voor een class. Die gebruik je in JavaScript ook.",
+"nl": null,
+"stukken": [],
+"gehoord": "De naslag van module 1 tot en met 4 mag je er de hele tijd bij houden. Vooral de selectors heb je nodig, hek je voor een ID en punt voor een class. Die gebruik je in JavaScript ook."
+},
+{
+"code": "ec6c5265874d",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/ec6c5265874d.mp3",
+"verwacht": "Zo werk je",
+"nl": null,
+"stukken": [],
+"gehoord": "Zo werk je."
+},
+{
+"code": "d1143a9dcc78",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/d1143a9dcc78.mp3",
+"verwacht": "In opdracht 1 maak je in Documenten de map module 5 jouwnaam, met daarin de mappen opdracht 1 tot en met opdracht 8 en eindopdracht. In opdracht 1 zet je een kopie van je eindopdracht van module 4. Bij elke volgende opdracht kopieer je alle bestanden en mappen uit de vorige opdrachtmap naar de volgende. Er komen twee nieuwe bestanden bij: spel punt HTML en script punt JS. In script punt JS schrijf je je JavaScript.",
+"nl": null,
+"stukken": [],
+"gehoord": "In opdracht 1 maak je in documenten de map module 5 jouw naam, met daarin de mappen opdracht 1 tot en met opdracht 8 en eindopdracht. In opdracht 1 zet je een kopie van je eindopdracht van module 4. Bij elke volgende opdracht kopieer je alle bestanden en mappen uit de vorige opdrachtmap naar de volgende. Er komen twee nieuwe bestanden bij spel.html en script.js. In Scrapt.js schrijf je je JavaScript."
+},
+{
+"code": "8a2745cbe627",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/8a2745cbe627.mp3",
+"verwacht": "Elk blok werkt hetzelfde: eerst de uitleg, dan een check om te kijken of je het snapt, en daarna een mini-opdracht die je meteen in VS Code maakt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Elk blok werkt hetzelfde, eerst de uitleg, dan een check om te kijken of je het snapt, en daarna een mini-opdracht die je meteen in, diascode, maakt."
+},
+{
+"code": "9c5f1eaec50c",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/9c5f1eaec50c.mp3",
+"verwacht": "1",
+"nl": null,
+"stukken": [],
+"gehoord": "1."
+},
+{
+"code": "2b6137e36d21",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/2b6137e36d21.mp3",
+"verwacht": "Kennismaken: wat is JavaScript, script punt JS koppelen, de Console",
+"nl": null,
+"stukken": [],
+"gehoord": "Kennismaken, wat is JavaScript Scrapt.js koppelen, de console."
+},
+{
+"code": "47c8472d4969",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/47c8472d4969.mp3",
+"verwacht": "2",
+"nl": null,
+"stukken": [],
+"gehoord": "TV GELDERLAND 2020"
+},
+{
+"code": "9c3f1d4b54c3",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/9c3f1d4b54c3.mp3",
+"verwacht": "Variabelen: const en let, string en number",
+"nl": null,
+"stukken": [],
+"gehoord": "Variabelen, const, n, let, string, n, number."
+},
+{
+"code": "e8f921268e81",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/e8f921268e81.mp3",
+"verwacht": "3",
+"nl": null,
+"stukken": [],
+"gehoord": "3."
+},
+{
+"code": "ab2e45102364",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/ab2e45102364.mp3",
+"verwacht": "Vind en verander: query selector en text content",
+"nl": null,
+"stukken": [],
+"gehoord": "Vind en verander. Query selector. En text content."
+},
+{
+"code": "872d5063b220",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/872d5063b220.mp3",
+"verwacht": "4",
+"nl": null,
+"stukken": [],
+"gehoord": "4."
+},
+{
+"code": "79db8242b3a5",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/79db8242b3a5.mp3",
+"verwacht": "Een knop die werkt: add event listener",
+"nl": null,
+"stukken": [],
+"gehoord": "Een knop die werkt. Ad Event Listener."
+},
+{
+"code": "fe69e8e431cb",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/fe69e8e431cb.mp3",
+"verwacht": "5",
+"nl": null,
+"stukken": [],
+"gehoord": "Vijf."
+},
+{
+"code": "2d6c1a8ade0b",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/2d6c1a8ade0b.mp3",
+"verwacht": "Classes aan en uit: class list en toggle",
+"nl": null,
+"stukken": [],
+"gehoord": "Classes. On and Out. Class List. N. Toggle."
+},
+{
+"code": "ddb2d0ee45cb",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/ddb2d0ee45cb.mp3",
+"verwacht": "6",
+"nl": null,
+"stukken": [],
+"gehoord": "Zes."
+},
+{
+"code": "eff39a492dd6",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/eff39a492dd6.mp3",
+"verwacht": "Input lezen: input, value en number",
+"nl": null,
+"stukken": [],
+"gehoord": "Input, lezen. Input, value. And, number."
+},
+{
+"code": "bd2a5211cd12",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/bd2a5211cd12.mp3",
+"verwacht": "7",
+"nl": null,
+"stukken": [],
+"gehoord": "7."
+},
+{
+"code": "7d0773a317f9",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/7d0773a317f9.mp3",
+"verwacht": "Hoger of lager: if, else if en else",
+"nl": null,
+"stukken": [],
+"gehoord": "Hoger of lager. If else if. En. Else."
+},
+{
+"code": "7fe4c1f8ffa4",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/7fe4c1f8ffa4.mp3",
+"verwacht": "8",
+"nl": null,
+"stukken": [],
+"gehoord": "8."
+},
+{
+"code": "e98e2ecf9ece",
+"p": "module-5/index",
+"mp3": "assets/voorlezen/audio/e98e2ecf9ece.mp3",
+"verwacht": "Random, counter en reset: math random en let",
+"nl": null,
+"stukken": [],
+"gehoord": "random counter n reset math random n let"
+},
+{
+"code": "e987f4bf1d84",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/e987f4bf1d84.mp3",
+"verwacht": "Kennismaken",
+"nl": null,
+"stukken": [],
+"gehoord": "Kennismaken."
+},
+{
+"code": "73abdb8f5936",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/73abdb8f5936.mp3",
+"verwacht": "Nieuwe vaktermen",
+"nl": null,
+"stukken": [],
+"gehoord": "Nieuwe vaktermen."
+},
+{
+"code": "9f941b12a236",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/9f941b12a236.mp3",
+"verwacht": "JavaScript",
+"nl": null,
+"stukken": [],
+"gehoord": "Javascript"
+},
+{
+"code": "c5c638d7889a",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/c5c638d7889a.mp3",
+"verwacht": "programmeertaal voor websites",
+"nl": null,
+"stukken": [],
+"gehoord": "Programmeer taal voor websites."
+},
+{
+"code": "9ae403a0b5ea",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/9ae403a0b5ea.mp3",
+"verwacht": "De taal waarmee je pagina reageert op de bezoeker.",
+"nl": null,
+"stukken": [],
+"gehoord": "De taal waarmee je pagina reageert op de bezoeker."
+},
+{
+"code": "f765c28ca249",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/f765c28ca249.mp3",
+"verwacht": "script",
+"nl": null,
+"stukken": [],
+"gehoord": "Script"
+},
+{
+"code": "de17c6525f6d",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/de17c6525f6d.mp3",
+"verwacht": "programmaatje",
+"nl": null,
+"stukken": [],
+"gehoord": "Programmaatje."
+},
+{
+"code": "4b3403dbd2e8",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/4b3403dbd2e8.mp3",
+"verwacht": "Een bestand met JavaScript, zoals script punt JS.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een bestand met JavaScript, zoals script.js."
+},
+{
+"code": "6c052db5c13e",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/6c052db5c13e.mp3",
+"verwacht": "error",
+"nl": null,
+"stukken": [],
+"gehoord": "Error."
+},
+{
+"code": "2f1bf0b57df3",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/2f1bf0b57df3.mp3",
+"verwacht": "fout, foutmelding",
+"nl": null,
+"stukken": [],
+"gehoord": "Fout, foutmelding."
+},
+{
+"code": "d41ca634b6c1",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/d41ca634b6c1.mp3",
+"verwacht": "Een rode melding in de Console. Je JavaScript stopt daar.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een rode melding in de console. Je JavaScript. Stop daar."
+},
+{
+"code": "dcf204737f53",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/dcf204737f53.mp3",
+"verwacht": "log",
+"nl": null,
+"stukken": [],
+"gehoord": "Log"
+},
+{
+"code": "8a40f91299bb",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/8a40f91299bb.mp3",
+"verwacht": "opschrijven",
+"nl": null,
+"stukken": [],
+"gehoord": "Opschrijven."
+},
+{
+"code": "7e014fd7f284",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/7e014fd7f284.mp3",
+"verwacht": "Komt voor in console log: een bericht in de Console zetten.",
+"nl": null,
+"stukken": [],
+"gehoord": "Komt voor in Console Log. Een bericht in de Console zetten."
+},
+{
+"code": "4926d5694eb5",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/4926d5694eb5.mp3",
+"verwacht": "defer",
+"nl": null,
+"stukken": [],
+"gehoord": "Defer."
+},
+{
+"code": "e2e31fd6174b",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/e2e31fd6174b.mp3",
+"verwacht": "uitstellen",
+"nl": null,
+"stukken": [],
+"gehoord": "Uitstellen."
+},
+{
+"code": "56b91c5b39cd",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/56b91c5b39cd.mp3",
+"verwacht": "De browser voert je script pas uit als de hele pagina geladen is.",
+"nl": null,
+"stukken": [],
+"gehoord": "De browser voert je script pas uit als de hele pagina geladen is."
+},
+{
+"code": "25ffc43be87b",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/25ffc43be87b.mp3",
+"verwacht": "De Console: hier zie je wat je JavaScript doet",
+"nl": null,
+"stukken": [],
+"gehoord": "De console. Hier zie je wat je JavaScript doet."
+},
+{
+"code": "9920310a75c3",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/9920310a75c3.mp3",
+"verwacht": "De Console ken je al uit module 3: daar zag je een rode 404 als een foto niet gevonden werd. Nu gebruik je de Console voor je JavaScript. Hier zie je wat je JavaScript doet, en wat er misgaat.",
+"nl": null,
+"stukken": [],
+"gehoord": "De Console ken je al uit module 3. Daar zag je een rode 404 als een foto niet gevonden werd. Nu gebruik je de Console voor je JavaScript. Hier zie je wat je JavaScript doet en wat er misgaat."
+},
+{
+"code": "3456cebe143c",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/3456cebe143c.mp3",
+"verwacht": "Open de DevTools. Open je pagina met Live Server en druk op F12.",
+"nl": null,
+"stukken": [],
+"gehoord": "Open de DevTools. Open je pagina met Live Server en druk op F12."
+},
+{
+"code": "5e653f53f8eb",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/5e653f53f8eb.mp3",
+"verwacht": "Klik op Console. Bovenin staan tabbladen. Console staat naast Elements. Zie je hem niet? Klik op het dubbele pijltje om meer tabbladen te zien.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik op Console. Bovenin staan tabbladen. Console staat naast Elements. Zie je hem niet? Klik op het dubbele pijltje om meer tabbladen te zien."
+},
+{
+"code": "6b4a46a4bcad",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/6b4a46a4bcad.mp3",
+"verwacht": "Lees je berichten. Wat je met console log opschrijft, staat hier. Rechts staat in welk bestand en op welke regel.",
+"nl": null,
+"stukken": [],
+"gehoord": "Lees je berichten. Wat je met Consul Log opschrijft, staat hier. Rechts staat in welk bestand en op welke regel."
+},
+{
+"code": "3c6fdfa5de18",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/3c6fdfa5de18.mp3",
+"verwacht": "Rood is een error. Een rode regel betekent: er is een error en hier stopt je JavaScript. Lees wat er staat en klik rechts op script punt JS, dubbele punt 2. De browser laat dan de regel zien.",
+"nl": null,
+"stukken": [],
+"gehoord": "Rood is een error. Een rode regel betekent er is een error. En hier stopt je JavaScript. Lees wat er staat en klik rechts op. Script.js dubbele punt 2. De browser. Laat dan de regel zien."
+},
+{
+"code": "e7cfabca5d75",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/e7cfabca5d75.mp3",
+"verwacht": "Maak hem leeg. Met het rondje met de streep erdoor, linksboven in de Console, haal je oude berichten weg.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak hem leeg. Met het rondje met de streep erdoor, linksboven in de console, haal je oude berichten weg."
+},
+{
+"code": "d943fb7ea750",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/d943fb7ea750.mp3",
+"verwacht": "Zet hem altijd open",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet hem altijd open."
+},
+{
+"code": "2a3c18e5552a",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/2a3c18e5552a.mp3",
+"verwacht": "Werk je met JavaScript, laat dan de Console de hele tijd openstaan. Dan zie je een error meteen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Werk je met JavaScript? Laat dan de console de hele tijd openstaan. Dan zie je een error meteen."
+},
+{
+"code": "5980dc7e9f45",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/5980dc7e9f45.mp3",
+"verwacht": "Typfout is error",
+"nl": null,
+"stukken": [],
+"gehoord": "Typfout is Error."
+},
+{
+"code": "0db56b527f7c",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/0db56b527f7c.mp3",
+"verwacht": "consol in plaats van console is al genoeg voor een error. JavaScript let op elke letter, ook op hoofdletters.",
+"nl": null,
+"stukken": [],
+"gehoord": "Consul in plaats van Consul is al genoeg voor een Error. JavaScript let op elke letter, ook op hoofdletters."
+},
+{
+"code": "d21f8682e360",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/d21f8682e360.mp3",
+"verwacht": "Wat is JavaScript?",
+"nl": null,
+"stukken": [],
+"gehoord": "Wat is Javascript?"
+},
+{
+"code": "aa88cbacac0c",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/aa88cbacac0c.mp3",
+"verwacht": "HTML en CSS maken je pagina. JavaScript laat hem reageren.",
+"nl": null,
+"stukken": [],
+"gehoord": "HTML en CSS maken je pagina. JavaScript. Laat hem reageren."
+},
+{
+"code": "27ae479e548d",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/27ae479e548d.mp3",
+"verwacht": "Vergelijk het met een huis. HTML zijn de muren, CSS is de verf en JavaScript is de elektriciteit. Pas met elektriciteit gaat er een lamp aan als je op de knop drukt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Vergelijk het met een huis. HTML zijn de muren, CSS is de verf en JavaScript is de elektriciteit. Pas met elektriciteit gaat er een lamp aan als je op de knop drukt."
+},
+{
+"code": "d884d6ef5a86",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/d884d6ef5a86.mp3",
+"verwacht": "Het werkt in de browser. De browser leest je JavaScript en voert het uit, regel voor regel, van boven naar beneden. Je hebt geen extra programma nodig.",
+"nl": null,
+"stukken": [],
+"gehoord": "Het werkt in de browser. De browser leest je JavaScript en voert het uit, regel voor regel, van boven naar beneden. Je hebt geen extra programma nodig."
+},
+{
+"code": "8fae6675bda8",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/8fae6675bda8.mp3",
+"verwacht": "Een eigen bestand. Je CSS staat in style punt CSS. Je JavaScript zet je in een eigen bestand: script punt JS.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een eigen bestand. Je CSS staat in style.css. Je JavaScript zet je in een eigen bestand. script.js"
+},
+{
+"code": "70136db8ee85",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/70136db8ee85.mp3",
+"verwacht": "Eerst bouwen, dan laten reageren",
+"nl": null,
+"stukken": [],
+"gehoord": "Eerst bouwen, dan laten reageren."
+},
+{
+"code": "a366d5aabb6c",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/a366d5aabb6c.mp3",
+"verwacht": "Je JavaScript werkt altijd samen met je HTML. In je HTML zet je de knop. In script punt JS zeg je wat er gebeurt als iemand erop klikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je JavaScript werkt altijd samen met je HTML. In je HTML zet je de knop. In script.js zeg je wat er gebeurt als iemand erop klikt."
+},
+{
+"code": "372c011d6bbb",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/372c011d6bbb.mp3",
+"verwacht": "script punt JS koppelen",
+"nl": null,
+"stukken": [],
+"gehoord": "Script.js koppelen."
+},
+{
+"code": "a14a2dc77e20",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/a14a2dc77e20.mp3",
+"verwacht": "Net als style punt CSS koppel je script punt JS in de head.",
+"nl": null,
+"stukken": [],
+"gehoord": "Net als style.css koppel je script.js in de head."
+},
+{
+"code": "4cf5524c99cd",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/4cf5524c99cd.mp3",
+"verwacht": "Maak script punt JS. Maak in dezelfde map als spel punt HTML een nieuw bestand script punt JS.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak Scrapt.js Maak in dezelfde map als spel.html een nieuw bestand. Scrapt.js"
+},
+{
+"code": "c13aa3290fec",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/c13aa3290fec.mp3",
+"verwacht": "Koppel het in de head. Zet in de head van spel punt HTML een script-tag met source script punt JS. Vergeet de closing tag slash script niet.",
+"nl": null,
+"stukken": [],
+"gehoord": "Koppel het in de head. Zet in de head van spel.html een script tag met source script.js. Vergeet de closing tag slash script niet."
+},
+{
+"code": "114cdcc812d4",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/114cdcc812d4.mp3",
+"verwacht": "defer betekent: wacht even. Met defer voert de browser je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn.",
+"nl": null,
+"stukken": [],
+"gehoord": "Defer betekent, wacht even. Met defer voert de browser je script pas uit als de hele pagina geladen is. Anders zoekt je script naar knoppen die er nog niet zijn."
+},
+{
+"code": "9c134a8423d3",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/9c134a8423d3.mp3",
+"verwacht": "console log is je controle",
+"nl": null,
+"stukken": [],
+"gehoord": "Console Log. Is u controller."
+},
+{
+"code": "04cc3499c5f6",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/04cc3499c5f6.mp3",
+"verwacht": "Met console log schrijf je een bericht in de Console. Zo kun je altijd even controleren of je script werkt. Bezoekers van je site zien dit niet.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met Console Log schrijf je een bericht in de Console. Zo kun je altijd even controleren of je Scrapt werkt. Bezoekers van je site zien dit niet."
+},
+{
+"code": "8135156050d2",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/8135156050d2.mp3",
+"verwacht": "Check: kennismaken",
+"nl": null,
+"stukken": [],
+"gehoord": "Check, kennis maken."
+},
+{
+"code": "a97dab56d103",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/a97dab56d103.mp3",
+"verwacht": "1. Je koppelt script punt JS aan je HTML-pagina met script source script punt JS defer, slash script. Waar zet je die regel?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. Je koppelt script.js aan je html-pagina met script-source-script.js-defer-slash-script. Waar zet je die regel?"
+},
+{
+"code": "6f6cd6c5ee28",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/6f6cd6c5ee28.mp3",
+"verwacht": "A. In style punt CSS",
+"nl": null,
+"stukken": [],
+"gehoord": "A. In. Style. Pant CSS."
+},
+{
+"code": "9cb17bd9e0c2",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/9cb17bd9e0c2.mp3",
+"verwacht": "B. In de head van je HTML-bestand",
+"nl": null,
+"stukken": [],
+"gehoord": "B in de head van je HTML-bestand."
+},
+{
+"code": "2b0984a43f26",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/2b0984a43f26.mp3",
+"verwacht": "C. In script punt JS zelf",
+"nl": null,
+"stukken": [],
+"gehoord": "C in script.js zelf."
+},
+{
+"code": "affbf2016e74",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/affbf2016e74.mp3",
+"verwacht": "D. Achter de slash HTML",
+"nl": null,
+"stukken": [],
+"gehoord": "D achter de slash html"
+},
+{
+"code": "b7c487529bc0",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/b7c487529bc0.mp3",
+"verwacht": "2. Je kijkt in de DevTools bij de Console en ziet een rode regel. Wat betekent dat?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. Je kijkt in de Dovetools bij de Console en ziet een rode regel. Wat betekent dat?"
+},
+{
+"code": "1c494bc9f3ed",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/1c494bc9f3ed.mp3",
+"verwacht": "A. Er is een error in je JavaScript",
+"nl": null,
+"stukken": [],
+"gehoord": "Er is een error in je JavaScript."
+},
+{
+"code": "7fd43b9e60fb",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/7fd43b9e60fb.mp3",
+"verwacht": "B. Je bericht van console log",
+"nl": null,
+"stukken": [],
+"gehoord": "b. Je bericht van Consollog"
+},
+{
+"code": "b716aff937d4",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/b716aff937d4.mp3",
+"verwacht": "C. Je CSS is niet goed",
+"nl": null,
+"stukken": [],
+"gehoord": "CJ CSS is niet goed."
+},
+{
+"code": "610900146d3c",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/610900146d3c.mp3",
+"verwacht": "D. Je pagina is helemaal klaar",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Je pagina is helemaal klaar."
+},
+{
+"code": "1627d21b3d25",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/1627d21b3d25.mp3",
+"verwacht": "Bekijk de antwoorden",
+"nl": null,
+"stukken": [],
+"gehoord": "Bekijk de antwoorden."
+},
+{
+"code": "512568e8c09f",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/512568e8c09f.mp3",
+"verwacht": "1. B, In de head van je HTML-bestand. Net als de link naar style punt CSS staat de script-tag in de head. Door defer wacht de browser tot de hele pagina klaar is. In style punt CSS en script punt JS zelf hoort geen HTML, en achter slash HTML mag niets meer staan.",
+"nl": null,
+"stukken": [],
+"gehoord": "1b in de head van je html bestand. Net als de link naar style.css staat de script tag in de head. Door de fur, wachten, browser, tot de hele pagina klaar is. In style.css en script.js zelf hoort geen html en achter slash html mag niets meer staan."
+},
+{
+"code": "aad024e82f04",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/aad024e82f04.mp3",
+"verwacht": "2. A, Er is een error in je JavaScript. Rood betekent een error: daar stopt je JavaScript. Een gewoon bericht van console log is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles (een streep of een geel driehoekje).",
+"nl": null,
+"stukken": [],
+"gehoord": "2a. Er is een error in je JavaScript. Rood betekent een error. Daar stopt je JavaScript. Een gewoon bericht van Console Log is zwart. Fouten in je CSS zie je niet in de Console, maar bij Styles. Een streep of een geel driehoekje."
+},
+{
+"code": "6512517f4f4a",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/6512517f4f4a.mp3",
+"verwacht": "1. Maak je spelpagina en koppel script punt JS",
+"nl": null,
+"stukken": [],
+"gehoord": "1. Maak je spelpagina en koppel."
+},
+{
+"code": "7b7b44c632c2",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/7b7b44c632c2.mp3",
+"verwacht": "Ongeveer 15 minuten. Je werkt in: opdracht 1",
+"nl": null,
+"stukken": [],
+"gehoord": "Ongeveer 15 minuten. Je werkt in opdracht 1."
+},
+{
+"code": "92e4fac0f08c",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/92e4fac0f08c.mp3",
+"verwacht": "Maak in Documenten een map module 5 jouwnaam. Maak daarin de mappen opdracht 1 tot en met opdracht 8 en de map eindopdracht.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak in documenten een map module 5 jouw naam. Maak daarin de mappen opdracht 1 tot en met opdracht 8 en de map eindopdracht."
+},
+{
+"code": "505bb1ae79eb",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/505bb1ae79eb.mp3",
+"verwacht": "Kopieer alle bestanden en mappen uit de map eindopdracht van module 4 naar opdracht 1.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer alle bestanden en mappen uit de maap eindopdracht van module 4 naar opdracht 1."
+},
+{
+"code": "be29f3a791af",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/be29f3a791af.mp3",
+"verwacht": "Maak een kopie van contact punt HTML en noem die spel punt HTML. Haal alles uit de main weg en zet er een h2 met de tekst Raad het getal in.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak een kopie van contact.html en noem die spel.html. Haal alles uit de main. Weg en zet er een h2. Met de tekst raad het getal in."
+},
+{
+"code": "436c275145b4",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/436c275145b4.mp3",
+"verwacht": "Zet in het menu van al je pagina's een link Spel naar spel punt HTML. Op spel punt HTML krijgt die link de class active.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet in het menu van al je pagina's een linkspel naar spel.html. Op spel.html krijgt die link de Class Active."
+},
+{
+"code": "67ab1acd05a1",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/67ab1acd05a1.mp3",
+"verwacht": "Maak een bestand script punt JS naast style punt CSS. Koppel het in de head van spel punt HTML, met defer.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak een bestand scrapped.js naast style.css. Koppel het in de head van spel.html met defer."
+},
+{
+"code": "b619fdfdffea",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/b619fdfdffea.mp3",
+"verwacht": "Zet in script punt JS een console log met een eigen bericht. Open spel punt HTML met Live Server, druk op F12 en kijk in de Console.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet in script.js een console log met een eigen bericht. Openspel.html met live server. Druk op F12 en kijk in de console."
+},
+{
+"code": "3ce16c609755",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/3ce16c609755.mp3",
+"verwacht": "Codehint (niet het antwoord)",
+"nl": null,
+"stukken": [],
+"gehoord": "Codehint, niet het antwoord."
+},
+{
+"code": "af5da790f378",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/af5da790f378.mp3",
+"verwacht": "Je bent klaar als:",
+"nl": null,
+"stukken": [],
+"gehoord": "Je bent klaar als."
+},
+{
+"code": "ef7682adb065",
+"p": "module-5/blok-1",
+"mp3": "assets/voorlezen/audio/ef7682adb065.mp3",
+"verwacht": "Op elke pagina staat Spel in het menu. Op spel punt HTML staat je heading, en in de Console staat jouw bericht. Er staan geen rode errors.",
+"nl": null,
+"stukken": [],
+"gehoord": "Op elke pagina staat spel in het menu. Op spel.html staat je heading en in de console staat jouw bericht. Er staan geen rode errors."
+},
+{
+"code": "5b2ac530aef7",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/5b2ac530aef7.mp3",
+"verwacht": "Variabelen",
+"nl": null,
+"stukken": [],
+"gehoord": "Variabelen"
+},
+{
+"code": "395bfde7c810",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/395bfde7c810.mp3",
+"verwacht": "variable",
+"nl": null,
+"stukken": [],
+"gehoord": "Variable."
+},
+{
+"code": "a4d3bf795865",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/a4d3bf795865.mp3",
+"verwacht": "variabele",
+"nl": null,
+"stukken": [],
+"gehoord": "Variabelen"
+},
+{
+"code": "39f93edd55be",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/39f93edd55be.mp3",
+"verwacht": "Een naam voor een waarde die je later weer gebruikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een naam voor een waarde die je later weer gebruikt."
+},
+{
+"code": "836984ffb43b",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/836984ffb43b.mp3",
+"verwacht": "const (constant)",
+"nl": null,
+"stukken": [],
+"gehoord": "Const constant."
+},
+{
+"code": "9d450007e589",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/9d450007e589.mp3",
+"verwacht": "vast",
+"nl": null,
+"stukken": [],
+"gehoord": "Fast."
+},
+{
+"code": "e8222d5b9d83",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/e8222d5b9d83.mp3",
+"verwacht": "Een variabele waarvan de waarde hetzelfde blijft.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een variabele waarvan de waarde hetzelfde blijft."
+},
+{
+"code": "ffafd3e58fb5",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/ffafd3e58fb5.mp3",
+"verwacht": "let",
+"nl": null,
+"stukken": [],
+"gehoord": "Let."
+},
+{
+"code": "3de535a4f9bf",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/3de535a4f9bf.mp3",
+"verwacht": "laten",
+"nl": null,
+"stukken": [],
+"gehoord": "Laten."
+},
+{
+"code": "1c76b0e02d20",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/1c76b0e02d20.mp3",
+"verwacht": "Een variabele waarvan de waarde mag veranderen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een variabele waarvan de waarde mag veranderen."
+},
+{
+"code": "cdba017ebcd4",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/cdba017ebcd4.mp3",
+"verwacht": "string",
+"nl": null,
+"stukken": [],
+"gehoord": "String."
+},
+{
+"code": "67f63a114838",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/67f63a114838.mp3",
+"verwacht": "tekst",
+"nl": null,
+"stukken": [],
+"gehoord": "Text."
+},
+{
+"code": "cbe304137c9b",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/cbe304137c9b.mp3",
+"verwacht": "Tekst tussen aanhalingstekens, zoals sam.",
+"nl": null,
+"stukken": [],
+"gehoord": "Tekst tussen aanhalingstekens, zoals Sam."
+},
+{
+"code": "c1f5090c664a",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/c1f5090c664a.mp3",
+"verwacht": "number",
+"nl": null,
+"stukken": [],
+"gehoord": "NUMBER"
+},
+{
+"code": "c449f8dcfb23",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/c449f8dcfb23.mp3",
+"verwacht": "getal",
+"nl": null,
+"stukken": [],
+"gehoord": "Getal"
+},
+{
+"code": "a1dfdad0c283",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/a1dfdad0c283.mp3",
+"verwacht": "Een getal waarmee je kunt rekenen, zoals 42.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een getal waarmee je kunt rekenen, zoals 42."
+},
+{
+"code": "5fc6c4db9d64",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/5fc6c4db9d64.mp3",
+"verwacht": "camel case",
+"nl": null,
+"stukken": [],
+"gehoord": "Camel Case"
+},
+{
+"code": "8fd799d68774",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/8fd799d68774.mp3",
+"verwacht": "kameelschrift",
+"nl": null,
+"stukken": [],
+"gehoord": "Kameelschrift"
+},
+{
+"code": "f447ae3f2a12",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/f447ae3f2a12.mp3",
+"verwacht": "Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter: raad knop.",
+"nl": null,
+"stukken": [],
+"gehoord": "Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter, raadknop."
+},
+{
+"code": "4ac6e64a6c20",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/4ac6e64a6c20.mp3",
+"verwacht": "Namen voor je waarden",
+"nl": null,
+"stukken": [],
+"gehoord": "Namen voor je waarden."
+},
+{
+"code": "af34942c57ab",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/af34942c57ab.mp3",
+"verwacht": "Een variabele is een naam voor een waarde die je later weer gebruikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een variabele is een naam voor een waarde die je later weer gebruikt."
+},
+{
+"code": "994b0810738a",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/994b0810738a.mp3",
+"verwacht": "Een naam en een waarde. Je geeft een waarde één keer een naam. Daarna gebruik je overal die naam. Het is-teken betekent: krijgt de waarde.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een naam en een waarde. Je geeft een waarde één keer een naam. Daarna gebruik je overal die naam. Het is teken betekent, krijgt de waarde."
+},
+{
+"code": "a513f9e1e107",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/a513f9e1e107.mp3",
+"verwacht": "const: de waarde blijft hetzelfde. Gebruik const als de waarde niet meer verandert, zoals je naam. Probeer je het toch te veranderen, dan krijg je een rode error.",
+"nl": null,
+"stukken": [],
+"gehoord": "Const. De waarde blijft hetzelfde. Gebruik const als de waarde niet meer verandert, zoals je naam. Probeer je het toch te veranderen, dan krijg je een rode error."
+},
+{
+"code": "581371433844",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/581371433844.mp3",
+"verwacht": "let: de waarde mag veranderen. Gebruik let als de waarde later anders wordt, zoals een score of een aantal pogingen. Bij het veranderen schrijf je let niet nog een keer.",
+"nl": null,
+"stukken": [],
+"gehoord": "De waarde mag veranderen. Gebruik als de waarde later anders wordt, zoals een score of een aantal pogingen. Bij het veranderen schrijf je niet nog een keer."
+},
+{
+"code": "24148e8b57b1",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/24148e8b57b1.mp3",
+"verwacht": "Namen in camel case",
+"nl": null,
+"stukken": [],
+"gehoord": "Namen in CamelCase."
+},
+{
+"code": "670efd21c110",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/670efd21c110.mp3",
+"verwacht": "Een naam heeft geen spaties. Bestaat hij uit meer woorden, dan plak je ze aan elkaar en begint elk nieuw woord met een hoofdletter: geheim getal, raad knop. Dat heet camel case, omdat de hoofdletters bulten zijn, net als bij een kameel.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een naam heeft geen spaties. Bestaat hij uit meer woorden, dan plak je ze aan elkaar en begint elk nieuw woord met een hoofdletter, geheim getal, raadknop. Dat heet Camelcase, omdat de hoofdletters bulten zijn, net als bij een kameel."
+},
+{
+"code": "7c0d28ec4a3b",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/7c0d28ec4a3b.mp3",
+"verwacht": "String en number",
+"nl": null,
+"stukken": [],
+"gehoord": "String. And number."
+},
+{
+"code": "8699d655d8e4",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/8699d655d8e4.mp3",
+"verwacht": "JavaScript maakt verschil tussen tekst (een string) en een getal (een number).",
+"nl": null,
+"stukken": [],
+"gehoord": "JavaScript maakt verschil tussen tekst, een string, en een getal, een number."
+},
+{
+"code": "6f3104573517",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/6f3104573517.mp3",
+"verwacht": "Een string is tekst. Een string zet je tussen aanhalingstekens: \"Sam\".",
+"nl": null,
+"stukken": [],
+"gehoord": "Een string is tekst. Een string zet je tussen aanhalingstekens some."
+},
+{
+"code": "bacb8896fff6",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/bacb8896fff6.mp3",
+"verwacht": "Een number is een getal. Een number zet je niet tussen aanhalingstekens. Met een number kun je rekenen: plus optellen, min aftrekken, sterretje keer en slash delen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Eind number is een getal. Eind number zet je niet tussen aanhalingstekens. Met een number kun je rekenen, plus optellen, min aftrekken, sterretje keer en slash delen."
+},
+{
+"code": "b5903886f7ba",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/b5903886f7ba.mp3",
+"verwacht": "Plakken met plus. Zet je plus tussen strings, dan plakt JavaScript de stukken aan elkaar. Zo maak je een zin: \"Hoi \" plus naam.",
+"nl": null,
+"stukken": [],
+"gehoord": "Plakken met plus. Zet je plus tussen strings. Dan plakt JavaScript de stukken aan elkaar. Zo maak je een zin, hoi, plusnaam."
+},
+{
+"code": "fb611ba0de98",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/fb611ba0de98.mp3",
+"verwacht": "5 tussen aanhalingstekens plus 5 is geen 10",
+"nl": null,
+"stukken": [],
+"gehoord": "5 tussen aanhalingstekens plus 5 is geen 10."
+},
+{
+"code": "53c8327680a0",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/53c8327680a0.mp3",
+"verwacht": "Is één van de twee een string, dan wordt het samen een string. \"5\" plus 5 wordt dan \"55\". Dit kom je in blok 6 weer tegen bij een input.",
+"nl": null,
+"stukken": [],
+"gehoord": "Is 1 van de 2 een string, dan wordt het samen een string. 5 plus 5 wordt dan 55. Dit kom je in blok 6 weer tegen bij een input."
+},
+{
+"code": "2533d10d7921",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/2533d10d7921.mp3",
+"verwacht": "Check: variabelen",
+"nl": null,
+"stukken": [],
+"gehoord": "Check variabelen."
+},
+{
+"code": "b24c4d407f9f",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/b24c4d407f9f.mp3",
+"verwacht": "1. Je maakt een variabele pogingen die begint bij 0. Later in je code wordt de waarde steeds 1 groter. Hoe maak je die variabele?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. Je maakt een variabele pogingen die begint bij nul. Later in je code wordt de waarde steeds 1 groter. Hoe maak je die variabele?"
+},
+{
+"code": "27c2a81ca62e",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/27c2a81ca62e.mp3",
+"verwacht": "A. const pogingen is 0",
+"nl": null,
+"stukken": [],
+"gehoord": "A. Kunst. Pogingen is nul."
+},
+{
+"code": "ef0e8f1380c8",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/ef0e8f1380c8.mp3",
+"verwacht": "B. let pogingen is 0",
+"nl": null,
+"stukken": [],
+"gehoord": "B. Laat pogingen is nul."
+},
+{
+"code": "7060f687c40f",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/7060f687c40f.mp3",
+"verwacht": "C. change pogingen is 0",
+"nl": null,
+"stukken": [],
+"gehoord": "C. Change. Bogingen is nul."
+},
+{
+"code": "eba4344019b2",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/eba4344019b2.mp3",
+"verwacht": "D. pogingen twee keer is 0",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Pogingen twee keer is nul."
+},
+{
+"code": "d1115328634a",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/d1115328634a.mp3",
+"verwacht": "2. Wat staat er in de Console na console log, 3 tussen aanhalingstekens plus 4?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. Wat staat er in de console na console log 3 tussen aanhalingstekens plus 4?"
+},
+{
+"code": "6a32c63cdffb",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/6a32c63cdffb.mp3",
+"verwacht": "A. 7",
+"nl": null,
+"stukken": [],
+"gehoord": "A7"
+},
+{
+"code": "c7fda7d254fa",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/c7fda7d254fa.mp3",
+"verwacht": "B. 34",
+"nl": null,
+"stukken": [],
+"gehoord": "B. 34"
+},
+{
+"code": "931258a9d646",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/931258a9d646.mp3",
+"verwacht": "C. 3 tussen aanhalingstekens plus 4",
+"nl": null,
+"stukken": [],
+"gehoord": "C, 3 tussen aanhalingstekens plus 4."
+},
+{
+"code": "9c916c1a6384",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/9c916c1a6384.mp3",
+"verwacht": "D. Een rode error",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Een rode. Error."
+},
+{
+"code": "9ad37032264c",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/9ad37032264c.mp3",
+"verwacht": "1. B, let pogingen is 0. De waarde verandert later, dus gebruik je let. Met const krijg je een rode error zodra je de waarde verandert. change bestaat niet, en twee is-tekens vergelijkt alleen, het geeft geen waarde.",
+"nl": null,
+"stukken": [],
+"gehoord": "1b. Let pogingen is nul. De waarde verandert later, dus gebruik je let met const krijg je een rode error zodra je de waarde verandert. Change bestaat niet en 2 is tekensvergelijkt alleen, het geeft geen waarde."
+},
+{
+"code": "579edd23abf4",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/579edd23abf4.mp3",
+"verwacht": "2. B, 34. \"3\" staat tussen aanhalingstekens, dus het is een string. String plus number wordt samen een string: 34. Er komt geen 7, want er wordt niet gerekend. Een error is het ook niet: JavaScript plakt gewoon.",
+"nl": null,
+"stukken": [],
+"gehoord": "2 B 34. 3 staat tussen aanhalingstekens, dus het is in string. String plus number wordt samen in string. 34, er komt geen 7, want er wordt niet gerekend. Een error is het ook niet. JavaScript plakt gewoon."
+},
+{
+"code": "1e06974834c9",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/1e06974834c9.mp3",
+"verwacht": "2. Maak je eerste variabelen",
+"nl": null,
+"stukken": [],
+"gehoord": "2. Maak je eerste variabelen."
+},
+{
+"code": "0ee71793eb4d",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/0ee71793eb4d.mp3",
+"verwacht": "Ongeveer 10 minuten. Je werkt in: opdracht 2",
+"nl": null,
+"stukken": [],
+"gehoord": "Ongeveer 10 minuten. Je werkt in opdracht 2."
+},
+{
+"code": "0c33580e9c35",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/0c33580e9c35.mp3",
+"verwacht": "Kopieer alle bestanden en mappen uit opdracht-1 naar opdracht-2.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer alle bestanden en mappen uit opdracht 1 naar opdracht 2."
+},
+{
+"code": "7d862526ee16",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/7d862526ee16.mp3",
+"verwacht": "Maak in script punt JS een variabele met je eigen naam. Kies zelf of je const of let gebruikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak in script.js een variabele met je eigen naam. Kies zelf of je const of let gebruikt."
+},
+{
+"code": "bf6aad9b0d99",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/bf6aad9b0d99.mp3",
+"verwacht": "Maak een const geheim met het getal 42. Maak ook een variabele pogingen die begint bij 0. Die moet later kunnen veranderen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak een const geheim met het getal 42. Maak ook een variabele poging en die begint bij 0. Die moet later kunnen veranderen."
+},
+{
+"code": "3872aed42339",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/3872aed42339.mp3",
+"verwacht": "Schrijf met console log een zin in de Console, zoals Hoi Sam. Plak daarvoor tekst en je naam aan elkaar.",
+"nl": null,
+"stukken": [],
+"gehoord": "Schrijf met console log een zin in de console, zoals hoi sum. Plak daarvoor tekst en je naam aan elkaar."
+},
+{
+"code": "9d7de11d92af",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/9d7de11d92af.mp3",
+"verwacht": "Maak pogingen daarna 1 en schrijf pogingen opnieuw in de Console.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak pogingen daarna één en schrijf pogingen opnieuw in de console."
+},
+{
+"code": "1a6961333423",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/1a6961333423.mp3",
+"verwacht": "Probeer ook geheim te veranderen naar 50. Lees de rode error in de Console. Haal die regel daarna weer weg.",
+"nl": null,
+"stukken": [],
+"gehoord": "Probeer ook geheim te veranderen naar 50. Lees de rode error in de console. Haal die regel daarna weer weg."
+},
+{
+"code": "8efb747eacea",
+"p": "module-5/blok-2",
+"mp3": "assets/voorlezen/audio/8efb747eacea.mp3",
+"verwacht": "In de Console staan je zin met je naam, en daarna de getallen 0 en 1. Je hebt de rode error gezien en weer opgelost.",
+"nl": null,
+"stukken": [],
+"gehoord": "In de Console staan je zin met je naam en daarna de getallen 0 en 1. Je hebt de rode R gezien en weer opgelost."
+},
+{
+"code": "6fdea8817cc3",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/6fdea8817cc3.mp3",
+"verwacht": "Vind en verander",
+"nl": null,
+"stukken": [],
+"gehoord": "Vind en verander."
+},
+{
+"code": "43202f3a9f89",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/43202f3a9f89.mp3",
+"verwacht": "function",
+"nl": null,
+"stukken": [],
+"gehoord": "Function"
+},
+{
+"code": "7ba868565d72",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/7ba868565d72.mp3",
+"verwacht": "functie",
+"nl": null,
+"stukken": [],
+"gehoord": "Functie"
+},
+{
+"code": "6f0b25cc5ac1",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/6f0b25cc5ac1.mp3",
+"verwacht": "Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt."
+},
+{
+"code": "9f4895b59842",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/9f4895b59842.mp3",
+"verwacht": "document",
+"nl": null,
+"stukken": [],
+"gehoord": "Document."
+},
+{
+"code": "88fd4ad658c0",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/88fd4ad658c0.mp3",
+"verwacht": "De hele pagina, zoals JavaScript hem ziet.",
+"nl": null,
+"stukken": [],
+"gehoord": "De hele pagina, zoals JavaScript hem ziet."
+},
+{
+"code": "cc2c3bf0a86d",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/cc2c3bf0a86d.mp3",
+"verwacht": "query selector",
+"nl": null,
+"stukken": [],
+"gehoord": "Query Selector"
+},
+{
+"code": "553e19241fb9",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/553e19241fb9.mp3",
+"verwacht": "zoeken met een selector",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoek met een selector."
+},
+{
+"code": "5325e654d016",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/5325e654d016.mp3",
+"verwacht": "Zoekt een element op je pagina.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoekt een element op je pagina."
+},
+{
+"code": "250e1b73f460",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/250e1b73f460.mp3",
+"verwacht": "text content",
+"nl": null,
+"stukken": [],
+"gehoord": "Tex content."
+},
+{
+"code": "dac02b19f83e",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/dac02b19f83e.mp3",
+"verwacht": "tekstinhoud",
+"nl": null,
+"stukken": [],
+"gehoord": "Tekstinhoud"
+},
+{
+"code": "620ada049bad",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/620ada049bad.mp3",
+"verwacht": "De tekst die in een element staat.",
+"nl": null,
+"stukken": [],
+"gehoord": "De tekst die in een element staat."
+},
+{
+"code": "254f0580a028",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/254f0580a028.mp3",
+"verwacht": "null",
+"nl": null,
+"stukken": [],
+"gehoord": "Null."
+},
+{
+"code": "517de6180bce",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/517de6180bce.mp3",
+"verwacht": "niets",
+"nl": null,
+"stukken": [],
+"gehoord": "Niets."
+},
+{
+"code": "029f2a20c0b3",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/029f2a20c0b3.mp3",
+"verwacht": "Dit krijg je als query selector niets heeft gevonden.",
+"nl": null,
+"stukken": [],
+"gehoord": "Dit krijg je als Query Selector. Niets heeft gevonden."
+},
+{
+"code": "3484b3aa6c42",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/3484b3aa6c42.mp3",
+"verwacht": "Een element vinden",
+"nl": null,
+"stukken": [],
+"gehoord": "Een element vinden."
+},
+{
+"code": "7d2dd2dda8f8",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/7d2dd2dda8f8.mp3",
+"verwacht": "Eerst zoek je op je pagina het element dat je wilt veranderen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Eerst zoek je op je pagina het element dat je wilt veranderen."
+},
+{
+"code": "05a2b24e947d",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/05a2b24e947d.mp3",
+"verwacht": "Geef het element een I D. In je HTML geef je het element een I D, bijvoorbeeld P I D melding. Een I D mag maar één keer op een pagina staan.",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef het element een ID. In je HTML geef je het element een ID. Bijvoorbeeld, PID, melding. Een ID mag maar één keer op een pagina staan."
+},
+{
+"code": "2e6dc2205a14",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/2e6dc2205a14.mp3",
+"verwacht": "Zoek het met query selector. document query selector, hekje melding zoekt op de pagina het element met die I D. Je gebruikt dezelfde selector als in CSS: hekje voor een I D.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoek het met Query Selector. Document Query Selector. Hek je melding zoekt op de pagina het element met die ID. Je gebruikt dezelfde Selector als in CSS. Hek je voor een ID."
+},
+{
+"code": "07c4667342d7",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/07c4667342d7.mp3",
+"verwacht": "Bewaar het in een const. Je zet het gevonden element in een const. Dan hoef je het maar één keer te zoeken en kun je de naam steeds gebruiken.",
+"nl": null,
+"stukken": [],
+"gehoord": "Bewaar het in in const. Je zet het gevonden element in in const. Dan hoef je het maar één keer te zoeken en kun je de naam steeds gebruiken."
+},
+{
+"code": "2cd7576b6a6e",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/2cd7576b6a6e.mp3",
+"verwacht": "Lees de regel van links naar rechts",
+"nl": null,
+"stukken": [],
+"gehoord": "Lees de regel van links naar rechts."
+},
+{
+"code": "b5c9679176a6",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/b5c9679176a6.mp3",
+"verwacht": "In gewone taal staat er: zoek in de pagina het element met de I D melding.",
+"nl": null,
+"stukken": [],
+"gehoord": "In gewone taal staat er, zoek in de pagina het element met de ID melding."
+},
+{
+"code": "c816ed319733",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/c816ed319733.mp3",
+"verwacht": "Wat betekent de punt? De punt betekent: gebruik iets wat hierbij hoort. Links van de punt staat het ding. Rechts van de punt staat wat je van dat ding gebruikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Wat betekent de punt? De punt betekent, gebruik iets wat hierbij hoort. Links van de punt staat het ding. Rechts van de punt staat wat je van dat ding gebruikt."
+},
+{
+"code": "7bc1896369e9",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/7bc1896369e9.mp3",
+"verwacht": "Voorbeeld 1",
+"nl": null,
+"stukken": [],
+"gehoord": "Voorbeeld 1."
+},
+{
+"code": "64702100a998",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/64702100a998.mp3",
+"verwacht": "Links van de punt staat document, dus de pagina. Rechts van de punt staat query selector. Dat is een functie die bij de pagina hoort. Samen betekent het: zoek in de pagina het element met de I D melding.",
+"nl": null,
+"stukken": [],
+"gehoord": "Links van de punt staat document, dus de pagina. Rechts van de punt staat query selector. Dat is een functie die bij de pagina hoort. Samen betekent het zoek in de pagina het element met de ID melding."
+},
+{
+"code": "a24997cf1d66",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/a24997cf1d66.mp3",
+"verwacht": "Voorbeeld 2",
+"nl": null,
+"stukken": [],
+"gehoord": "Voorbeeld 2."
+},
+{
+"code": "43ecc26b14ec",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/43ecc26b14ec.mp3",
+"verwacht": "Links van de punt staat console, dus de Console in je browser. Rechts van de punt staat log. Dat is een functie die bij de Console hoort. Samen betekent het: schrijf melding op in de Console.",
+"nl": null,
+"stukken": [],
+"gehoord": "Links van de punt staat console, dus de console in je browser. Rechts van de punt staat log. Dat is een functie die bij de console hoort. Samen betekent het schrijf melding op in de console."
+},
+{
+"code": "41f22913e4ad",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/41f22913e4ad.mp3",
+"verwacht": "Je kunt de punt dus lezen als \"van\", maar dan van rechts naar links: console log is de log van de Console.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je kunt de punt dus lezen als van, maar dan van rechts naar links. Console log is de log van de console."
+},
+{
+"code": "f1669f17b208",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/f1669f17b208.mp3",
+"verwacht": "De tekst veranderen",
+"nl": null,
+"stukken": [],
+"gehoord": "De tekst veranderen."
+},
+{
+"code": "5debeee1f12c",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/5debeee1f12c.mp3",
+"verwacht": "Met text content zet je nieuwe tekst in een element.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met Text Content zet je nieuwe tekst in een element."
+},
+{
+"code": "f12d57892741",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/f12d57892741.mp3",
+"verwacht": "text content is de tekst. melding text content is de tekst die in het element staat.",
+"nl": null,
+"stukken": [],
+"gehoord": "Text content is de tekst. Melding. Text content is de tekst die in het element staat."
+},
+{
+"code": "d6617668d6bd",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/d6617668d6bd.mp3",
+"verwacht": "Een nieuwe tekst met is-teken. Met is-teken geef je het element een nieuwe tekst. De oude tekst verdwijnt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een nieuwe tekst met is-teken Met is-teken geef je het element een nieuwe tekst. De oude tekst verdwijnt."
+},
+{
+"code": "af924ef518cd",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/af924ef518cd.mp3",
+"verwacht": "Je HTML-bestand verandert niet. JavaScript verandert de pagina in je browser. In spel punt HTML in VS Code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je HTML-bestand verandert niet. JavaScript verandert de pagina in je browser. In spel.html in the us-code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel."
+},
+{
+"code": "394f0e2f029e",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/394f0e2f029e.mp3",
+"verwacht": "null in de Console?",
+"nl": null,
+"stukken": [],
+"gehoord": "Null in de console."
+},
+{
+"code": "8cc20480eee1",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/8cc20480eee1.mp3",
+"verwacht": "Staat er null of een rode error met null erin? Dan heeft query selector niets gevonden. Kijk of de I D in je HTML precies hetzelfde is, en of je het hekje  niet bent vergeten.",
+"nl": null,
+"stukken": [],
+"gehoord": "Staat er null of een rode error met null erin? Dan heeft query selector niets gevonden. Kijk of de ID in je HTML precies hetzelfde is en of je het hekje niet bent vergeten."
+},
+{
+"code": "114694b6e3f0",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/114694b6e3f0.mp3",
+"verwacht": "Check: vind en verander",
+"nl": null,
+"stukken": [],
+"gehoord": "Check, vind en verander."
+},
+{
+"code": "33d31f5e7060",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/33d31f5e7060.mp3",
+"verwacht": "1. Welke regel vindt het element P I D uitslag?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. Welke regel vindt het element? PID. Uitslag?"
+},
+{
+"code": "48b5142a6a56",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/48b5142a6a56.mp3",
+"verwacht": "A. document query selector, uitslag",
+"nl": null,
+"stukken": [],
+"gehoord": "A. Document Query Selector. Uitslag."
+},
+{
+"code": "f81d7ab94c33",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/f81d7ab94c33.mp3",
+"verwacht": "B. document query selector, hekje uitslag",
+"nl": null,
+"stukken": [],
+"gehoord": "B. Document Query Selector. Hek je uitslag."
+},
+{
+"code": "c3ca0b541a7c",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/c3ca0b541a7c.mp3",
+"verwacht": "C. document query selector, punt uitslag",
+"nl": null,
+"stukken": [],
+"gehoord": "C. Document Query Selector. Punt Uitslag."
+},
+{
+"code": "8512353cdd06",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/8512353cdd06.mp3",
+"verwacht": "D. document find, hekje uitslag",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Document Find. Hek je uitslag."
+},
+{
+"code": "020deadc83eb",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/020deadc83eb.mp3",
+"verwacht": "2. In de variabele melding staat een P van je pagina, die je met query selector hebt gevonden. Wat doet melding text content is hoger?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. In de variabele melding staat een p van je pagina die je met Query Selector hebt gevonden. Wat doet melding? Text content is hoger."
+},
+{
+"code": "7df533af39a4",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/7df533af39a4.mp3",
+"verwacht": "A. Het schrijft Hoger! in de Console",
+"nl": null,
+"stukken": [],
+"gehoord": "A. Het schrijft hoger. In de Council."
+},
+{
+"code": "c22833065877",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/c22833065877.mp3",
+"verwacht": "B. Het zet Hoger! in het element op de pagina",
+"nl": null,
+"stukken": [],
+"gehoord": "B. Het zet hoger. In het element op de pagina."
+},
+{
+"code": "7e034078dabc",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/7e034078dabc.mp3",
+"verwacht": "C. Het past spel punt HTML aan in VS Code",
+"nl": null,
+"stukken": [],
+"gehoord": "C. Het pastspel.html aan in. The us code."
+},
+{
+"code": "a132de6a6c11",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/a132de6a6c11.mp3",
+"verwacht": "D. Het maakt een nieuwe P",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Het maakt een nieuwe pie."
+},
+{
+"code": "00f92db443f4",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/00f92db443f4.mp3",
+"verwacht": "1. B, document query selector, hekje uitslag. Voor een I D zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag uitslag, en met een punt naar een class. find bestaat niet: dan krijg je een rode error.",
+"nl": null,
+"stukken": [],
+"gehoord": "1B. Document Query Selector. Hekje Uitslag. Voor een ID zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag-uitslag en met een punt naar een class-find. Bestaat niet, dan krijg je een rode error."
+},
+{
+"code": "5bad8e1d2b37",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/5bad8e1d2b37.mp3",
+"verwacht": "2. B, Het zet Hoger! in het element op de pagina. text content is de tekst in het element. Met is-teken komt er Hoger! te staan, op de pagina in je browser. Je bestand in VS Code verandert niet. In de Console schrijf je met console log, en er komt geen nieuw element bij.",
+"nl": null,
+"stukken": [],
+"gehoord": "2b. Het zet hoger. In het element op de pagina. Text content is de tekst in het element. Met is teken komt er hoger. Te staan op de pagina in je browser. Je bestand in. The S-code verandert niet. In de console schrijf je met console log. En er komt geen nieuw element bij."
+},
+{
+"code": "38213c2c7b42",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/38213c2c7b42.mp3",
+"verwacht": "3. Zet tekst op je pagina met JavaScript",
+"nl": null,
+"stukken": [],
+"gehoord": "3. Zet tekst op je pagina met JavaScript."
+},
+{
+"code": "d0d117674259",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/d0d117674259.mp3",
+"verwacht": "Ongeveer 10 minuten. Je werkt in: opdracht 3",
+"nl": null,
+"stukken": [],
+"gehoord": "Ongeveer 10 minuten. Je werkt in opdracht 3."
+},
+{
+"code": "137e174332b8",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/137e174332b8.mp3",
+"verwacht": "Kopieer alle bestanden en mappen uit opdracht 2 naar opdracht 3. Haal in script punt JS de oefenregels van opdracht 2 weg, behalve geheim en pogingen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer alle bestanden en mappen uit opdracht 2 naar opdracht 3. Haal in Scrapt.js de oefenregels van opdracht 2 weg, behalve geheim en pogingen."
+},
+{
+"code": "bcb42fe7dc19",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/bcb42fe7dc19.mp3",
+"verwacht": "Zet in de main van spel punt HTML een div met de class card. Zet daar je h2 in, en een P met de tekst Ik denk aan een getal van 1 tot 100.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet in de main van spel.html een div met de classcard. Zet daar je h2 in en een p met de tekst ik denk aan een getal van 1 tot 100."
+},
+{
+"code": "68e77f0d8cab",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/68e77f0d8cab.mp3",
+"verwacht": "Zet daaronder in de card een lege P met de I D melding.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet daaronder in de card een lege pie met de ID melding."
+},
+{
+"code": "d7495b61cb71",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/d7495b61cb71.mp3",
+"verwacht": "Zoek in script punt JS dat element op en bewaar het in een const.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoek in scrapped.js dat element op en bewaar het in in const."
+},
+{
+"code": "41c10ab113ba",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/41c10ab113ba.mp3",
+"verwacht": "Zet met text content een tekst in je melding, bijvoorbeeld Succes!",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet met TextContent een tekst in je melding, bijvoorbeeld succes."
+},
+{
+"code": "610e231e3176",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/610e231e3176.mp3",
+"verwacht": "Kijk in de DevTools bij Elements: staat de tekst in je P? Kijk daarna in VS Code in spel punt HTML: staat hij daar ook?",
+"nl": null,
+"stukken": [],
+"gehoord": "Kijk in de DevTools bij Elements. Staat de tekst in je P? Kijk daarna in The Us Code. In spel.html staat hij daar ook."
+},
+{
+"code": "03430b0144a4",
+"p": "module-5/blok-3",
+"mp3": "assets/voorlezen/audio/03430b0144a4.mp3",
+"verwacht": "Op spel punt HTML staat in je melding de tekst die je in script punt JS hebt gezet. In spel punt HTML in VS Code is de P nog leeg. Er staan geen rode errors in de Console.",
+"nl": null,
+"stukken": [],
+"gehoord": "Op spel.html staat in je melding de tekst die je in script.js hebt gezet. In spel.html in DS-code is de P nog leeg. Er staan geen rode errors in de console."
+},
+{
+"code": "c607d2b7ae4e",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/c607d2b7ae4e.mp3",
+"verwacht": "Een knop die werkt",
+"nl": null,
+"stukken": [],
+"gehoord": "Een knop die werkt."
+},
+{
+"code": "7397575aff92",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/7397575aff92.mp3",
+"verwacht": "event",
+"nl": null,
+"stukken": [],
+"gehoord": "Event"
+},
+{
+"code": "b61de70cad07",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/b61de70cad07.mp3",
+"verwacht": "gebeurtenis",
+"nl": null,
+"stukken": [],
+"gehoord": "Gebeurtenis"
+},
+{
+"code": "c94da4f12dea",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/c94da4f12dea.mp3",
+"verwacht": "Iets wat op je pagina gebeurt, zoals een klik.",
+"nl": null,
+"stukken": [],
+"gehoord": "Iets wat op je pagina gebeurt, zoals een klik."
+},
+{
+"code": "c93c06649cc5",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/c93c06649cc5.mp3",
+"verwacht": "click event",
+"nl": null,
+"stukken": [],
+"gehoord": "Click Event."
+},
+{
+"code": "573a55311f6d",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/573a55311f6d.mp3",
+"verwacht": "klik",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik."
+},
+{
+"code": "a4569a8ea523",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/a4569a8ea523.mp3",
+"verwacht": "Het event als iemand op een element klikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Het event als iemand op een element klikt."
+},
+{
+"code": "6ea0ce76cd78",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/6ea0ce76cd78.mp3",
+"verwacht": "event listener",
+"nl": null,
+"stukken": [],
+"gehoord": "Event Listener"
+},
+{
+"code": "8ab654c24ac3",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/8ab654c24ac3.mp3",
+"verwacht": "luisteraar",
+"nl": null,
+"stukken": [],
+"gehoord": "Luisteraar."
+},
+{
+"code": "a1f270411b38",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/a1f270411b38.mp3",
+"verwacht": "Code die wacht op een event en daarna iets doet.",
+"nl": null,
+"stukken": [],
+"gehoord": "Code die wacht op een event en daarna iets doet."
+},
+{
+"code": "7dc1b00882a5",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/7dc1b00882a5.mp3",
+"verwacht": "button",
+"nl": null,
+"stukken": [],
+"gehoord": "Button."
+},
+{
+"code": "3efec88d93be",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/3efec88d93be.mp3",
+"verwacht": "knop",
+"nl": null,
+"stukken": [],
+"gehoord": "Knop."
+},
+{
+"code": "1266ca19c5a0",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/1266ca19c5a0.mp3",
+"verwacht": "Een element waar de bezoeker op klikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een element waar de bezoeker op klikt."
+},
+{
+"code": "861d54bcfa5a",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/861d54bcfa5a.mp3",
+"verwacht": "Wachten op een klik",
+"nl": null,
+"stukken": [],
+"gehoord": "Wachten op een klik."
+},
+{
+"code": "e50b9f90bcb6",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/e50b9f90bcb6.mp3",
+"verwacht": "Met add event listener doet je pagina pas iets als iemand klikt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met Ade Vent Listener doet je pagina pas iets als iemand klikt."
+},
+{
+"code": "9638d4313152",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/9638d4313152.mp3",
+"verwacht": "Een knop in je HTML. Zet een button in je HTML en geef hem een I D.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een knop in je html. Zet een button in je html en geef hem een ID."
+},
+{
+"code": "08da0041b4f5",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/08da0041b4f5.mp3",
+"verwacht": "Zoek de knop. Zoek de knop op met query selector en bewaar hem in een const, net als in blok 3.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoek de knop op met Query Selector en bewaar hem in in Const, net als in blok 3."
+},
+{
+"code": "2ad45f4ba4df",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/2ad45f4ba4df.mp3",
+"verwacht": "Voeg een event listener toe. Dat is code die wacht tot er iets gebeurt. knop add event listener, click, function betekent: wacht op een klik. Wat tussen de accolades staat, gebeurt pas na de klik, en bij elke klik opnieuw.",
+"nl": null,
+"stukken": [],
+"gehoord": "Voeg een event listener toe. Dat is code die wacht tot er iets gebeurt. Knop ad event listener click function betekent wacht op een klik. Wat tussen de accolades staat, gebeurt pas na de klik en bij elke klik opnieuw."
+},
+{
+"code": "fda8af26b7be",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/fda8af26b7be.mp3",
+"verwacht": "Sluit goed af met accolade sluiten, haakje sluiten, puntkomma",
+"nl": null,
+"stukken": [],
+"gehoord": "Sluit goed af met accoladesluiten, haakjesluiten, puntkomma."
+},
+{
+"code": "ae54519a6d4c",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/ae54519a6d4c.mp3",
+"verwacht": "De function sluit je af met accolade sluiten. Daarna sluit je add event listener af met haakje sluiten. De puntkomma maakt de regel af. Samen: accolade sluiten, haakje sluiten, puntkomma",
+"nl": null,
+"stukken": [],
+"gehoord": "De function sluit je af met accolade sluiten. Daarna sluit je adevent listener af met haakjes sluiten. De puntkomma maakt de regel af. Samen accolade sluiten, haakjes sluiten, puntkomma."
+},
+{
+"code": "29379b60a074",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/29379b60a074.mp3",
+"verwacht": "Het recept: vind, wacht, verander",
+"nl": null,
+"stukken": [],
+"gehoord": "Het recept, vind, wacht, verander."
+},
+{
+"code": "880ca8120f74",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/880ca8120f74.mp3",
+"verwacht": "Bijna alles wat je met JavaScript op een pagina doet, gaat in deze drie stappen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Bijna alles wat je met JavaScript op een pagina doet, gaat in deze drie stappen."
+},
+{
+"code": "a8a4ebe28af6",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/a8a4ebe28af6.mp3",
+"verwacht": "Vind. Zoek het element op met query selector. Bijvoorbeeld een knop of een melding.",
+"nl": null,
+"stukken": [],
+"gehoord": "Vind. Zoek het element op met Query Selector, bijvoorbeeld een knop of een melding."
+},
+{
+"code": "01e63c550861",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/01e63c550861.mp3",
+"verwacht": "Wacht. Wacht met add event listener tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.",
+"nl": null,
+"stukken": [],
+"gehoord": "wacht wacht met a de ventlistener tot er iets gebeurt meestal een klik iets wat gebeurt heet in event een klik is een klik event"
+},
+{
+"code": "7d1d4351dfeb",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/7d1d4351dfeb.mp3",
+"verwacht": "Verander. Verander iets op de pagina: de tekst met text content, of de styling met class list. Dat leer je in blok 5.",
+"nl": null,
+"stukken": [],
+"gehoord": "Verander. Verander iets op de pagina, de tekst met text content of de styling met class list. Dat leer je in blok 5."
+},
+{
+"code": "69f1e21536a8",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/69f1e21536a8.mp3",
+"verwacht": "slash slash is een comment",
+"nl": null,
+"stukken": [],
+"gehoord": "Slash slash ism. Comment."
+},
+{
+"code": "69ed80610ada",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/69ed80610ada.mp3",
+"verwacht": "Een regel die begint met slash slash is een comment. JavaScript slaat die over. Zo kun je in je eigen woorden opschrijven wat je code doet. Dat helpt je ook bij het examen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een regel die begint met slash slash is een comment JavaScript slaat die over. Zo kun je in je eigen woorden opschrijven wat je code doet. Dat helpt je ook bij het examen."
+},
+{
+"code": "33663694bf7c",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/33663694bf7c.mp3",
+"verwacht": "Check: een knop die werkt",
+"nl": null,
+"stukken": [],
+"gehoord": "Check een knop die werkt."
+},
+{
+"code": "094312246665",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/094312246665.mp3",
+"verwacht": "1. In de variabele knop staat een button. Je schrijft knop add event listener, click, function. Wanneer wordt de code tussen de accolades van de function uitgevoerd?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. In de variabele knop staat een button. Je schrijft knop. A de ventlistener, klik. Function. Wanneer wordt de code tussen de accolades van de function uitgevoerd?"
+},
+{
+"code": "f9fbd0d2d2b7",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/f9fbd0d2d2b7.mp3",
+"verwacht": "A. Als de pagina laadt",
+"nl": null,
+"stukken": [],
+"gehoord": "A. Als de pagina laat."
+},
+{
+"code": "2225618c0d98",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/2225618c0d98.mp3",
+"verwacht": "B. Als iemand op de knop klikt",
+"nl": null,
+"stukken": [],
+"gehoord": "B. Als iemand op de knop klikt."
+},
+{
+"code": "7fe63c749858",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/7fe63c749858.mp3",
+"verwacht": "C. Als je opslaat in VS Code",
+"nl": null,
+"stukken": [],
+"gehoord": "C. Als je opslaat in. The us code."
+},
+{
+"code": "27db0a841370",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/27db0a841370.mp3",
+"verwacht": "D. Nooit",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Nooit."
+},
+{
+"code": "3326c03a20d7",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/3326c03a20d7.mp3",
+"verwacht": "2. Wat ontbreekt er aan het eind van deze code?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. Wat ontbreekt er aan het eind van deze code?"
+},
+{
+"code": "d4cf203f4850",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/d4cf203f4850.mp3",
+"verwacht": "A. Een punt ",
+"nl": null,
+"stukken": [],
+"gehoord": "A, een punt."
+},
+{
+"code": "6c2e69d03c0a",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/6c2e69d03c0a.mp3",
+"verwacht": "B. accolade sluiten, haakje sluiten, puntkomma",
+"nl": null,
+"stukken": [],
+"gehoord": "B. Accolade sluiten, haakjes sluiten, puntkomma."
+},
+{
+"code": "304287499f49",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/304287499f49.mp3",
+"verwacht": "C. Een hekje ",
+"nl": null,
+"stukken": [],
+"gehoord": "C. Een hekje."
+},
+{
+"code": "b8828ad5e1c8",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/b8828ad5e1c8.mp3",
+"verwacht": "D. Niets, het werkt zo",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Niets, het werkt zo."
+},
+{
+"code": "73ccbd137a3b",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/73ccbd137a3b.mp3",
+"verwacht": "1. B, Als iemand op de knop klikt. add event listener wacht op het event click. Pas dan, en bij elke klik opnieuw, wordt de code tussen de accolades uitgevoerd. De regels erbuiten worden wel meteen uitgevoerd als de pagina laadt.",
+"nl": null,
+"stukken": [],
+"gehoord": "1b als iemand op de knop klikt. A de event listener. Wacht op het event click. Pas dan en bij elke klik opnieuw wordt de code tussen de accolades uitgevoerd. De regels erbuiten worden wel meteen uitgevoerd als de pagina laat."
+},
+{
+"code": "eb3a9abb652e",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/eb3a9abb652e.mp3",
+"verwacht": "2. B, accolade sluiten, haakje sluiten, puntkomma. De accolade openen van de function en de haakje openen van add event listener zijn nog open. Je sluit af met accolade sluiten, haakje sluiten, puntkomma. Zonder dat krijg je een rode error in de Console. Een punt of een hekje helpt hier niet.",
+"nl": null,
+"stukken": [],
+"gehoord": "2. B. Accolade sluiten, haakjes sluiten, puntkomma. De accolade openen van de function en de haakje openen van A, de ventlistener, zijn nog open. Je sluit af met accolade sluiten, haakjes sluiten, puntkomma. Zonder dat krijg je een rode error in de console. Een punt of een hekje helpt hier niet."
+},
+{
+"code": "0ab961fd0616",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/0ab961fd0616.mp3",
+"verwacht": "4. Maak een knop die iets doet",
+"nl": null,
+"stukken": [],
+"gehoord": "4. Maak een knop die iets doet."
+},
+{
+"code": "a41523823824",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/a41523823824.mp3",
+"verwacht": "Ongeveer 10 minuten. Je werkt in: opdracht 4",
+"nl": null,
+"stukken": [],
+"gehoord": "Ongeveer 10 minuten. Je werkt in opdracht 4."
+},
+{
+"code": "6d90bcf197c9",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/6d90bcf197c9.mp3",
+"verwacht": "Kopieer alle bestanden en mappen uit opdracht-3 naar opdracht-4.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer alle bestanden en mappen uit opdracht 3 naar opdracht 4."
+},
+{
+"code": "af415d5ca3ff",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/af415d5ca3ff.mp3",
+"verwacht": "Zet in je card op spel punt HTML, boven je melding, een button met de tekst Raad! en de I D raad.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet in je card op spel.html boven je melding en button met de tekst raad en de ID raad."
+},
+{
+"code": "fc77d9f08fde",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/fc77d9f08fde.mp3",
+"verwacht": "Zoek de knop op in script punt JS en bewaar hem in een const.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoek de knop op in scrapped.js en bewaar hem in in const."
+},
+{
+"code": "f43c47c51e40",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/f43c47c51e40.mp3",
+"verwacht": "Geef de knop een event listener voor een klik.",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef de knoppen EventListener voor een klik."
+},
+{
+"code": "67425e5b921c",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/67425e5b921c.mp3",
+"verwacht": "Zet na de klik een tekst in je melding, zoals Je hebt geklikt! Zet ook een console log in de function.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet na de klik een tekst in je melding, zoals je hebt geklikt. Zet ook een console log in de function."
+},
+{
+"code": "fb2515240ec7",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/fb2515240ec7.mp3",
+"verwacht": "Klik een paar keer en kijk in de Console. Komt hetzelfde bericht nog een keer, dan zet de browser het niet op een nieuwe regel. Er komt een getal naast je bericht te staan. Dat getal telt hoe vaak het bericht kwam.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik een paar keer en kijk in de Console. Komt hetzelfde bericht nog een keer, dan zet de Browser het niet op een nieuwe regel. Er komt een getal naast je bericht te staan. Dat getal telt hoe vaak het bericht kwam."
+},
+{
+"code": "b1bc428656ec",
+"p": "module-5/blok-4",
+"mp3": "assets/voorlezen/audio/b1bc428656ec.mp3",
+"verwacht": "Als je op Raad! klikt, verschijnt je tekst onder de knop. In de Console staat je bericht, en het getal ernaast wordt bij elke klik één hoger.",
+"nl": null,
+"stukken": [],
+"gehoord": "Als je op Raad klikt, verschijnt je tekst onder de knop. In de Console staat je bericht en het getal ernaast wordt bij elke klik 1 hoger."
+},
+{
+"code": "6bf499f6a961",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/6bf499f6a961.mp3",
+"verwacht": "Classes aan en uit",
+"nl": null,
+"stukken": [],
+"gehoord": "Classes, on and out."
+},
+{
+"code": "90ffbfcaca80",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/90ffbfcaca80.mp3",
+"verwacht": "lijst met classes",
+"nl": null,
+"stukken": [],
+"gehoord": "Leist met classes."
+},
+{
+"code": "5d10fa64d9f1",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/5d10fa64d9f1.mp3",
+"verwacht": "Hiermee zet je met JavaScript een class aan of uit.",
+"nl": null,
+"stukken": [],
+"gehoord": "Hiermee zet je met JavaScript 1. Class. Aan of uit."
+},
+{
+"code": "9f53dc1b3fd6",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/9f53dc1b3fd6.mp3",
+"verwacht": "toggle",
+"nl": null,
+"stukken": [],
+"gehoord": "Toggle."
+},
+{
+"code": "059a119253c8",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/059a119253c8.mp3",
+"verwacht": "wisselen, aan en uit",
+"nl": null,
+"stukken": [],
+"gehoord": "Wisselen aan en uit."
+},
+{
+"code": "8a949c4a4ac0",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/8a949c4a4ac0.mp3",
+"verwacht": "Zet een class aan als hij uit staat, en uit als hij aan staat.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zetten, Klaas, aan als hij uitstaat, en uit als hij aanstaat."
+},
+{
+"code": "b6de36c2006f",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/b6de36c2006f.mp3",
+"verwacht": "hidden",
+"nl": null,
+"stukken": [],
+"gehoord": "Hidden."
+},
+{
+"code": "b6953ef80c33",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/b6953ef80c33.mp3",
+"verwacht": "verborgen",
+"nl": null,
+"stukken": [],
+"gehoord": "Verborgen."
+},
+{
+"code": "dd168d00f978",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/dd168d00f978.mp3",
+"verwacht": "De naam van de class waarmee je een element verbergt.",
+"nl": null,
+"stukken": [],
+"gehoord": "De naam van de class, waarmee je een element verbergt."
+},
+{
+"code": "2270154e169e",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/2270154e169e.mp3",
+"verwacht": "dark mode",
+"nl": null,
+"stukken": [],
+"gehoord": "Dark Mode"
+},
+{
+"code": "219245c4c24c",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/219245c4c24c.mp3",
+"verwacht": "donkere modus",
+"nl": null,
+"stukken": [],
+"gehoord": "Donkere modus."
+},
+{
+"code": "23b423852259",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/23b423852259.mp3",
+"verwacht": "Een donkere versie van je pagina.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een donkere versie van je pagina."
+},
+{
+"code": "f9f7dcd92d88",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/f9f7dcd92d88.mp3",
+"verwacht": "Een class toevoegen en weghalen",
+"nl": null,
+"stukken": [],
+"gehoord": "Eind Klaas. Toevoegen en weghalen."
+},
+{
+"code": "a24c2c5a9922",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/a24c2c5a9922.mp3",
+"verwacht": "Met class list verander je de styling van een element.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met Classlist verander je de styling van een element."
+},
+{
+"code": "4098e4625314",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/4098e4625314.mp3",
+"verwacht": "Maak de class in CSS. In style punt CSS maak je een class met de styling die je wilt, bijvoorbeeld punt correct met een groene kleur.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak de class in CSS. In style.css maak je een class met de styling die je wilt, bijvoorbeeld .correct, met een groene kleur."
+},
+{
+"code": "4a1f576f3b27",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/4a1f576f3b27.mp3",
+"verwacht": "class list add zet hem aan. melding class list add, correct geeft het element de class correct. Dan krijgt het meteen de styling uit je CSS.",
+"nl": null,
+"stukken": [],
+"gehoord": "Class List Add. Zet hem aan. Melding. Class List Add. Correct. Geeft het element de Class Correct. Dan krijgt het meteen de Styling uit je CSS."
+},
+{
+"code": "4d3fffb53ab3",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/4d3fffb53ab3.mp3",
+"verwacht": "class list remove haalt hem weg. melding class list remove, correct haalt de class weer weg. De styling verdwijnt dan ook.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klaas Listermove haalt hem weg. Melding Klaas Listermove haalt de Klaas weer weg. De styling verdwijnt dan ook."
+},
+{
+"code": "9ed0460f9402",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/9ed0460f9402.mp3",
+"verwacht": "Goed geraden",
+"nl": null,
+"stukken": [],
+"gehoord": "Goed geraden!"
+},
+{
+"code": "5971632c45b4",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/5971632c45b4.mp3",
+"verwacht": "Te hoog gegokt",
+"nl": null,
+"stukken": [],
+"gehoord": "Te hoog gegokt."
+},
+{
+"code": "5a715758598b",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/5a715758598b.mp3",
+"verwacht": "Geen punt in class list",
+"nl": null,
+"stukken": [],
+"gehoord": "Geen punt in. Class list."
+},
+{
+"code": "b5946306726e",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/b5946306726e.mp3",
+"verwacht": "In CSS schrijf je punt correct met een punt. In class list schrijf je correct zonder punt. JavaScript weet al dat het om een class gaat.",
+"nl": null,
+"stukken": [],
+"gehoord": "In CSS schrijf je punt, correct, met een punt. In ClassList schrijf je correct, zonder punt. JavaScript weet al dat het om een class gaat."
+},
+{
+"code": "b719764213a9",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/b719764213a9.mp3",
+"verwacht": "Aan en uit met toggle",
+"nl": null,
+"stukken": [],
+"gehoord": "Aan en uit met Toggle."
+},
+{
+"code": "cd1d6a21ee02",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/cd1d6a21ee02.mp3",
+"verwacht": "Eén knop die iets aanzet, en bij de volgende klik weer uit.",
+"nl": null,
+"stukken": [],
+"gehoord": "Eén knop die iets aanzet en bij de volgende klik weer uit."
+},
+{
+"code": "91563efa1932",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/91563efa1932.mp3",
+"verwacht": "toggle wisselt. class list toggle, hidden zet de class aan als hij er niet is, en haalt hem weg als hij er wel is. Elke klik wisselt hij.",
+"nl": null,
+"stukken": [],
+"gehoord": "Toggle wisselt. Class list toggle hidden. Zet de Klaas aan als hij er niet is en haalt hem weg als hij er wel is. Elke klik wisselt hij."
+},
+{
+"code": "29d5d93c12a0",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/29d5d93c12a0.mp3",
+"verwacht": "Uitklappen. Met punt hidden, display none verdwijnt een element. Toggle je die class, dan klapt de tekst open en weer dicht.",
+"nl": null,
+"stukken": [],
+"gehoord": "Uitklappen. Met punt. Hidden display none. Verdwijnt een element. Toggle. Je D class. Dan klapt de tekst open en weer dicht."
+},
+{
+"code": "cb34a84726d5",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/cb34a84726d5.mp3",
+"verwacht": "Dark mode. Toggle je een class dark op de body, dan kan je hele pagina donker worden. In CSS schrijf je dan body punt dark.",
+"nl": null,
+"stukken": [],
+"gehoord": "Dark Mode. Toggle je 1 Class Dark op de Body. Dan kan je hele pagina donker worden. In CSS schrijf je dan Body.Dark."
+},
+{
+"code": "a2b494f9924a",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/a2b494f9924a.mp3",
+"verwacht": "Kijk in Elements",
+"nl": null,
+"stukken": [],
+"gehoord": "Kijk in Elements."
+},
+{
+"code": "ae113768e2c4",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/ae113768e2c4.mp3",
+"verwacht": "Klik op je knop en kijk in Elements naar het element. Je ziet de class erbij komen en weer verdwijnen. Zo weet je zeker dat je JavaScript werkt, ook als je CSS nog niet klopt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik op je knop en kijk in Elements naar het element. Je ziet de Class erbij komen en weer verdwijnen. Zo weet je zeker dat je JavaScript werkt, ook als je CSS nog niet klopt."
+},
+{
+"code": "980309657719",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/980309657719.mp3",
+"verwacht": "Check: classes aan en uit",
+"nl": null,
+"stukken": [],
+"gehoord": "Check. Classes. Aan en uit."
+},
+{
+"code": "4fd76a9f6713",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/4fd76a9f6713.mp3",
+"verwacht": "1. In de variabele melding staat een P van je pagina. Welke regel geeft dat element de class correct?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. In de variabele melding staat een P van je pagina. Welke regel geeft dat elementen? Class correct?"
+},
+{
+"code": "ee2770267af9",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/ee2770267af9.mp3",
+"verwacht": "A. melding class list add, punt correct",
+"nl": null,
+"stukken": [],
+"gehoord": "A melding. Class list ad. Punt. Correct."
+},
+{
+"code": "a18c82766150",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/a18c82766150.mp3",
+"verwacht": "B. melding class list add, correct",
+"nl": null,
+"stukken": [],
+"gehoord": "Bay melding class list ad correct."
+},
+{
+"code": "dc604fbedd3f",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/dc604fbedd3f.mp3",
+"verwacht": "C. melding class is goed",
+"nl": null,
+"stukken": [],
+"gehoord": "C. Melding. Klaas is goed."
+},
+{
+"code": "b50bfb2a21e3",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/b50bfb2a21e3.mp3",
+"verwacht": "D. melding class list remove, correct",
+"nl": null,
+"stukken": [],
+"gehoord": "Date melding. Class list remove. Correct."
+},
+{
+"code": "1000e86f7b69",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/1000e86f7b69.mp3",
+"verwacht": "2. In je CSS staat punt hidden, display none. Op je pagina staat een P met de class hidden, dus je ziet die tekst niet. Die P staat in de variabele regels. Je voert regels class list toggle, hidden, uit. Wat gebeurt er?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. In je CSS staat .hidden display none. Op je pagina staat een p met de class hidden, dus je ziet die tekst niet. Die p staat in de variabele regels. Je voert regels uit. Wat gebeurt er?"
+},
+{
+"code": "be907a339353",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/be907a339353.mp3",
+"verwacht": "A. De class gaat weg en je ziet de tekst",
+"nl": null,
+"stukken": [],
+"gehoord": "A de Klaas gaat weg en je ziet de tekst."
+},
+{
+"code": "a47674693a5f",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/a47674693a5f.mp3",
+"verwacht": "B. De class komt er nog een keer bij",
+"nl": null,
+"stukken": [],
+"gehoord": "B. De Klaas komt er nog een keer bij."
+},
+{
+"code": "ab6cb94a4943",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/ab6cb94a4943.mp3",
+"verwacht": "C. De P wordt uit de pagina gehaald",
+"nl": null,
+"stukken": [],
+"gehoord": "C de pie wordt uit de pagina gehaald."
+},
+{
+"code": "06036438a2a6",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/06036438a2a6.mp3",
+"verwacht": "D. Je krijgt een rode error",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Je krijgt een rode error."
+},
+{
+"code": "f7302c1fca79",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/f7302c1fca79.mp3",
+"verwacht": "1. B, melding class list add, correct. In class list schrijf je de naam zonder punt, tussen aanhalingstekens. Met punt correct zoekt JavaScript naar een class die punt correct heet, met de punt erbij. melding class bestaat niet, en remove haalt de class juist weg.",
+"nl": null,
+"stukken": [],
+"gehoord": "1b. Melding. Class list add. Correct. In Class list schrijf je de naam zonder punt tussen aanhalingstekens. Met punt. Correct. Zoekt JavaScript naar een class. Die punt. Correct. Heet met de punt erbij. Melding. Class. Bestaat niet. En remove. Haalt de class juist weg."
+},
+{
+"code": "828a820e097b",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/828a820e097b.mp3",
+"verwacht": "2. A, De class gaat weg en je ziet de tekst. toggle wisselt: de class was er, dus hij gaat weg. Dan geldt display none niet meer en zie je de tekst. Bij de volgende klik komt de class terug. Het element zelf blijft gewoon in de pagina.",
+"nl": null,
+"stukken": [],
+"gehoord": "2a, de class, gaat weg en je ziet de tekst. Toggle wisselt, de class was er, dus hij gaat weg. Dan geldt, display none, niet meer en zie je de tekst. Bij de volgende klik komt de class terug. Het element zelf blijft gewoon in de pagina."
+},
+{
+"code": "45771befa61f",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/45771befa61f.mp3",
+"verwacht": "5. Klap je spelregels open en dicht",
+"nl": null,
+"stukken": [],
+"gehoord": "Vijf klapjes spelregels open en dicht."
+},
+{
+"code": "d6f871fc92e3",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/d6f871fc92e3.mp3",
+"verwacht": "Ongeveer 15 minuten. Je werkt in: opdracht 5",
+"nl": null,
+"stukken": [],
+"gehoord": "Ongeveer 15 minuten. Je werkt in opdracht 5."
+},
+{
+"code": "bfcd5fee2fa0",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/bfcd5fee2fa0.mp3",
+"verwacht": "Kopieer alle bestanden en mappen uit opdracht-4 naar opdracht-5.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer alle bestanden en mappen uit opdracht 4 naar opdracht 5."
+},
+{
+"code": "1bfdf5946ecc",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/1bfdf5946ecc.mp3",
+"verwacht": "Maak in style punt CSS de classes punt correct (groene tekst), punt wrong (een andere kleur) en punt hidden (display none).",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak in style.css de classes.correct.groene tekst.wrong. Een andere kleur en .hidden display none."
+},
+{
+"code": "5c55214c43b2",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/5c55214c43b2.mp3",
+"verwacht": "Zet in je card een knop Spelregels met een eigen I D. Zet daaronder een P met een eigen I D, de class hidden en de spelregels in je eigen woorden.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet in je card een knop spelregels met een eigen ID. Zet daaronder een P met een eigen ID. De class hidden en de spelregels in je eigen woorden."
+},
+{
+"code": "6c8301fb4398",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/6c8301fb4398.mp3",
+"verwacht": "Zoek de knop en de P op in script punt JS. Laat de knop bij een klik de class hidden toggelen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoek de knop en de P op in Scrapt.js. Laat de knop bij een klikte Klaas Hedden toggelen."
+},
+{
+"code": "9abd197db36d",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/9abd197db36d.mp3",
+"verwacht": "Geef in de function van je knop Raad! de melding ook de class correct. Klopt de kleur?",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef in de function van je knopraad de melding ook de class correct. Klopt de kleur?"
+},
+{
+"code": "d86228e09da0",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/d86228e09da0.mp3",
+"verwacht": "Klik op je knoppen en kijk in Elements hoe de classes erbij komen en weggaan.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik op je knoppen en kijk in elements, hoe de classes erbij komen en weggaan."
+},
+{
+"code": "eeb6667bc64e",
+"p": "module-5/blok-5",
+"mp3": "assets/voorlezen/audio/eeb6667bc64e.mp3",
+"verwacht": "Met de knop Spelregels klap je de tekst open en weer dicht. Na een klik op Raad! is je melding groen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met de knop spelregels klap je de tekst open en weer dicht. Na een klik op raad is je melding groen."
+},
+{
+"code": "8d1c84767836",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/8d1c84767836.mp3",
+"verwacht": "Input lezen",
+"nl": null,
+"stukken": [],
+"gehoord": "Input. Lesen."
+},
+{
+"code": "de132b2c481f",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/de132b2c481f.mp3",
+"verwacht": "input",
+"nl": null,
+"stukken": [],
+"gehoord": "Input."
+},
+{
+"code": "d7ff740590a2",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/d7ff740590a2.mp3",
+"verwacht": "invoerveld, invoer",
+"nl": null,
+"stukken": [],
+"gehoord": "Invoerveld, invoer."
+},
+{
+"code": "1676b996c0b0",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/1676b996c0b0.mp3",
+"verwacht": "Een veld waarin de bezoeker iets typt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een veld waarin de bezoeker iets typt."
+},
+{
+"code": "e922e92a8a20",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/e922e92a8a20.mp3",
+"verwacht": "value",
+"nl": null,
+"stukken": [],
+"gehoord": "VALUE"
+},
+{
+"code": "fa6b460da57e",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/fa6b460da57e.mp3",
+"verwacht": "waarde",
+"nl": null,
+"stukken": [],
+"gehoord": "Waarde."
+},
+{
+"code": "9ec7ce79e67c",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/9ec7ce79e67c.mp3",
+"verwacht": "Bij een input: wat de bezoeker heeft ingevuld.",
+"nl": null,
+"stukken": [],
+"gehoord": "bij een input wat de bezoeker heeft ingevuld."
+},
+{
+"code": "fb0f7e742aca",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/fb0f7e742aca.mp3",
+"verwacht": "placeholder",
+"nl": null,
+"stukken": [],
+"gehoord": "Placeholder"
+},
+{
+"code": "6c9fb07faa98",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/6c9fb07faa98.mp3",
+"verwacht": "tijdelijke hulptekst",
+"nl": null,
+"stukken": [],
+"gehoord": "Tijdelijke hulptekst."
+},
+{
+"code": "2be5ef7ee230",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/2be5ef7ee230.mp3",
+"verwacht": "De grijze tekst in een lege input.",
+"nl": null,
+"stukken": [],
+"gehoord": "De grijze tekst in een lege. Input."
+},
+{
+"code": "c988016ae432",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/c988016ae432.mp3",
+"verwacht": "Een input",
+"nl": null,
+"stukken": [],
+"gehoord": "Eng. Input."
+},
+{
+"code": "c8aff6fd4198",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/c8aff6fd4198.mp3",
+"verwacht": "Met een input kan de bezoeker zelf iets intypen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met een input kan de bezoeker zelf iets intypen."
+},
+{
+"code": "90384e972019",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/90384e972019.mp3",
+"verwacht": "type number. Een input met type number is een veld voor getallen, met pijltjes om hoger en lager te gaan.",
+"nl": null,
+"stukken": [],
+"gehoord": "Type number. Eind. Input. Met. Type number. Is een veld voor getallen met pijltjes om hoger en lager te gaan."
+},
+{
+"code": "22731a8cf616",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/22731a8cf616.mp3",
+"verwacht": "min en max. min 1 en max 100 zijn het kleinste en het grootste getal voor de pijltjes.",
+"nl": null,
+"stukken": [],
+"gehoord": "Min n, max. Min 1 n, max. 100 zijn het kleinste en het grootste getal voor de pijltjes."
+},
+{
+"code": "2dd1ed186262",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/2dd1ed186262.mp3",
+"verwacht": "placeholder. De placeholder is een grijze hulptekst in de lege input. Zodra je typt, verdwijnt hij.",
+"nl": null,
+"stukken": [],
+"gehoord": "De placeholder is een grijze hulptekst in de lege input. Zodra je typt, verdwijnt hij."
+},
+{
+"code": "902fb5876ed2",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/902fb5876ed2.mp3",
+"verwacht": "Een input heeft geen closing tag",
+"nl": null,
+"stukken": [],
+"gehoord": "Een input heeft geen closing tag."
+},
+{
+"code": "05bdb650a1c7",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/05bdb650a1c7.mp3",
+"verwacht": "Je schrijft alleen input. Er bestaat geen slash input, net als bij een image tag.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je schrijft alleen input. Er bestaat geen slash input. Net als bij een image tag."
+},
+{
+"code": "7a000a097c40",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/7a000a097c40.mp3",
+"verwacht": "Lezen wat er is ingevuld",
+"nl": null,
+"stukken": [],
+"gehoord": "Lezen wat er is ingevuld."
+},
+{
+"code": "5694b3aca581",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/5694b3aca581.mp3",
+"verwacht": "Met punt value lees je wat er in de input staat.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met punt, value, lees je wat er in de input staat."
+},
+{
+"code": "eff3f5d6e108",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/eff3f5d6e108.mp3",
+"verwacht": "value is wat er staat. invoer value is wat de bezoeker in de input heeft getypt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Value is wat er staat. Invoer. Value is wat de bezoeker in de input heeft getypt."
+},
+{
+"code": "9a410b3ec32c",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/9a410b3ec32c.mp3",
+"verwacht": "Lees het in de function. Lees de value pas tussen de accolades van je klik-functie. Doe je het erbuiten, dan lees je de input als de pagina laadt, en dan is hij nog leeg.",
+"nl": null,
+"stukken": [],
+"gehoord": "Lees het in de Function. Lees de Value pas tussen de accolades van je klikfunctie. Doe je het erbuiten, dan lees je de Input als de pagina laat en dan is hij nog leeg."
+},
+{
+"code": "9614c6c201b1",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/9614c6c201b1.mp3",
+"verwacht": "Maak er een number van. value is altijd een string, ook bij type number. Met number, invoer value maak je er een number van, zodat je kunt rekenen en vergelijken.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak er een number van. Value is altijd een string. Ook bij type number. Met number invoer value maak je er een number van, zodat je kunt rekenen en vergelijken."
+},
+{
+"code": "db6b93e7888d",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/db6b93e7888d.mp3",
+"verwacht": "Vergeet number niet",
+"nl": null,
+"stukken": [],
+"gehoord": "Vergeet number niet."
+},
+{
+"code": "a6797b54de36",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/a6797b54de36.mp3",
+"verwacht": "Zonder number is de input een string. Typt iemand 50, dan wordt invoer value plus 1 niet 51 maar 501 tussen aanhalingstekens. Net als 5 tussen aanhalingstekens plus 5 in blok 2.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zonder number is de input een string. Typt iemand 50, dan wordt invoer value plus 1 niet 51 maar 501 tussen aanhalingstekens. Net als 5 tussen aanhalingstekens plus 5 in blok 2."
+},
+{
+"code": "b5c536c795b9",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/b5c536c795b9.mp3",
+"verwacht": "Check: input lezen",
+"nl": null,
+"stukken": [],
+"gehoord": "Check. Input. Lesen."
+},
+{
+"code": "ed49fdcbead7",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/ed49fdcbead7.mp3",
+"verwacht": "1. In de variabele invoer staat de input input I D gok. Met welke code lees je wat er in die input is getypt?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. In de variabele invoer staat de input-input-idee. Gok. Met welke code lees je wat er in die input is getypt."
+},
+{
+"code": "1daf7d840e99",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/1daf7d840e99.mp3",
+"verwacht": "A. invoer text content",
+"nl": null,
+"stukken": [],
+"gehoord": "A. Infor. Text content."
+},
+{
+"code": "861f3e2b4da8",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/861f3e2b4da8.mp3",
+"verwacht": "B. invoer value",
+"nl": null,
+"stukken": [],
+"gehoord": "B. Invoer. Value."
+},
+{
+"code": "237af28f7d29",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/237af28f7d29.mp3",
+"verwacht": "C. invoer input",
+"nl": null,
+"stukken": [],
+"gehoord": "C in voor input."
+},
+{
+"code": "93016c7c7fa5",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/93016c7c7fa5.mp3",
+"verwacht": "D. invoer number",
+"nl": null,
+"stukken": [],
+"gehoord": "De invoer. Number."
+},
+{
+"code": "01648b47a959",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/01648b47a959.mp3",
+"verwacht": "2. In de variabele invoer staat een input. Iemand typt 8 in die input. Wat is de uitkomst van invoer value plus 2?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. In de variabele invoer staat een input. Iemand typt 8 in die. Input. Wat is de uitkomst van invoer? Value. Plus 2."
+},
+{
+"code": "266613a164d5",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/266613a164d5.mp3",
+"verwacht": "A. 10",
+"nl": null,
+"stukken": [],
+"gehoord": "A10"
+},
+{
+"code": "12c11d92ab92",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/12c11d92ab92.mp3",
+"verwacht": "B. 82",
+"nl": null,
+"stukken": [],
+"gehoord": "B82"
+},
+{
+"code": "d7e206abd288",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/d7e206abd288.mp3",
+"verwacht": "C. 8",
+"nl": null,
+"stukken": [],
+"gehoord": "C8"
+},
+{
+"code": "96394a8c4406",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/96394a8c4406.mp3",
+"verwacht": "1. B, invoer value. Wat er in een input staat, is de value. text content is de tekst tussen een opening tag en een closing tag, en die heeft een input niet. input en number bestaan niet: dan krijg je undefined.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een B-invoer. Value. Wat er in een input staat is de value. Text content is de tekst tussen een opening tag en een closing tag. En die heeft een input. Niet input. En number bestaan niet, dan krijg je undefined."
+},
+{
+"code": "814a80de25cf",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/814a80de25cf.mp3",
+"verwacht": "2. B, 82. value is altijd een string. String plus number wordt een string: 82. Voor 10 moet je eerst number, invoer value gebruiken. Een error krijg je niet, JavaScript plakt gewoon.",
+"nl": null,
+"stukken": [],
+"gehoord": "2b, 82. Value is altijd een string. String plus number wordt een string. 82 voor 10 moet je eerst number invoer value gebruiken. Een error krijg je niet? JavaScript plakt gewoon."
+},
+{
+"code": "470cdd506763",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/470cdd506763.mp3",
+"verwacht": "6. Lees wat de speler typt",
+"nl": null,
+"stukken": [],
+"gehoord": "6. Lees wat de speler typt."
+},
+{
+"code": "115c08cde955",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/115c08cde955.mp3",
+"verwacht": "Ongeveer 15 minuten. Je werkt in: opdracht 6",
+"nl": null,
+"stukken": [],
+"gehoord": "Ongeveer 15 minuten. Je werkt in opdracht 6."
+},
+{
+"code": "efcec5f4b614",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/efcec5f4b614.mp3",
+"verwacht": "Kopieer alle bestanden en mappen uit opdracht-5 naar opdracht-6.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer alle bestanden en mappen uit opdracht 5 naar opdracht 6."
+},
+{
+"code": "b90fc13b2424",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/b90fc13b2424.mp3",
+"verwacht": "Zet vóór je knop Raad! een input voor getallen van 1 tot 100, met een I D en een placeholder.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet voor je knopraad 1 input voor getallen van 1 tot 100 met 1 ID en 1 placeholder."
+},
+{
+"code": "0e2e138b6f8a",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/0e2e138b6f8a.mp3",
+"verwacht": "Zet de input en de knop met flexbox naast elkaar, met een gap.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet de Input en de knop met Flexbox naast elkaar met een Gap."
+},
+{
+"code": "ae13b9ff6ab8",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/ae13b9ff6ab8.mp3",
+"verwacht": "Zoek de input op in script punt JS en bewaar hem in een const.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zoek de input op inscript.js en bewaar hem in een const."
+},
+{
+"code": "4ba01f9d7632",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/4ba01f9d7632.mp3",
+"verwacht": "Lees in de function van je knop de value. Maak er een number van en bewaar dat in een const gok.",
+"nl": null,
+"stukken": [],
+"gehoord": "Lees in de function van je knop de value. Maak erin number van en bewaar dat in een const gok."
+},
+{
+"code": "c86bf58b503d",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/c86bf58b503d.mp3",
+"verwacht": "Zet in je melding een zin met het getal, zoals Jij raadt 50. Zet ook console log, gok plus 1 in de function: komt er 51?",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet in je melding een zin met het getal, zoals jij raadt 50. Zet ook console log. Gok plus 1 in de function. Komt er 51?"
+},
+{
+"code": "91e8c4358237",
+"p": "module-5/blok-6",
+"mp3": "assets/voorlezen/audio/91e8c4358237.mp3",
+"verwacht": "Typ je 50 en klik je op Raad!, dan staat er Jij raadt 50 op de pagina. In de Console staat 51.",
+"nl": null,
+"stukken": [],
+"gehoord": "Typ je 50 en klik je op Raad, dan staat er Jijraad 50 op de pagina. In de Console staat 51."
+},
+{
+"code": "59450e43672f",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/59450e43672f.mp3",
+"verwacht": "if, else",
+"nl": null,
+"stukken": [],
+"gehoord": "If. Else."
+},
+{
+"code": "032b03ab5f26",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/032b03ab5f26.mp3",
+"verwacht": "als, anders",
+"nl": null,
+"stukken": [],
+"gehoord": "Als anders."
+},
+{
+"code": "512060121a11",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/512060121a11.mp3",
+"verwacht": "Hiermee kiest je code wat er gebeurt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Hiermee kiest je code wat er gebeurt."
+},
+{
+"code": "329766ed4116",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/329766ed4116.mp3",
+"verwacht": "condition",
+"nl": null,
+"stukken": [],
+"gehoord": "Condition"
+},
+{
+"code": "dcad7f2b67e6",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/dcad7f2b67e6.mp3",
+"verwacht": "voorwaarde",
+"nl": null,
+"stukken": [],
+"gehoord": "Voorwaarden"
+},
+{
+"code": "6ff8a8b1b009",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/6ff8a8b1b009.mp3",
+"verwacht": "Wat tussen de haakjes van if staat. Het is waar of niet waar.",
+"nl": null,
+"stukken": [],
+"gehoord": "Wat tussen de haakjes van F staat? Het is waar of niet waar."
+},
+{
+"code": "0cfb00a525c3",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/0cfb00a525c3.mp3",
+"verwacht": "true, false",
+"nl": null,
+"stukken": [],
+"gehoord": "True, false."
+},
+{
+"code": "a37731b61546",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/a37731b61546.mp3",
+"verwacht": "waar, niet waar",
+"nl": null,
+"stukken": [],
+"gehoord": "Waar, niet waar."
+},
+{
+"code": "0f47c5a7c69a",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/0f47c5a7c69a.mp3",
+"verwacht": "De uitkomst van een condition.",
+"nl": null,
+"stukken": [],
+"gehoord": "De uitkomst van een condition."
+},
+{
+"code": "15f4151b985e",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/15f4151b985e.mp3",
+"verwacht": "validation",
+"nl": null,
+"stukken": [],
+"gehoord": "Validation"
+},
+{
+"code": "1320eb5e91df",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/1320eb5e91df.mp3",
+"verwacht": "controle van de invoer",
+"nl": null,
+"stukken": [],
+"gehoord": "Controle van de invoer"
+},
+{
+"code": "2199e0e44c16",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/2199e0e44c16.mp3",
+"verwacht": "Controleren of de bezoeker iets goeds heeft ingevuld.",
+"nl": null,
+"stukken": [],
+"gehoord": "Controleren of de bezoeker iets goeds heeft ingevuld."
+},
+{
+"code": "beb7c31a1f38",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/beb7c31a1f38.mp3",
+"verwacht": "Kiezen met if en else",
+"nl": null,
+"stukken": [],
+"gehoord": "Kiezen met if en else."
+},
+{
+"code": "b237ba310ffd",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/b237ba310ffd.mp3",
+"verwacht": "Je code kiest zelf welke melding er komt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je code kiest zelf welke melding er komt."
+},
+{
+"code": "468fd10301e2",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/468fd10301e2.mp3",
+"verwacht": "if: als het klopt. if, gok groter dan geheim betekent: als de gok groter is dan het geheim, doe dan wat tussen de accolades staat. Wat tussen de haakjes  staat, heet de condition.",
+"nl": null,
+"stukken": [],
+"gehoord": "If. Als het klopt. If. Gok groter dan geheim betekent. Als de gok groter is dan het geheim, doe dan wat tussen de accolade staat. Wat tussen de haakjes staat, heet de condition."
+},
+{
+"code": "a1f18d1cd0db",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/a1f18d1cd0db.mp3",
+"verwacht": "else if: anders, als. Klopt de eerste niet, dan kijkt JavaScript naar de volgende: else if, gok kleiner dan geheim.",
+"nl": null,
+"stukken": [],
+"gehoord": "LSEF. Anders als. Klopt de eerste niet, dan kijkt JavaScript naar de volgende. LSEF. Gok kleiner dan geheim."
+},
+{
+"code": "dedb91b8cfb5",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/dedb91b8cfb5.mp3",
+"verwacht": "else: in alle andere gevallen. Klopt geen van de conditions, dan doet JavaScript wat bij else staat. Hier betekent dat: de gok is goed.",
+"nl": null,
+"stukken": [],
+"gehoord": "In alle andere gevallen klopt geen van de conditions, dan doet JavaScript wat bij else staat. Hier betekent dat de grob is goed."
+},
+{
+"code": "7b6719f7ffd2",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/7b6719f7ffd2.mp3",
+"verwacht": "Vergelijken",
+"nl": null,
+"stukken": [],
+"gehoord": "Vergelijken."
+},
+{
+"code": "c0684c2a5b50",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/c0684c2a5b50.mp3",
+"verwacht": "dit teken betekent groter dan, dit teken betekent kleiner dan en drie is-tekens betekent is gelijk aan. Een condition is waar (true) of niet waar (false). Eén is-teken vergelijkt niet: dat geeft een waarde.",
+"nl": null,
+"stukken": [],
+"gehoord": "Dit teken betekent groter dan, dit teken betekent kleiner dan en drie is tekens betekent is gelijk aan. Eind. Condition. Is waar. True. Of niet waar. False. Eén is teken vergelijkt niet, dat geeft een waarde."
+},
+{
+"code": "63b200d0c973",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/63b200d0c973.mp3",
+"verwacht": "Een lege input en een kleur",
+"nl": null,
+"stukken": [],
+"gehoord": "Een lege input en een kleur."
+},
+{
+"code": "17fa233b134c",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/17fa233b134c.mp3",
+"verwacht": "Klik je zonder iets in te vullen, dan zegt je spel dat ook. Controleren of de input klopt, heet validation.",
+"nl": null,
+"stukken": [],
+"gehoord": "Klik je zonder iets in te vullen, dan zegt je spel dat ook. Controleren of de input klopt, heet validation."
+},
+{
+"code": "cf43ff842e38",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/cf43ff842e38.mp3",
+"verwacht": "Eerst kijken of de input leeg is. invoer value drie keer is leeg is waar als er niets is ingevuld. Zet deze validation bovenaan, vóór hoger en lager.",
+"nl": null,
+"stukken": [],
+"gehoord": "Eerst kijken of de input leeg is. Invoer value. Drie keer is leeg is waar als er niets is ingevuld. Zet deze validation bovenaan voor hoger en lager."
+},
+{
+"code": "7d1e4f57e4e3",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/7d1e4f57e4e3.mp3",
+"verwacht": "Haal eerst de oude kleur weg. Haal met class list remove de classes correct en wrong weg. Zo begint elke klik zonder kleur.",
+"nl": null,
+"stukken": [],
+"gehoord": "Haal eerst de oude kleur weg. Haal met Class Listermove de Classes Correct en Wrong weg. Zo begint elke klik zonder kleur."
+},
+{
+"code": "06e860bc0f4e",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/06e860bc0f4e.mp3",
+"verwacht": "Geef daarna de goede kleur. Zet in elk stuk van je if de class die erbij past: wrong bij hoger en lager, correct bij goed geraden.",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef daarna de goede kleur. Zet in elk stuk van je if de class die erbij past. Wrong. Bij hoger en lager. Correct. Bij goed geraden."
+},
+{
+"code": "b2ae90026772",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/b2ae90026772.mp3",
+"verwacht": "Test alle wegen",
+"nl": null,
+"stukken": [],
+"gehoord": "Test alle wegen."
+},
+{
+"code": "ae48b96291ce",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/ae48b96291ce.mp3",
+"verwacht": "Test je spel vier keer: met een lege input, te hoog, te laag en precies goed. Zo weet je zeker dat elk stuk van je if werkt. Dit lijstje kun je straks ook gebruiken voor het testrapport van je eindopdracht in module 6.",
+"nl": null,
+"stukken": [],
+"gehoord": "Test je spel vier keer met een lege input. Te hoog, te laag en precies goed. Zo weet je zeker dat elk stuk van je F werkt. Dit lijstje kun je straks ook gebruiken voor het testrapport van je eindopdracht in module 6."
+},
+{
+"code": "604839c88957",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/604839c88957.mp3",
+"verwacht": "Check: hoger of lager",
+"nl": null,
+"stukken": [],
+"gehoord": "Check, hoger of lager."
+},
+{
+"code": "cb71cdda9772",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/cb71cdda9772.mp3",
+"verwacht": "1. De variabele geheim is 42 en de variabele gok is 30. Welke melding geeft deze code?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. De variabele geheim is 42 en de variabele groep is 30. Welke melding geeft deze code?"
+},
+{
+"code": "da9665f9635a",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/da9665f9635a.mp3",
+"verwacht": "A. Lager!",
+"nl": null,
+"stukken": [],
+"gehoord": "A lager."
+},
+{
+"code": "b5b45f4b5927",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/b5b45f4b5927.mp3",
+"verwacht": "B. Hoger!",
+"nl": null,
+"stukken": [],
+"gehoord": "B. Hoger."
+},
+{
+"code": "77827310d523",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/77827310d523.mp3",
+"verwacht": "C. Goed geraden!",
+"nl": null,
+"stukken": [],
+"gehoord": "Zie goed geraden!"
+},
+{
+"code": "1555eacd8fdb",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/1555eacd8fdb.mp3",
+"verwacht": "D. Geen melding",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Geen melding."
+},
+{
+"code": "6a7d7eb21b8a",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/6a7d7eb21b8a.mp3",
+"verwacht": "2. Met welke regel kijk je of de variabele gok gelijk is aan de variabele geheim?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. Met welke regel kijk je of de variabele gok gelijk is aan de variabele geheim?"
+},
+{
+"code": "09d3f1a4ed29",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/09d3f1a4ed29.mp3",
+"verwacht": "A. if gok, is-teken, geheim",
+"nl": null,
+"stukken": [],
+"gehoord": "A. F. Gok, is teken, geheim."
+},
+{
+"code": "486c0ffbd672",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/486c0ffbd672.mp3",
+"verwacht": "B. if, gok drie keer is geheim",
+"nl": null,
+"stukken": [],
+"gehoord": "B. F. Gok drie keer is geheim."
+},
+{
+"code": "6c355b6bb438",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/6c355b6bb438.mp3",
+"verwacht": "C. if, gok is geheim",
+"nl": null,
+"stukken": [],
+"gehoord": "C. F. Gok is geheim."
+},
+{
+"code": "81325c5db63c",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/81325c5db63c.mp3",
+"verwacht": "D. if, gok is groter dan geheim",
+"nl": null,
+"stukken": [],
+"gehoord": "D. F. Gok is groter dan geheim."
+},
+{
+"code": "0c05b6da9343",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/0c05b6da9343.mp3",
+"verwacht": "1. B, Hoger!. 30 groter dan 42 is niet waar, dus Lager! komt er niet. Dan kijkt JavaScript naar 30 kleiner dan 42: dat is waar, dus Hoger!. Bij else komt hij niet meer, want er klopte al een condition.",
+"nl": null,
+"stukken": [],
+"gehoord": "1b, hoger. 30 groter dan 42 is niet waar, dus lager. Komt er niet. Dan kijkt naar 30 kleiner dan 42, dat is waar, dus hoger. Bij else komt hij niet meer, want er klopte alleen. Condition."
+},
+{
+"code": "d711159dc22b",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/d711159dc22b.mp3",
+"verwacht": "2. B, if, gok drie keer is geheim. drie is-tekens vergelijkt. Eén is-teken geeft gok de waarde van geheim, en dan klopt je spel niet meer. is bestaat niet in JavaScript, en is-teken, groter dan betekent iets heel anders.",
+"nl": null,
+"stukken": [],
+"gehoord": "Tweed B. F. Gok drie keer is geheim. Drie is tekens vergelijkt. Eén is teken geeft Gok de waarde van geheim. En dan klopt je spel niet meer. Is bestaat niet in. JavaScript. En is teken. Groter dan betekent iets heel anders."
+},
+{
+"code": "6b57287d907a",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/6b57287d907a.mp3",
+"verwacht": "7. Zeg of het hoger of lager is",
+"nl": null,
+"stukken": [],
+"gehoord": "7. Zeg of het hoger of lager is."
+},
+{
+"code": "7f65861c0ff8",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/7f65861c0ff8.mp3",
+"verwacht": "Ongeveer 15 minuten. Je werkt in: opdracht 7",
+"nl": null,
+"stukken": [],
+"gehoord": "Ongeveer 15 minuten. Je werkt in opdracht 7."
+},
+{
+"code": "840cdd4cf7e4",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/840cdd4cf7e4.mp3",
+"verwacht": "Kopieer alle bestanden en mappen uit opdracht 6 naar opdracht 7. Haal je console log, gok plus 1 weg.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer alle bestanden en mappen uit opdracht 6 naar opdracht 7. Haal je Console Log, Gok plus 1 weg."
+},
+{
+"code": "45c20df0667e",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/45c20df0667e.mp3",
+"verwacht": "Je hebt al een geheim van 42 uit opdracht 2. Vergelijk in de function je gok met het geheim.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je hebt al een geheim van 42 uit opdracht 2. Vergelijk in de function. Je gok met het geheim."
+},
+{
+"code": "c3d6221757c8",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/c3d6221757c8.mp3",
+"verwacht": "Zet de melding Lager!, Hoger! of Goed geraden! op de pagina, met if, else if en else.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet de melding lager, hoger of goed geraden op de pagina met FLSF en ELS."
+},
+{
+"code": "7730f370c7d2",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/7730f370c7d2.mp3",
+"verwacht": "Zet bovenaan je if validation voor een lege input, met een eigen melding.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet bovenaan je If Validation voor een lege Input met een eigen melding."
+},
+{
+"code": "72e53714efce",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/72e53714efce.mp3",
+"verwacht": "Haal aan het begin van de function de classes correct en wrong weg. Geef daarna in elk stuk van je if de goede class.",
+"nl": null,
+"stukken": [],
+"gehoord": "Haal aan het begin van de function de classes correct en wrong weg. Geef daarna in elk stuk van je if de goede class."
+},
+{
+"code": "b782035ad6c6",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/b782035ad6c6.mp3",
+"verwacht": "Test vier keer: leeg, 10, 90 en 42. Klopt elke melding en elke kleur?",
+"nl": null,
+"stukken": [],
+"gehoord": "Test 4 keer, leeg, 10, 90 en 42. Klopt elke melding en elke kleur?"
+},
+{
+"code": "92fea304bfd1",
+"p": "module-5/blok-7",
+"mp3": "assets/voorlezen/audio/92fea304bfd1.mp3",
+"verwacht": "Bij een lege input, bij 10, bij 90 en bij 42 krijg je steeds de goede melding. Goed geraden is groen, hoger en lager hebben een andere kleur.",
+"nl": null,
+"stukken": [],
+"gehoord": "Bij een lege input, bij 10, bij 90 en bij 42 krijg je steeds de goede melding. Goed geraden is groen, hoger en lager hebben een andere kleur."
+},
+{
+"code": "349815e40865",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/349815e40865.mp3",
+"verwacht": "Random, counter en reset",
+"nl": null,
+"stukken": [],
+"gehoord": "RANDOM COUNTER N RESET"
+},
+{
+"code": "c0ab4b782c48",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/c0ab4b782c48.mp3",
+"verwacht": "random",
+"nl": null,
+"stukken": [],
+"gehoord": "Random."
+},
+{
+"code": "d62ec138c613",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/d62ec138c613.mp3",
+"verwacht": "willekeurig",
+"nl": null,
+"stukken": [],
+"gehoord": "Willekeurig."
+},
+{
+"code": "ef017cf9aa69",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/ef017cf9aa69.mp3",
+"verwacht": "Een getal dat de computer zomaar kiest, met math random.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een getal dat de computer zomaar kiest. Met Math Random."
+},
+{
+"code": "d26742b7c525",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/d26742b7c525.mp3",
+"verwacht": "floor",
+"nl": null,
+"stukken": [],
+"gehoord": "Floor"
+},
+{
+"code": "00c886ea7828",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/00c886ea7828.mp3",
+"verwacht": "vloer, naar beneden",
+"nl": null,
+"stukken": [],
+"gehoord": "Vloer naar beneden."
+},
+{
+"code": "7d416944a4e3",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/7d416944a4e3.mp3",
+"verwacht": "Komt voor in math floor: haalt alles na de komma weg.",
+"nl": null,
+"stukken": [],
+"gehoord": "Komt voor in Math Floor. Haalt alles na de comma weg."
+},
+{
+"code": "6ba4164d45be",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/6ba4164d45be.mp3",
+"verwacht": "counter",
+"nl": null,
+"stukken": [],
+"gehoord": "COUNTER"
+},
+{
+"code": "e13e96154a2f",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/e13e96154a2f.mp3",
+"verwacht": "teller",
+"nl": null,
+"stukken": [],
+"gehoord": "Teller"
+},
+{
+"code": "6c96e1a7b501",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/6c96e1a7b501.mp3",
+"verwacht": "Een variabele die telt hoe vaak iets gebeurt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een variabele die telt hoe vaak iets gebeurt."
+},
+{
+"code": "401e638ef3a8",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/401e638ef3a8.mp3",
+"verwacht": "reset",
+"nl": null,
+"stukken": [],
+"gehoord": "Reset."
+},
+{
+"code": "fa50186ba1b5",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/fa50186ba1b5.mp3",
+"verwacht": "terugzetten",
+"nl": null,
+"stukken": [],
+"gehoord": "Terugzetten."
+},
+{
+"code": "d245d03206a9",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/d245d03206a9.mp3",
+"verwacht": "Alles terug naar het begin zetten.",
+"nl": null,
+"stukken": [],
+"gehoord": "Alles terug naar het begin zetten."
+},
+{
+"code": "40b036aaf628",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/40b036aaf628.mp3",
+"verwacht": "Een geheim getal kiezen",
+"nl": null,
+"stukken": [],
+"gehoord": "Een geheim getal kiezen."
+},
+{
+"code": "d4014b5bb69e",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/d4014b5bb69e.mp3",
+"verwacht": "De computer kiest het getal, zodat jij het ook niet weet.",
+"nl": null,
+"stukken": [],
+"gehoord": "De computer kiest het getal, zodat jij het ook niet weet."
+},
+{
+"code": "f0f8bf18ae0a",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/f0f8bf18ae0a.mp3",
+"verwacht": "math random. math random geeft een random (willekeurig) kommagetal van 0 tot 1, zoals 0,7312.",
+"nl": null,
+"stukken": [],
+"gehoord": "Math random geeft een willekeurig comma getal van 0 tot 1 zoals 0,7312."
+},
+{
+"code": "321e23cf2516",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/321e23cf2516.mp3",
+"verwacht": "Keer 100 en naar beneden. keer 100 maakt er een getal van 0 tot 100 van, zoals 73,12. math floor haalt alles na de komma weg: 73.",
+"nl": null,
+"stukken": [],
+"gehoord": "Keer 100 en naar beneden. Keer 100 maakt er een getal van 0 tot 100 van, zoals 73,12. Math Floor haalt alles na de comma weg, 73."
+},
+{
+"code": "fd224b316886",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/fd224b316886.mp3",
+"verwacht": "Plus 1. math floor kan ook 0 geven, en nooit 100. Met plus 1 krijg je een getal van 1 tot en met 100.",
+"nl": null,
+"stukken": [],
+"gehoord": "Plus 1, maat voor, kan ook 0 geven en nooit 100. Met plus 1 krijg je een getal van 1 tot en met 100."
+},
+{
+"code": "794007023e8c",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/794007023e8c.mp3",
+"verwacht": "Verander je oude regel, maak geen nieuwe",
+"nl": null,
+"stukken": [],
+"gehoord": "Verander je oude regel, maak geen nieuwe."
+},
+{
+"code": "5486efc559d8",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/5486efc559d8.mp3",
+"verwacht": "Bovenaan je script punt JS staat al const geheim is 42, uit opdracht 2. Die regel verander je: maak van const een let, en zet de berekening met math random achter het is-teken. Zet er geen tweede regel met geheim bij. Dan krijg je een rode error: Identifier 'geheim' has already been declared. Dat betekent: deze naam bestaat al. Hetzelfde geldt voor let pogingen is 0. Die regel heb je ook al sinds opdracht 2, dus die maak je niet opnieuw.",
+"nl": null,
+"stukken": [],
+"gehoord": "Bovenaan je script.js staat al const geheim is 42 uit opdracht 2. Die regel verander je, maak van const ein let en zet de berekening met math random achter het is-teken. Zet er geen tweede regel met geheim bij. Dan krijg je een rode error identifier geheim. Dat betekent, deze naam bestaat al. Hetzelfde geldt voor, laat pogingen is nul. Die regel heb je ook al sinds opdracht 2, dus die maak je niet opnieuw."
+},
+{
+"code": "b671f32f4630",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/b671f32f4630.mp3",
+"verwacht": "Spieken mag tijdens het testen",
+"nl": null,
+"stukken": [],
+"gehoord": "Spieken mag tijdens het testen."
+},
+{
+"code": "2031659b3eda",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/2031659b3eda.mp3",
+"verwacht": "Met console log, geheim zie je in de Console welk getal de computer heeft gekozen. Zo kun je testen of goed geraden werkt. Haal die regel weg als je spel af is.",
+"nl": null,
+"stukken": [],
+"gehoord": "Met Console Log. Geheim zie je in de Console welk getal de computer heeft gekozen. Zo kun je testen of goed geraden werkt. Haal die regel weg als je spel af is."
+},
+{
+"code": "44ce25835108",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/44ce25835108.mp3",
+"verwacht": "Counter en reset",
+"nl": null,
+"stukken": [],
+"gehoord": "Counter and Reset."
+},
+{
+"code": "88007d124cda",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/88007d124cda.mp3",
+"verwacht": "Een counter laat zien hoe vaak je hebt geraden.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een counter. Laat zien hoe vaak je hebt geraden."
+},
+{
+"code": "ed1faa873127",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/ed1faa873127.mp3",
+"verwacht": "De counter begint bij 0. De regel let pogingen is 0, heb je al sinds opdracht 2. Hij moet bovenaan je script staan, buiten de function. Het is let, want de waarde verandert.",
+"nl": null,
+"stukken": [],
+"gehoord": "De counter begint bij nul. De regel, let, pogingen is nul, heb je al sinds opdracht 2. Hij moet bovenaan je, scrapped, staan, buiten de function. Het is, let, want de waarde verandert."
+},
+{
+"code": "de451b907574",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/de451b907574.mp3",
+"verwacht": "Bij elke gok eentje erbij. pogingen is pogingen plus 1, betekent: pogingen wordt wat hij was, plus 1. Een lege input is geen gok: dan krijg je alleen de melding en telt het niet mee. Zet de regel daarom in de drie stukken van je if waar een getal is ingevuld: bij Lager!, bij Hoger! en bij Goed geraden!. Zet het getal daarna, onder je if, met text content op de pagina.",
+"nl": null,
+"stukken": [],
+"gehoord": "Bij elke gok eentje erbij. Pogingen is pogingen plus 1, betekent pogingen wordt wat hij was, plus 1. Een lege input is geen gok, dan krijg je alleen de melding en telt het niet mee. Zet de regel daarom in de drie stukken van je if, waar een getal is ingevuld, bij lager, bij hoger. En bij goed geraden. Zet het getal daarna onder je if met tax content op de pagina. ***"
+},
+{
+"code": "7c42e686792a",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/7c42e686792a.mp3",
+"verwacht": "Een knop Opnieuw. Een tweede knop doet een reset. Hij zet alles terug: een nieuw geheim getal, de counter op 0, de melding leeg en de input leeg met invoer value is leeg.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een knop opnieuw. Een tweede knop doet een Reset. Hij zet alles terug, een nieuw geheim getal, de Counter, op nul, de melding leeg en de Input, leeg met invoer. Value is leeg."
+},
+{
+"code": "e79dec240c59",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/e79dec240c59.mp3",
+"verwacht": "let pogingen buiten de function",
+"nl": null,
+"stukken": [],
+"gehoord": "Let pogingen function."
+},
+{
+"code": "167d373f8866",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/167d373f8866.mp3",
+"verwacht": "Staat let pogingen is 0, binnen de function, dan begint de counter bij elke klik weer bij 0. Daarom staat hij erbuiten, bovenaan je script.",
+"nl": null,
+"stukken": [],
+"gehoord": "Staat let pogingen is 0 binnen de function. Dan begint de counter bij elke klik weer bij 0. Daarom staat hij er buiten, bovenaan je script."
+},
+{
+"code": "d9eb382aab59",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/d9eb382aab59.mp3",
+"verwacht": "Check: random, counter en reset",
+"nl": null,
+"stukken": [],
+"gehoord": "Check, random, counter, n, reset."
+},
+{
+"code": "856ba580de44",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/856ba580de44.mp3",
+"verwacht": "1. Welke getallen kan math floor, math random keer 10 plus 1 geven?",
+"nl": null,
+"stukken": [],
+"gehoord": "1. Welke getallen kan? Math floor, math random. Keer 10 plus 1 geven."
+},
+{
+"code": "3ae0b881cddd",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/3ae0b881cddd.mp3",
+"verwacht": "A. 0 tot en met 10",
+"nl": null,
+"stukken": [],
+"gehoord": "A, 0 tot en met 10."
+},
+{
+"code": "5df219a616f7",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/5df219a616f7.mp3",
+"verwacht": "B. 1 tot en met 10",
+"nl": null,
+"stukken": [],
+"gehoord": "B 1 tot en met 10."
+},
+{
+"code": "d75248847fbf",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/d75248847fbf.mp3",
+"verwacht": "C. 1 tot en met 11",
+"nl": null,
+"stukken": [],
+"gehoord": "C. 1 tot en met 11."
+},
+{
+"code": "ad8886c807c3",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/ad8886c807c3.mp3",
+"verwacht": "D. Altijd 10",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Altijd 10."
+},
+{
+"code": "b40a09582eec",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/b40a09582eec.mp3",
+"verwacht": "2. De variabele pogingen telt hoe vaak iemand op de knop Raad! klikt. Bij elke klik doet de function van die knop pogingen is pogingen plus 1. Waarom staat let pogingen is 0, buiten die function?",
+"nl": null,
+"stukken": [],
+"gehoord": "2. De variabele pogingen telt hoe vaak iemand op de knop raadt. Klikt. Bij elke klik doet de function van die knoppogingen is pogingen plus 1. Waarom staat pogingen is 0 buiten die function?"
+},
+{
+"code": "c1c4c32b2541",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/c1c4c32b2541.mp3",
+"verwacht": "A. Anders begint de counter bij elke klik weer bij 0",
+"nl": null,
+"stukken": [],
+"gehoord": "Anders begint de counter bij elke klik weer bij nul."
+},
+{
+"code": "1ec4da13888d",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/1ec4da13888d.mp3",
+"verwacht": "B. Dan staat het netter",
+"nl": null,
+"stukken": [],
+"gehoord": "B, dan staat het netter."
+},
+{
+"code": "92964a75d2a2",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/92964a75d2a2.mp3",
+"verwacht": "C. Binnen een function mag geen let",
+"nl": null,
+"stukken": [],
+"gehoord": "C binnen een function mag geen let."
+},
+{
+"code": "e9e62d74fab6",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/e9e62d74fab6.mp3",
+"verwacht": "D. Anders werkt math random niet",
+"nl": null,
+"stukken": [],
+"gehoord": "D. Anders werkt. Math. Random. Niet."
+},
+{
+"code": "5882c20f2436",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/5882c20f2436.mp3",
+"verwacht": "1. B, 1 tot en met 10. math random keer 10 geeft 0 tot 10, maar nooit precies 10. math floor maakt daar 0 tot en met 9 van. Met plus 1 wordt het 1 tot en met 10.",
+"nl": null,
+"stukken": [],
+"gehoord": "1b, 1 tot en met 10. Math random, keer 10 geeft 0 tot 10, maar nooit precies 10. Math floor, maak daar 0 tot en met 9 van. Met plus 1 wordt het 1 tot en met 10."
+},
+{
+"code": "0d04fe8342ad",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/0d04fe8342ad.mp3",
+"verwacht": "2. A, Anders begint de counter bij elke klik weer bij 0. Alles tussen de accolades wordt bij elke klik opnieuw uitgevoerd. Staat let pogingen is 0, daar, dan begint de counter steeds opnieuw. let mag wel in een function, en met math random heeft het niets te maken.",
+"nl": null,
+"stukken": [],
+"gehoord": "2a, anders begint de counter bij elke klik weer bij nul. Alles tussen de accolades wordt bij elke klik opnieuw uitgevoerd. Staat let pogingen is nul, daar, dan begint de counter steeds opnieuw. Let mag wel in een function. En met math random heeft het niets te maken."
+},
+{
+"code": "24c29c087ddc",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/24c29c087ddc.mp3",
+"verwacht": "8. Maak je spel compleet",
+"nl": null,
+"stukken": [],
+"gehoord": "8. Maak je spel compleet."
+},
+{
+"code": "2a9cc3e134ea",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/2a9cc3e134ea.mp3",
+"verwacht": "Ongeveer 15 minuten. Je werkt in: opdracht 8",
+"nl": null,
+"stukken": [],
+"gehoord": "Ongeveer 15 minuten. Je werkt in opdracht 8."
+},
+{
+"code": "45d4d314fd25",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/45d4d314fd25.mp3",
+"verwacht": "Kopieer alle bestanden en mappen uit opdracht-7 naar opdracht-8.",
+"nl": null,
+"stukken": [],
+"gehoord": "Kopieer alle bestanden en mappen uit opdracht 7 naar opdracht 8."
+},
+{
+"code": "37749eb9014d",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/37749eb9014d.mp3",
+"verwacht": "Verander bovenaan script punt JS je regel const geheim is 42. Maak er een let van, want bij Opnieuw verandert het getal, en laat de computer een getal van 1 tot 100 kiezen. Zet er geen tweede regel met geheim bij. Zet het geheime getal met console log in de Console.",
+"nl": null,
+"stukken": [],
+"gehoord": "Verander bovenaan script.js je regel. Const. Geheim is 42. Maak er een let van, want bij opnieuw verandert het getal en laat de computer een getal van 1 tot 100 kiezen. Zet er geen tweede regel met geheim bij. Zet het geheime getal met console log in de console."
+},
+{
+"code": "6a27889dedfc",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/6a27889dedfc.mp3",
+"verwacht": "Zet in je card een regel Pogingen: met daarachter een span met een I D en het getal 0.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zet in je card een regelpogingen met daarachter een span met een ID en het getal 0."
+},
+{
+"code": "6650b412aebe",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/6650b412aebe.mp3",
+"verwacht": "Tel in je klik-functie een poging, maar alleen als er een getal is ingevuld. Bij een lege input komt alleen je melding en telt het niet mee. Zet daarna het aantal op de pagina. Gebruik daarvoor de variabele pogingen die je al hebt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Tel in je klikfunctie een poging, maar alleen als er een getal is ingevuld. Bij een lege input komt alleen je melding en telt het niet mee. Zet daarna het aantal op de pagina. Gebruik daarvoor de variabele pogingen die je al hebt."
+},
+{
+"code": "cd07feccd583",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/cd07feccd583.mp3",
+"verwacht": "Maak een knop Opnieuw die een reset doet en alles terugzet: een nieuw getal, de counter, de melding, de kleur en de input.",
+"nl": null,
+"stukken": [],
+"gehoord": "Maak een knop opnieuw die een reset doet en alles terugzet, een nieuw getal, de counter, de melding, de kleur en de input."
+},
+{
+"code": "d1c4429fb74c",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/d1c4429fb74c.mp3",
+"verwacht": "Speel je spel een paar keer. Werkt alles? Haal dan console log, geheim weg.",
+"nl": null,
+"stukken": [],
+"gehoord": "Speel je spel een paar keer. Werkt alles? Haal dan Cancel Log. Geheim weg."
+},
+{
+"code": "f80e7a34d6de",
+"p": "module-5/blok-8",
+"mp3": "assets/voorlezen/audio/f80e7a34d6de.mp3",
+"verwacht": "De computer kiest steeds een ander getal. De counter gaat bij elke ingevulde gok één omhoog. Klik je met een lege input, dan krijg je een melding en blijft de counter staan. Na Opnieuw staat alles weer zoals aan het begin.",
+"nl": null,
+"stukken": [],
+"gehoord": "De computer kiest steeds een ander getal. De counter gaat bij elke ingevulde gok 1 omhoog. Klik je met een lege input, dan krijg je een melding en blijft de counter staan. Na opnieuw staat alles weer zoals aan het begin."
+},
+{
+"code": "7682fa51b389",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/7682fa51b389.mp3",
+"verwacht": "Eindopdracht",
+"nl": null,
+"stukken": [],
+"gehoord": "Eindopdracht."
+},
+{
+"code": "900a7ff04054",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/900a7ff04054.mp3",
+"verwacht": "Bouw je spel Raad het getal",
+"nl": null,
+"stukken": [],
+"gehoord": "Bouw je spelraad het getal."
+},
+{
+"code": "82264170adfd",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/82264170adfd.mp3",
+"verwacht": "Je werkt in je map eindopdracht. Kopieer eerst alle bestanden en mappen uit opdracht 8 naar eindopdracht.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je werkt in je map Eindopdracht. Kopieer eerst alle bestanden en mappen uit opdracht 8 naar Eindopdracht."
+},
+{
+"code": "14a49b040f0d",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/14a49b040f0d.mp3",
+"verwacht": "Op je site staat:",
+"nl": null,
+"stukken": [],
+"gehoord": "Op je site staat."
+},
+{
+"code": "ff1d04199c54",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/ff1d04199c54.mp3",
+"verwacht": "Spel staat in het menu van al je pagina's, en is active op spel punt HTML",
+"nl": null,
+"stukken": [],
+"gehoord": "Spel staat in het menu van al je pagina's en is active op spel.html."
+},
+{
+"code": "4f5bf6e9a39e",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/4f5bf6e9a39e.mp3",
+"verwacht": "Je spel staat in een card, met de input en de knoppen met flexbox naast elkaar",
+"nl": null,
+"stukken": [],
+"gehoord": "Je spel staat in een card met de input en de knoppen met Flexbox naast elkaar."
+},
+{
+"code": "8fde85a232e4",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/8fde85a232e4.mp3",
+"verwacht": "Een input voor een getal van 1 tot 100 en een knop Raad!",
+"nl": null,
+"stukken": [],
+"gehoord": "EIN. Input. Voor een getal van 1 tot 100 en een knopraad."
+},
+{
+"code": "4e63f3bc1ca8",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/4e63f3bc1ca8.mp3",
+"verwacht": "Een geheim getal dat de computer zelf kiest",
+"nl": null,
+"stukken": [],
+"gehoord": "Een geheim getal dat de computer zelf kiest."
+},
+{
+"code": "79f4d92ac3cd",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/79f4d92ac3cd.mp3",
+"verwacht": "Een melding op de pagina: hoger, lager of goed geraden, en een melding bij een lege input",
+"nl": null,
+"stukken": [],
+"gehoord": "Een melding op de pagina, hoger, lager of goed geraden en een melding bij een lege. Input."
+},
+{
+"code": "7ade77a239b0",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/7ade77a239b0.mp3",
+"verwacht": "Een counter met het aantal pogingen. Een lege input telt niet mee.",
+"nl": null,
+"stukken": [],
+"gehoord": "Een counter met het aantal pogingen. Een lege input telt niet mee."
+},
+{
+"code": "fe8958910790",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/fe8958910790.mp3",
+"verwacht": "Groen bij goed geraden, en een andere kleur bij hoger en lager",
+"nl": null,
+"stukken": [],
+"gehoord": "Groen bij goed geraden en een andere kleur bij hoger en lager."
+},
+{
+"code": "45a876d1f143",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/45a876d1f143.mp3",
+"verwacht": "Een knop Opnieuw die een reset doet",
+"nl": null,
+"stukken": [],
+"gehoord": "Een knop opnieuw die in. Reset. Doet."
+},
+{
+"code": "1197e895136e",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/1197e895136e.mp3",
+"verwacht": "Een knop die met toggle iets open- en dichtklapt, zoals je spelregels",
+"nl": null,
+"stukken": [],
+"gehoord": "Een knop die met toggle iets open en dicht klapt, zoals je spelregels."
+},
+{
+"code": "e5c5db2ad1c7",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/e5c5db2ad1c7.mp3",
+"verwacht": "Geen rode errors in de Console, en geen console log, geheim meer",
+"nl": null,
+"stukken": [],
+"gehoord": "Geen rode errors in de console en geen console log. Geheim meer."
+},
+{
+"code": "6ac3d9d3e18f",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/6ac3d9d3e18f.mp3",
+"verwacht": "Alles uit de lijst hierboven staat op je site en je kunt je spel helemaal spelen. Na elke gok lees je of je hoger of lager moet raden, en bij het goede getal wordt de melding groen. Klik je op Opnieuw, dan staat de counter weer op 0 en kiest de computer een nieuw getal. In de Console staan geen rode errors.",
+"nl": null,
+"stukken": [],
+"gehoord": "Alles uit de lijst hierboven staat op je site en je kunt je spel helemaal spelen. Na elke gok lees je of je hoger of lager moet raden en bij het goede getal wordt de melding groen. Klik je op opnieuw, dan staat de counter weer op nul en kiest de computer een nieuw getal. In de console staan geen rode errors."
+},
+{
+"code": "b0a341d0e33a",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/b0a341d0e33a.mp3",
+"verwacht": "Bonus (niet verplicht)",
+"nl": null,
+"stukken": [],
+"gehoord": "Bonus, niet verplicht."
+},
+{
+"code": "bc429b279256",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/bc429b279256.mp3",
+"verwacht": "Geef de speler maximaal 10 pogingen. Bij de tiende foute gok staat er: Helaas, het getal was. Of maak een knop die met toggle dark mode aan- en uitzet op spel punt HTML.",
+"nl": null,
+"stukken": [],
+"gehoord": "Geef de speler maximaal 10 pogingen. Bij de tiende foute gok staat er, helaas, het getal was. Of maak een knop die met Toggle Dark Mode aan- en uitzet op spel.html."
+},
+{
+"code": "198055562898",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/198055562898.mp3",
+"verwacht": "Alles wat je nodig hebt, heb je in de mini-opdrachten al een keer gemaakt. Kijk gerust terug in je eigen mappen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Alles wat je nodig hebt, heb je in de mini-opdrachten al een keer gemaakt. Kijk gerust terug in je eigen mappen."
+},
+{
+"code": "303c5c44fdd1",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/303c5c44fdd1.mp3",
+"verwacht": "Inleveren",
+"nl": null,
+"stukken": [],
+"gehoord": "Inleveren."
+},
+{
+"code": "a8ef0ad9b456",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/a8ef0ad9b456.mp3",
+"verwacht": "Zip de hele map module 5 jouwnaam. Daarin zitten opdracht 1 tot en met opdracht 8 en de map eindopdracht. Noem de zip module 5 jouwnaam punt zip.",
+"nl": null,
+"stukken": [],
+"gehoord": "Zip de hele map module 5 jouwnaam. Daarin zit de opdracht 1 tot en met opdracht 8 en de map eindopdracht. Noem de zip module 5 jouwnaam.zip."
+},
+{
+"code": "9ca7a58869b3",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/9ca7a58869b3.mp3",
+"verwacht": "Checklist: vink af voordat je inlevert",
+"nl": null,
+"stukken": [],
+"gehoord": "Checklist, vink af voordat je inlevert."
+},
+{
+"code": "a81413d39333",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/a81413d39333.mp3",
+"verwacht": "Map module5-jouwnaam met opdracht-1 tot en met opdracht-8",
+"nl": null,
+"stukken": [],
+"gehoord": "Map module 5 jouw naam met opdracht 1 tot en met opdracht 8."
+},
+{
+"code": "17a39ff85812",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/17a39ff85812.mp3",
+"verwacht": "Map eindopdracht met vier HTML-bestanden, style punt CSS en script punt JS",
+"nl": null,
+"stukken": [],
+"gehoord": "Map eindopdracht met vier HTML-bestanden. style.css en script.js"
+},
+{
+"code": "4a84ecc25f1e",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/4a84ecc25f1e.mp3",
+"verwacht": "De script-tag met defer in de head van spel punt HTML",
+"nl": null,
+"stukken": [],
+"gehoord": "De script tag met de fur in de head van spel.html."
+},
+{
+"code": "9cd1ade36e16",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/9cd1ade36e16.mp3",
+"verwacht": "Geen rode errors in de Console",
+"nl": null,
+"stukken": [],
+"gehoord": "Geen rode errors in de console."
+},
+{
+"code": "665d304ef477",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/665d304ef477.mp3",
+"verwacht": "Je spel getest: leeg, te hoog, te laag en goed",
+"nl": null,
+"stukken": [],
+"gehoord": "Je spel getest, leeg, te hoog, te laag en goed."
+},
+{
+"code": "c31cecf1edf1",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/c31cecf1edf1.mp3",
+"verwacht": "Alle map- en bestandsnamen met kleine letters",
+"nl": null,
+"stukken": [],
+"gehoord": "Alle map en bestandsnamen met kleine letters."
+},
+{
+"code": "4f363a436068",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/4f363a436068.mp3",
+"verwacht": "Alles opgeslagen met Control plus S",
+"nl": null,
+"stukken": [],
+"gehoord": "Alles opgeslagen met CTRL plus S."
+},
+{
+"code": "c9e54720d8fc",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/c9e54720d8fc.mp3",
+"verwacht": "Elke pagina heeft Spel in het menu",
+"nl": null,
+"stukken": [],
+"gehoord": "Elke pagina heeft spel in het menu."
+},
+{
+"code": "f180d08a54df",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/f180d08a54df.mp3",
+"verwacht": "Zo maak je een zip",
+"nl": null,
+"stukken": [],
+"gehoord": "Zo maak je een zip."
+},
+{
+"code": "f6a13d044860",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/f6a13d044860.mp3",
+"verwacht": "Rechtsklik op de map module 5 jouwnaam en kies Comprimeren naar, ZIP-bestand. Op oudere Windows: Kopiëren naar, Gecomprimeerde map.",
+"nl": null,
+"stukken": [],
+"gehoord": "Rechtsklik op de map module 5 jouw naam en kies comprimeren naar ZIP bestand. Op oudere windows kopiëren naar gecomprimeerde map."
+},
+{
+"code": "7b37006b382b",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/7b37006b382b.mp3",
+"verwacht": "Werk je thuis?",
+"nl": null,
+"stukken": [],
+"gehoord": "Werk je thuis?"
+},
+{
+"code": "198386c49394",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/198386c49394.mp3",
+"verwacht": "Je hebt VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit? Schrijf je vraag op, met de rode error uit de Console, en neem hem mee.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je hebt de uscode en een browser nodig, zoals Chrome of Edge. Kom je er niet uit? Schrijf je vraag op met de rode error uit de console en neem hem mee."
+},
+{
+"code": "a8f226ccd957",
+"p": "module-5/eindopdracht",
+"mp3": "assets/voorlezen/audio/a8f226ccd957.mp3",
+"verwacht": "Twijfel je of iets af is? Kijk bij Je bent klaar als bij die opdracht.",
+"nl": null,
+"stukken": [],
+"gehoord": "Twijfel je of iets af is? Kijk bij je bent klaar als bij die opdracht."
+},
+{
+"code": "95d45adef96d",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/95d45adef96d.mp3",
+"verwacht": "Debugging: werkt het niet?",
+"nl": null,
+"stukken": [],
+"gehoord": "Debugging. Werkt het niet?"
+},
+{
+"code": "f7755c36b2e0",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/f7755c36b2e0.mp3",
+"verwacht": "Open de Console. Daar staat meestal precies wat er misgaat.",
+"nl": null,
+"stukken": [],
+"gehoord": "Open de Console. Daar staat meestal precies wat er misgaat."
+},
+{
+"code": "cda0f1b24074",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/cda0f1b24074.mp3",
+"verwacht": "Heb je alles opgeslagen? Een witte stip op een tabblad in VS Code betekent: nog niet opgeslagen. Sla op met Control plus S.",
+"nl": null,
+"stukken": [],
+"gehoord": "Heb je alles opgeslagen? Een witte stip op een tabblad in. The S-code betekent nog niet opgeslagen. Sla op met Ctrl plus S."
+},
+{
+"code": "8a13e012dc78",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/8a13e012dc78.mp3",
+"verwacht": "Er gebeurt helemaal niets? Kijk of de script-tag in de head van spel punt HTML staat, met defer en de goede bestandsnaam. Zet een console log bovenaan je script: zie je hem in de Console?",
+"nl": null,
+"stukken": [],
+"gehoord": "Er gebeurt helemaal niets? Kijk of de script tag in de head van spel.html staat met defer en de goede bestandsnaam. Zet een console log bovenaan je script. Zie je hem in de console?"
+},
+{
+"code": "8bbca230ee3b",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/8bbca230ee3b.mp3",
+"verwacht": "Rode error met null? query selector heeft niets gevonden. Klopt de I D in je HTML precies? Staat het hekje  ervoor?",
+"nl": null,
+"stukken": [],
+"gehoord": "Rode, error, met, non, query selector, heeft niets gevonden. Klopt de ID in je HTML precies? Staat het hekje ervoor?"
+},
+{
+"code": "7cd2d2db66bb",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/7cd2d2db66bb.mp3",
+"verwacht": "is not defined? Je gebruikt een naam die niet bestaat. Vaak is het een typfout of een hoofdletter: Melding is iets anders dan melding.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je gebruikt een naam die niet bestaat. Vaak is het een typfout of een hoofdletter. Melding is iets anders dan melding."
+},
+{
+"code": "9185d10d75c9",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/9185d10d75c9.mp3",
+"verwacht": "Unexpected end of input? Er mist een accolade sluiten of een haakje sluiten. Kijk of elke function eindigt met accolade sluiten, haakje sluiten, puntkomma. Prettier zorgt voor goede indentation, dan zie je het sneller.",
+"nl": null,
+"stukken": [],
+"gehoord": "Er mist een accolade sluiten of een haakje sluiten. Kijk of elke function eindigt met accolade sluiten, haakjes sluiten, puntkomma. Prettier zorgt voor goede indentation. Dan zie je het sneller."
+},
+{
+"code": "f0b355e41689",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/f0b355e41689.mp3",
+"verwacht": "Hoger en lager kloppen niet? Ben je number vergeten? Of staan groter dan en kleiner dan verkeerd om? Zet console log, gok, geheim in je function en kijk wat er echt in staat.",
+"nl": null,
+"stukken": [],
+"gehoord": "Hoger en lager kloppen niet? Ben je number vergeten? Of staan groter dan en kleiner dan verkeerd om? Zet console log. Gok geheim in je function. En kijk wat er echt in staat."
+},
+{
+"code": "8a4a904dec01",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/8a4a904dec01.mp3",
+"verwacht": "has already been declared? Je hebt dezelfde naam twee keer gemaakt met let of const, bijvoorbeeld twee regels met geheim. Zoek die naam in script punt JS en houd één regel over.",
+"nl": null,
+"stukken": [],
+"gehoord": "Je hebt dezelfde naam twee keer gemaakt met let of const, bijvoorbeeld twee regels met geheim. Zoek die naam in script.js en houd één regel over."
+},
+{
+"code": "ace7ca1c05ae",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/ace7ca1c05ae.mp3",
+"verwacht": "Nog steeds niet?",
+"nl": null,
+"stukken": [],
+"gehoord": "Nog steeds niet?"
+},
+{
+"code": "c55e3d4a3dd7",
+"p": "module-5/werkt-het-niet",
+"mp3": "assets/voorlezen/audio/c55e3d4a3dd7.mp3",
+"verwacht": "Vraag eerst een klasgenoot, daarna je docent. Laat de Console openstaan, dan zoeken jullie samen.",
+"nl": null,
+"stukken": [],
+"gehoord": "Vraag eerst een klasgenoot, daarna je docent. Laat de Council openstaan, dan zoeken jullie samen."
+},
+{
+"code": "ac46d552bb0c",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/ac46d552bb0c.mp3",
+"verwacht": "Naslag",
+"nl": null,
+"stukken": [],
+"gehoord": "Naslag"
+},
+{
+"code": "53f076013986",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/53f076013986.mp3",
+"verwacht": "JavaScript: de basis",
+"nl": null,
+"stukken": [],
+"gehoord": "Javascript. De basis."
+},
+{
+"code": "9319c15deb2d",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/9319c15deb2d.mp3",
+"verwacht": "Alles van blok 1 tot en met 5 bij elkaar. Kijk hier eerst als je iets kwijt bent.",
+"nl": null,
+"stukken": [],
+"gehoord": "Alles van blok 1 tot en met 5 bij elkaar. Kijk hier eerst als je iets kwijt bent."
+},
+{
+"code": "29618cb919c5",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/29618cb919c5.mp3",
+"verwacht": "Het recept",
+"nl": null,
+"stukken": [],
+"gehoord": "Het recept"
+},
+{
+"code": "334e7b45c7de",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/334e7b45c7de.mp3",
+"verwacht": "Vind het element met query selector. Wacht op een klik met add event listener. Verander de tekst met text content of de styling met class list.",
+"nl": null,
+"stukken": [],
+"gehoord": "Vind het element met Query Selector. Wacht op een klik met Add Event Listener. Verander de tekst met Text Content of de Styling met Class List."
+},
+{
+"code": "ccd9722d4cc9",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/ccd9722d4cc9.mp3",
+"verwacht": "Selectors",
+"nl": null,
+"stukken": [],
+"gehoord": "Selectors"
+},
+{
+"code": "bfd8b39125c6",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/bfd8b39125c6.mp3",
+"verwacht": "hekje voor een I D, punt voor een class, net als in CSS. In class list schrijf je de naam zonder punt.",
+"nl": null,
+"stukken": [],
+"gehoord": "Hek je voor een ID, punt voor een class, net als in CSS. In ClassList schrijf je de naam zonder punt."
+},
+{
+"code": "21e1e4f0a09d",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/21e1e4f0a09d.mp3",
+"verwacht": "Het spel",
+"nl": null,
+"stukken": [],
+"gehoord": "Het spel."
+},
+{
+"code": "76a51e31d272",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/76a51e31d272.mp3",
+"verwacht": "Alles van blok 6 tot en met 8, en de Console.",
+"nl": null,
+"stukken": [],
+"gehoord": "Alles van blok 6 tot en met 8 en de console."
+},
+{
+"code": "dde924669f8a",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/dde924669f8a.mp3",
+"verwacht": "dit teken: groter dan, dit teken: kleiner dan, drie is-tekens is gelijk aan. Eén is-teken geeft een waarde.",
+"nl": null,
+"stukken": [],
+"gehoord": "Dit teken, groter dan, dit teken, kleiner dan, 3 is tekens is gelijk aan. 1 is teken geeft een waarde."
+},
+{
+"code": "f34480326974",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/f34480326974.mp3",
+"verwacht": "Console",
+"nl": null,
+"stukken": [],
+"gehoord": "Console"
+},
+{
+"code": "33441e28b7a5",
+"p": "module-5/naslag",
+"mp3": "assets/voorlezen/audio/33441e28b7a5.mp3",
+"verwacht": "F12 en dan het tabblad Console. Rood is een error: klik rechts op script punt JS met het regelnummer.",
+"nl": null,
+"stukken": [],
+"gehoord": "F12 en dan het tabblad. Console. Rood is een. Error. Klik rechts op. Scrapt. .js met het regelnummer."
+},
+{
+"code": "9a0582be8c2b",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/9a0582be8c2b.mp3",
+"verwacht": "Vaktermen",
+"nl": null,
+"stukken": [],
+"gehoord": "vaktermen"
+},
+{
+"code": "34a6d91ece9d",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/34a6d91ece9d.mp3",
+"verwacht": "Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 tot en met 4 staan op de pagina Vaktermen van die modules.",
+"nl": null,
+"stukken": [],
+"gehoord": "Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 tot en met 4 staan op de pagina vaktermen van die modules."
+},
+{
+"code": "0cffd96e8bdd",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/0cffd96e8bdd.mp3",
+"verwacht": "De belangrijkste vaktermen van module 5",
+"nl": null,
+"stukken": [],
+"gehoord": "De belangrijkste vaktermen van module 5."
+},
+{
+"code": "f24d7b21e5c1",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/f24d7b21e5c1.mp3",
+"verwacht": "Andere vaktermen in deze module",
+"nl": null,
+"stukken": [],
+"gehoord": "Andere vaktermen in deze module."
+},
+{
+"code": "1094da810d85",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/1094da810d85.mp3",
+"verwacht": "Deze termen kom je in module 5 ook tegen. Je hoeft ze niet uit je hoofd te leren, maar je kunt ze hier opzoeken.",
+"nl": null,
+"stukken": [],
+"gehoord": "Deze termen kom je in module 5 ook tegen. Je hoeft ze niet uit je hoofd te leren, maar je kunt ze hier opzoeken."
+},
+{
+"code": "abd4a8fd646d",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/abd4a8fd646d.mp3",
+"verwacht": "click",
+"nl": null,
+"stukken": [],
+"gehoord": "Click."
+},
+{
+"code": "8202f546a733",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/8202f546a733.mp3",
+"verwacht": "De naam van het event in add event listener, click.",
+"nl": null,
+"stukken": [],
+"gehoord": "De naam van het event in AdEventListener, klik."
+},
+{
+"code": "c1ab7d59c88c",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/c1ab7d59c88c.mp3",
+"verwacht": "undefined",
+"nl": null,
+"stukken": [],
+"gehoord": "Undefined."
+},
+{
+"code": "d679fead1c34",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/d679fead1c34.mp3",
+"verwacht": "niet bepaald",
+"nl": null,
+"stukken": [],
+"gehoord": "Niet bepaald."
+},
+{
+"code": "e5175992560b",
+"p": "module-5/vaktermen",
+"mp3": "assets/voorlezen/audio/e5175992560b.mp3",
+"verwacht": "Iets zonder waarde, of iets wat niet bestaat.",
+"nl": null,
+"stukken": [],
+"gehoord": "Iets zonder waarde, of iets wat niet bestaat."
+}
+]

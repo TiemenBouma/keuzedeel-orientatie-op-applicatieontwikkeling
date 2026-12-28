@@ -4,4 +4,7 @@ klaar: maarten
 klaar: ava
 klaar: ava-wissel
 klaar: andrew-wissel
-60 opnames, 5262 tekens, 0 mislukt
+klaar: fenna-nieuw
+klaar: harper-nieuw
+klaar: sander-nieuw
+90 opnames, 2631 tekens, 0 mislukt

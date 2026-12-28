@@ -8470,5 +8470,305 @@
     "soort": "Punctuation"
    }
   ]
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 1,
+  "bestand": "fenna-nieuw-01.mp3",
+  "duur": 3.166,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">Wat je als laatste opent, sluit je als eerste.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 2,
+  "bestand": "fenna-nieuw-02.mp3",
+  "duur": 6.259,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">Het element met display flex is de container. Wat er direct in staat, zijn de items.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 3,
+  "bestand": "fenna-nieuw-03.mp3",
+  "duur": 5.128,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">Geef header en footer in style punt CSS een achtergrondkleur en padding.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 4,
+  "bestand": "fenna-nieuw-04.mp3",
+  "duur": 9.352,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">index punt HTML is je homepage. Die naam is geen toeval: een browser opent index punt HTML automatisch als eerste.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 5,
+  "bestand": "fenna-nieuw-05.mp3",
+  "duur": 7.816,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">Een image: image tag. source is de bestandsnaam van je foto. alt beschrijft wat erop staat.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 6,
+  "bestand": "fenna-nieuw-06.mp3",
+  "duur": 4.104,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">Met justify content bepaal je waar de lege ruimte in de rij komt.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 7,
+  "bestand": "fenna-nieuw-07.mp3",
+  "duur": 5.64,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">De browser leest eerst de head. Zo weet hij meteen welke styling hij moet gebruiken.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 8,
+  "bestand": "fenna-nieuw-08.mp3",
+  "duur": 9.352,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">Wacht met add event listener tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 9,
+  "bestand": "fenna-nieuw-09.mp3",
+  "duur": 4.574,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">Toggle je een class dark op de body, dan kan je hele pagina donker worden.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "fenna-nieuw",
+  "stem": "nl-NL-Fenna:DragonLatestNeural",
+  "manier": "gewoon",
+  "zin": 10,
+  "bestand": "fenna-nieuw-10.mp3",
+  "duur": 7.304,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Fenna:DragonLatestNeural\">Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 1,
+  "bestand": "harper-nieuw-01.mp3",
+  "duur": 3.596,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">Wat je als laatste opent, sluit je als eerste.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 2,
+  "bestand": "harper-nieuw-02.mp3",
+  "duur": 6.348,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">Het element met display flex is de container. Wat er direct in staat, zijn de items.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 3,
+  "bestand": "harper-nieuw-03.mp3",
+  "duur": 4.796,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">Geef header en footer in style punt CSS een achtergrondkleur en padding.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 4,
+  "bestand": "harper-nieuw-04.mp3",
+  "duur": 9.308,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">index punt HTML is je homepage. Die naam is geen toeval: een browser opent index punt HTML automatisch als eerste.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 5,
+  "bestand": "harper-nieuw-05.mp3",
+  "duur": 12.748,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">Een image: image tag. source is de bestandsnaam van je foto. alt beschrijft wat erop staat.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 6,
+  "bestand": "harper-nieuw-06.mp3",
+  "duur": 3.788,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">Met justify content bepaal je waar de lege ruimte in de rij komt.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 7,
+  "bestand": "harper-nieuw-07.mp3",
+  "duur": 5.052,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">De browser leest eerst de head. Zo weet hij meteen welke styling hij moet gebruiken.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 8,
+  "bestand": "harper-nieuw-08.mp3",
+  "duur": 9.612,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">Wacht met add event listener tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 9,
+  "bestand": "harper-nieuw-09.mp3",
+  "duur": 4.684,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">Toggle je een class dark op de body, dan kan je hele pagina donker worden.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "harper-nieuw",
+  "stem": "nl-NL-Harper:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 10,
+  "bestand": "harper-nieuw-10.mp3",
+  "duur": 6.716,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Harper:MAI-Voice-2.1-Flash\">Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 1,
+  "bestand": "sander-nieuw-01.mp3",
+  "duur": 2.732,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">Wat je als laatste opent, sluit je als eerste.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 2,
+  "bestand": "sander-nieuw-02.mp3",
+  "duur": 6.412,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">Het element met display flex is de container. Wat er direct in staat, zijn de items.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 3,
+  "bestand": "sander-nieuw-03.mp3",
+  "duur": 4.588,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">Geef header en footer in style punt CSS een achtergrondkleur en padding.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 4,
+  "bestand": "sander-nieuw-04.mp3",
+  "duur": 7.742,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">index punt HTML is je homepage. Die naam is geen toeval: een browser opent index punt HTML automatisch als eerste.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 5,
+  "bestand": "sander-nieuw-05.mp3",
+  "duur": 8.3,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">Een image: image tag. source is de bestandsnaam van je foto. alt beschrijft wat erop staat.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 6,
+  "bestand": "sander-nieuw-06.mp3",
+  "duur": 4.236,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">Met justify content bepaal je waar de lege ruimte in de rij komt.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 7,
+  "bestand": "sander-nieuw-07.mp3",
+  "duur": 4.86,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">De browser leest eerst de head. Zo weet hij meteen welke styling hij moet gebruiken.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 8,
+  "bestand": "sander-nieuw-08.mp3",
+  "duur": 9.468,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">Wacht met add event listener tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 9,
+  "bestand": "sander-nieuw-09.mp3",
+  "duur": 4.972,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">Toggle je een class dark op de body, dan kan je hele pagina donker worden.</voice></speak>",
+  "woorden": []
+ },
+ {
+  "variant": "sander-nieuw",
+  "stem": "nl-NL-Sander:MAI-Voice-2.1-Flash",
+  "manier": "gewoon",
+  "zin": 10,
+  "bestand": "sander-nieuw-10.mp3",
+  "duur": 6.732,
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"nl-NL\"><voice name=\"nl-NL-Sander:MAI-Voice-2.1-Flash\">Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</voice></speak>",
+  "woorden": []
  }
 ]

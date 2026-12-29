@@ -23,14 +23,14 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>block en inline</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
 <a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
 <a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: je site op een telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
 <a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
@@ -41,9 +41,9 @@
   <article>
     
     <h2 class="paginatitel">Naslag</h2>
-    <h2>flexbox</h2>
-<p class="sub">Alles van blok 1 t/m 6 bij elkaar. Kijk hier eerst als je iets kwijt bent.</p>
-<p class="bestandsnaam">Op de container</p>
+    <h2>Flexbox</h2>
+<p class="sub">Hieronder staat de code van blok 2 tot en met 6 bij elkaar. Gebruik deze pagina om op te zoeken hoe je iets schrijft.</p>
+<p class="bestandsnaam">Properties voor de container</p>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
 <span class="w">  </span><span class="k">flex-direction</span><span class="p">:</span><span class="w"> </span><span class="kc">row</span><span class="p">;</span>
@@ -53,7 +53,7 @@
 <span class="w">  </span><span class="k">flex-wrap</span><span class="p">:</span><span class="w"> </span><span class="kc">wrap</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<p class="bestandsnaam">Op de items</p>
+<p class="bestandsnaam">Properties voor de items</p>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">flex</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <span class="w">  </span><span class="k">min-width</span><span class="p">:</span><span class="w"> </span><span class="mi">200</span><span class="kt">px</span><span class="p">;</span>
@@ -65,15 +65,15 @@
 </code></pre></div>
 <div class="admonition onthoud">
 <p class="admonition-title">Container en items</p>
-<p>De container is het element met <code>display: flex</code>. Alleen wat er direct in staat, zijn items.</p>
+<p>De container is het element met <code>display: flex</code>. De elementen die direct in de container staan, zijn de items.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">De values op een rij</p>
+<p class="admonition-title">De values van <code>justify-content</code> en <code>align-items</code></p>
 <p><strong><code>justify-content</code>:</strong> <code>flex-start</code>, <code>center</code>, <code>flex-end</code>, <code>space-between</code>.<br>
 <strong><code>align-items</code>:</strong> <code>stretch</code>, <code>flex-start</code>, <code>center</code>, <code>flex-end</code>.</p>
 </div>
 <h2>Header, menu en telefoon</h2>
-<p class="sub">Alles van blok 7 en 8, en de DevTools.</p>
+<p class="sub">Hieronder staan de code van blok 7 en 8 en de sneltoetsen van de DevTools.</p>
 <p class="bestandsnaam">Header en menu</p>
 <div class="code"><pre><span></span><code><span class="nt">header</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
@@ -95,12 +95,37 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">DevTools</p>
-<p>F12 opent ze. Klik op het label <code>flex</code> voor de paarse lijnen. Het icoontje naast <code>display: flex</code> opent de flex-knoppen. Ctrl + Shift + M toont een telefoon.</p>
+<p class="admonition-title">De DevTools</p>
+<table>
+<thead>
+<tr>
+<th>Wat wil je doen?</th>
+<th>Zo werkt het</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>De DevTools openen</td>
+<td>Druk op F12.</td>
+</tr>
+<tr>
+<td>De lijnen om de items zien</td>
+<td>Klik bij Elements op het label <code>flex</code>.</td>
+</tr>
+<tr>
+<td>De flex-knoppen openen</td>
+<td>Klik bij Styles op het icoon naast <code>display: flex</code>.</td>
+</tr>
+<tr>
+<td>Je site bekijken als op een telefoon</td>
+<td>Druk op Ctrl + Shift + M.</td>
+</tr>
+</tbody>
+</table>
 </div>
 <div class="admonition onthoud">
 <p class="admonition-title">Onthoud</p>
-<p>Flex zet je op de parent. De media query staat helemaal onderaan je <code>style.css</code>.</p>
+<p>Zet <code>display: flex</code> op de container en niet op de items. Zet je media query helemaal onderaan in <code>style.css</code>.</p>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Debugging: werkt het niet?</a><a class="volgende" href="vaktermen.html">Vaktermen →</a></div>
   </article>

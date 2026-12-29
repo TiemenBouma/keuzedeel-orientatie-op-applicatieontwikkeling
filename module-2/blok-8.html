@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>Herhaling en Prettier</a>
 <a href="blok-2.html"><small>2</small>Groeperen met &lt;div&gt;</a>
 <a href="blok-3.html"><small>3</small>Semantic HTML</a>
 <a href="blok-4.html"><small>4</small>id en anchor links</a>
@@ -55,17 +55,17 @@
 <tr>
 <td><strong>hover</strong></td>
 <td>zweven</td>
-<td>Met je muis boven een element staan, zonder te klikken.</td>
+<td>Je muis staat op een element, maar je klikt niet. In CSS geef je met <code>:hover</code> aan hoe het element er dan uitziet.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Van lijstje naar navbar</h2>
-<p class="sub">Met drie declarations wordt je lijstje met bolletjes een navbar.</p>
+<h2>Van lijst naar navbar</h2>
+<p class="sub">Met drie declarations maak je van je lijst met bolletjes een navbar.</p>
 <ol>
 <li><strong><code>list-style: none</code></strong> haalt de bolletjes voor je <code>&lt;li&gt;</code>'s weg.</li>
-<li><strong><code>padding: 0</code></strong> zet de indentation uit. Uit zichzelf zet de browser een lijstje iets naar rechts.</li>
-<li><strong><code>display: inline-block</code></strong> zet de <code>&lt;li&gt;</code>'s naast elkaar in plaats van onder elkaar. Deze declaration ken je van je knop in module 1.</li>
+<li><strong><code>padding: 0</code></strong> haalt de lege ruimte links van de lijst weg. De browser geeft een lijst standaard <code>padding</code> aan de linkerkant.</li>
+<li><strong><code>display: inline-block</code></strong> zet de <code>&lt;li&gt;</code>'s naast elkaar in plaats van onder elkaar. Deze declaration heb je in module 1 ook bij je knop gebruikt.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">nav</span><span class="w"> </span><span class="nt">ul</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">list-style</span><span class="p">:</span><span class="w"> </span><span class="kc">none</span><span class="p">;</span>
@@ -78,15 +78,16 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition let-op">
-<p class="admonition-title">Let op die spatie</p>
-<p><code>nav ul</code> betekent: elke <code>&lt;ul&gt;</code> die binnen een <code>&lt;nav&gt;</code> staat. Zo raak je je lijstje met hobby's niet aan. Schrijf je alleen <code>ul</code>, dan pak je álle lijstjes.</p>
+<p class="admonition-title">Wat betekent de spatie in <code>nav ul</code>?</p>
+<p>Een spatie tussen twee selectors betekent "binnen". De selector <code>nav ul</code> geldt dus voor elke <code>&lt;ul&gt;</code> die in een <code>&lt;nav&gt;</code> staat. Je lijst met hobby's verandert dan niet. Schrijf je alleen <code>ul</code>, dan geldt de rule voor alle lijsten op je site.</p>
 </div>
 <h2>Kleur, hover en de actieve pagina</h2>
-<p class="sub">Nu maak je van de links echte knoppen in de navbar.</p>
+<p class="sub">Met de CSS hieronder zien de links in je navbar eruit als knoppen.</p>
 <ol>
-<li><strong><code>text-decoration: none</code></strong> haalt de streep onder je links weg, net als bij de knop van module 1.</li>
-<li><strong><code>padding</code> op de link zelf.</strong> Daardoor wordt het klikvlak groter en lijkt het een knop.</li>
-<li><strong><code>:hover</code> en <code>.active</code>.</strong> <code>hover</code> is hoe het eruitziet als je muis erover gaat. <code>.active</code> is de class op de link van de pagina die nu open is.</li>
+<li><strong><code>text-decoration: none</code></strong> haalt de streep onder je links weg.</li>
+<li><strong><code>padding</code></strong> maakt ruimte om de tekst van de link. Daardoor is de knop groter en kun je er makkelijker op klikken.</li>
+<li><strong><code>nav a:hover</code></strong> bepaalt hoe een link eruitziet als je muis erop staat.</li>
+<li><strong><code>.active</code></strong> bepaalt hoe de link van de open pagina eruitziet.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">nav</span><span class="w"> </span><span class="nt">a</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">white</span><span class="p">;</span>
@@ -102,12 +103,8 @@
 <span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="mh">#E44D26</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Probeer het: beweeg je muis over Hobby's of Contact</div><iframe class="demo-frame" loading="lazy" title="Probeer het: beweeg je muis over Hobby&#x27;s of Contact" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;nav{background:#1B1F3B;padding:10px}nav ul{list-style:none;padding:0;margin:0}nav li{display:inline-block;margin-right:15px}nav a{color:#fff;text-decoration:none;padding:10px 15px}nav a:hover{background-color:#2965F1}.active{background-color:#E44D26}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Beweeg je muis over Hobby's of Contact. De achtergrondkleur verandert.</div><iframe class="demo-frame" loading="lazy" title="Beweeg je muis over Hobby&#x27;s of Contact. De achtergrondkleur verandert." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;nav{background:#1B1F3B;padding:10px}nav ul{list-style:none;padding:0;margin:0}nav li{display:inline-block;margin-right:15px}nav a{color:#fff;text-decoration:none;padding:10px 15px}nav a:hover{background-color:#2965F1}.active{background-color:#E44D26}&lt;/style&gt;
 &lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a class=&quot;active&quot; href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hobby&#x27;s&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<div class="admonition tip">
-<p class="admonition-title">Probeer het meteen uit</p>
-<p>Beweeg met je muis over je menu zonder te klikken. Verandert de kleur? Dan werkt je hover.</p>
-</div>
 <details class="check">
 <summary><span>Check: navbar stylen</span></summary>
 <p><strong>1. Je menu is een <code>&lt;ul&gt;</code>, en voor elke link staat nog een bolletje. Met welke declaration haal je die bolletjes weg?</strong></p>
@@ -119,27 +116,27 @@
 </ul>
 <p><strong>2. Wat betekent de spatie in <code>nav a { }</code>?</strong></p>
 <ul>
-<li>A. <code>&lt;nav&gt;</code> én alle links</li>
-<li>B. Alle links binnen een <code>&lt;nav&gt;</code></li>
-<li>C. Een link met class <code>nav</code></li>
-<li>D. Niets, dat is een typefout</li>
+<li>A. De rule geldt voor de <code>&lt;nav&gt;</code> en voor alle links op de pagina.</li>
+<li>B. De rule geldt voor alle links die in een <code>&lt;nav&gt;</code> staan.</li>
+<li>C. De rule geldt voor links met de class <code>nav</code>.</li>
+<li>D. De spatie is een typefout.</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>list-style: none</code>.</strong> <code>text-decoration</code> haalt de streep onder een link weg. <code>display: none</code> laat het hele menu verdwijnen. <code>padding: 0</code> haalt alleen de indentation weg.</p>
-<p><strong>2. B – alle links binnen een <code>&lt;nav&gt;</code>.</strong> Een spatie tussen twee selectors betekent binnen. <code>nav a</code> pakt dus wel je menulinks, maar niet de links in je <code>&lt;footer&gt;</code>.</p>
+<p><strong>1. B – <code>list-style: none</code>.</strong> <code>text-decoration</code> haalt de streep onder een link weg. <code>display: none</code> laat het hele menu verdwijnen. <code>padding: 0</code> haalt alleen de lege ruimte links van de lijst weg.</p>
+<p><strong>2. B – de rule geldt voor alle links die in een <code>&lt;nav&gt;</code> staan.</strong> Een spatie tussen twee selectors betekent "binnen". De links in je menu krijgen de styling, maar de links in je <code>&lt;footer&gt;</code> niet.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">8. Maak van je lijstje een navbar</p>
+<p class="admonition-title">8. Maak van je lijst een navbar</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-8</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-7</code> naar <code>opdracht-8</code>.</li>
 <li>Geef <code>nav</code> een achtergrondkleur en <code>padding: 10px</code>.</li>
-<li>Haal met <code>list-style</code> en <code>padding</code> de bolletjes en de indentation weg.</li>
-<li>Zet de <code>&lt;li&gt;</code>'s naast elkaar met <code>display: inline-block</code>.</li>
-<li>Haal de streep onder de links weg en geef ze een kleur.</li>
-<li>Maak een rule <code>nav a:hover</code> en een rule <code>.active</code> met een eigen kleur.</li>
+<li>Haal bij <code>nav ul</code> met <code>list-style</code> de bolletjes weg. Haal met <code>padding</code> de lege ruimte links van de lijst weg.</li>
+<li>Zet de <code>&lt;li&gt;</code>'s in je menu naast elkaar met <code>display: inline-block</code>.</li>
+<li>Haal de streep onder de links in je menu weg. Geef deze links een tekstkleur en <code>padding</code>.</li>
+<li>Maak een rule voor <code>nav a:hover</code> en een rule voor <code>.active</code>. Geef beide rules een eigen achtergrondkleur.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -153,7 +150,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Bovenaan elke pagina staat een gekleurde balk met je drie links naast elkaar. Je ziet aan de kleur welke pagina open is, en de links reageren als je er met je muis overheen gaat.</p>
+<p>Bovenaan elke pagina staat een gekleurde balk met je drie links naast elkaar. Aan de kleur van de links zie je welke pagina open is. Een link verandert van kleur als je muis erop staat.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-7.html">← Blok 7 · De navbar</a><a class="volgende" href="eindopdracht.html">Eindopdracht →</a></div>

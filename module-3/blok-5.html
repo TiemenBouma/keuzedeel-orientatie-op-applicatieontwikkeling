@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>De DevTools en herhaling</a>
 <a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
@@ -60,22 +60,22 @@
 <tr>
 <td><strong>cover</strong></td>
 <td>bedekken</td>
-<td>De foto vult het hele vlak.</td>
+<td>Komt voor in <code>background-size: cover</code>: de foto vult het hele vlak.</td>
 </tr>
 <tr>
 <td><strong>repeat</strong></td>
 <td>herhalen</td>
-<td>De foto komt steeds opnieuw naast en onder elkaar, als tegels.</td>
+<td>Dezelfde foto staat meerdere keren naast en onder elkaar, zoals tegels op een muur.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Een foto als achtergrond</h2>
-<p class="sub">Met <code>background-image</code> zet je een image achter je tekst.</p>
+<p class="sub">Met <code>background-image</code> zet je een foto achter de inhoud van een element.</p>
 <ol>
-<li><strong><code>background-image: url()</code>.</strong> Tussen de haakjes staat het path naar je foto, tussen aanhalingstekens.</li>
-<li><strong>Het path begint bij <code>style.css</code>.</strong> De browser zoekt vanaf je CSS-bestand. <code>style.css</code> staat naast <code>images</code>, dus: <code>images/header.jpg</code>.</li>
-<li><strong>Je tekst staat erbovenop.</strong> De foto ligt achter alles wat in het element staat. Je <code>&lt;h1&gt;</code> staat er gewoon overheen.</li>
+<li><strong>Zet het path naar de foto in <code>url()</code>.</strong> Het path staat tussen de haakjes en tussen aanhalingstekens.</li>
+<li><strong>Het path begint bij je CSS-bestand.</strong> De browser zoekt de foto vanaf de map waarin <code>style.css</code> staat. In dezelfde map staat ook de map <code>images</code>. Het path is dus <code>images/header.jpg</code>.</li>
+<li><strong>De inhoud van het element staat voor de foto.</strong> Zet je een foto achter je <code>&lt;header&gt;</code>, dan staat je <code>&lt;h1&gt;</code> op de foto.</li>
 </ol>
 <div class="code"><pre><span></span><code>opdracht-5/
    index.html
@@ -88,11 +88,11 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom geen <code>&lt;img&gt;</code>?</p>
-<p>Een <code>&lt;img&gt;</code> is inhoud: een foto die bij je verhaal hoort. Een achtergrond is versiering. Daar zet je tekst overheen, en hij staat in je CSS.</p>
+<p class="admonition-title">Wanneer gebruik je <code>&lt;img&gt;</code> en wanneer <code>background-image</code>?</p>
+<p>Gebruik <code>&lt;img&gt;</code> voor een foto die bij de inhoud van je pagina hoort, zoals een foto van jezelf. Gebruik <code>background-image</code> voor een foto die alleen versiering is en waar tekst op staat.</p>
 </div>
-<h2>De foto netjes laten passen</h2>
-<p class="sub">Zonder extra declarations herhaalt de foto zich als tegels, of zie je maar een stukje.</p>
+<h2>De foto passend maken</h2>
+<p class="sub">Een foto heeft bijna nooit dezelfde vorm als het element. Is de foto te klein, dan herhaalt de browser de foto. Is de foto te groot, dan zie je maar een deel. Met deze declarations zorg je dat de foto goed past:</p>
 <table>
 <thead>
 <tr>
@@ -103,19 +103,19 @@
 <tbody>
 <tr>
 <td><code>background-size: cover</code></td>
-<td>Vult het hele vlak. Geen lege plekken. Past de foto niet precies, dan wordt er een stukje van de rand afgesneden.</td>
+<td>Maakt de foto zo groot dat het hele vlak gevuld is. Past de foto niet precies, dan valt een deel van de foto buiten het vlak.</td>
 </tr>
 <tr>
 <td><code>background-position: center</code></td>
-<td>Het midden van de foto blijft altijd zichtbaar. Wordt er iets afgesneden, dan gebeurt dat aan de randen.</td>
+<td>Zet het midden van de foto in het midden van het vlak. Valt er een deel buiten het vlak, dan zijn dat de randen van de foto.</td>
 </tr>
 <tr>
 <td><code>background-repeat: no-repeat</code></td>
-<td>Zonder deze declaration herhaalt de browser een foto die kleiner is dan het vlak, als tegels naast en onder elkaar.</td>
+<td>Zorgt ervoor dat de browser de foto maar één keer toont. Zonder deze declaration herhaalt de browser een foto die te klein is.</td>
 </tr>
 <tr>
 <td><code>background-color</code></td>
-<td>Kleur als fallback. Laadt de foto niet, dan zie je deze kleur. Kies er een die past.</td>
+<td>Geeft het vlak een kleur als fallback. Kan de browser de foto niet laden, dan zie je deze kleur. Kies een kleur waarop je tekst goed te lezen is.</td>
 </tr>
 </tbody>
 </table>
@@ -129,11 +129,11 @@
 </code></pre></div>
 <div class="admonition tip">
 <p class="admonition-title">Is je tekst slecht te lezen?</p>
-<p>Kies een rustige foto en maak je tekst wit. In blok 6 leer je een donkere overlay over de foto te leggen.</p>
+<p>Kies een foto zonder veel details en maak je tekst wit. In blok 6 leer je hoe je een donkere laag over de foto legt. Daardoor is de tekst nog beter te lezen.</p>
 </div>
 <details class="check">
 <summary><span>Check: background image</span></summary>
-<p><strong>1. Je wilt in <code>style.css</code> de foto <code>header.jpg</code> als achtergrond gebruiken. De foto staat in de map <code>images</code>, en die map staat naast <code>style.css</code>. Welke code is goed?</strong></p>
+<p><strong>1. Je wilt in <code>style.css</code> de foto <code>header.jpg</code> als achtergrond gebruiken. De foto staat in de map <code>images</code>. De map <code>images</code> staat in dezelfde map als <code>style.css</code>. Welke code is goed?</strong></p>
 <ul>
 <li>A. <code>url("header.jpg")</code></li>
 <li>B. <code>url("images/header.jpg")</code></li>
@@ -149,8 +149,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>url("images/header.jpg")</code>.</strong> Het path begint bij <code>style.css</code>. Vanaf daar ga je de map <code>images</code> in. <code>src</code> gebruik je bij <code>&lt;img&gt;</code>, niet in je CSS.</p>
-<p><strong>2. A – <code>background-size: cover;</code></strong> <code>cover</code> maakt de foto zo groot dat het hele vlak bedekt is. <code>repeat</code> zet hem juist als tegels naast elkaar, en <code>cover</code> is geen kleur.</p>
+<p><strong>1. B – <code>url("images/header.jpg")</code>.</strong> Het path begint bij de map waarin <code>style.css</code> staat. Vanaf die map ga je naar de map <code>images</code>. Bij D staat <code>src</code>, maar dat gebruik je bij <code>&lt;img&gt;</code> en niet in je CSS.</p>
+<p><strong>2. A – <code>background-size: cover;</code></strong> Met <code>cover</code> maakt de browser de foto zo groot dat het hele vlak gevuld is. Met <code>repeat</code> herhaalt de browser de foto. C is fout, want <code>cover</code> is geen kleur. Met <code>width</code> verander je de breedte van het element en niet de grootte van de foto.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -158,11 +158,11 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-5</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-4</code> naar <code>opdracht-5</code>.</li>
-<li>Zet een brede foto in <code>images</code>, bijvoorbeeld van unsplash.com. Noem hem <code>header.jpg</code>.</li>
+<li>Zoek een brede foto, bijvoorbeeld op unsplash.com. Zet de foto in de map <code>images</code> en geef hem de naam <code>header.jpg</code>.</li>
 <li>Geef je <code>&lt;header&gt;</code> een <code>background-image</code> met het path naar die foto.</li>
 <li>Voeg <code>background-size: cover</code> en <code>background-position: center</code> toe.</li>
-<li>Geef je <code>&lt;header&gt;</code> <code>padding: 60px 20px</code>, zodat de foto ruimte krijgt.</li>
-<li>Zie je geen foto? Kijk met F12 in de Console naar een rode 404.</li>
+<li>Geef je <code>&lt;header&gt;</code> een <code>padding</code> van <code>60px 20px</code>. De <code>&lt;header&gt;</code> wordt daardoor hoger en je ziet meer van de foto.</li>
+<li>Zie je geen foto? Open dan de Console in de DevTools. Staat daar een rode melding met 404, dan klopt het path niet.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -174,7 +174,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Achter je naam bovenaan staat een foto die het hele vlak vult, op alle drie je pagina's.</p>
+<p>Op alle drie je pagina's staat een foto achter je naam. De foto vult de hele <code>&lt;header&gt;</code>.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Kleuren</a><a class="volgende" href="blok-6.html">Blok 6 · Gradient en shadow →</a></div>

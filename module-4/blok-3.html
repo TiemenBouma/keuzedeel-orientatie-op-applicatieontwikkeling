@@ -23,14 +23,14 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>block en inline</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
 <a href="blok-3.html" class="actief"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
 <a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: je site op een telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
 <a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
@@ -55,17 +55,17 @@
 <tr>
 <td><strong>gap</strong></td>
 <td>tussenruimte</td>
-<td>De ruimte tussen de items.</td>
+<td>De ruimte tussen de items in een flex container.</td>
 </tr>
 <tr>
 <td><strong>row</strong></td>
 <td>rij</td>
-<td>De items staan naast elkaar.</td>
+<td>De items staan in een rij naast elkaar.</td>
 </tr>
 <tr>
 <td><strong>column</strong></td>
 <td>kolom</td>
-<td>De items staan onder elkaar.</td>
+<td>De items staan in een kolom onder elkaar.</td>
 </tr>
 <tr>
 <td><strong>direction</strong></td>
@@ -75,22 +75,22 @@
 <tr>
 <td><strong>default</strong></td>
 <td>standaard</td>
-<td>De value die geldt als je zelf niets invult.</td>
+<td>De value die de browser gebruikt als je zelf geen value opgeeft.</td>
 </tr>
 <tr>
 <td><strong>main axis</strong></td>
 <td>hoofdrichting</td>
-<td>De richting waarin de items staan. Bij <code>row</code> is dat van links naar rechts.</td>
+<td>De richting waarin de items staan. Bij <code>row</code> is dat van links naar rechts. Bij <code>column</code> is dat van boven naar beneden.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Ruimte ertussen met <code>gap</code></h2>
-<p class="sub"><code>gap</code> zet ruimte tussen de items, niet aan de buitenkant.</p>
+<h2>Ruimte tussen de items met <code>gap</code></h2>
+<p class="sub">Met <code>gap</code> maak je ruimte tussen de items in een flex container.</p>
 <ol>
-<li><strong><code>gap</code> op de container.</strong> Net als <code>display: flex</code> zet je <code>gap</code> op de container.</li>
-<li><strong>Alleen tussen de items.</strong> Aan de randen komt geen extra ruimte. Dat is het verschil met <code>margin</code>.</li>
-<li><strong>Eén getal is genoeg.</strong> <code>gap: 20px</code> zet 20 pixels tussen elk item.</li>
+<li><strong>Zet <code>gap</code> op de container.</strong> Je schrijft <code>gap</code> in dezelfde rule als <code>display: flex</code>.</li>
+<li><strong>Schrijf één getal op.</strong> Met <code>gap: 20px</code> komt er tussen alle items 20 pixels ruimte.</li>
+<li><strong>Aan de buitenkant komt geen extra ruimte.</strong> Links van het eerste item en rechts van het laatste item verandert er niets.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
@@ -104,15 +104,15 @@
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;div&gt;card&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom geen <code>margin</code>?</p>
-<p>Met <code>margin</code> krijgen ook de eerste en de laatste card ruimte aan de buitenkant. Met <code>gap</code> komt de ruimte alleen tussen de cards. Je hoeft niets weg te halen bij de eerste of de laatste card.</p>
+<p class="admonition-title">Waarom gebruik je geen <code>margin</code>?</p>
+<p>Met <code>margin</code> krijgen ook de eerste en de laatste card extra ruimte aan de buitenkant. De cards staan dan niet meer recht onder de rest van je pagina. Met <code>gap</code> heb je dat probleem niet.</p>
 </div>
-<h2><code>row</code> of <code>column</code>: <code>flex-direction</code></h2>
-<p class="sub">Je bepaalt zelf of de items naast of onder elkaar staan.</p>
+<h2>Naast elkaar of onder elkaar met <code>flex-direction</code></h2>
+<p class="sub">Met <code>flex-direction</code> bepaal je of de items naast elkaar of onder elkaar staan.</p>
 <ol>
-<li><strong><code>row</code> is de default.</strong> Dat is de value die geldt als je zelf niets invult. Zonder <code>flex-direction</code> staan de items naast elkaar, van links naar rechts.</li>
-<li><strong><code>column</code> zet ze onder elkaar.</strong> Handig op een telefoon. Daar kom je in blok 8 op terug.</li>
-<li><strong>De main axis.</strong> Dat is de richting waarin de items staan. Bij <code>row</code> loopt de main axis van links naar rechts. Bij <code>column</code> loopt hij van boven naar beneden.</li>
+<li><strong>Met <code>row</code> staan de items naast elkaar.</strong> Dit is de default. Schrijf je geen <code>flex-direction</code> op, dan gebruikt de browser dus <code>row</code>.</li>
+<li><strong>Met <code>column</code> staan de items onder elkaar.</strong> In blok 8 gebruik je <code>column</code> om je cards op een telefoon onder elkaar te zetten.</li>
+<li><strong>De richting waarin de items staan, heet de main axis.</strong> Bij <code>row</code> loopt de main axis van links naar rechts. Bij <code>column</code> loopt de main axis van boven naar beneden.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
@@ -126,17 +126,17 @@
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom dan <code>flex</code> met <code>column</code>?</p>
-<p>Met <code>column</code> ziet het er hetzelfde uit als zonder <code>flex</code>. Maar met <code>flex</code> kun je ook <code>gap</code> gebruiken en de items uitlijnen.</p>
+<p class="admonition-title">Waarom gebruik je flexbox als de elementen onder elkaar staan?</p>
+<p>Zonder flexbox staan block-elementen ook onder elkaar. Met flexbox kun je daarnaast <code>gap</code> gebruiken en de items uitlijnen.</p>
 </div>
 <details class="check">
 <summary><span>Check: <code>gap</code> en <code>flex-direction</code></span></summary>
 <p><strong>1. Wat doet <code>gap: 20px</code> op een flex container?</strong></p>
 <ul>
-<li>A. <code>20px</code> om de container</li>
-<li>B. <code>20px</code> tussen de items</li>
-<li>C. Items <code>20px</code> breed</li>
-<li>D. Tekst <code>20px</code> groot</li>
+<li>A. Er komt <code>20px</code> ruimte om de container heen.</li>
+<li>B. Er komt <code>20px</code> ruimte tussen de items.</li>
+<li>C. Elk item wordt <code>20px</code> breed.</li>
+<li>D. De tekst in de items wordt <code>20px</code> groot.</li>
 </ul>
 <p><strong>2. Welke declaration op een flex container zet de items onder elkaar, in plaats van naast elkaar?</strong></p>
 <ul>
@@ -147,8 +147,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>20px</code> tussen de items.</strong> <code>gap</code> werkt alleen tussen de items. Ruimte om de hele container geef je met <code>margin</code> of <code>padding</code>.</p>
-<p><strong>2. B – <code>flex-direction: column;</code></strong> <code>row</code> is naast elkaar, en dat is de default. <code>display: column</code> en <code>direction: down</code> bestaan niet. De DevTools laten dan een geel driehoekje zien.</p>
+<p><strong>1. B – er komt <code>20px</code> ruimte tussen de items.</strong> Met <code>gap</code> maak je alleen ruimte tussen de items. Ruimte om de container heen maak je met <code>margin</code>.</p>
+<p><strong>2. B – <code>flex-direction: column;</code></strong> Met <code>row</code> staan de items naast elkaar. <code>display: column</code> en <code>direction: down</code> bestaan niet. In de DevTools zie je bij die declarations een geel driehoekje.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -157,10 +157,10 @@
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-2</code> naar <code>opdracht-3</code>.</li>
 <li>Geef <code>.cards</code> een <code>gap</code> van <code>20px</code>.</li>
-<li>Zet in je <code>&lt;footer&gt;</code> nog twee alinea's, zoals je stad en © 2026 jouw naam. Doe dit op alle drie je pagina's.</li>
-<li>Zet de drie onderdelen in je <code>&lt;footer&gt;</code> (je mailadres en de twee nieuwe alinea's) met flexbox naast elkaar, met een <code>gap</code>.</li>
-<li>Zet in de DevTools <code>flex-direction: column</code> op <code>.cards</code>. Wat gebeurt er?</li>
-<li>Haal die declaration in de DevTools weer weg.</li>
+<li>Zet op alle drie je pagina's twee extra alinea's in je <code>&lt;footer&gt;</code>: één met je stad en één met © 2026 en je naam.</li>
+<li>In je <code>&lt;footer&gt;</code> staan nu drie alinea's: je mailadres, je stad en © met je naam. Zet deze drie alinea's met flexbox naast elkaar. Gebruik ook een <code>gap</code>.</li>
+<li>Kies in de DevTools je <code>&lt;div class="cards"&gt;</code> en voeg bij Styles <code>flex-direction: column</code> toe. Je cards staan nu onder elkaar.</li>
+<li>Ververs de pagina met F5. De wijziging uit de DevTools is dan weg en je cards staan weer naast elkaar.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -172,7 +172,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Tussen je cards zit ruimte. De drie onderdelen in je <code>&lt;footer&gt;</code> staan naast elkaar.</p>
+<p>Er is ruimte tussen je cards. De drie alinea's in je <code>&lt;footer&gt;</code> staan naast elkaar, ook met ruimte ertussen.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · display: flex</a><a class="volgende" href="blok-4.html">Blok 4 · justify-content →</a></div>

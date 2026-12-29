@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
 <a href="blok-3.html"><small>3</small>De boilerplate</a>
-<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html" class="actief"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
@@ -56,27 +56,27 @@
 <tr>
 <td><strong>style sheet</strong></td>
 <td>opmaakblad</td>
-<td>Je CSS-bestand, bijvoorbeeld <code>style.css</code>.</td>
+<td>Een bestand met CSS, bijvoorbeeld <code>style.css</code>.</td>
 </tr>
 <tr>
 <td><strong>rule</strong></td>
 <td>regel met opmaak</td>
-<td>Een selector met alles wat erachter tussen <code>{ }</code> staat.</td>
+<td>Een selector met de declarations die erbij horen. De declarations staan tussen <code>{</code> en <code>}</code>.</td>
 </tr>
 <tr>
 <td><strong>selector</strong></td>
 <td>aanwijzer</td>
-<td>Wat je aanpast, zoals <code>h1</code>.</td>
+<td>Geeft aan welke elementen de styling krijgen, zoals <code>h1</code>.</td>
 </tr>
 <tr>
 <td><strong>property</strong></td>
 <td>eigenschap</td>
-<td>Wat je verandert, zoals <code>color</code>.</td>
+<td>De eigenschap die je verandert, zoals de tekstkleur (<code>color</code>).</td>
 </tr>
 <tr>
 <td><strong>value</strong></td>
 <td>waarde</td>
-<td>Wat je invult bij de property, zoals <code>blue</code>.</td>
+<td>De waarde die je aan de property geeft, zoals <code>blue</code>.</td>
 </tr>
 <tr>
 <td><strong>declaration</strong></td>
@@ -86,28 +86,27 @@
 </tbody>
 </table>
 </div>
-<h2>Wat is CSS eigenlijk?</h2>
-<p class="sub">HTML zegt <strong>wat</strong> er staat. CSS zegt <strong>hoe</strong> het eruitziet.</p>
+<h2>Wat is CSS?</h2>
+<p class="sub">Met HTML bepaal je <strong>wat</strong> er op je pagina staat. Met CSS bepaal je <strong>hoe</strong> je pagina eruitziet.</p>
 <div class="naast">
 <figure class="demo"><div class="demo-titel">Zonder CSS</div><iframe class="demo-frame" loading="lazy" title="Zonder CSS" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;h1&gt;Sam Jansen&lt;/h1&gt;&lt;p&gt;Student ICT in Utrecht.&lt;/p&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <figure class="demo"><div class="demo-titel">Met CSS (dezelfde HTML)</div><iframe class="demo-frame" loading="lazy" title="Met CSS (dezelfde HTML)" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6;font-family:Arial}h1{background:#2965F1;color:#fff;text-align:center;padding:10px;border-radius:8px}a{background:#E44D26;color:#fff;padding:6px 16px;border-radius:8px;text-decoration:none}&lt;/style&gt;
 &lt;h1&gt;Sam Jansen&lt;/h1&gt;&lt;p&gt;Student ICT in Utrecht.&lt;/p&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <ol>
-<li><strong>De HTML is precies hetzelfde.</strong> Links en rechts staat dezelfde code. Alleen de styling is toegevoegd.</li>
-<li><strong>CSS betekent Cascading Style Sheets.</strong> Style sheet betekent letterlijk: opmaakblad.</li>
-<li><strong>Zonder CSS kiest de browser zelf.</strong> Dan krijg je zwarte tekst op een witte achtergrond, in een standaard font.</li>
+<li><strong>De HTML is in beide voorbeelden hetzelfde.</strong> Bij het tweede voorbeeld is alleen CSS toegevoegd.</li>
+<li><strong>CSS is de afkorting van Cascading Style Sheets.</strong> Een style sheet is een bestand waarin de opmaak van je pagina staat.</li>
+<li><strong>Zonder CSS gebruikt de browser zijn standaardopmaak.</strong> Je ziet dan zwarte tekst op een witte achtergrond, in een standaard font.</li>
 </ol>
 <h2>Zo maak en koppel je je CSS</h2>
-<p class="sub">Je CSS komt in een apart bestand naast je HTML.</p>
+<p class="sub">Je schrijft je CSS in een apart bestand. Dat bestand koppel je daarna aan je HTML.</p>
 <ol>
-<li><strong>Maak het bestand.</strong> <code>style.css</code> hoort in dezelfde opdrachtmap als je <code>index.html</code>.</li>
-<li><strong>Koppel het aan je HTML.</strong> De link-tag zet je in de <code>&lt;head&gt;</code> van <code>index.html</code>.</li>
-<li><strong>Schrijf je rules.</strong> Zo ziet een rule eruit: <code>h1 { color: blue; }</code></li>
+<li><strong>Maak het bestand <code>style.css</code>.</strong> Zet het in dezelfde opdrachtmap als je <code>index.html</code>.</li>
+<li><strong>Koppel <code>style.css</code> aan je HTML.</strong> Dat doe je met een link-tag in de <code>&lt;head&gt;</code> van <code>index.html</code>.</li>
+<li><strong>Schrijf je rules in <code>style.css</code>.</strong> De rule in het voorbeeld hieronder geeft de hele pagina een lichtblauwe achtergrond.</li>
 </ol>
 <p class="bestandsnaam">style.css</p>
-<div class="code"><pre><span></span><code><span class="c">/* style.css */</span>
-<span class="nt">body</span><span class="w"> </span><span class="p">{</span>
+<div class="code"><pre><span></span><code><span class="nt">body</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="kc">lightblue</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
@@ -125,29 +124,29 @@
 <tbody>
 <tr>
 <td>selector</td>
-<td><code>h1</code></td>
-<td>Welk deel van je pagina pas je aan?</td>
+<td><code>body</code></td>
+<td>Welk element krijgt de styling?</td>
 </tr>
 <tr>
 <td>property</td>
-<td><code>color</code></td>
-<td>Wat van dat deel verander je?</td>
+<td><code>background-color</code></td>
+<td>Welke eigenschap van dat element verander je?</td>
 </tr>
 <tr>
 <td>value</td>
-<td><code>blue</code></td>
-<td>Hoe moet het worden?</td>
+<td><code>lightblue</code></td>
+<td>Welke waarde krijgt die eigenschap?</td>
 </tr>
 <tr>
 <td>declaration</td>
-<td><code>color: blue;</code></td>
+<td><code>background-color: lightblue;</code></td>
 <td>De property en de value samen.</td>
 </tr>
 </tbody>
 </table>
 <div class="admonition onthoud">
-<p class="admonition-title">De vorm van elke rule</p>
-<p>Tussen property en value staat een dubbele punt. Elke declaration sluit je af met een puntkomma.</p>
+<p class="admonition-title">Zo schrijf je een rule</p>
+<p>Tussen de property en de value staat een dubbele punt. Achter elke declaration staat een puntkomma. Alle declarations van een rule staan samen tussen <code>{</code> en <code>}</code>.</p>
 </div>
 <details class="check">
 <summary><span>Check: CSS koppelen</span></summary>
@@ -155,7 +154,7 @@
 <ul>
 <li>A. In de <code>&lt;body&gt;</code></li>
 <li>B. In de <code>&lt;head&gt;</code></li>
-<li>C. Onderaan</li>
+<li>C. Helemaal onderaan, onder <code>&lt;/html&gt;</code></li>
 <li>D. In <code>style.css</code></li>
 </ul>
 <p><strong>2. Welke declaration (een property met een value) is goed geschreven?</strong></p>
@@ -167,8 +166,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – in de <code>&lt;head&gt;</code>.</strong> De browser leest eerst de <code>&lt;head&gt;</code>. Zo weet hij meteen welke styling hij moet gebruiken.</p>
-<p><strong>2. B – <code>color: blue;</code></strong> Een dubbele punt tussen property en value, en een puntkomma erachter.</p>
+<p><strong>1. B – in de <code>&lt;head&gt;</code>.</strong> De browser leest eerst de <code>&lt;head&gt;</code> en daarna de <code>&lt;body&gt;</code>. Daardoor kent de browser je styling al voordat hij de inhoud van de pagina laat zien.</p>
+<p><strong>2. B – <code>color: blue;</code></strong> Tussen de property en de value staat een dubbele punt. Achter de value staat een puntkomma.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -177,7 +176,7 @@
 <ol>
 <li>Kopieer alle bestanden uit <code>opdracht-5</code> naar <code>opdracht-6</code>: je <code>index.html</code> en je foto.</li>
 <li>Maak in <code>opdracht-6</code> een tweede bestand: <code>style.css</code>.</li>
-<li>Zet de link-tag in de <code>&lt;head&gt;</code> van <code>index.html</code>.</li>
+<li>Koppel <code>style.css</code> met een link-tag in de <code>&lt;head&gt;</code> van <code>index.html</code>.</li>
 <li>Geef de <code>&lt;body&gt;</code> een achtergrondkleur met <code>background-color</code> en je <code>&lt;h1&gt;</code> een andere tekstkleur met <code>color</code>.</li>
 <li>Sla beide bestanden op met Ctrl + S.</li>
 </ol>

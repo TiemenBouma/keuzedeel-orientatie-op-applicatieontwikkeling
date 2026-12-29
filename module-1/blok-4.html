@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Headings en lijstjes · Module 1 · Webdevelopment</title>
+<title>Headings en lijsten · Module 1 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
 <a href="blok-3.html"><small>3</small>De boilerplate</a>
-<a href="blok-4.html" class="actief"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html" class="actief"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
@@ -41,7 +41,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 4</div>
-    <h2 class="paginatitel">Headings en lijstjes</h2>
+    <h2 class="paginatitel">Headings en lijsten</h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -65,18 +65,18 @@
 </tr>
 <tr>
 <td><strong>list item</strong> (&lt;li&gt;)</td>
-<td>regel van de lijst</td>
-<td>Eén onderdeel van een lijst.</td>
+<td>onderdeel van de lijst</td>
+<td>Eén onderdeel van een lijst, met een bolletje of een nummer ervoor.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Headings en lijstjes</h2>
-<p class="sub">Zo krijgt je pagina structuur.</p>
+<h2>Headings en lijsten</h2>
+<p class="sub">Met headings en lijsten verdeel je je tekst in duidelijke delen. Daardoor is je pagina makkelijker te lezen.</p>
 <ol>
-<li><strong>Headings: <code>&lt;h1&gt;</code> tot en met <code>&lt;h6&gt;</code>.</strong> <code>&lt;h1&gt;</code> is de grootste, <code>&lt;h6&gt;</code> de kleinste. Gebruik <code>&lt;h1&gt;</code> voor de titel van je pagina en <code>&lt;h2&gt;</code> voor de headings daaronder.</li>
-<li><strong>Lijstje: <code>&lt;ul&gt;</code> met <code>&lt;li&gt;</code> erin.</strong> De <code>&lt;ul&gt;</code> is de lijst zelf. Elke <code>&lt;li&gt;</code> is één list item: een regel met een bolletje ervoor.</li>
-<li><strong>Nummers in plaats van bolletjes?</strong> Gebruik dan <code>&lt;ol&gt;</code> in plaats van <code>&lt;ul&gt;</code>. De <code>&lt;li&gt;</code>-regels erin verander je niet.</li>
+<li><strong>Headings: <code>&lt;h1&gt;</code> tot en met <code>&lt;h6&gt;</code>.</strong> <code>&lt;h1&gt;</code> is de grootste heading en <code>&lt;h6&gt;</code> is de kleinste. Gebruik <code>&lt;h1&gt;</code> voor de titel van je pagina en <code>&lt;h2&gt;</code> voor de headings daaronder.</li>
+<li><strong>Lijst met bolletjes: <code>&lt;ul&gt;</code> met <code>&lt;li&gt;</code>'s erin.</strong> De <code>&lt;ul&gt;</code> is de lijst zelf. Elke <code>&lt;li&gt;</code> is één onderdeel van de lijst. De browser zet voor elke <code>&lt;li&gt;</code> een bolletje.</li>
+<li><strong>Lijst met nummers: <code>&lt;ol&gt;</code> met <code>&lt;li&gt;</code>'s erin.</strong> Gebruik <code>&lt;ol&gt;</code> in plaats van <code>&lt;ul&gt;</code>. De browser zet dan nummers voor de <code>&lt;li&gt;</code>'s. De <code>&lt;li&gt;</code>'s zelf schrijf je op dezelfde manier.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h2</span><span class="p">&gt;</span>Mijn hobby's<span class="p">&lt;/</span><span class="nt">h2</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
@@ -94,8 +94,8 @@
 &lt;ul style=&quot;margin-top:0&quot;&gt;&lt;li&gt;Gamen&lt;/li&gt;&lt;li&gt;Fietsen&lt;/li&gt;&lt;li&gt;Tekenen&lt;/li&gt;&lt;/ul&gt;
 &lt;ol&gt;&lt;li&gt;Eerst dit&lt;/li&gt;&lt;li&gt;Daarna dit&lt;/li&gt;&lt;/ol&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <details class="check">
-<summary><span>Check: headings en lijstjes</span></summary>
-<p><strong>1. Welke tag maakt een lijstje met bolletjes?</strong></p>
+<summary><span>Check: headings en lijsten</span></summary>
+<p><strong>1. Welke tag maakt een lijst met bolletjes?</strong></p>
 <ul>
 <li>A. <code>&lt;ol&gt;</code></li>
 <li>B. <code>&lt;li&gt;</code></li>
@@ -111,20 +111,20 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. C – <code>&lt;ul&gt;</code>.</strong> <code>&lt;ul&gt;</code> is de lijst met bolletjes. <code>&lt;ol&gt;</code> geeft nummers. <code>&lt;li&gt;</code> is één regel in de lijst, niet de lijst zelf. <code>&lt;list&gt;</code> bestaat niet.</p>
-<p><strong>2. B – <code>&lt;h2&gt;</code>.</strong> Onder de <code>&lt;h1&gt;</code> komen de <code>&lt;h2&gt;</code>'s. <code>&lt;h0&gt;</code> bestaat niet: de headings gaan van <code>&lt;h1&gt;</code> tot en met <code>&lt;h6&gt;</code>. <code>&lt;head&gt;</code> is het deel van je pagina dat je niet ziet. <code>&lt;li&gt;</code> is een regel in een lijstje.</p>
+<p><strong>1. C – <code>&lt;ul&gt;</code>.</strong> <code>&lt;ul&gt;</code> is de lijst met bolletjes. <code>&lt;ol&gt;</code> geeft nummers. <code>&lt;li&gt;</code> is één onderdeel van de lijst, niet de lijst zelf. <code>&lt;list&gt;</code> bestaat niet.</p>
+<p><strong>2. B – <code>&lt;h2&gt;</code>.</strong> Onder de <code>&lt;h1&gt;</code> komen de <code>&lt;h2&gt;</code>'s. <code>&lt;h0&gt;</code> bestaat niet: de headings gaan van <code>&lt;h1&gt;</code> tot en met <code>&lt;h6&gt;</code>. <code>&lt;head&gt;</code> is het deel met informatie over de pagina. <code>&lt;li&gt;</code> is een onderdeel van een lijst.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">4. Headings en lijstjes</p>
+<p class="admonition-title">4. Headings en lijsten</p>
 <p class="meta">Ongeveer 5 minuten · Je werkt in: <code>opdracht-4</code></p>
 <ol>
-<li>Maak in je map <code>opdracht-4</code> een nieuw <code>index.html</code>: <code>!</code> en dan Tab.</li>
-<li>Kopieer uit je <code>index.html</code> in <code>opdracht-3</code> alles tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>. Plak het in je nieuwe bestand tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>.</li>
-<li>Zet onder je alinea's een <code>&lt;h2&gt;</code> met Mijn hobby's.</li>
-<li>Zet daaronder een lijstje met bolletjes met drie hobby's.</li>
-<li>Zet er nog een <code>&lt;h2&gt;</code> onder met een eigen heading, bijvoorbeeld Dit wil ik leren.</li>
-<li>Zet daaronder een lijstje met nummers met drie dingen die je wilt leren.</li>
+<li>Maak in je map <code>opdracht-4</code> een nieuw bestand <code>index.html</code>. Typ <code>!</code> en druk op Tab. Pas <code>lang</code> en <code>&lt;title&gt;</code> aan, net als in opdracht 3.</li>
+<li>Open <code>index.html</code> uit <code>opdracht-3</code> en kopieer alles wat tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code> staat. Plak dit in je nieuwe bestand tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>.</li>
+<li>Zet onder je alinea's een <code>&lt;h2&gt;</code> met de tekst Mijn hobby's.</li>
+<li>Maak daaronder een lijst met bolletjes. Zet drie hobby's in de lijst.</li>
+<li>Zet onder de lijst nog een <code>&lt;h2&gt;</code> met een eigen tekst, bijvoorbeeld Dit wil ik leren.</li>
+<li>Maak daaronder een lijst met nummers. Zet drie dingen in de lijst die je wilt leren.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -136,7 +136,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je pagina heeft een <code>&lt;h1&gt;</code>, je tekst, een heading met een lijstje met bolletjes en een heading met een lijstje met nummers.</p>
+<p>Op je pagina staan je naam en je twee alinea's. Daaronder staat een heading met een lijst met bolletjes. Daar weer onder staat een heading met een lijst met nummers.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · De boilerplate</a><a class="volgende" href="blok-5.html">Blok 5 · Links en images →</a></div>

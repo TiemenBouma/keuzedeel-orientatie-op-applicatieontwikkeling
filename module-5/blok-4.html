@@ -23,12 +23,12 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-1.html"><small>1</small>Kennismaken met JavaScript</a>
 <a href="blok-2.html"><small>2</small>Variabelen</a>
-<a href="blok-3.html"><small>3</small>Vind en verander</a>
+<a href="blok-3.html"><small>3</small>Een element zoeken en veranderen</a>
 <a href="blok-4.html" class="actief"><small>4</small>Een knop die werkt</a>
-<a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-5.html"><small>5</small>Classes toevoegen en weghalen</a>
+<a href="blok-6.html"><small>6</small>Lezen wat de bezoeker typt</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
 <a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
@@ -55,32 +55,33 @@
 <tr>
 <td><strong>event</strong></td>
 <td>gebeurtenis</td>
-<td>Iets wat op je pagina gebeurt, zoals een klik.</td>
+<td>Iets wat op je pagina gebeurt, bijvoorbeeld een klik op een knop.</td>
 </tr>
 <tr>
 <td><strong>click event</strong></td>
 <td>klik</td>
-<td>Het event als iemand op een element klikt.</td>
+<td>Het event dat plaatsvindt als iemand op een element klikt.</td>
 </tr>
 <tr>
 <td><strong>event listener</strong></td>
 <td>luisteraar</td>
-<td>Code die wacht op een event en daarna iets doet.</td>
+<td>Code die op een event wacht. Vindt het event plaats, dan voert de browser een function uit.</td>
 </tr>
 <tr>
 <td><strong>button</strong></td>
 <td>knop</td>
-<td>Een element waar de bezoeker op klikt.</td>
+<td>Een element waarop de bezoeker kan klikken. De tag is <code>&lt;button&gt;</code>.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Wachten op een klik</h2>
-<p class="sub">Met <code>addEventListener</code> doet je pagina pas iets als iemand klikt.</p>
+<p class="sub">Met <code>addEventListener</code> zorg je dat de browser code uitvoert als iemand op een knop klikt.</p>
 <ol>
-<li><strong>Een knop in je HTML.</strong> Zet een <code>&lt;button&gt;</code> in je HTML en geef hem een <code>id</code>.</li>
-<li><strong>Zoek de knop.</strong> Zoek de knop op met <code>querySelector</code> en bewaar hem in een <code>const</code>, net als in blok 3.</li>
-<li><strong>Voeg een event listener toe.</strong> Dat is code die wacht tot er iets gebeurt. <code>knop.addEventListener("click", function () { ... })</code> betekent: wacht op een klik. Wat tussen de <code>{ }</code> staat, gebeurt pas na de klik, en bij elke klik opnieuw.</li>
+<li><strong>Maak een knop in je HTML.</strong> Gebruik daarvoor de tag <code>&lt;button&gt;</code> en geef de knop een <code>id</code>.</li>
+<li><strong>Zoek de knop in je JavaScript.</strong> Dat doe je met <code>querySelector</code>, net als in blok 3. Bewaar de knop in een <code>const</code>.</li>
+<li><strong>Geef de knop een event listener.</strong> Een event is iets wat op de pagina gebeurt, zoals een klik. Een event listener wacht op een event. Met <code>knop.addEventListener("click", function () { ... });</code> wacht de browser op een klik op de knop.</li>
+<li><strong>Zet de code voor na de klik tussen de accolades <code>{ }</code>.</strong> De browser voert deze code uit bij elke klik op de knop.</li>
 </ol>
 <p class="bestandsnaam">spel.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">button</span> <span class="na">id</span><span class="o">=</span><span class="s">"raad"</span><span class="p">&gt;</span>Raad!<span class="p">&lt;/</span><span class="nt">button</span><span class="p">&gt;</span>
@@ -94,7 +95,7 @@
 <span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Je hebt geklikt!"</span><span class="p">;</span>
 <span class="p">});</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Voor en na de klik. Probeer het maar.</div><iframe class="demo-frame" loading="lazy" title="Voor en na de klik. Probeer het maar." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">Klik op de rechterknop Raad! om te zien wat de code doet</div><iframe class="demo-frame" loading="lazy" title="Klik op de rechterknop Raad! om te zien wat de code doet" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -112,15 +113,15 @@ small{color:#5b6075}
 &lt;div&gt;&lt;p class=&quot;label&quot;&gt;Na de klik&lt;/p&gt;&lt;div class=&quot;card&quot;&gt;&lt;button id=&quot;raad&quot;&gt;Raad!&lt;/button&gt;&lt;p id=&quot;melding&quot; style=&quot;font-weight:bold;min-height:20px&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;script&gt;document.querySelector(&quot;#raad&quot;).addEventListener(&quot;click&quot;, function () { document.querySelector(&quot;#melding&quot;).textContent = &quot;Je hebt geklikt!&quot;; });&lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title">Sluit goed af met <code>});</code></p>
-<p>De <code>function</code> sluit je af met <code>}</code>. Daarna sluit je <code>addEventListener</code> af met <code>)</code>. De puntkomma maakt de regel af. Samen: <code>});</code></p>
+<p class="admonition-title">Sluit de code af met <code>});</code></p>
+<p>Elk teken heeft een eigen betekenis. De <code>}</code> sluit de <code>function</code> af. De <code>)</code> sluit <code>addEventListener</code> af. De <code>;</code> is het einde van de regel.</p>
 </div>
-<h2>Het recept: vind, wacht, verander</h2>
-<p class="sub">Bijna alles wat je met JavaScript op een pagina doet, gaat in deze drie stappen.</p>
+<h2>Drie stappen: vind, wacht, verander</h2>
+<p class="sub">De meeste JavaScript die je in deze module schrijft, bestaat uit dezelfde drie stappen.</p>
 <ol>
-<li><strong>Vind.</strong> Zoek het element op met <code>querySelector</code>. Bijvoorbeeld een knop of een melding.</li>
-<li><strong>Wacht.</strong> Wacht met <code>addEventListener</code> tot er iets gebeurt, meestal een klik. Iets wat gebeurt, heet een event. Een klik is een click event.</li>
-<li><strong>Verander.</strong> Verander iets op de pagina: de tekst met <code>textContent</code>, of de styling met <code>classList</code>. Dat leer je in blok 5.</li>
+<li><strong>Vind het element.</strong> Zoek met <code>querySelector</code> de elementen die je nodig hebt, bijvoorbeeld een knop en een melding.</li>
+<li><strong>Wacht op een event.</strong> Geef de knop met <code>addEventListener</code> een event listener. De browser wacht dan op een klik.</li>
+<li><strong>Verander iets op de pagina.</strong> Verander de tekst van een element met <code>textContent</code>. In blok 5 leer je hoe je met <code>classList</code> ook de styling verandert.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="c1">// 1. vind</span>
@@ -133,7 +134,7 @@ small{color:#5b6075}
 <span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Je hebt geklikt!"</span><span class="p">;</span>
 <span class="p">});</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Het recept in drie stappen</div><iframe class="demo-frame" loading="lazy" title="Het recept in drie stappen" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">De drie stappen achter elkaar</div><iframe class="demo-frame" loading="lazy" title="De drie stappen achter elkaar" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -149,17 +150,17 @@ small{color:#5b6075}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
 &lt;/style&gt;&lt;div style=&quot;display:flex;gap:8px&quot;&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;1. Vind&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;querySelector zoekt de knop en de melding&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#ffe0d6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;2. Wacht&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;addEventListener wacht op een klik&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#e9f8ee;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;3. Verander&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;textContent of classList verandert de pagina&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title"><code>//</code> is een comment</p>
-<p>Een regel die begint met // is een comment. JavaScript slaat die over. Zo kun je in je eigen woorden opschrijven wat je code doet. Dat helpt je ook bij het examen.</p>
+<p class="admonition-title">In JavaScript begint een comment met <code>//</code></p>
+<p>De browser slaat een comment over. Schrijf in comments in je eigen woorden wat je code doet. Dat helpt je ook om je code op het examen uit te leggen.</p>
 </div>
 <details class="check">
 <summary><span>Check: een knop die werkt</span></summary>
 <p><strong>1. In de variabele <code>knop</code> staat een <code>&lt;button&gt;</code>. Je schrijft <code>knop.addEventListener("click", function () { ... });</code>. Wanneer wordt de code tussen de <code>{ }</code> van de <code>function</code> uitgevoerd?</strong></p>
 <ul>
-<li>A. Als de pagina laadt</li>
-<li>B. Als iemand op de knop klikt</li>
-<li>C. Als je opslaat in VS Code</li>
-<li>D. Nooit</li>
+<li>A. Als de browser de pagina opent</li>
+<li>B. Elke keer als iemand op de knop klikt</li>
+<li>C. Als je het bestand opslaat in VS Code</li>
+<li>D. Alleen de eerste keer dat iemand op de knop klikt</li>
 </ul>
 <p><strong>2. Wat ontbreekt er aan het eind van deze code?</strong></p>
 <div class="code"><pre><span></span><code><span class="nx">knop</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="s2">"click"</span><span class="p">,</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
@@ -169,24 +170,24 @@ small{color:#5b6075}
 <li>A. Een punt <code>.</code></li>
 <li>B. <code>});</code></li>
 <li>C. Een hekje <code>#</code></li>
-<li>D. Niets, het werkt zo</li>
+<li>D. Er ontbreekt niets</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – Als iemand op de knop klikt.</strong> <code>addEventListener</code> wacht op het event <code>"click"</code>. Pas dan, en bij elke klik opnieuw, wordt de code tussen de <code>{ }</code> uitgevoerd. De regels erbuiten worden wel meteen uitgevoerd als de pagina laadt.</p>
-<p><strong>2. B – <code>});</code>.</strong> De <code>{</code> van de <code>function</code> en de <code>(</code> van <code>addEventListener</code> zijn nog open. Je sluit af met <code>});</code>. Zonder dat krijg je een rode error in de Console. Een punt of een hekje helpt hier niet.</p>
+<p><strong>1. B – elke keer als iemand op de knop klikt.</strong> De event listener wacht op het event <code>"click"</code>. Bij elke klik voert de browser de code tussen de accolades uit. Code buiten de accolades voert de browser al uit als de pagina opent.</p>
+<p><strong>2. B – <code>});</code>.</strong> De <code>{</code> van de <code>function</code> en de <code>(</code> van <code>addEventListener</code> zijn nog niet gesloten. Dat doe je met <code>});</code>. Ontbreken deze tekens, dan krijg je een error in de Console.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">4. Maak een knop die iets doet</p>
+<p class="admonition-title">4. Maak een knop die reageert op een klik</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-4</code></p>
 <ol>
-<li>Kopieer alle bestanden en mappen uit opdracht-3 naar opdracht-4.</li>
-<li>Zet in je card op <code>spel.html</code>, boven je melding, een <code>&lt;button&gt;</code> met de tekst Raad! en de <code>id</code> <code>raad</code>.</li>
-<li>Zoek de knop op in <code>script.js</code> en bewaar hem in een <code>const</code>.</li>
+<li>Kopieer alle bestanden en mappen uit <code>opdracht-3</code> naar <code>opdracht-4</code>.</li>
+<li>Zet op <code>spel.html</code> in je card een <code>&lt;button&gt;</code> met de tekst Raad! boven de <code>&lt;p&gt;</code> met <code>id="melding"</code>. Geef de knop het <code>id</code> <code>raad</code>.</li>
+<li>Zoek de knop in <code>script.js</code> en bewaar de knop in een <code>const</code>.</li>
 <li>Geef de knop een event listener voor een klik.</li>
-<li>Zet na de klik een tekst in je melding, zoals Je hebt geklikt! Zet ook een <code>console.log</code> in de <code>function</code>.</li>
-<li>Klik een paar keer en kijk in de Console. Komt hetzelfde bericht nog een keer, dan zet de browser het niet op een nieuwe regel. Er komt een getal naast je bericht te staan. Dat getal telt hoe vaak het bericht kwam.</li>
+<li>Verander in de <code>function</code> de tekst van je melding, bijvoorbeeld in Je hebt geklikt! Zet in de <code>function</code> ook een <code>console.log</code> met een bericht.</li>
+<li>Klik een paar keer op de knop en bekijk de Console. De browser zet hetzelfde bericht niet steeds op een nieuwe regel. Naast het bericht staat een getal. Dat getal geeft aan hoe vaak het bericht is gekomen.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -198,10 +199,10 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Als je op Raad! klikt, verschijnt je tekst onder de knop. In de Console staat je bericht, en het getal ernaast wordt bij elke klik één hoger.</p>
+<p>Klik je op Raad!, dan staat je nieuwe tekst onder de knop. In de Console staat je bericht. Het getal naast het bericht wordt bij elke klik één hoger.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Vind en verander</a><a class="volgende" href="blok-5.html">Blok 5 · Classes aan en uit →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Een element zoeken en veranderen</a><a class="volgende" href="blok-5.html">Blok 5 · Classes toevoegen en weghalen →</a></div>
   </article>
 </div>
 <script>

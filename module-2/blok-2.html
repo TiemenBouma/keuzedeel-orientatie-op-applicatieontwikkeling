@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>Herhaling en Prettier</a>
 <a href="blok-2.html" class="actief"><small>2</small>Groeperen met &lt;div&gt;</a>
 <a href="blok-3.html"><small>3</small>Semantic HTML</a>
 <a href="blok-4.html"><small>4</small>id en anchor links</a>
@@ -55,32 +55,32 @@
 <tr>
 <td><strong>container</strong></td>
 <td>houder, doos</td>
-<td>Een element waar je andere elementen in zet, zoals een <code>&lt;div&gt;</code>.</td>
+<td>Een element waarin je andere elementen zet, bijvoorbeeld een <code>&lt;div&gt;</code>.</td>
 </tr>
 <tr>
 <td><strong>card</strong></td>
 <td>kaart</td>
-<td>Een vak met informatie die bij elkaar hoort, bijvoorbeeld een heading met een stukje tekst.</td>
+<td>Een vak op je pagina met informatie die bij elkaar hoort, bijvoorbeeld een heading met een alinea.</td>
 </tr>
 <tr>
 <td><strong>nesting</strong></td>
 <td>nesten</td>
-<td>Een element in een ander element zetten. Je zegt dan: het element is genest.</td>
+<td>Een element in een ander element zetten. Het binnenste element is dan genest.</td>
 </tr>
 <tr>
 <td><strong>div</strong> (division)</td>
 <td>deel, vak</td>
-<td>De tag voor een container zonder eigen betekenis.</td>
+<td>Een container waarmee je elementen groepeert. De naam <code>div</code> zegt niets over de inhoud.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Een container om je elementen heen</h2>
-<p class="sub">Met een <code>&lt;div&gt;</code> zet je elementen bij elkaar die bij elkaar horen.</p>
+<p class="sub">Met een <code>&lt;div&gt;</code> groepeer je elementen die bij elkaar horen.</p>
 <ol>
-<li><strong>Een <code>&lt;div&gt;</code> is een container.</strong> Dat is een element waar je andere elementen in zet. Een <code>&lt;div&gt;</code> heeft zelf geen betekenis en je ziet hem niet. Hij is er alleen om elementen te groeperen.</li>
-<li><strong>Alles ertussen hoort bij elkaar.</strong> De heading en de alinea zijn nu samen één vak op je pagina. Zo'n vak met informatie die bij elkaar hoort, heet een card.</li>
-<li><strong>Geef hem een class.</strong> Anders kun je hem niet aanwijzen in je CSS. Pas als je in <code>.card { }</code> bijvoorbeeld een achtergrondkleur zet, zie je de <code>&lt;div&gt;</code> op je pagina.</li>
+<li><strong>Een <code>&lt;div&gt;</code> is een container.</strong> Een container is een element waarin je andere elementen zet. De <code>&lt;div&gt;</code> zelf zie je niet op je pagina. Je gebruikt hem alleen om elementen te groeperen.</li>
+<li><strong>Alles tussen <code>&lt;div&gt;</code> en <code>&lt;/div&gt;</code> hoort bij elkaar.</strong> In het voorbeeld vormen een heading en een alinea samen één vak. Zo'n vak met informatie die bij elkaar hoort, heet een card.</li>
+<li><strong>Geef de <code>&lt;div&gt;</code> een class.</strong> Met die class wijs je de <code>&lt;div&gt;</code> aan in je CSS. Als je in <code>.card { }</code> een achtergrondkleur opgeeft, wordt de <code>&lt;div&gt;</code> zichtbaar op je pagina.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">h2</span><span class="p">&gt;</span>Mijn hobby's<span class="p">&lt;/</span><span class="nt">h2</span><span class="p">&gt;</span>
@@ -92,20 +92,20 @@
 <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom zou je dat doen?</p>
-<p>Zodra je twee elementen samen een kleur wilt geven, of in module 4 naast elkaar wilt zetten, heb je een container nodig om ze in te zetten.</p>
+<p class="admonition-title">Waarom gebruik je een container?</p>
+<p>Met een container kun je meerdere elementen samen opmaken. Je geeft bijvoorbeeld een heading en een alinea samen één achtergrondkleur. In module 4 gebruik je containers om elementen naast elkaar te zetten.</p>
 </div>
 <h2>Nesting: een element in een element</h2>
-<p class="sub">De <code>&lt;div&gt;</code> is hier de container. De andere elementen staan erin. Een element in een ander element zetten heet <strong>nesting</strong>.</p>
+<p class="sub">Als je een element in een ander element zet, heet dat <strong>nesting</strong>. In het voorbeeld is de <code>&lt;div&gt;</code> de container. De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> staan in de <code>&lt;div&gt;</code>.</p>
 <ol>
-<li><strong>Wat je als laatste opent, sluit je als eerste.</strong> Dus <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/p&gt;&lt;/div&gt;</code> en niet <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/div&gt;&lt;/p&gt;</code>.</li>
-<li><strong>Zorg voor goede indentation.</strong> Alles wat binnen een tag staat, zet je met de Tab-toets één stap naar rechts. Snel rechtzetten: Shift + Alt + F.</li>
+<li><strong>De tag die je als laatste opent, sluit je als eerste.</strong> Goed is <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/p&gt;&lt;/div&gt;</code>. Fout is <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/div&gt;&lt;/p&gt;</code>.</li>
+<li><strong>Zorg voor de juiste indentation.</strong> Staat een element in een ander element, zet het dan met de Tab-toets één stap naar rechts. Met Shift + Alt + F doet Prettier dit voor je.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> staan in de code binnen de <code>&lt;div&gt;</code>, dus op de pagina ook</div><iframe class="demo-frame" loading="lazy" title="De &lt;h2&gt; en de &lt;p&gt; staan in de code binnen de &lt;div&gt;, dus op de pagina ook" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.div{border:3px solid #2965F1;padding:8px;border-radius:8px;position:relative}.l{font-family:Consolas,monospace;font-size:11px;font-weight:bold;color:#fff;padding:1px 6px;border-radius:4px;margin-right:6px}h2,p{margin:4px 0;padding:4px;border-radius:4px}h2{border:2px solid #E44D26;font-size:17px}p{border:2px solid #1E8E4E}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">De <code>&lt;h2&gt;</code> en de <code>&lt;p&gt;</code> staan in de code in de <code>&lt;div&gt;</code>. Op de pagina staan ze daarom ook in de <code>&lt;div&gt;</code>.</div><iframe class="demo-frame" loading="lazy" title="De &lt;h2&gt; en de &lt;p&gt; staan in de code in de &lt;div&gt;. Op de pagina staan ze daarom ook in de &lt;div&gt;." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.div{border:3px solid #2965F1;padding:8px;border-radius:8px;position:relative}.l{font-family:Consolas,monospace;font-size:11px;font-weight:bold;color:#fff;padding:1px 6px;border-radius:4px;margin-right:6px}h2,p{margin:4px 0;padding:4px;border-radius:4px}h2{border:2px solid #E44D26;font-size:17px}p{border:2px solid #1E8E4E}&lt;/style&gt;
 &lt;div class=&quot;div&quot;&gt;&lt;span class=&quot;l&quot; style=&quot;background:#2965F1&quot;&gt;div&lt;/span&gt;
 &lt;h2&gt;&lt;span class=&quot;l&quot; style=&quot;background:#E44D26&quot;&gt;h2&lt;/span&gt;Mijn hobby&#x27;s&lt;/h2&gt;
 &lt;p&gt;&lt;span class=&quot;l&quot; style=&quot;background:#1E8E4E&quot;&gt;p&lt;/span&gt;Ik game graag.&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<p>Zo maak je de container zichtbaar. Zonder CSS zie je een <code>&lt;div&gt;</code> niet.</p>
+<p>Zonder CSS zie je een <code>&lt;div&gt;</code> niet. Met deze CSS maak je de container zichtbaar:</p>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="mh">#E8EAF6</span><span class="p">;</span>
 <span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="kt">px</span><span class="p">;</span>
@@ -132,20 +132,20 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – om elementen te groeperen.</strong> Een <code>&lt;div&gt;</code> doet uit zichzelf niets. Hij zet dingen bij elkaar, zodat je ze samen kunt stylen of verplaatsen.</p>
-<p><strong>2. B – <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/p&gt;&lt;/div&gt;</code>.</strong> De <code>&lt;p&gt;</code> is als laatste geopend, dus die sluit je als eerste. Bij de andere antwoorden lopen de tags door elkaar heen.</p>
+<p><strong>1. B – om elementen te groeperen.</strong> Een <code>&lt;div&gt;</code> is een container. Met een <code>&lt;div&gt;</code> zet je elementen bij elkaar, zodat je ze samen kunt opmaken.</p>
+<p><strong>2. B – <code>&lt;div&gt;&lt;p&gt;Hoi&lt;/p&gt;&lt;/div&gt;</code>.</strong> De <code>&lt;p&gt;</code> is als laatste geopend, dus de <code>&lt;p&gt;</code> sluit je als eerste. Bij A en C worden de tags in de verkeerde volgorde gesloten. Bij D heeft de tweede <code>&lt;div&gt;</code> geen <code>/</code>, dus dat is geen closing tag.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">2. Maak je eerste card</p>
+<p class="admonition-title">2. Maak je eerste cards</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-2</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-1</code> naar <code>opdracht-2</code>.</li>
 <li>Zet een <code>&lt;h2&gt;</code> en een alinea samen in een <code>&lt;div class="card"&gt;</code>.</li>
 <li>Geef <code>.card</code> in <code>style.css</code> een achtergrondkleur.</li>
 <li>Geef <code>.card</code> ook <code>padding: 20px</code> en <code>border-radius: 8px</code>.</li>
-<li>Maak eronder een tweede card met dezelfde class.</li>
-<li>Zet er ruimte tussen met <code>margin-bottom: 20px</code>.</li>
+<li>Maak onder de eerste card een tweede card met dezelfde class.</li>
+<li>Maak met <code>margin-bottom: 20px</code> ruimte tussen de twee cards.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -159,10 +159,10 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je ziet twee gekleurde cards onder elkaar staan, met ruimte tussen de rand en de tekst, en ruimte tussen de cards.</p>
+<p>Je ziet twee gekleurde cards onder elkaar. In elke card is er ruimte tussen de rand en de tekst. Ook tussen de twee cards is er ruimte.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Opfrissen</a><a class="volgende" href="blok-3.html">Blok 3 · Semantic HTML →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Herhaling en Prettier</a><a class="volgende" href="blok-3.html">Blok 3 · Semantic HTML →</a></div>
   </article>
 </div>
 <script>

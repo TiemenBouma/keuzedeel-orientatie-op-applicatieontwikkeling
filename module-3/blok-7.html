@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>De DevTools en herhaling</a>
 <a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
@@ -55,41 +55,41 @@
 <tr>
 <td><strong>max-width</strong></td>
 <td>maximale breedte</td>
-<td>Een element wordt nooit breder dan deze maat.</td>
+<td>De grootste breedte die een element mag hebben. Het element mag wel smaller worden.</td>
 </tr>
 <tr>
 <td><strong>width</strong></td>
 <td>breedte</td>
-<td>Hoe breed een element is.</td>
+<td>De breedte van een element.</td>
 </tr>
 <tr>
 <td><strong>center</strong></td>
 <td>midden</td>
-<td>Iets in het midden zetten. In het Nederlands zeg je ook wel centreren.</td>
+<td>Een element of tekst in het midden zetten heet centreren.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Hoe breed is een element?</h2>
-<p class="sub">Uit zichzelf is een element zoals <code>&lt;div&gt;</code> of <code>&lt;main&gt;</code> net zo breed als het scherm.</p>
+<p class="sub">Elementen zoals <code>&lt;div&gt;</code> en <code>&lt;main&gt;</code> zijn standaard zo breed als de container waar ze in staan. Je <code>&lt;main&gt;</code> is daardoor zo breed als het scherm.</p>
 <ol>
-<li><strong><code>width</code>.</strong> Een vaste breedte, zoals <code>width: 300px</code>. Op een klein scherm past dat soms niet. In deze module gebruik je <code>width</code> niet.</li>
-<li><strong><code>max-width</code>.</strong> Nooit breder dan dit, bijvoorbeeld <code>max-width: 800px</code>. Op een klein scherm wordt hij smaller. In deze module gebruik je alleen <code>max-width</code>.</li>
-<li><strong>Procenten.</strong> <code>width: 50%</code> is de helft van de container waar het element in staat.</li>
+<li><strong>Met <code>width</code> geef je een element een vaste breedte.</strong> Een voorbeeld is <code>width: 300px</code>. Op een smal scherm kan een element met een vaste breedte buiten het scherm vallen.</li>
+<li><strong>Met <code>max-width</code> geef je de grootste breedte op.</strong> Bij <code>max-width: 800px</code> wordt het element nooit breder dan 800 pixels. Op een smal scherm wordt het element vanzelf smaller. Daarom gebruik je in deze module <code>max-width</code> en niet <code>width</code>.</li>
+<li><strong>Je kunt een breedte ook in procenten opgeven.</strong> Bij <code>50%</code> is het element half zo breed als de container waar het in staat.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">Boven: zo breed als het scherm. Onder: <code>max-width</code>, de rest blijft leeg.</div><iframe class="demo-frame" loading="lazy" title="Boven: zo breed als het scherm. Onder: max-width, de rest blijft leeg." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{background:#E8EAF6;border-radius:6px;padding:8px;margin-bottom:8px;font-size:13px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Het bovenste element heeft geen <code>max-width</code>. Het onderste element heeft wel een <code>max-width</code>.</div><iframe class="demo-frame" loading="lazy" title="Het bovenste element heeft geen max-width. Het onderste element heeft wel een max-width." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{background:#E8EAF6;border-radius:6px;padding:8px;margin-bottom:8px;font-size:13px}&lt;/style&gt;
 &lt;div&gt;Zonder max-width: zo breed als het scherm&lt;/div&gt;
-&lt;div style=&quot;max-width:60%&quot;&gt;Met max-width: stopt bij een vaste breedte&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;div style=&quot;max-width:60%&quot;&gt;Met max-width: niet breder dan de maat die je opgeeft&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">Lange regels lezen lastig</p>
-<p>Bij heel lange regels raak je de draad kwijt. Daarom maken sites hun tekst meestal niet breder dan zo'n <code>800px</code>.</p>
+<p class="admonition-title">Waarom maak je tekst niet zo breed als het scherm?</p>
+<p>Heel lange regels zijn moeilijk te lezen, omdat je het begin van de volgende regel lastig vindt. Veel websites maken hun tekst daarom niet breder dan ongeveer <code>800px</code>.</p>
 </div>
 <h2>Een element in het midden zetten</h2>
-<p class="sub">Met <code>margin: 0 auto</code> verdeelt de browser de lege ruimte eerlijk.</p>
+<p class="sub">Met <code>margin: 0 auto</code> zet je een element in het midden van de pagina.</p>
 <ol>
-<li><strong><code>margin: 0 auto</code>.</strong> <code>0</code> is boven en onder. <code>auto</code> is links en rechts: de browser verdeelt de lege ruimte gelijk.</li>
-<li><strong>Werkt alleen met een breedte.</strong> Zonder <code>max-width</code> is het element al zo breed als het scherm. Dan valt er niets te verdelen.</li>
-<li><strong>Images die meekrimpen.</strong> <code>img</code> met <code>max-width: 100%</code> wordt nooit breder dan de container waar hij in staat.</li>
+<li><strong><code>margin: 0 auto</code> heeft twee values.</strong> De <code>0</code> is de <code>margin</code> aan de boven- en onderkant. Met <code>auto</code> maakt de browser de <code>margin</code> links en rechts even groot. Daardoor staat het element in het midden.</li>
+<li><strong>Het element heeft ook een <code>max-width</code> nodig.</strong> Zonder <code>max-width</code> is het element zo breed als het scherm. Er is dan links en rechts geen lege ruimte om te verdelen.</li>
+<li><strong>Geef images <code>max-width: 100%</code>.</strong> Een image wordt dan nooit breder dan de container waar hij in staat. Op een smal scherm wordt de image kleiner.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">main</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">max-width</span><span class="p">:</span><span class="w"> </span><span class="mi">800</span><span class="kt">px</span><span class="p">;</span>
@@ -103,8 +103,8 @@
 <figure class="demo"><div class="demo-titel"><code>&lt;main&gt;</code> met <code>max-width</code> en <code>margin: 0 auto</code></div><iframe class="demo-frame" loading="lazy" title="&lt;main&gt; met max-width en margin: 0 auto" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#f6f7fc}main{max-width:60%;margin:0 auto;background:#E8EAF6;border-radius:6px;padding:12px;text-align:center}&lt;/style&gt;
 &lt;main&gt;main staat in het midden&lt;/main&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">Niet hetzelfde als <code>text-align</code></p>
-<p><code>text-align: center</code> zet de tekst in het midden. <code>margin: 0 auto</code> zet het hele element in het midden.</p>
+<p class="admonition-title">Het verschil tussen <code>margin: 0 auto</code> en <code>text-align: center</code></p>
+<p>Met <code>margin: 0 auto</code> zet je een element in het midden van de pagina. Met <code>text-align: center</code> zet je de tekst in het midden van een element.</p>
 </div>
 <details class="check">
 <summary><span>Check: breedte en centreren</span></summary>
@@ -124,8 +124,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. A – <code>margin: 0 auto;</code></strong> <code>auto</code> verdeelt de lege ruimte links en rechts gelijk. <code>text-align: center</code> zet alleen de tekst in het midden, niet het element.</p>
-<p><strong>2. D – het element wordt smaller.</strong> <code>max-width</code> is een grens, geen vaste maat. Is het scherm smaller, dan wordt het element gewoon mee smaller. Met <code>width: 800px</code> zou het wel uitsteken.</p>
+<p><strong>1. A – <code>margin: 0 auto;</code></strong> Met <code>auto</code> maakt de browser de <code>margin</code> links en rechts even groot. Met <code>text-align: center</code> zet je alleen de tekst in het midden, niet het element.</p>
+<p><strong>2. D – het element wordt smaller.</strong> <code>max-width</code> is de grootste breedte die een element mag hebben. Is het scherm smaller dan <code>800px</code>, dan wordt het element ook smaller. Met <code>width: 800px</code> zou het element wel buiten het scherm vallen.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -136,8 +136,8 @@
 <li>Geef <code>main</code> een <code>max-width</code> van <code>800px</code>.</li>
 <li>Zet <code>main</code> in het midden met <code>margin: 0 auto</code>.</li>
 <li>Geef <code>img</code> een <code>max-width</code> van <code>100%</code>.</li>
-<li>Maak je browservenster smaller en kijk wat er gebeurt.</li>
-<li>Druk in de DevTools op Ctrl + Shift + M en kies bovenin een telefoon.</li>
+<li>Maak je browservenster smaller. Je ziet dat <code>&lt;main&gt;</code> en je foto ook smaller worden.</li>
+<li>Open de DevTools en druk op Ctrl + Shift + M. Kies bovenin een telefoon. Je ziet nu hoe je site er op een telefoon uitziet.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -149,7 +149,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Op een breed scherm staan je cards netjes in het midden. Op een telefoon steekt er niets uit, ook je foto niet.</p>
+<p>Op een breed scherm staan je cards in het midden van de pagina. Op een telefoon past je hele pagina op het scherm, ook je foto.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Gradient en shadow</a><a class="volgende" href="blok-8.html">Blok 8 · Hover en transition →</a></div>

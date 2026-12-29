@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
 <a href="blok-3.html" class="actief"><small>3</small>De boilerplate</a>
-<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
@@ -61,23 +61,23 @@
 <tr>
 <td><strong>head</strong></td>
 <td>hoofd</td>
-<td>Het deel met informatie over de pagina. De bezoeker ziet dit niet.</td>
+<td>Het deel van je HTML met informatie over de pagina, zoals de titel. De bezoeker ziet dit deel niet op de pagina.</td>
 </tr>
 <tr>
 <td><strong>body</strong></td>
 <td>lichaam</td>
-<td>Het deel met alles wat de bezoeker wel ziet.</td>
+<td>Het deel van je HTML met alles wat de bezoeker op de pagina ziet.</td>
 </tr>
 <tr>
 <td><strong>title</strong></td>
 <td>titel</td>
-<td>De tekst in het tabblad van je browser.</td>
+<td>De tekst die in het tabblad van je browser staat.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Elke pagina heeft dezelfde boilerplate</h2>
-<p class="sub">Deze onderdelen staan op elke website ter wereld.</p>
+<p class="sub">Elke HTML-pagina is opgebouwd uit dezelfde vaste onderdelen.</p>
 <div class="code"><pre><span></span><code><span class="cp">&lt;!DOCTYPE html&gt;</span>
 <span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">"nl"</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
@@ -99,28 +99,60 @@
 <tbody>
 <tr>
 <td><code>&lt;!DOCTYPE html&gt;</code></td>
-<td>Zegt tegen de browser: dit is een moderne webpagina.</td>
+<td>Vertelt de browser dat dit bestand een moderne HTML-pagina is.</td>
 </tr>
 <tr>
-<td><code>&lt;html&gt;</code></td>
-<td>Hier begint je pagina. Alles zit hierin.</td>
+<td><code>&lt;html lang="nl"&gt;</code></td>
+<td>Het element om je hele pagina heen. De <code>&lt;head&gt;</code> en de <code>&lt;body&gt;</code> staan erin. Met <code>lang="nl"</code> geef je aan dat de tekst op je pagina Nederlands is.</td>
 </tr>
 <tr>
 <td><code>&lt;head&gt;</code></td>
-<td>Informatie over de pagina. Dit ziet de bezoeker <strong>niet</strong>.</td>
+<td>Bevat informatie over de pagina. De bezoeker ziet dit deel <strong>niet</strong> op de pagina.</td>
+</tr>
+<tr>
+<td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+<td>Zorgt ervoor dat alle tekens goed op het scherm komen, ook letters met een accent, zoals é.</td>
+</tr>
+<tr>
+<td><code>&lt;title&gt;</code></td>
+<td>Bevat de tekst die in het tabblad van je browser staat.</td>
 </tr>
 <tr>
 <td><code>&lt;body&gt;</code></td>
-<td>Alles wat de bezoeker <strong>wel</strong> ziet.</td>
+<td>Bevat alles wat de bezoeker <strong>wel</strong> op de pagina ziet.</td>
 </tr>
 </tbody>
 </table>
 <div class="admonition onthoud">
-<p class="admonition-title">De boilerplate in één keer typen</p>
-<p>Typ in een leeg <code>.html</code>-bestand een uitroepteken (<code>!</code>) en druk op Tab. De hele boilerplate verschijnt vanzelf.</p>
+<p class="admonition-title">VS Code typt de boilerplate voor je</p>
+<p>Typ in een leeg <code>.html</code>-bestand een uitroepteken (<code>!</code>) en druk op Tab. VS Code zet dan de hele boilerplate in je bestand.</p>
 </div>
+<h3>Pas de boilerplate van VS Code aan</h3>
+<p>De boilerplate die VS Code maakt, is iets anders dan het voorbeeld hierboven. Let op deze drie regels:</p>
+<table>
+<thead>
+<tr>
+<th>Regel van VS Code</th>
+<th>Wat doe je ermee?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&lt;html lang="en"&gt;</code></td>
+<td>Verander <code>en</code> in <code>nl</code>. De code <code>en</code> betekent dat de tekst Engels is, maar jouw tekst is Nederlands.</td>
+</tr>
+<tr>
+<td><code>&lt;meta name="viewport" ...&gt;</code></td>
+<td>Laat deze regel staan. Deze regel zorgt ervoor dat je pagina ook op een telefoon goed te lezen is. In module 4 leer je hier meer over.</td>
+</tr>
+<tr>
+<td><code>&lt;title&gt;Document&lt;/title&gt;</code></td>
+<td>Vervang <code>Document</code> door de titel van je eigen pagina.</td>
+</tr>
+</tbody>
+</table>
 <h2><code>&lt;head&gt;</code> of <code>&lt;body&gt;</code>: waar hoort het?</h2>
-<p class="sub">Het verschil zie je meteen in de browser.</p>
+<p class="sub">De tekst uit de <code>&lt;title&gt;</code> zie je in het tabblad van je browser. De inhoud van de <code>&lt;body&gt;</code> zie je op de pagina zelf.</p>
 <table>
 <thead>
 <tr>
@@ -131,7 +163,7 @@
 <tbody>
 <tr>
 <td>De titel van het tabblad. In blok 6 zet je hier ook de koppeling naar je CSS-bestand.</td>
-<td>Al je tekst, headings, lijstjes, links en images.</td>
+<td>Al je tekst, headings, lijsten, links en images.</td>
 </tr>
 <tr>
 <td><code>&lt;title&gt;Sam Jansen&lt;/title&gt;</code></td>
@@ -165,15 +197,15 @@
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">3. Zet je pagina netjes in de boilerplate</p>
+<p class="admonition-title">3. Zet je tekst in de boilerplate</p>
 <p class="meta">Ongeveer 5 minuten · Je werkt in: <code>opdracht-3</code></p>
 <ol>
 <li>Maak in je map <code>opdracht-3</code> een leeg bestand <code>index.html</code>.</li>
 <li>Typ een uitroepteken en druk op Tab.</li>
-<li>Zet tussen <code>&lt;title&gt;</code> en <code>&lt;/title&gt;</code> jouw naam.</li>
-<li>Open je <code>index.html</code> uit <code>opdracht-2</code>. Daar maakte je in blok 2 je <code>&lt;h1&gt;</code> en twee keer een <code>&lt;p&gt;</code>. Kopieer die regels.</li>
-<li>Plak ze in je nieuwe bestand tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>. Sla op met Ctrl + S.</li>
-<li>Open met Live Server en kijk naar het tabblad bovenin je browser.</li>
+<li>Verander <code>lang="en"</code> in <code>lang="nl"</code>. Zet daarna je eigen naam tussen <code>&lt;title&gt;</code> en <code>&lt;/title&gt;</code>.</li>
+<li>Open <code>index.html</code> uit <code>opdracht-2</code>. Kopieer de <code>&lt;h1&gt;</code> en de twee <code>&lt;p&gt;</code>'s die je daar hebt gemaakt.</li>
+<li>Plak deze regels in je nieuwe bestand tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>. Sla het bestand op met Ctrl + S.</li>
+<li>Open je pagina met Live Server en kijk naar het tabblad bovenin je browser.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -192,10 +224,10 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>In het tabblad van je browser staat jouw naam. Op de pagina zelf staat je tekst.</p>
+<p>In het tabblad van je browser staat je naam. Op de pagina zelf staan je heading en je twee alinea's.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · Tags</a><a class="volgende" href="blok-4.html">Blok 4 · Headings en lijstjes →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · Tags</a><a class="volgende" href="blok-4.html">Blok 4 · Headings en lijsten →</a></div>
   </article>
 </div>
 <script>

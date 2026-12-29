@@ -23,12 +23,12 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-1.html"><small>1</small>Kennismaken met JavaScript</a>
 <a href="blok-2.html"><small>2</small>Variabelen</a>
-<a href="blok-3.html"><small>3</small>Vind en verander</a>
+<a href="blok-3.html"><small>3</small>Een element zoeken en veranderen</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
-<a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-5.html"><small>5</small>Classes toevoegen en weghalen</a>
+<a href="blok-6.html"><small>6</small>Lezen wat de bezoeker typt</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
 <a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
@@ -41,7 +41,7 @@
   <article>
     
     <h2 class="paginatitel">Vaktermen</h2>
-    <p class="sub">Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 tot en met 4 staan op de pagina Vaktermen van die modules.</p>
+    <p class="sub">Leer vooral de Engelse vakterm. De vertaling helpt je om de term te begrijpen, maar in je werk gebruik je de Engelse vakterm. De termen van module 1 tot en met 4 staan op de pagina Vaktermen van die modules.</p>
 <div class="admonition vakterm">
 <p class="admonition-title">De belangrijkste vaktermen van module 5</p>
 <table>
@@ -56,7 +56,7 @@
 <tr>
 <td><strong>JavaScript</strong></td>
 <td>programmeertaal voor websites</td>
-<td>De taal waarmee je pagina reageert op de bezoeker.</td>
+<td>De programmeertaal waarmee je pagina reageert op wat de bezoeker doet, bijvoorbeeld klikken op een knop.</td>
 </tr>
 <tr>
 <td><strong>script</strong></td>
@@ -66,22 +66,22 @@
 <tr>
 <td><strong>error</strong></td>
 <td>fout, foutmelding</td>
-<td>Een rode melding in de Console. Je JavaScript stopt daar.</td>
+<td>Een fout in je code. In de Console zie je een rode melding. De browser voert de JavaScript na de fout niet meer uit.</td>
 </tr>
 <tr>
 <td><strong>variable</strong></td>
 <td>variabele</td>
-<td>Een naam voor een waarde die je later weer gebruikt.</td>
+<td>Een naam voor een waarde. Met die naam kun je de waarde later in je code weer gebruiken.</td>
 </tr>
 <tr>
 <td><strong>const</strong> (constant)</td>
 <td>vast</td>
-<td>Een variabele waarvan de waarde hetzelfde blijft.</td>
+<td>Hiermee maak je een variabele waarvan de waarde hetzelfde blijft.</td>
 </tr>
 <tr>
 <td><strong>let</strong></td>
 <td>laten</td>
-<td>Een variabele waarvan de waarde mag veranderen.</td>
+<td>Hiermee maak je een variabele waarvan de waarde later mag veranderen.</td>
 </tr>
 <tr>
 <td><strong>string</strong></td>
@@ -91,47 +91,47 @@
 <tr>
 <td><strong>number</strong></td>
 <td>getal</td>
-<td>Een getal waarmee je kunt rekenen, zoals <code>42</code>.</td>
+<td>Een getal waarmee je kunt rekenen, zoals <code>42</code>. Een number staat niet tussen aanhalingstekens.</td>
 </tr>
 <tr>
 <td><strong>function</strong></td>
 <td>functie</td>
-<td>Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt.</td>
+<td>Een groep regels code die bij elkaar horen. De browser voert deze regels pas uit als de function wordt gebruikt.</td>
 </tr>
 <tr>
 <td><strong>event</strong></td>
 <td>gebeurtenis</td>
-<td>Iets wat op je pagina gebeurt, zoals een klik.</td>
+<td>Iets wat op je pagina gebeurt, bijvoorbeeld een klik op een knop.</td>
 </tr>
 <tr>
 <td><strong>event listener</strong></td>
 <td>luisteraar</td>
-<td>Code die wacht op een event en daarna iets doet.</td>
+<td>Code die op een event wacht. Vindt het event plaats, dan voert de browser een function uit.</td>
 </tr>
 <tr>
 <td><strong>toggle</strong></td>
 <td>wisselen, aan en uit</td>
-<td>Zet een class aan als hij uit staat, en uit als hij aan staat.</td>
+<td>Voegt een class toe als het element die class niet heeft. Heeft het element de class al, dan haalt <code>toggle</code> de class weg.</td>
 </tr>
 <tr>
 <td><strong>input</strong></td>
 <td>invoerveld, invoer</td>
-<td>Een veld waarin de bezoeker iets typt.</td>
+<td>Een veld op je pagina waarin de bezoeker iets kan typen. De tag is <code>&lt;input&gt;</code>.</td>
 </tr>
 <tr>
 <td><strong>if / else</strong></td>
 <td>als / anders</td>
-<td>Hiermee kiest je code wat er gebeurt.</td>
+<td>Hiermee voert de browser code alleen uit als een voorwaarde waar is. Is de voorwaarde niet waar, dan voert de browser de code bij <code>else</code> uit.</td>
 </tr>
 <tr>
 <td><strong>condition</strong></td>
 <td>voorwaarde</td>
-<td>Wat tussen de haakjes van <code>if</code> staat. Het is waar of niet waar.</td>
+<td>De voorwaarde die tussen de haakjes van <code>if</code> staat. Een condition is waar of niet waar.</td>
 </tr>
 <tr>
 <td><strong>validation</strong></td>
 <td>controle van de invoer</td>
-<td>Controleren of de bezoeker iets goeds heeft ingevuld.</td>
+<td>Controleren of de bezoeker een input goed heeft ingevuld.</td>
 </tr>
 <tr>
 <td><strong>counter</strong></td>
@@ -141,7 +141,7 @@
 <tr>
 <td><strong>reset</strong></td>
 <td>terugzetten</td>
-<td>Alles terug naar het begin zetten.</td>
+<td>Alles terugzetten naar hoe het aan het begin was.</td>
 </tr>
 </tbody>
 </table>
@@ -160,27 +160,27 @@
 <tr>
 <td><strong>log</strong></td>
 <td>opschrijven</td>
-<td>Komt voor in <code>console.log</code>: een bericht in de Console zetten.</td>
+<td>Komt voor in <code>console.log</code>. Daarmee zet je een bericht in de Console.</td>
 </tr>
 <tr>
 <td><strong>defer</strong></td>
 <td>uitstellen</td>
-<td>De browser voert je script pas uit als de hele pagina geladen is.</td>
+<td>Een attribute van de script-tag. De browser voert je script dan pas uit als alle HTML van de pagina gelezen is.</td>
 </tr>
 <tr>
 <td><strong>camelCase</strong></td>
 <td>kameelschrift</td>
-<td>Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter: <code>raadKnop</code>.</td>
+<td>Een manier om namen te schrijven. Je schrijft de woorden aan elkaar en begint elk nieuw woord met een hoofdletter, zoals <code>raadKnop</code>.</td>
 </tr>
 <tr>
 <td><strong>document</strong></td>
 <td>document</td>
-<td>De hele pagina, zoals JavaScript hem ziet.</td>
+<td>De naam waarmee je in JavaScript de hele pagina aanwijst.</td>
 </tr>
 <tr>
 <td><strong>querySelector</strong></td>
 <td>zoeken met een selector</td>
-<td>Zoekt een element op je pagina.</td>
+<td>Een function waarmee je een element op je pagina zoekt. Je gebruikt daarvoor een selector, net als in CSS.</td>
 </tr>
 <tr>
 <td><strong>textContent</strong></td>
@@ -190,57 +190,57 @@
 <tr>
 <td><strong>null</strong></td>
 <td>niets</td>
-<td>Dit krijg je als <code>querySelector</code> niets heeft gevonden.</td>
+<td>De waarde die je krijgt als <code>querySelector</code> geen element heeft gevonden.</td>
 </tr>
 <tr>
 <td><strong>click event</strong></td>
 <td>klik</td>
-<td>Het event als iemand op een element klikt.</td>
+<td>Het event dat plaatsvindt als iemand op een element klikt.</td>
 </tr>
 <tr>
 <td><strong>button</strong></td>
 <td>knop</td>
-<td>Een element waar de bezoeker op klikt.</td>
+<td>Een element waarop de bezoeker kan klikken. De tag is <code>&lt;button&gt;</code>.</td>
 </tr>
 <tr>
 <td><strong>classList</strong></td>
 <td>lijst met classes</td>
-<td>Hiermee zet je met JavaScript een class aan of uit.</td>
+<td>De lijst met classes van een element. Met <code>classList</code> voeg je in JavaScript een class toe of haal je een class weg.</td>
 </tr>
 <tr>
 <td><strong>hidden</strong></td>
 <td>verborgen</td>
-<td>De naam van de class waarmee je een element verbergt.</td>
+<td>De naam van de class waarmee je in deze module een element verbergt.</td>
 </tr>
 <tr>
 <td><strong>dark mode</strong></td>
 <td>donkere modus</td>
-<td>Een donkere versie van je pagina.</td>
+<td>Een versie van je pagina met donkere kleuren en lichte tekst.</td>
 </tr>
 <tr>
 <td><strong>value</strong></td>
 <td>waarde</td>
-<td>Bij een input: wat de bezoeker heeft ingevuld.</td>
+<td>Bij een input is de value wat de bezoeker heeft ingevuld.</td>
 </tr>
 <tr>
 <td><strong>placeholder</strong></td>
 <td>tijdelijke hulptekst</td>
-<td>De grijze tekst in een lege input.</td>
+<td>Een grijze hulptekst in een lege input. De tekst verdwijnt als de bezoeker iets typt.</td>
 </tr>
 <tr>
 <td><strong>true / false</strong></td>
 <td>waar / niet waar</td>
-<td>De uitkomst van een condition.</td>
+<td>De twee mogelijke uitkomsten van een condition.</td>
 </tr>
 <tr>
 <td><strong>random</strong></td>
 <td>willekeurig</td>
-<td>Een getal dat de computer zomaar kiest, met <code>Math.random</code>.</td>
+<td>Niet te voorspellen. Met <code>Math.random</code> kiest de computer een willekeurig getal.</td>
 </tr>
 <tr>
 <td><strong>floor</strong></td>
 <td>vloer, naar beneden</td>
-<td>Komt voor in <code>Math.floor</code>: haalt alles na de komma weg.</td>
+<td>Komt voor in <code>Math.floor</code>. Daarmee rond je een getal naar beneden af op een heel getal.</td>
 </tr>
 <tr>
 <td><strong>click</strong></td>
@@ -250,7 +250,7 @@
 <tr>
 <td><strong>undefined</strong></td>
 <td>niet bepaald</td>
-<td>Iets zonder waarde, of iets wat niet bestaat.</td>
+<td>Je krijgt <code>undefined</code> als iets nog geen waarde heeft of niet bestaat.</td>
 </tr>
 </tbody>
 </table>

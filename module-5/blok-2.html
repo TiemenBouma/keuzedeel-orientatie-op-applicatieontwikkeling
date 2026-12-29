@@ -23,12 +23,12 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-1.html"><small>1</small>Kennismaken met JavaScript</a>
 <a href="blok-2.html" class="actief"><small>2</small>Variabelen</a>
-<a href="blok-3.html"><small>3</small>Vind en verander</a>
+<a href="blok-3.html"><small>3</small>Een element zoeken en veranderen</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
-<a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-5.html"><small>5</small>Classes toevoegen en weghalen</a>
+<a href="blok-6.html"><small>6</small>Lezen wat de bezoeker typt</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
 <a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
@@ -55,17 +55,17 @@
 <tr>
 <td><strong>variable</strong></td>
 <td>variabele</td>
-<td>Een naam voor een waarde die je later weer gebruikt.</td>
+<td>Een naam voor een waarde. Met die naam kun je de waarde later in je code weer gebruiken.</td>
 </tr>
 <tr>
 <td><strong>const</strong> (constant)</td>
 <td>vast</td>
-<td>Een variabele waarvan de waarde hetzelfde blijft.</td>
+<td>Hiermee maak je een variabele waarvan de waarde hetzelfde blijft.</td>
 </tr>
 <tr>
 <td><strong>let</strong></td>
 <td>laten</td>
-<td>Een variabele waarvan de waarde mag veranderen.</td>
+<td>Hiermee maak je een variabele waarvan de waarde later mag veranderen.</td>
 </tr>
 <tr>
 <td><strong>string</strong></td>
@@ -75,22 +75,22 @@
 <tr>
 <td><strong>number</strong></td>
 <td>getal</td>
-<td>Een getal waarmee je kunt rekenen, zoals <code>42</code>.</td>
+<td>Een getal waarmee je kunt rekenen, zoals <code>42</code>. Een number staat niet tussen aanhalingstekens.</td>
 </tr>
 <tr>
 <td><strong>camelCase</strong></td>
 <td>kameelschrift</td>
-<td>Woorden aan elkaar schrijven, waarbij elk nieuw woord begint met een hoofdletter: <code>raadKnop</code>.</td>
+<td>Een manier om namen te schrijven. Je schrijft de woorden aan elkaar en begint elk nieuw woord met een hoofdletter, zoals <code>raadKnop</code>.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Namen voor je waarden</h2>
-<p class="sub">Een variabele is een naam voor een waarde die je later weer gebruikt.</p>
+<h2>Variabelen: namen voor je waarden</h2>
+<p class="sub">Een variabele is een naam voor een waarde. Met die naam gebruik je de waarde later in je code.</p>
 <ol>
-<li><strong>Een naam en een waarde.</strong> Je geeft een waarde één keer een naam. Daarna gebruik je overal die naam. Het <code>=</code>-teken betekent: krijgt de waarde.</li>
-<li><strong><code>const</code>: de waarde blijft hetzelfde.</strong> Gebruik <code>const</code> als de waarde niet meer verandert, zoals je naam. Probeer je het toch te veranderen, dan krijg je een rode error.</li>
-<li><strong><code>let</code>: de waarde mag veranderen.</strong> Gebruik <code>let</code> als de waarde later anders wordt, zoals een score of een aantal pogingen. Bij het veranderen schrijf je <code>let</code> niet nog een keer.</li>
+<li><strong>Met het teken <code>=</code> geef je een variabele een waarde.</strong> Bij <code>const naam = "Sam";</code> krijgt de variabele <code>naam</code> de waarde <code>"Sam"</code>.</li>
+<li><strong>Gebruik <code>const</code> als de waarde hetzelfde blijft.</strong> Dat is bijvoorbeeld zo bij je naam. Probeer je de waarde later toch te veranderen, dan krijg je een error.</li>
+<li><strong>Gebruik <code>let</code> als de waarde later verandert.</strong> Dat is bijvoorbeeld zo bij een score of een aantal pogingen. Je schrijft <code>let</code> alleen als je de variabele maakt. Verander je daarna de waarde, dan schrijf je alleen de naam: <code>punten = 10;</code>.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">naam</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Sam"</span><span class="p">;</span>
@@ -101,7 +101,7 @@
 <span class="nx">punten</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">10</span><span class="p">;</span>
 <span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">punten</span><span class="p">);</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Eén regel in stukjes</div><iframe class="demo-frame" loading="lazy" title="Eén regel in stukjes" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">Boven: de onderdelen van een regel met <code>const</code>. Onder: wat de code hierboven in de Console zet.</div><iframe class="demo-frame" loading="lazy" title="Boven: de onderdelen van een regel met const. Onder: wat de code hierboven in de Console zet." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -120,7 +120,7 @@ small{color:#5b6075}
 .cl .st{display:flex;flex-direction:column;align-items:center;gap:6px}
 .cl code{font-family:Consolas,monospace;font-size:17px;background:#1B1F3B;color:#fff;padding:6px 8px;border-radius:6px;border-bottom:4px solid}
 .cl span{font-size:13px;font-weight:bold;text-align:center;max-width:130px}
-&lt;/style&gt;&lt;div class=&quot;cl&quot;&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#E44D26&quot;&gt;const&lt;/code&gt;&lt;span style=&quot;color:#E44D26&quot;&gt;soort&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#2965F1&quot;&gt;naam&lt;/code&gt;&lt;span style=&quot;color:#2965F1&quot;&gt;de naam&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#5b6075&quot;&gt;=&lt;/code&gt;&lt;span style=&quot;color:#5b6075&quot;&gt;krijgt&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#1E8E4E&quot;&gt;&quot;Sam&quot;&lt;/code&gt;&lt;span style=&quot;color:#1E8E4E&quot;&gt;de waarde&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#5b6075&quot;&gt;;&lt;/code&gt;&lt;span style=&quot;color:#5b6075&quot;&gt;einde&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;height:12px&quot;&gt;&lt;/div&gt;&lt;style&gt;
+&lt;/style&gt;&lt;div class=&quot;cl&quot;&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#E44D26&quot;&gt;const&lt;/code&gt;&lt;span style=&quot;color:#E44D26&quot;&gt;soort variabele&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#2965F1&quot;&gt;naam&lt;/code&gt;&lt;span style=&quot;color:#2965F1&quot;&gt;de naam&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#5b6075&quot;&gt;=&lt;/code&gt;&lt;span style=&quot;color:#5b6075&quot;&gt;krijgt de waarde&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#1E8E4E&quot;&gt;&quot;Sam&quot;&lt;/code&gt;&lt;span style=&quot;color:#1E8E4E&quot;&gt;de waarde&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#5b6075&quot;&gt;;&lt;/code&gt;&lt;span style=&quot;color:#5b6075&quot;&gt;einde van de regel&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;height:12px&quot;&gt;&lt;/div&gt;&lt;style&gt;
 .dt{font-family:Consolas,monospace;font-size:13px;border:1px solid #c9ccd8;border-radius:6px;overflow:hidden;background:#fff}
 .dt .tabs{background:#f1f3f4;border-bottom:1px solid #c9ccd8;padding:5px 8px;font-family:Arial,sans-serif;font-size:12px;color:#5f6368}
 .dt .tabs b{color:#1a73e8;border-bottom:2px solid #1a73e8;padding-bottom:3px;margin:0 8px}
@@ -130,15 +130,15 @@ small{color:#5b6075}
 .dt .r.in{color:#1a73e8}
 &lt;/style&gt;&lt;div class=&quot;dt&quot;&gt;&lt;div class=&quot;tabs&quot;&gt;Elements &lt;b&gt;Console&lt;/b&gt; Sources&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;Sam&lt;/span&gt;&lt;u&gt;script.js:3&lt;/u&gt;&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;0&lt;/span&gt;&lt;u&gt;script.js:4&lt;/u&gt;&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;10&lt;/span&gt;&lt;u&gt;script.js:7&lt;/u&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">Namen in camelCase</p>
-<p>Een naam heeft geen spaties. Bestaat hij uit meer woorden, dan plak je ze aan elkaar en begint elk nieuw woord met een hoofdletter: <code>geheimGetal</code>, <code>raadKnop</code>. Dat heet camelCase, omdat de hoofdletters bulten zijn, net als bij een kameel.</p>
+<p class="admonition-title">Schrijf namen in camelCase</p>
+<p>In de naam van een variabele mag geen spatie staan. Bestaat een naam uit meer woorden, schrijf de woorden dan aan elkaar en begin elk nieuw woord met een hoofdletter. Voorbeelden zijn <code>geheimGetal</code> en <code>raadKnop</code>. Deze schrijfwijze heet camelCase, omdat de hoofdletters lijken op de bulten van een kameel (camel).</p>
 </div>
 <h2>String en number</h2>
-<p class="sub">JavaScript maakt verschil tussen tekst (een string) en een getal (een number).</p>
+<p class="sub">JavaScript maakt verschil tussen tekst en getallen. Tekst heet een string en een getal heet een number.</p>
 <ol>
-<li><strong>Een string is tekst.</strong> Een string zet je tussen aanhalingstekens: "Sam".</li>
-<li><strong>Een number is een getal.</strong> Een number zet je niet tussen aanhalingstekens. Met een number kun je rekenen: + optellen, - aftrekken, * keer en / delen.</li>
-<li><strong>Plakken met +.</strong> Zet je + tussen strings, dan plakt JavaScript de stukken aan elkaar. Zo maak je een zin: "Hoi " + naam.</li>
+<li><strong>Een string is tekst.</strong> Een string staat altijd tussen aanhalingstekens, bijvoorbeeld <code>"Sam"</code>.</li>
+<li><strong>Een number is een getal.</strong> Een number staat niet tussen aanhalingstekens, bijvoorbeeld <code>17</code>. Met numbers kun je rekenen: <code>+</code> is optellen, <code>-</code> is aftrekken, <code>*</code> is vermenigvuldigen en <code>/</code> is delen.</li>
+<li><strong>Met <code>+</code> zet je strings achter elkaar.</strong> De code <code>"Hoi " + naam</code> wordt één string: <code>"Hoi Sam"</code>. Let op de spatie achter Hoi. Zonder die spatie staat er HoiSam.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">naam</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Sam"</span><span class="p">;</span>
@@ -148,7 +148,7 @@ small{color:#5b6075}
 <span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Hoi "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nx">naam</span><span class="p">);</span>
 <span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"5"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">5</span><span class="p">);</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Wat er in de Console komt</div><iframe class="demo-frame" loading="lazy" title="Wat er in de Console komt" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">Dit staat er in de Console</div><iframe class="demo-frame" loading="lazy" title="Dit staat er in de Console" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 .dt{font-family:Consolas,monospace;font-size:13px;border:1px solid #c9ccd8;border-radius:6px;overflow:hidden;background:#fff}
 .dt .tabs{background:#f1f3f4;border-bottom:1px solid #c9ccd8;padding:5px 8px;font-family:Arial,sans-serif;font-size:12px;color:#5f6368}
 .dt .tabs b{color:#1a73e8;border-bottom:2px solid #1a73e8;padding-bottom:3px;margin:0 8px}
@@ -159,7 +159,7 @@ small{color:#5b6075}
 &lt;/style&gt;&lt;div class=&quot;dt&quot;&gt;&lt;div class=&quot;tabs&quot;&gt;Elements &lt;b&gt;Console&lt;/b&gt; Sources&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;18&lt;/span&gt;&lt;u&gt;script.js:4&lt;/u&gt;&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;Hoi Sam&lt;/span&gt;&lt;u&gt;script.js:5&lt;/u&gt;&lt;/div&gt;&lt;div class=&quot;r&quot;&gt;&lt;span&gt;55&lt;/span&gt;&lt;u&gt;script.js:6&lt;/u&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title"><code>"5" + 5</code> is geen <code>10</code></p>
-<p>Is één van de twee een string, dan wordt het samen een string. "5" + 5 wordt dan "55". Dit kom je in blok 6 weer tegen bij een input.</p>
+<p>De eerste <code>"5"</code> staat tussen aanhalingstekens en is dus een string. Is een van de twee waarden een string, dan rekent JavaScript niet. JavaScript zet de waarden achter elkaar en de uitkomst is <code>"55"</code>. In blok 6 is dit belangrijk als je een getal uit een input leest.</p>
 </div>
 <details class="check">
 <summary><span>Check: variabelen</span></summary>
@@ -179,20 +179,20 @@ small{color:#5b6075}
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>let pogingen = 0;</code>.</strong> De waarde verandert later, dus gebruik je <code>let</code>. Met <code>const</code> krijg je een rode error zodra je de waarde verandert. <code>change</code> bestaat niet, en <code>==</code> vergelijkt alleen, het geeft geen waarde.</p>
-<p><strong>2. B – 34.</strong> "3" staat tussen aanhalingstekens, dus het is een string. String + number wordt samen een string: 34. Er komt geen 7, want er wordt niet gerekend. Een error is het ook niet: JavaScript plakt gewoon.</p>
+<p><strong>1. B – <code>let pogingen = 0;</code>.</strong> De waarde verandert later, dus je gebruikt <code>let</code>. Bij <code>const</code> krijg je een error als je de waarde verandert. <code>change</code> bestaat niet in JavaScript. Met <code>==</code> vergelijk je twee waarden. Je geeft er geen waarde mee.</p>
+<p><strong>2. B – <code>34</code>.</strong> <code>"3"</code> staat tussen aanhalingstekens en is dus een string. JavaScript rekent dan niet, maar zet de twee waarden achter elkaar. Je krijgt geen error.</p>
 </details>
 </details>
 <div class="admonition opdracht">
 <p class="admonition-title">2. Maak je eerste variabelen</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-2</code></p>
 <ol>
-<li>Kopieer alle bestanden en mappen uit opdracht-1 naar opdracht-2.</li>
-<li>Maak in <code>script.js</code> een variabele met je eigen naam. Kies zelf of je <code>const</code> of <code>let</code> gebruikt.</li>
-<li>Maak een <code>const</code> <code>geheim</code> met het getal <code>42</code>. Maak ook een variabele <code>pogingen</code> die begint bij <code>0</code>. Die moet later kunnen veranderen.</li>
-<li>Schrijf met <code>console.log</code> een zin in de Console, zoals Hoi Sam. Plak daarvoor tekst en je naam aan elkaar.</li>
-<li>Maak <code>pogingen</code> daarna <code>1</code> en schrijf <code>pogingen</code> opnieuw in de Console.</li>
-<li>Probeer ook <code>geheim</code> te veranderen naar <code>50</code>. Lees de rode error in de Console. Haal die regel daarna weer weg.</li>
+<li>Kopieer alle bestanden en mappen uit <code>opdracht-1</code> naar <code>opdracht-2</code>.</li>
+<li>Maak in <code>script.js</code> een variabele met je eigen naam als waarde. Bedenk of je daarvoor <code>const</code> of <code>let</code> nodig hebt.</li>
+<li>Maak met <code>const</code> een variabele <code>geheim</code> met de waarde <code>42</code>. Maak ook een variabele <code>pogingen</code> met de waarde <code>0</code>. De waarde van <code>pogingen</code> moet later kunnen veranderen.</li>
+<li>Zet met <code>console.log</code> een zin in de Console waarin je naam staat, bijvoorbeeld Hoi Sam. Gebruik daarvoor een string, het teken <code>+</code> en je variabele. Zet daarna ook <code>pogingen</code> in de Console.</li>
+<li>Geef <code>pogingen</code> daaronder de waarde <code>1</code> en zet <code>pogingen</code> opnieuw in de Console.</li>
+<li>Geef onderaan in <code>script.js</code> ook <code>geheim</code> een andere waarde: <code>geheim = 50;</code>. Lees de error in de Console. Haal deze regel daarna weer weg.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -204,10 +204,10 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>In de Console staan je zin met je naam, en daarna de getallen 0 en 1. Je hebt de rode error gezien en weer opgelost.</p>
+<p>In de Console staan je zin met je naam en daarna de getallen 0 en 1. Je hebt de error over <code>geheim</code> gezien. Je hebt de regel met de fout weggehaald, dus nu staan er geen errors meer.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Kennismaken</a><a class="volgende" href="blok-3.html">Blok 3 · Vind en verander →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Kennismaken met JavaScript</a><a class="volgende" href="blok-3.html">Blok 3 · Een element zoeken en veranderen →</a></div>
   </article>
 </div>
 <script>

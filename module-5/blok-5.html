@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Classes aan en uit · Module 5 · Webdevelopment</title>
+<title>Classes toevoegen en weghalen · Module 5 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -23,12 +23,12 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-1.html"><small>1</small>Kennismaken met JavaScript</a>
 <a href="blok-2.html"><small>2</small>Variabelen</a>
-<a href="blok-3.html"><small>3</small>Vind en verander</a>
+<a href="blok-3.html"><small>3</small>Een element zoeken en veranderen</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
-<a href="blok-5.html" class="actief"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-5.html" class="actief"><small>5</small>Classes toevoegen en weghalen</a>
+<a href="blok-6.html"><small>6</small>Lezen wat de bezoeker typt</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
 <a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 5</div>
-    <h2 class="paginatitel">Classes aan en uit</h2>
+    <h2 class="paginatitel">Classes toevoegen en weghalen</h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -55,36 +55,36 @@
 <tr>
 <td><strong>classList</strong></td>
 <td>lijst met classes</td>
-<td>Hiermee zet je met JavaScript een class aan of uit.</td>
+<td>De lijst met classes van een element. Met <code>classList</code> voeg je in JavaScript een class toe of haal je een class weg.</td>
 </tr>
 <tr>
 <td><strong>toggle</strong></td>
 <td>wisselen, aan en uit</td>
-<td>Zet een class aan als hij uit staat, en uit als hij aan staat.</td>
+<td>Voegt een class toe als het element die class niet heeft. Heeft het element de class al, dan haalt <code>toggle</code> de class weg.</td>
 </tr>
 <tr>
 <td><strong>hidden</strong></td>
 <td>verborgen</td>
-<td>De naam van de class waarmee je een element verbergt.</td>
+<td>De naam van de class waarmee je in deze module een element verbergt.</td>
 </tr>
 <tr>
 <td><strong>dark mode</strong></td>
 <td>donkere modus</td>
-<td>Een donkere versie van je pagina.</td>
+<td>Een versie van je pagina met donkere kleuren en lichte tekst.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Een class toevoegen en weghalen</h2>
-<p class="sub">Met <code>classList</code> verander je de styling van een element.</p>
+<p class="sub">Met <code>classList</code> geef je een element in JavaScript een class of haal je een class weg. Zo verander je de styling van het element.</p>
 <ol>
-<li><strong>Maak de class in CSS.</strong> In <code>style.css</code> maak je een class met de styling die je wilt, bijvoorbeeld <code>.correct</code> met een groene kleur.</li>
-<li><strong><code>classList.add</code> zet hem aan.</strong> <code>melding.classList.add("correct")</code> geeft het element de class <code>correct</code>. Dan krijgt het meteen de styling uit je CSS.</li>
-<li><strong><code>classList.remove</code> haalt hem weg.</strong> <code>melding.classList.remove("correct")</code> haalt de class weer weg. De styling verdwijnt dan ook.</li>
+<li><strong>Maak eerst een rule in <code>style.css</code>.</strong> Maak bijvoorbeeld een rule voor <code>.correct</code> met een groene tekstkleur.</li>
+<li><strong>Voeg de class toe met <code>classList.add</code>.</strong> Met <code>melding.classList.add("correct")</code> krijgt het element de class <code>correct</code>. Het element krijgt dan ook de styling van <code>.correct</code>.</li>
+<li><strong>Haal de class weg met <code>classList.remove</code>.</strong> Met <code>melding.classList.remove("correct")</code> heeft het element de class <code>correct</code> niet meer. De styling van <code>.correct</code> verdwijnt dan ook.</li>
 </ol>
 <div class="naast">
 <div>
-<p><strong>Goed geraden</strong></p>
+<p><strong>De speler raadt het goede getal</strong></p>
 <p class="bestandsnaam">style.css</p>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">correct</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="mh">#1e8e4e</span><span class="p">;</span>
@@ -98,7 +98,7 @@
 &lt;div class=&quot;card&quot;&gt;&lt;p class=&quot;correct&quot;&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div>
-<p><strong>Te hoog gegokt</strong></p>
+<p><strong>De speler raadt een te hoog getal</strong></p>
 <p class="bestandsnaam">style.css</p>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">wrong</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="mh">#e44d26</span><span class="p">;</span>
@@ -113,15 +113,15 @@
 </div>
 </div>
 <div class="admonition let-op">
-<p class="admonition-title">Geen punt in <code>classList</code></p>
-<p>In CSS schrijf je <code>.correct</code> met een punt. In <code>classList</code> schrijf je <code>"correct"</code> zonder punt. JavaScript weet al dat het om een class gaat.</p>
+<p class="admonition-title">Schrijf bij <code>classList</code> geen punt</p>
+<p>In CSS schrijf je <code>.correct</code> met een punt. Bij <code>classList</code> schrijf je <code>"correct"</code> zonder punt, want <code>classList</code> werkt alleen met classes.</p>
 </div>
-<h2>Aan en uit met <code>toggle</code></h2>
-<p class="sub">Eén knop die iets aanzet, en bij de volgende klik weer uit.</p>
+<h2>Een class wisselen met <code>toggle</code></h2>
+<p class="sub">Met <code>toggle</code> maak je een knop die iets laat zien en bij de volgende klik weer verbergt.</p>
 <ol>
-<li><strong><code>toggle</code> wisselt.</strong> <code>classList.toggle("hidden")</code> zet de class aan als hij er niet is, en haalt hem weg als hij er wel is. Elke klik wisselt hij.</li>
-<li><strong>Uitklappen.</strong> Met <code>.hidden { display: none; }</code> verdwijnt een element. Toggle je die class, dan klapt de tekst open en weer dicht.</li>
-<li><strong>Dark mode.</strong> Toggle je een class <code>dark</code> op de <code>&lt;body&gt;</code>, dan kan je hele pagina donker worden. In CSS schrijf je dan <code>body.dark { ... }</code>.</li>
+<li><strong><code>toggle</code> voegt een class toe of haalt hem weg.</strong> Heeft het element de class <code>hidden</code> niet, dan voegt <code>classList.toggle("hidden")</code> de class toe. Heeft het element de class al, dan haalt <code>toggle</code> de class weg.</li>
+<li><strong>Met de class <code>hidden</code> verberg je een element.</strong> In <code>style.css</code> staat daarvoor <code>.hidden { display: none; }</code>. Een element met <code>display: none</code> zie je niet op de pagina.</li>
+<li><strong>Je kunt <code>toggle</code> ook voor dark mode gebruiken.</strong> Dan voeg je met <code>toggle</code> een class <code>dark</code> toe aan de <code>&lt;body&gt;</code>. In <code>style.css</code> schrijf je bij <code>body.dark { ... }</code> de donkere kleuren.</li>
 </ol>
 <p class="bestandsnaam">style.css</p>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">hidden</span><span class="w"> </span><span class="p">{</span>
@@ -136,7 +136,7 @@
 <span class="w">  </span><span class="nx">regels</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">toggle</span><span class="p">(</span><span class="s2">"hidden"</span><span class="p">);</span>
 <span class="p">});</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Klik op Spelregels: de tekst klapt open en weer dicht</div><iframe class="demo-frame" loading="lazy" title="Klik op Spelregels: de tekst klapt open en weer dicht" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">Klik op Spelregels om de tekst te laten zien. Klik nog een keer om de tekst te verbergen.</div><iframe class="demo-frame" loading="lazy" title="Klik op Spelregels om de tekst te laten zien. Klik nog een keer om de tekst te verbergen." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -151,44 +151,44 @@ small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
 &lt;/style&gt;&lt;div class=&quot;card&quot; style=&quot;min-height:105px;box-sizing:border-box&quot;&gt;&lt;button id=&quot;regels-knop&quot; class=&quot;donkerknop&quot;&gt;Spelregels&lt;/button&gt;
-&lt;p id=&quot;regels&quot; class=&quot;hidden&quot;&gt;De computer kiest een getal van 1 tot 100. Jij raadt. Je hoort of het hoger of lager is.&lt;/p&gt;&lt;/div&gt;
+&lt;p id=&quot;regels&quot; class=&quot;hidden&quot;&gt;De computer kiest een getal van 1 tot en met 100. Jij raadt welk getal het is. Na elke gok lees je of het getal hoger of lager is.&lt;/p&gt;&lt;/div&gt;
 &lt;script&gt;document.querySelector(&quot;#regels-knop&quot;).addEventListener(&quot;click&quot;, function () { document.querySelector(&quot;#regels&quot;).classList.toggle(&quot;hidden&quot;); });&lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">Kijk in Elements</p>
-<p>Klik op je knop en kijk in Elements naar het element. Je ziet de class erbij komen en weer verdwijnen. Zo weet je zeker dat je JavaScript werkt, ook als je CSS nog niet klopt.</p>
+<p class="admonition-title">Controleer de class in de DevTools</p>
+<p>Open in de DevTools het tabblad Elements en zoek het element. Klik daarna op je knop. In de HTML zie je dat de class wordt toegevoegd of weggehaald. Verandert de class wel, maar ziet de pagina er hetzelfde uit? Dan zit de fout in je CSS.</p>
 </div>
 <details class="check">
-<summary><span>Check: classes aan en uit</span></summary>
+<summary><span>Check: classes toevoegen en weghalen</span></summary>
 <p><strong>1. In de variabele <code>melding</code> staat een <code>&lt;p&gt;</code> van je pagina. Welke regel geeft dat element de class <code>correct</code>?</strong></p>
 <ul>
 <li>A. <code>melding.classList.add(".correct");</code></li>
 <li>B. <code>melding.classList.add("correct");</code></li>
-<li>C. <code>melding.class = goed;</code></li>
+<li>C. <code>melding.class = correct;</code></li>
 <li>D. <code>melding.classList.remove("correct");</code></li>
 </ul>
 <p><strong>2. In je CSS staat <code>.hidden { display: none; }</code>. Op je pagina staat een <code>&lt;p&gt;</code> met de class <code>hidden</code>, dus je ziet die tekst niet. Die <code>&lt;p&gt;</code> staat in de variabele <code>regels</code>. Je voert <code>regels.classList.toggle("hidden");</code> uit. Wat gebeurt er?</strong></p>
 <ul>
-<li>A. De class gaat weg en je ziet de tekst</li>
-<li>B. De class komt er nog een keer bij</li>
-<li>C. De <code>&lt;p&gt;</code> wordt uit de pagina gehaald</li>
-<li>D. Je krijgt een rode error</li>
+<li>A. De class <code>hidden</code> wordt weggehaald en je ziet de tekst.</li>
+<li>B. De class <code>hidden</code> wordt nog een keer toegevoegd.</li>
+<li>C. De <code>&lt;p&gt;</code> wordt uit de pagina verwijderd.</li>
+<li>D. Je krijgt een error in de Console.</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>melding.classList.add("correct");</code>.</strong> In <code>classList</code> schrijf je de naam zonder punt, tussen aanhalingstekens. Met <code>".correct"</code> zoekt JavaScript naar een class die <code>.correct</code> heet, met de punt erbij. <code>melding.class</code> bestaat niet, en <code>remove</code> haalt de class juist weg.</p>
-<p><strong>2. A – De class gaat weg en je ziet de tekst.</strong> <code>toggle</code> wisselt: de class was er, dus hij gaat weg. Dan geldt <code>display: none</code> niet meer en zie je de tekst. Bij de volgende klik komt de class terug. Het element zelf blijft gewoon in de pagina.</p>
+<p><strong>1. B – <code>melding.classList.add("correct");</code>.</strong> Bij <code>classList</code> schrijf je de naam van de class tussen aanhalingstekens en zonder punt. Bij A staat er een punt voor de naam. Met <code>melding.class</code> geef je een element geen class. Met <code>remove</code> haal je een class weg.</p>
+<p><strong>2. A – de class <code>hidden</code> wordt weggehaald en je ziet de tekst.</strong> De <code>&lt;p&gt;</code> had de class <code>hidden</code> al, dus <code>toggle</code> haalt de class weg. De declaration <code>display: none</code> geldt dan niet meer. Voer je de regel nog een keer uit, dan wordt de class weer toegevoegd.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">5. Klap je spelregels open en dicht</p>
+<p class="admonition-title">5. Maak een knop die je spelregels laat zien</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-5</code></p>
 <ol>
-<li>Kopieer alle bestanden en mappen uit opdracht-4 naar opdracht-5.</li>
-<li>Maak in <code>style.css</code> de classes <code>.correct</code> (groene tekst), <code>.wrong</code> (een andere kleur) en <code>.hidden</code> (<code>display: none</code>).</li>
-<li>Zet in je card een knop Spelregels met een eigen <code>id</code>. Zet daaronder een <code>&lt;p&gt;</code> met een eigen <code>id</code>, de class <code>hidden</code> en de spelregels in je eigen woorden.</li>
-<li>Zoek de knop en de <code>&lt;p&gt;</code> op in <code>script.js</code>. Laat de knop bij een klik de class <code>hidden</code> toggelen.</li>
-<li>Geef in de <code>function</code> van je knop Raad! de melding ook de class <code>correct</code>. Klopt de kleur?</li>
-<li>Klik op je knoppen en kijk in Elements hoe de classes erbij komen en weggaan.</li>
+<li>Kopieer alle bestanden en mappen uit <code>opdracht-4</code> naar <code>opdracht-5</code>.</li>
+<li>Maak in <code>style.css</code> drie rules: <code>.correct</code> met een groene tekstkleur, <code>.wrong</code> met een andere tekstkleur en <code>.hidden</code> met <code>display: none</code>.</li>
+<li>Zet in je card een knop met de tekst Spelregels en geef deze knop een eigen <code>id</code>. Zet onder de knop een <code>&lt;p&gt;</code> met een eigen <code>id</code> en de class <code>hidden</code>. Schrijf in deze <code>&lt;p&gt;</code> de spelregels in je eigen woorden.</li>
+<li>Zoek de nieuwe knop en de nieuwe <code>&lt;p&gt;</code> in <code>script.js</code>. Geef de knop een event listener. Gebruik in de <code>function</code> <code>toggle</code> om de class <code>hidden</code> van de <code>&lt;p&gt;</code> te wisselen.</li>
+<li>Voeg in de <code>function</code> van je knop Raad! met <code>classList.add</code> de class <code>correct</code> toe aan je melding. Controleer of de melding na een klik groen is.</li>
+<li>Open in de DevTools het tabblad Elements en klik op je knoppen. Bekijk hoe de classes in de HTML veranderen.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -201,10 +201,10 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Met de knop Spelregels klap je de tekst open en weer dicht. Na een klik op Raad! is je melding groen.</p>
+<p>Klik je op Spelregels, dan zie je de tekst met de spelregels. Klik je nog een keer, dan is de tekst weer verborgen. Na een klik op Raad! is je melding groen.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Een knop die werkt</a><a class="volgende" href="blok-6.html">Blok 6 · Input lezen →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Een knop die werkt</a><a class="volgende" href="blok-6.html">Blok 6 · Lezen wat de bezoeker typt →</a></div>
   </article>
 </div>
 <script>

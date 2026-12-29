@@ -23,12 +23,12 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-1.html"><small>1</small>Kennismaken met JavaScript</a>
 <a href="blok-2.html"><small>2</small>Variabelen</a>
-<a href="blok-3.html"><small>3</small>Vind en verander</a>
+<a href="blok-3.html"><small>3</small>Een element zoeken en veranderen</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
-<a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-5.html"><small>5</small>Classes toevoegen en weghalen</a>
+<a href="blok-6.html"><small>6</small>Lezen wat de bezoeker typt</a>
 <a href="blok-7.html" class="actief"><small>7</small>Hoger of lager</a>
 <a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
@@ -55,32 +55,32 @@
 <tr>
 <td><strong>if / else</strong></td>
 <td>als / anders</td>
-<td>Hiermee kiest je code wat er gebeurt.</td>
+<td>Hiermee voert de browser code alleen uit als een voorwaarde waar is. Is de voorwaarde niet waar, dan voert de browser de code bij <code>else</code> uit.</td>
 </tr>
 <tr>
 <td><strong>condition</strong></td>
 <td>voorwaarde</td>
-<td>Wat tussen de haakjes van <code>if</code> staat. Het is waar of niet waar.</td>
+<td>De voorwaarde die tussen de haakjes van <code>if</code> staat. Een condition is waar of niet waar.</td>
 </tr>
 <tr>
 <td><strong>true / false</strong></td>
 <td>waar / niet waar</td>
-<td>De uitkomst van een condition.</td>
+<td>De twee mogelijke uitkomsten van een condition.</td>
 </tr>
 <tr>
 <td><strong>validation</strong></td>
 <td>controle van de invoer</td>
-<td>Controleren of de bezoeker iets goeds heeft ingevuld.</td>
+<td>Controleren of de bezoeker een input goed heeft ingevuld.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Kiezen met <code>if</code> en <code>else</code></h2>
-<p class="sub">Je code kiest zelf welke melding er komt.</p>
+<p class="sub">Met <code>if</code> en <code>else</code> bepaal je welke code de browser uitvoert. In je spel kies je hiermee welke melding de speler ziet.</p>
 <ol>
-<li><strong><code>if</code>: als het klopt.</strong> <code>if (gok &gt; geheim) { ... }</code> betekent: als de gok groter is dan het geheim, doe dan wat tussen de <code>{ }</code> staat. Wat tussen de haakjes <code>( )</code> staat, heet de condition.</li>
-<li><strong><code>else if</code>: anders, als.</strong> Klopt de eerste niet, dan kijkt JavaScript naar de volgende: <code>else if (gok &lt; geheim) { ... }</code>.</li>
-<li><strong><code>else</code>: in alle andere gevallen.</strong> Klopt geen van de conditions, dan doet JavaScript wat bij <code>else</code> staat. Hier betekent dat: de gok is goed.</li>
+<li><strong><code>if</code> betekent "als".</strong> Tussen de haakjes <code>( )</code> staat een voorwaarde. Die voorwaarde heet een condition. Bij <code>if (gok &gt; geheim) { ... }</code> voert de browser de code tussen de accolades alleen uit als <code>gok</code> groter is dan <code>geheim</code>.</li>
+<li><strong><code>else if</code> betekent "anders, als".</strong> Is de eerste condition niet waar, dan controleert de browser de volgende condition: <code>else if (gok &lt; geheim) { ... }</code>.</li>
+<li><strong><code>else</code> betekent "anders".</strong> Is geen van de conditions waar, dan voert de browser de code bij <code>else</code> uit. In je spel is <code>gok</code> dan gelijk aan <code>geheim</code>. De speler heeft het getal dus geraden.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">geheim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">42</span><span class="p">;</span>
@@ -93,7 +93,7 @@
 <span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Goed geraden!"</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Drie keer raden als het geheime getal 42 is</div><iframe class="demo-frame" loading="lazy" title="Drie keer raden als het geheime getal 42 is" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">Drie gokken en de meldingen als het geheime getal 42 is</div><iframe class="demo-frame" loading="lazy" title="Drie gokken en de meldingen als het geheime getal 42 is" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -111,17 +111,39 @@ small{color:#5b6075}
 &lt;div class=&quot;w&quot;&gt;&lt;b&gt;Gok&lt;/b&gt;&lt;b&gt;Condition&lt;/b&gt;&lt;b&gt;Melding&lt;/b&gt;
 &lt;div&gt;50&lt;/div&gt;&lt;div class=&quot;k&quot;&gt;50 &amp;gt; 42 is waar&lt;/div&gt;&lt;div class=&quot;wrong&quot;&gt;&lt;b&gt;Lager!&lt;/b&gt;&lt;/div&gt;
 &lt;div&gt;30&lt;/div&gt;&lt;div class=&quot;k&quot;&gt;30 &amp;lt; 42 is waar&lt;/div&gt;&lt;div class=&quot;wrong&quot;&gt;&lt;b&gt;Hoger!&lt;/b&gt;&lt;/div&gt;
-&lt;div&gt;42&lt;/div&gt;&lt;div class=&quot;k&quot;&gt;geen van beide&lt;/div&gt;&lt;div class=&quot;correct&quot;&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+&lt;div&gt;42&lt;/div&gt;&lt;div class=&quot;k&quot;&gt;beide zijn niet waar&lt;/div&gt;&lt;div class=&quot;correct&quot;&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">Vergelijken</p>
-<p><code>&gt;</code> betekent groter dan, <code>&lt;</code> betekent kleiner dan en <code>===</code> betekent is gelijk aan. Een condition is waar (<code>true</code>) of niet waar (<code>false</code>). Eén <code>=</code> vergelijkt niet: dat geeft een waarde.</p>
+<p class="admonition-title">Waarden vergelijken</p>
+<table>
+<thead>
+<tr>
+<th>Teken</th>
+<th>Betekenis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&gt;</code></td>
+<td>is groter dan</td>
+</tr>
+<tr>
+<td><code>&lt;</code></td>
+<td>is kleiner dan</td>
+</tr>
+<tr>
+<td><code>===</code></td>
+<td>is gelijk aan</td>
+</tr>
+</tbody>
+</table>
+<p>Een condition is waar (<code>true</code>) of niet waar (<code>false</code>). Met één <code>=</code> vergelijk je niet. Daarmee geef je een variabele een waarde.</p>
 </div>
-<h2>Een lege input en een kleur</h2>
-<p class="sub">Klik je zonder iets in te vullen, dan zegt je spel dat ook. Controleren of de input klopt, heet validation.</p>
+<h2>Een lege input en de kleur van de melding</h2>
+<p class="sub">Klikt de speler op Raad! zonder een getal in te vullen, dan moet er een andere melding komen. Controleren of een input goed is ingevuld, heet validation.</p>
 <ol>
-<li><strong>Eerst kijken of de input leeg is.</strong> <code>invoer.value === ""</code> is waar als er niets is ingevuld. Zet deze validation bovenaan, vóór hoger en lager.</li>
-<li><strong>Haal eerst de oude kleur weg.</strong> Haal met <code>classList.remove</code> de classes <code>correct</code> en <code>wrong</code> weg. Zo begint elke klik zonder kleur.</li>
-<li><strong>Geef daarna de goede kleur.</strong> Zet in elk stuk van je <code>if</code> de class die erbij past: <code>wrong</code> bij hoger en lager, <code>correct</code> bij goed geraden.</li>
+<li><strong>Controleer eerst of de input leeg is.</strong> De condition <code>invoer.value === ""</code> is waar als de speler niets heeft ingevuld. Zet deze condition als eerste, dus vóór de conditions voor hoger en lager.</li>
+<li><strong>Haal aan het begin van de <code>function</code> de oude kleur weg.</strong> Dat doe je door met <code>classList.remove</code> de classes <code>correct</code> en <code>wrong</code> weg te halen. Anders houdt de melding de kleur van de vorige gok.</li>
+<li><strong>Voeg daarna de goede class toe.</strong> Bij Lager! en Hoger! voeg je de class <code>wrong</code> toe. Bij Goed geraden! voeg je de class <code>correct</code> toe.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="nx">melding</span><span class="p">.</span><span class="nx">classList</span><span class="p">.</span><span class="nx">remove</span><span class="p">(</span><span class="s2">"correct"</span><span class="p">);</span>
@@ -157,23 +179,27 @@ small{color:#5b6075}
 &lt;div class=&quot;card&quot;&gt;&lt;p class=&quot;label&quot;&gt;Gok 30&lt;/p&gt;&lt;p class=&quot;wrong&quot;&gt;&lt;b&gt;Hoger!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;
 &lt;div class=&quot;card&quot;&gt;&lt;p class=&quot;label&quot;&gt;Gok 42&lt;/p&gt;&lt;p class=&quot;correct&quot;&gt;&lt;b&gt;Goed geraden!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">Test alle wegen</p>
-<p>Test je spel vier keer: met een lege input, te hoog, te laag en precies goed. Zo weet je zeker dat elk stuk van je <code>if</code> werkt. Dit lijstje kun je straks ook gebruiken voor het testrapport van je eindopdracht in module 6.</p>
+<p class="admonition-title">Test alle vier de meldingen</p>
+<p>Test je spel met een lege input, met een te hoog getal, met een te laag getal en met het goede getal. Dan weet je dat elk deel van je <code>if</code> werkt. Deze vier tests kun je ook gebruiken voor het testrapport in module 6.</p>
 </div>
 <details class="check">
 <summary><span>Check: hoger of lager</span></summary>
-<p><strong>1. De variabele <code>geheim</code> is <code>42</code> en de variabele <code>gok</code> is <code>30</code>. Welke melding geeft deze code?</strong></p>
-<div class="code"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">gok</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="nx">geheim</span><span class="p">)</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Lager</span><span class="o">!</span>
-<span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">gok</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="nx">geheim</span><span class="p">)</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Hoger</span><span class="o">!</span>
-<span class="k">else</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Goed</span><span class="w"> </span><span class="nx">geraden</span><span class="o">!</span>
+<p><strong>1. De variabele <code>geheim</code> heeft de waarde <code>42</code> en de variabele <code>gok</code> heeft de waarde <code>30</code>. Welke tekst zet deze code in de Console?</strong></p>
+<div class="code"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">gok</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="nx">geheim</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Lager!"</span><span class="p">);</span>
+<span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">gok</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="nx">geheim</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Hoger!"</span><span class="p">);</span>
+<span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Goed geraden!"</span><span class="p">);</span>
+<span class="p">}</span>
 </code></pre></div>
 <ul>
 <li>A. Lager!</li>
 <li>B. Hoger!</li>
 <li>C. Goed geraden!</li>
-<li>D. Geen melding</li>
+<li>D. Er komt geen tekst in de Console.</li>
 </ul>
-<p><strong>2. Met welke regel kijk je of de variabele <code>gok</code> gelijk is aan de variabele <code>geheim</code>?</strong></p>
+<p><strong>2. Met welke regel controleer je of de variabele <code>gok</code> gelijk is aan de variabele <code>geheim</code>?</strong></p>
 <ul>
 <li>A. <code>if (gok = geheim)</code></li>
 <li>B. <code>if (gok === geheim)</code></li>
@@ -182,20 +208,20 @@ small{color:#5b6075}
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – Hoger!.</strong> <code>30 &gt; 42</code> is niet waar, dus Lager! komt er niet. Dan kijkt JavaScript naar <code>30 &lt; 42</code>: dat is waar, dus Hoger!. Bij <code>else</code> komt hij niet meer, want er klopte al een condition.</p>
-<p><strong>2. B – <code>if (gok === geheim)</code>.</strong> <code>===</code> vergelijkt. Eén <code>=</code> geeft <code>gok</code> de waarde van <code>geheim</code>, en dan klopt je spel niet meer. <code>is</code> bestaat niet in JavaScript, en <code>=&gt;</code> betekent iets heel anders.</p>
+<p><strong>1. B – Hoger!</strong> De condition <code>30 &gt; 42</code> is niet waar, dus de browser slaat de eerste code over. De condition <code>30 &lt; 42</code> is wel waar, dus in de Console komt Hoger! te staan. De code bij <code>else</code> voert de browser niet uit, want er was al een condition waar.</p>
+<p><strong>2. B – <code>if (gok === geheim)</code>.</strong> Met <code>===</code> controleer je of twee waarden gelijk zijn. Met één <code>=</code> geef je <code>gok</code> de waarde van <code>geheim</code>. <code>is</code> bestaat niet in JavaScript. Met <code>=&gt;</code> vergelijk je geen waarden.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">7. Zeg of het hoger of lager is</p>
+<p class="admonition-title">7. Laat zien of het getal hoger of lager is</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-7</code></p>
 <ol>
-<li>Kopieer alle bestanden en mappen uit <code>opdracht-6</code> naar <code>opdracht-7</code>. Haal je <code>console.log(gok + 1)</code> weg.</li>
-<li>Je hebt al een <code>geheim</code> van <code>42</code> uit opdracht 2. Vergelijk in de <code>function</code> je <code>gok</code> met het <code>geheim</code>.</li>
-<li>Zet de melding Lager!, Hoger! of Goed geraden! op de pagina, met <code>if</code>, <code>else if</code> en <code>else</code>.</li>
-<li>Zet bovenaan je <code>if</code> validation voor een lege input, met een eigen melding.</li>
-<li>Haal aan het begin van de <code>function</code> de classes <code>correct</code> en <code>wrong</code> weg. Geef daarna in elk stuk van je <code>if</code> de goede class.</li>
-<li>Test vier keer: leeg, 10, 90 en 42. Klopt elke melding en elke kleur?</li>
+<li>Kopieer alle bestanden en mappen uit <code>opdracht-6</code> naar <code>opdracht-7</code>. Haal in <code>script.js</code> de regel <code>console.log(gok + 1)</code> weg.</li>
+<li>Bovenaan in <code>script.js</code> staat nog de regel <code>const geheim = 42;</code> uit opdracht 2. Schrijf in de <code>function</code> van je knop Raad! een <code>if</code> die <code>gok</code> met <code>geheim</code> vergelijkt.</li>
+<li>Zet met <code>if</code>, <code>else if</code> en <code>else</code> de goede melding op de pagina: Lager!, Hoger! of Goed geraden!</li>
+<li>Controleer als eerste of de input leeg is. Is de input leeg, zet dan een eigen melding op de pagina, bijvoorbeeld Vul eerst een getal in.</li>
+<li>Haal aan het begin van de <code>function</code> de classes <code>correct</code> en <code>wrong</code> weg bij je melding. Voeg daarna bij elke melding over een getal de goede class toe: <code>wrong</code> bij Lager! en Hoger! en <code>correct</code> bij Goed geraden!</li>
+<li>Test je spel vier keer: met een lege input, met 10, met 90 en met 42. Controleer elke keer de melding en de kleur.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -208,10 +234,10 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Bij een lege input, bij 10, bij 90 en bij 42 krijg je steeds de goede melding. Goed geraden is groen, hoger en lager hebben een andere kleur.</p>
+<p>Bij 10 staat er Hoger!, bij 90 staat er Lager! en bij 42 staat er Goed geraden! Bij een lege input staat er je eigen melding. Goed geraden! is groen. Hoger! en Lager! hebben een andere kleur.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Input lezen</a><a class="volgende" href="blok-8.html">Blok 8 · Random, counter en reset →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Lezen wat de bezoeker typt</a><a class="volgende" href="blok-8.html">Blok 8 · Random, counter en reset →</a></div>
   </article>
 </div>
 <script>

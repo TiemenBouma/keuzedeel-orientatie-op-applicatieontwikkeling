@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
 <a href="blok-3.html"><small>3</small>De boilerplate</a>
-<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
@@ -56,38 +56,38 @@
 <tr>
 <td><strong>box model</strong></td>
 <td>doosmodel</td>
-<td>De lagen om de inhoud van elk element: <code>padding</code>, <code>border</code> en <code>margin</code>.</td>
+<td>De drie lagen om de inhoud van een element: <code>padding</code>, <code>border</code> en <code>margin</code>.</td>
 </tr>
 <tr>
 <td><strong>box</strong></td>
 <td>doos, vak</td>
-<td>Elk element op je pagina is een rechthoek. Zo'n rechthoek heet een box.</td>
+<td>De rechthoek die elk element op je pagina vormt.</td>
 </tr>
 <tr>
 <td><strong>padding</strong></td>
 <td>opvulling</td>
-<td>De ruimte binnen de rand, om de inhoud heen.</td>
+<td>De ruimte binnen de rand, tussen de inhoud en de rand.</td>
 </tr>
 <tr>
 <td><strong>border</strong></td>
 <td>rand</td>
-<td>De lijn om een element heen.</td>
+<td>De lijn om een element.</td>
 </tr>
 <tr>
 <td><strong>margin</strong></td>
 <td>marge</td>
-<td>De ruimte buiten de rand, tussen een element en de elementen ernaast.</td>
+<td>De ruimte buiten de rand, tussen een element en de elementen eromheen.</td>
 </tr>
 <tr>
 <td><strong>DevTools</strong> (developer tools)</td>
 <td>gereedschap voor ontwikkelaars</td>
-<td>Het venster in je browser waarin je ziet hoe een pagina gemaakt is. Je opent het met F12.</td>
+<td>Een onderdeel van je browser waarmee je een webpagina onderzoekt. Je ziet er de HTML en de CSS van de pagina en je kunt er fouten mee opsporen. Je opent de DevTools met F12.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Ruimte maken: het box model</h2>
-<p class="sub">Elk element is een box: een rechthoek. Om de inhoud heen zitten drie lagen: <code>padding</code>, <code>border</code> en <code>margin</code>.</p>
+<p class="sub">Elk element op je pagina is een rechthoek. Zo'n rechthoek heet een box. Om de inhoud van de box zitten drie lagen: <code>padding</code>, <code>border</code> en <code>margin</code>.</p>
 <table>
 <thead>
 <tr>
@@ -98,26 +98,26 @@
 <tbody>
 <tr>
 <td><code>padding</code></td>
-<td>Ruimte <strong>binnen</strong> de rand. Je knop wordt er groter van, want er komt meer ruimte om de tekst.</td>
+<td>De ruimte <strong>binnen</strong> de rand, tussen de inhoud en de rand. Met meer <code>padding</code> wordt het element groter.</td>
 </tr>
 <tr>
 <td><code>border</code></td>
-<td>De <strong>lijn</strong> om het element heen. Die zit tussen de <code>padding</code> en de <code>margin</code>. Verderop lees je hoe je hem maakt.</td>
+<td>De <strong>lijn</strong> om het element. De <code>border</code> zit tussen de <code>padding</code> en de <code>margin</code>. Verderop op deze pagina lees je hoe je een <code>border</code> maakt.</td>
 </tr>
 <tr>
 <td><code>margin</code></td>
-<td>Ruimte <strong>buiten</strong> de rand, tussen dit element en de buren.</td>
+<td>De ruimte <strong>buiten</strong> de rand, tussen dit element en de elementen eromheen.</td>
 </tr>
 </tbody>
 </table>
-<figure class="demo"><div class="demo-titel">Van binnen naar buiten: tekst (blauw), <code>padding</code> (groen), <code>border</code> (zwart), <code>margin</code> (oranje). Dezelfde kleuren zie je in je browser bij F12 &gt; Computed.</div><iframe class="demo-frame" loading="lazy" title="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je in je browser bij F12 &gt; Computed." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.m{background:#f9cc9d;padding:16px;display:inline-block}.b{border:4px solid #1B1F3B}.p{background:#c3d08b;padding:16px}.t{background:#8cb6c0;padding:6px 14px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Van binnen naar buiten: tekst (blauw), <code>padding</code> (groen), <code>border</code> (zwart), <code>margin</code> (oranje). Dezelfde kleuren zie je later in de DevTools.</div><iframe class="demo-frame" loading="lazy" title="Van binnen naar buiten: tekst (blauw), padding (groen), border (zwart), margin (oranje). Dezelfde kleuren zie je later in de DevTools." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.m{background:#f9cc9d;padding:16px;display:inline-block}.b{border:4px solid #1B1F3B}.p{background:#c3d08b;padding:16px}.t{background:#8cb6c0;padding:6px 14px}&lt;/style&gt;
 &lt;div class=&quot;m&quot;&gt;&lt;div class=&quot;b&quot;&gt;&lt;div class=&quot;p&quot;&gt;&lt;div class=&quot;t&quot;&gt;jouw tekst&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
 <p class="admonition-title">Ezelsbruggetje</p>
-<p>Padding is de vulling in je jas. Margin is de afstand tot degene die naast je staat.</p>
+<p>Vergelijk het box model met een winterjas. De <code>padding</code> is de vulling in je jas. De <code>margin</code> is de afstand tussen jou en de persoon naast je.</p>
 </div>
 <h2>Hoeveel values schrijf je op?</h2>
-<p class="sub">Bij <code>padding</code> en <code>margin</code> mag je één, twee of vier getallen geven.</p>
+<p class="sub">Bij <code>padding</code> en <code>margin</code> schrijf je één, twee of vier getallen op.</p>
 <table>
 <thead>
 <tr>
@@ -132,26 +132,26 @@
 </tr>
 <tr>
 <td><code>padding: 12px 24px;</code></td>
-<td>Twee getallen: het eerste is boven én onder, het tweede links én rechts.</td>
+<td>Twee getallen: het eerste getal is voor boven en onder, het tweede getal is voor links en rechts.</td>
 </tr>
 <tr>
 <td><code>padding: 10px 20px 30px 40px;</code></td>
-<td>Vier getallen: met de klok mee. Boven, rechts, onder, links.</td>
+<td>Vier getallen: de volgorde is boven, rechts, onder, links. Dat is met de klok mee.</td>
 </tr>
 </tbody>
 </table>
 <figure class="demo"><div class="demo-titel">Dezelfde knop met drie verschillende paddings</div><iframe class="demo-frame" loading="lazy" title="Dezelfde knop met drie verschillende paddings" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;a{display:inline-block;background:#2965F1;color:#fff;text-decoration:none;border-radius:8px;margin-right:10px}&lt;/style&gt;
 &lt;a style=&quot;padding:20px&quot;&gt;padding: 20px&lt;/a&gt;&lt;a style=&quot;padding:12px 24px&quot;&gt;padding: 12px 24px&lt;/a&gt;&lt;a style=&quot;padding:10px 20px 30px 40px&quot;&gt;10px 20px 30px 40px&lt;/a&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<p><code>margin</code> werkt precies hetzelfde: ook daar schrijf je één, twee of vier getallen.</p>
+<p>Bij <code>margin</code> gebruik je de getallen op dezelfde manier.</p>
 <h3>De rand en ronde hoeken</h3>
 <div class="code"><pre><span></span><code><span class="nt">border</span><span class="o">:</span><span class="w"> </span><span class="nt">2px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="nt">black</span><span class="o">;</span>
 <span class="nt">border-radius</span><span class="o">:</span><span class="w"> </span><span class="nt">8px</span><span class="o">;</span>
 </code></pre></div>
-<p>Achter <code>border:</code> schrijf je drie dingen, met een spatie ertussen. In <code>border: 2px solid black;</code> betekent dat:</p>
+<p>Achter <code>border:</code> schrijf je drie values met een spatie ertussen: de dikte, de soort en de kleur. Bij <code>border: 2px solid black;</code> betekenen ze:</p>
 <table>
 <thead>
 <tr>
-<th>Wat?</th>
+<th>Onderdeel</th>
 <th>In het voorbeeld</th>
 <th>Wat betekent het?</th>
 </tr>
@@ -160,7 +160,7 @@
 <tr>
 <td>Dikte</td>
 <td><code>2px</code></td>
-<td>Hoe dik de lijn is, in pixels. Hoe hoger het getal, hoe dikker.</td>
+<td>Hoe dik de lijn is, in pixels. Hoe hoger het getal, hoe dikker de lijn.</td>
 </tr>
 <tr>
 <td>Soort</td>
@@ -170,19 +170,19 @@
 <tr>
 <td>Kleur</td>
 <td><code>black</code></td>
-<td>De kleur van de lijn. Een naam zoals <code>black</code> of een kleurcode zoals <code>#2965F1</code>.</td>
+<td>De kleur van de lijn. Je gebruikt een naam, zoals <code>black</code>, of een hexcode, zoals <code>#2965F1</code>.</td>
 </tr>
 </tbody>
 </table>
 <figure class="demo"><div class="demo-titel">Drie soorten rand: <code>solid</code>, <code>dashed</code> en <code>dotted</code></div><iframe class="demo-frame" loading="lazy" title="Drie soorten rand: solid, dashed en dotted" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;div{display:inline-block;padding:10px 16px;margin-right:10px}&lt;/style&gt;
 &lt;div style=&quot;border:3px solid #1B1F3B&quot;&gt;3px solid&lt;/div&gt;&lt;div style=&quot;border:3px dashed #2965F1&quot;&gt;3px dashed&lt;/div&gt;&lt;div style=&quot;border:3px dotted #E4572E&quot;&gt;3px dotted&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<p>Met <code>border-radius</code> maak je de hoeken rond. Het getal zegt hoe rond: <code>8px</code> is een beetje rond, <code>30px</code> veel.</p>
+<p>Met <code>border-radius</code> maak je de hoeken van een element rond. Hoe hoger het getal, hoe ronder de hoeken. Bij <code>8px</code> zijn de hoeken een beetje rond en bij <code>30px</code> veel ronder.</p>
 <h2>Een link als knop: <code>display: inline-block</code></h2>
-<p class="sub">Maak je van een link een knop, dan moet je op één ding letten.</p>
+<p class="sub">Wil je dat een link eruitziet als een knop? Dan heb je ook de declaration <code>display: inline-block</code> nodig.</p>
 <ol>
-<li><strong>Een link staat in de regel.</strong> Een <code>&lt;a&gt;</code> staat in je pagina net als een woord in een zin. Hij is geen los vak.</li>
-<li><strong>Daardoor werkt niet alles.</strong> <code>margin</code> aan de boven- en onderkant doet dan niets. <code>padding</code> aan de boven- en onderkant schuift over de tekst erboven en eronder heen.</li>
-<li><strong><code>display: inline-block</code> lost het op.</strong> Je link blijft in de regel staan, maar gedraagt zich als een los vak. Nu werken <code>padding</code> en <code>margin</code> aan alle vier de kanten.</li>
+<li><strong>Een link staat op dezelfde regel als de tekst eromheen.</strong> De browser behandelt een <code>&lt;a&gt;</code> als een woord in een zin en niet als een apart vak.</li>
+<li><strong>Daardoor werken <code>margin</code> en <code>padding</code> niet aan alle kanten goed.</strong> De <code>margin</code> aan de boven- en onderkant heeft geen effect. De <code>padding</code> aan de boven- en onderkant valt over de tekst erboven en eronder heen.</li>
+<li><strong><code>display: inline-block</code> lost dit op.</strong> De link blijft op dezelfde regel staan, maar de browser behandelt hem nu als een apart vak. Daardoor werken <code>padding</code> en <code>margin</code> aan alle vier de kanten.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">button</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">inline-block</span><span class="p">;</span>
@@ -210,42 +210,42 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>padding</code>.</strong> Padding zit tussen de rand en je tekst. De ruimte buiten de rand heet <code>margin</code>.</p>
-<p><strong>2. B – links en rechts.</strong> Bij twee getallen is het eerste boven en onder, het tweede links en rechts.</p>
+<p><strong>1. B – <code>padding</code>.</strong> De <code>padding</code> is de ruimte tussen de inhoud en de rand. De ruimte buiten de rand heet <code>margin</code>.</p>
+<p><strong>2. B – links en rechts.</strong> Bij twee getallen is het eerste getal voor boven en onder. Het tweede getal is voor links en rechts.</p>
 </details>
 </details>
 <h2>Kijken in de browser: de DevTools</h2>
-<p class="sub">In je browser zit een extra venster waarin je kunt zien hoe de browser jouw pagina opbouwt. Dat venster heet de DevTools.</p>
-<p>Je hoeft de DevTools nu nog niet te snappen. In deze opdracht gebruik je ze alleen om te <strong>kijken</strong>. Zo werkt het:</p>
+<p class="sub">De DevTools zijn een onderdeel van je browser waarmee je een webpagina onderzoekt. Je ziet er de HTML en de CSS van de pagina. Webdevelopers gebruiken de DevTools om hun code te controleren en om fouten op te sporen.</p>
+<p>In deze module gebruik je de DevTools alleen om het box model van je knop te bekijken. In de volgende modules leer je de andere onderdelen. Zo bekijk je het box model:</p>
 <ol>
-<li><strong>Open je pagina in je browser.</strong> Bijvoorbeeld met Live Server.</li>
-<li><strong>Druk op F12.</strong> Er opent een venster vol code, rechts of onderaan je scherm. Dat zijn de DevTools. Je kunt ook rechtsklikken op je pagina en <em>Inspecteren</em> kiezen.</li>
-<li><strong>Kijk naar de linkerkant.</strong> Bovenaan staat het tabblad <em>Elements</em>. Daaronder zie je de HTML van je pagina.</li>
-<li><strong>Klik op het pijltje.</strong> Linksboven in de DevTools staat een icoontje van een pijltje in een vierkantje. Klik erop en klik daarna op iets op je pagina, bijvoorbeeld je knop. Dat element wordt nu blauw gemarkeerd.</li>
-<li><strong>Kijk naar de rechterkant.</strong> Daar staan tabbladen: <em>Styles</em>, <em>Computed</em>, <em>Layout</em> en meer. Klik op <em>Computed</em>.</li>
-<li><strong>Bovenaan bij Computed staat een tekening.</strong> Dat is het box model van het element dat je aanklikte, met de getallen erbij.</li>
+<li><strong>Open je pagina in je browser.</strong> Dat doe je met Live Server.</li>
+<li><strong>Druk op F12.</strong> De DevTools openen aan de rechterkant of aan de onderkant van je browser. Je kunt ook rechtsklikken op je pagina en <em>Inspecteren</em> kiezen.</li>
+<li><strong>Open het tabblad <em>Elements</em>.</strong> De tabbladen staan bovenaan in de DevTools. Bij <em>Elements</em> zie je de HTML van je pagina.</li>
+<li><strong>Kies een element.</strong> Linksboven in de DevTools staat een icoon van een pijltje in een vierkantje. Klik op dat icoon. Klik daarna op je pagina op het element dat je wilt bekijken, bijvoorbeeld je knop. In de HTML is dat element nu gemarkeerd.</li>
+<li><strong>Open het tabblad <em>Computed</em>.</strong> Rechts naast de HTML staan de tabbladen <em>Styles</em> en <em>Computed</em>. Is het venster smal, dan staan ze onder de HTML.</li>
+<li><strong>Bekijk de tekening van het box model.</strong> De tekening hoort bij het element dat je hebt gekozen. De getallen zijn de maten in pixels.</li>
 </ol>
-<figure class="demo"><div class="demo-titel">Zo ziet de tekening bij Computed eruit voor je knop (<code>padding: 12px 24px</code>, <code>margin: 20px</code>)</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de tekening bij Computed eruit voor je knop (padding: 12px 24px, margin: 20px)" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.bx{font:12px Arial,sans-serif;color:#1B1F3B;position:relative;text-align:center;padding:4px 30px;display:block}.bx&gt;.l{position:absolute;left:6px;top:3px}.bx&gt;.t{display:block;margin-bottom:3px}.bx&gt;.o{display:block;margin-top:3px}.bx&gt;.zij{display:flex;align-items:center;gap:10px}.bx&gt;.zij&gt;.bx{flex:1}.mar{background:#f9cc9d;border:1px dashed #333;max-width:420px}.brd{background:#fddd9b;border:2px solid #1B1F3B}.pad{background:#c3d08b;border:1px dashed #333}.cnt{background:#8cb6c0;border:1px solid #555;padding:8px;flex:1}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">De tekening bij Computed voor een knop met <code>padding: 12px 24px</code> en <code>margin: 20px</code></div><iframe class="demo-frame" loading="lazy" title="De tekening bij Computed voor een knop met padding: 12px 24px en margin: 20px" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.bx{font:12px Arial,sans-serif;color:#1B1F3B;position:relative;text-align:center;padding:4px 30px;display:block}.bx&gt;.l{position:absolute;left:6px;top:3px}.bx&gt;.t{display:block;margin-bottom:3px}.bx&gt;.o{display:block;margin-top:3px}.bx&gt;.zij{display:flex;align-items:center;gap:10px}.bx&gt;.zij&gt;.bx{flex:1}.mar{background:#f9cc9d;border:1px dashed #333;max-width:420px}.brd{background:#fddd9b;border:2px solid #1B1F3B}.pad{background:#c3d08b;border:1px dashed #333}.cnt{background:#8cb6c0;border:1px solid #555;padding:8px;flex:1}&lt;/style&gt;
 &lt;div class=&quot;bx mar&quot;&gt;&lt;span class=&quot;l&quot;&gt;margin&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;20&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;20&lt;/span&gt;&lt;div class=&quot;bx brd&quot;&gt;&lt;span class=&quot;l&quot;&gt;border&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;0&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;0&lt;/span&gt;&lt;div class=&quot;bx pad&quot;&gt;&lt;span class=&quot;l&quot;&gt;padding&lt;/span&gt;&lt;span class=&quot;t&quot;&gt;12&lt;/span&gt;&lt;div class=&quot;zij&quot;&gt;&lt;span&gt;24&lt;/span&gt;&lt;div class=&quot;cnt&quot;&gt;je knop&lt;/div&gt;&lt;span&gt;24&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;12&lt;/span&gt;&lt;/div&gt;&lt;span&gt;0&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;0&lt;/span&gt;&lt;/div&gt;&lt;span&gt;20&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;o&quot;&gt;20&lt;/span&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
 <p class="admonition-title">Zie je geen Computed?</p>
-<p>Is het venster smal? Dan staan sommige tabbladen verstopt. Klik op het dubbele pijltje <strong>»</strong> naast de tabbladen en kies daar <em>Computed</em>. Staat er bovenaan een melding dat de DevTools ook in het Nederlands kunnen? Die mag je wegklikken met het kruisje.</p>
+<p>In een smal venster zijn sommige tabbladen verborgen. Klik dan op het dubbele pijltje <strong>»</strong> naast de tabbladen en kies <em>Computed</em>. Staat er bovenaan een melding dat de DevTools ook in het Nederlands beschikbaar zijn? Die melding mag je sluiten met het kruisje.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Je kunt niets kapotmaken</p>
-<p>Wat je in de DevTools doet, verandert niets aan je bestanden. Sluit je het venster met F12, dan is alles weer zoals het was.</p>
+<p class="admonition-title">Je bestanden veranderen niet</p>
+<p>Wat je in de DevTools verandert, wordt niet opgeslagen in je bestanden. Ververs de pagina met F5 en je ziet je eigen code weer.</p>
 </div>
 <div class="admonition opdracht">
-<p class="admonition-title">9. Maak je knop af en kijk in de browser</p>
+<p class="admonition-title">9. Maak je knop af en bekijk het box model</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-9</code></p>
 <ol>
 <li>Kopieer alle bestanden uit <code>opdracht-8</code> naar <code>opdracht-9</code>.</li>
-<li>Geef <code>.button</code> <code>display: inline-block</code> en een <code>padding</code> van <code>12px 24px</code>.</li>
+<li>Zet in de rule <code>.button</code> de declaration <code>display: inline-block</code>. Geef de knop een <code>padding</code> van <code>12px 24px</code>.</li>
 <li>Geef <code>.button</code> een <code>border-radius</code> van <code>8px</code> en een <code>margin</code> van <code>20px</code>.</li>
-<li>Open je pagina in je browser en druk op F12. De DevTools openen. (Gebeurt er niets? Probeer Fn + F12.)</li>
-<li>Klik linksboven in de DevTools op het pijltje-icoon en klik daarna op je knop.</li>
-<li>Klik rechts op het tabblad Computed. <strong>Je hoeft hier niets te veranderen.</strong> Je kijkt alleen, zodat je weet waar het staat.</li>
-<li>Zoek bovenaan de gekleurde tekening. Staat bij <code>margin</code> overal 20? Staat bij <code>padding</code> boven en onder 12 en links en rechts 24?</li>
+<li>Open je pagina in je browser en druk op F12 om de DevTools te openen. Gebeurt er niets? Druk dan op Fn + F12.</li>
+<li>Klik linksboven in de DevTools op het icoon met het pijltje. Klik daarna op je pagina op je knop.</li>
+<li>Klik op het tabblad Computed. Je hoeft hier niets te veranderen. Je bekijkt alleen de gekleurde tekening van het box model.</li>
+<li>Controleer de getallen in de tekening. Bij <code>margin</code> staat aan alle kanten 20. Bij <code>padding</code> staat boven en onder 12, en links en rechts 24.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -259,7 +259,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je knop heeft ronde hoeken en ruimte eromheen. En je kunt in de tekening bij Computed aanwijzen waar de <code>margin</code> (oranje) en de <code>padding</code> (groen) van je knop staan.</p>
+<p>Je knop heeft ronde hoeken en er is ruimte om de knop. Je kunt in de tekening bij Computed de <code>margin</code> (oranje) en de <code>padding</code> (groen) van je knop aanwijzen.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-8.html">← Blok 8 · Kleur en tekst</a><a class="volgende" href="eindopdracht.html">Eindopdracht →</a></div>

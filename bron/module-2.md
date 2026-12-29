@@ -15,7 +15,7 @@ Aan het eind van deze module heb je een site van drie pagina's (Home, Hobby's en
 | Een navbar op elke pagina | HTML en CSS |
 | Drie pagina's die naar elkaar linken | HTML |
 | Cards met een heading en tekst | HTML en CSS |
-| Je foto netjes in een eigen map | een path |
+| Een foto die in een aparte map staat | HTML met een path |
 
 ```demo titel="Zo kan je mini-site er aan het eind uitzien"
 <style>body{background:#E8EAF6;padding:0}header{background:#1B1F3B;color:#fff;padding:12px 16px}header h1{margin:0;font-size:20px}nav{background:#1B1F3B;padding:6px 10px;border-top:1px solid #333a66}nav ul{list-style:none;padding:0;margin:0}nav li{display:inline-block}nav a{color:#fff;text-decoration:none;padding:6px 12px;font-size:14px}nav a.active{background:#E44D26}main{padding:12px 16px}.card{background:#fff;padding:10px 14px;border-radius:8px;margin-bottom:10px}.card h2{margin:0 0 4px;font-size:16px}.card p{margin:0;font-size:14px}footer{background:#1B1F3B;color:#fff;padding:8px 16px;font-size:13px}</style>
@@ -25,22 +25,18 @@ Aan het eind van deze module heb je een site van drie pagina's (Home, Hobby's en
 <footer>sam@mail.nl</footer>
 ```
 
-## Dit kun je al
-
-- **HTML:** `<h1>`, `<h2>`, `<p>`, `<ul>` met `<li>`, `<a>` met `href`, `<img>` met `src` en `alt`. En de boilerplate met `<head>` en `<body>`.
-- **CSS:** `style.css` met `<link>` in de `<head>`. Een selector is waarmee je aanwijst wat je aanpast: `p { }` of `.card { }`.
-- **Box model:** `padding` binnen de rand, `margin` erbuiten en `border` ertussen.
-
-!!! tip "Iets kwijt?"
-    De naslag van module 1 mag je er de hele tijd bij houden. Blok 1 herhaalt kort wat je in module 1 hebt geleerd.
+!!! tip "Wil je iets terugkijken?"
+    Op de pagina [Naslag van module 1](../module-1/naslag.html) staat alle code van module 1 bij elkaar. Je mag deze pagina bij alle opdrachten gebruiken. In blok 1 van deze module herhaal je ook kort de stof van module 1.
 
 ## Zo werk je
 
-In opdracht 1 maak je in Documenten de map `module2-jouwnaam`, met daarin de mappen `opdracht-1` tot en met `opdracht-8` en `eindopdracht`. Je mappen van module 1 laat je gewoon staan. Bij elke volgende opdracht kopieer je alle bestanden en mappen uit de vorige opdrachtmap naar de volgende, en werk je daarin verder.
+Voor deze module maak je in Documenten een nieuwe map: `module2-jouwnaam`. In die map zet je de mappen `opdracht-1` tot en met `opdracht-8` en de map `eindopdracht`. Dat doe je in opdracht 1. Laat je mappen van module 1 staan.
+
+Vanaf opdracht 2 begin je steeds met een kopie van je vorige opdracht. Je kopieert dan alle bestanden en mappen uit de vorige opdrachtmap naar de volgende opdrachtmap. Daarna werk je in de nieuwe map verder.
 
 | Blok | Onderwerp |
 |---|---|
-| 1 | Opfrissen en Prettier installeren |
+| 1 | Herhaling van module 1 en Prettier installeren |
 | 2 | Groeperen met `<div>` |
 | 3 | Semantic HTML |
 | 4 | `id` en anchor links |
@@ -50,25 +46,25 @@ In opdracht 1 maak je in Documenten de map `module2-jouwnaam`, met daarin de map
 | 8 | Navbar stylen |
 
 !!! let-op "Regel voor alle namen van mappen en bestanden"
-    Gebruik alleen kleine letters en geen spaties. Wil je twee woorden? Zet er een streepje tussen: `mijn-foto.jpg`.
+    Gebruik alleen kleine letters, cijfers en streepjes. Gebruik geen hoofdletters en geen spaties. Bestaat een naam uit twee woorden? Zet dan een streepje tussen de woorden: `mijn-foto.jpg`.
 
-=== blok-1 | Opfrissen
+=== blok-1 | Herhaling en Prettier
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **indentation** | inspringing | Code naar rechts zetten met Tab, zodat je ziet welk element in welk ander element staat. |
-    | **format** | netjes opmaken | Je code automatisch netjes rechtzetten. Dat doet Prettier. |
+    | **indentation** | inspringing | De ruimte aan het begin van een regel code. Je maakt die ruimte met de Tab-toets. Door de indentation zie je welk element in een ander element staat. |
+    | **format** | netjes opmaken | Je code automatisch overzichtelijk laten neerzetten, met de juiste indentation. Dat doet Prettier voor je. |
 
-## Nieuw gereedschap: Prettier
+## Een nieuwe extension: Prettier
 
-Elke keer als je opslaat, zet deze extension je code netjes onder elkaar, met de goede indentation.
+Prettier is een extension voor VS Code. Elke keer dat je een bestand opslaat, zet Prettier je code overzichtelijk onder elkaar met de juiste indentation.
 {: .sub}
 
-1. **Open VS Code.** Kijk in de balk helemaal links.
-2. **Klik op het blokjes-icoon.** Dat is Extensions. Sneltoets: Ctrl + Shift + X.
-3. **Zoek op: Prettier.** Kies **Prettier - Code formatter** van Prettier.
-4. **Controleer de naam en klik op Install.** Controleer eerst dat onder de naam `esbenp.prettier-vscode` staat. Klik dan op Install.
-5. **Zet de instellingen erin.** Druk Ctrl + Shift + P, typ **settings json** en kies **Open User Settings (JSON)**. Zet de regels hieronder tussen de accolades `{ }`.
+1. **Open VS Code.** Helemaal links in het venster staat een smalle balk met icoontjes.
+2. **Klik in die balk op het icoon met de blokjes.** Dit onderdeel heet Extensions. De sneltoets is Ctrl + Shift + X.
+3. **Zoek op Prettier.** Klik in de lijst op **Prettier - Code formatter**.
+4. **Controleer de naam en klik op Install.** De volledige naam van de goede extension is `esbenp.prettier-vscode`.
+5. **Open de instellingen van VS Code.** Druk op Ctrl + Shift + P, typ **settings json** en kies **Open User Settings (JSON)**. Zorg dat de regels hieronder in dit bestand staan en sla het bestand op.
 
 ```json
 {
@@ -78,20 +74,20 @@ Elke keer als je opslaat, zet deze extension je code netjes onder elkaar, met de
 }
 ```
 
-!!! tip "Wat doet het?"
-    Bij elke Ctrl + S zet Prettier je code netjes recht, met de goede indentation. Is de indentation na het opslaan vreemd? Dan ben je waarschijnlijk ergens vergeten een tag te sluiten. Handmatig rechtzetten: Shift + Alt + F.
+!!! tip "Wat merk je van Prettier?"
+    Sla je een bestand op met Ctrl + S, dan verbetert Prettier de indentation van je code. Ziet de indentation er na het opslaan vreemd uit? Dan ben je waarschijnlijk een closing tag vergeten. Je kunt Prettier ook zelf starten met Shift + Alt + F.
 
-!!! let-op "Staat er al iets in je settings?"
-    Staan er al regels tussen de accolades `{ }`? Zet dan een komma achter de laatste regel en plak de drie nieuwe regels eronder. Er hoort maar één paar accolades `{ }` in het bestand.
+!!! let-op "Staat er al iets in het bestand met instellingen?"
+    Er hoort maar één paar accolades `{ }` in het bestand. Staan er al regels tussen de accolades? Zet dan een komma achter de laatste regel. Plak daaronder alleen de drie nieuwe regels, zonder de accolades.
 
-## Waar waren we gebleven?
+## Herhaling: de boilerplate
 
-Elke pagina begint met dezelfde boilerplate.
+Elke HTML-pagina begint met dezelfde boilerplate.
 {: .sub}
 
-1. **Typ `!` en druk op Tab.** In een leeg bestand dat op `.html` eindigt. VS Code typt de boilerplate voor je.
-2. **In de `<head>` zet je informatie.** De `<title>` voor het tabblad, en de koppeling naar je CSS. `style.css` staat in dezelfde map.
-3. **In de `<body>` zet je de inhoud.** Alles wat de bezoeker moet zien staat tussen `<body>` en `</body>`.
+1. **Maak de boilerplate met `!` en Tab.** Dit werkt in een leeg bestand dat op `.html` eindigt. VS Code typt de boilerplate voor je.
+2. **In de `<head>` zet je informatie over de pagina.** Dat zijn de `<title>` voor het tabblad en de koppeling naar `style.css`. Het bestand `style.css` staat in dezelfde map als je HTML-bestand.
+3. **In de `<body>` zet je de inhoud van de pagina.** Alles wat de bezoeker moet zien, staat tussen `<body>` en `</body>`.
 
 ```html
 <!DOCTYPE html>
@@ -107,10 +103,13 @@ Elke pagina begint met dezelfde boilerplate.
 </html>
 ```
 
-!!! let-op "Let op die link-tag"
-    Zonder die regel in de `<head>` doet je `style.css` helemaal niets. Dit was in module 1 de fout die het vaakst gemaakt werd.
+!!! let-op "Vergeet de link-tag niet"
+    Met `<link rel="stylesheet" href="style.css">` koppel je `style.css` aan je pagina. Staat deze regel niet in de `<head>`, dan gebruikt de browser je CSS niet. Deze fout wordt vaak gemaakt.
 
-## Tags en classes, kort herhaald
+## Herhaling: tags en classes
+
+Je kunt elementen in CSS aanwijzen met de tagnaam of met een class.
+{: .sub}
 
 index.html
 {: .bestandsnaam}
@@ -138,9 +137,9 @@ a { color: red; }
 ```
 
 1. **De punt staat alleen in je CSS.** In je HTML schrijf je `class="heading"` zonder punt. In je CSS wordt dat `.heading { }`.
-2. **Een tagnaam pakt alles.** `p { }` past elke alinea op je pagina aan. Een class gebruik je zo vaak als je wilt.
+2. **Een tagnaam geldt voor alle elementen met die tag.** Met `p { }` pas je elke alinea op je pagina aan. Met een class pas je alleen de elementen aan die jij die class hebt gegeven.
 
-??? check "Check: opfrissen"
+??? check "Check: herhaling"
     **1. Welke regel koppelt je CSS aan je HTML?**
 
     - A. `<link rel="stylesheet" href="style.css">`
@@ -156,9 +155,9 @@ a { color: red; }
     - D. `class card { }`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. A – `<link rel="stylesheet" href="style.css">`.** Die regel zet je in de `<head>`. `rel` zegt wat voor bestand het is, `href` zegt waar het staat.
+        **1. A – `<link rel="stylesheet" href="style.css">`.** Die regel zet je in de `<head>`. Met `rel` geef je aan wat voor bestand het is. Met `href` geef je aan waar het bestand staat.
 
-        **2. B – `.card { }`.** Een class herken je in CSS aan de punt ervoor. Zonder punt zoekt de browser naar een tag die `card` heet, en die bestaat niet.
+        **2. B – `.card { }`.** In CSS staat er een punt voor de naam van een class. Zonder punt zoekt de browser naar een tag met de naam `card`, en die tag bestaat niet.
 
 !!! opdracht "1. Zet je werkmap voor module 2 klaar"
     Ongeveer 10 minuten · Je werkt in: `opdracht-1`
@@ -166,10 +165,10 @@ a { color: red; }
 
     1. Maak in Documenten een map `module2-jouwnaam`. Maak daarin de mappen `opdracht-1` tot en met `opdracht-8` en de map `eindopdracht`.
     2. Open VS Code, kies File > Open Folder en kies `module2-jouwnaam`.
-    3. Maak in `opdracht-1` een bestand `index.html`. Typ `!` en druk op Tab.
-    4. Zet je naam in de `<title>`. Maak een `<h1>` en twee alinea's.
-    5. Maak `style.css`, koppel hem in de `<head>` en geef de `<body>` een kleur.
-    6. Open met Live Server en kijk of je kleur er staat.
+    3. Maak in `opdracht-1` een bestand `index.html`. Typ `!` en druk op Tab. Verander `lang="en"` in `lang="nl"`.
+    4. Zet je naam in de `<title>`. Maak in de `<body>` een `<h1>` en twee alinea's.
+    5. Maak in `opdracht-1` een bestand `style.css`. Koppel dit bestand in de `<head>` van `index.html`. Geef de `<body>` een achtergrondkleur.
+    6. Open je pagina met Live Server en controleer of je de achtergrondkleur ziet.
 
     ??? hint "Codehint (niet het antwoord)"
         ```html
@@ -182,25 +181,25 @@ a { color: red; }
         ```
 
     !!! klaar "Je bent klaar als:"
-        Je pagina heeft een eigen achtergrondkleur en in het tabblad staat je naam. Lukt het niet uit je hoofd? De naslag van module 1 mag erbij. Probeer het daarna nog een keer zonder.
+        Je pagina heeft een eigen achtergrondkleur en in het tabblad staat je naam. Weet je niet meer hoe het moet? Gebruik dan de pagina Naslag van module 1.
 
 === blok-2 | Groeperen met `<div>`
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **container** | houder, doos | Een element waar je andere elementen in zet, zoals een `<div>`. |
-    | **card** | kaart | Een vak met informatie die bij elkaar hoort, bijvoorbeeld een heading met een stukje tekst. |
-    | **nesting** | nesten | Een element in een ander element zetten. Je zegt dan: het element is genest. |
-    | **div** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
+    | **container** | houder, doos | Een element waarin je andere elementen zet, bijvoorbeeld een `<div>`. |
+    | **card** | kaart | Een vak op je pagina met informatie die bij elkaar hoort, bijvoorbeeld een heading met een alinea. |
+    | **nesting** | nesten | Een element in een ander element zetten. Het binnenste element is dan genest. |
+    | **div** (division) | deel, vak | Een container waarmee je elementen groepeert. De naam `div` zegt niets over de inhoud. |
 
 ## Een container om je elementen heen
 
-Met een `<div>` zet je elementen bij elkaar die bij elkaar horen.
+Met een `<div>` groepeer je elementen die bij elkaar horen.
 {: .sub}
 
-1. **Een `<div>` is een container.** Dat is een element waar je andere elementen in zet. Een `<div>` heeft zelf geen betekenis en je ziet hem niet. Hij is er alleen om elementen te groeperen.
-2. **Alles ertussen hoort bij elkaar.** De heading en de alinea zijn nu samen één vak op je pagina. Zo'n vak met informatie die bij elkaar hoort, heet een card.
-3. **Geef hem een class.** Anders kun je hem niet aanwijzen in je CSS. Pas als je in `.card { }` bijvoorbeeld een achtergrondkleur zet, zie je de `<div>` op je pagina.
+1. **Een `<div>` is een container.** Een container is een element waarin je andere elementen zet. De `<div>` zelf zie je niet op je pagina. Je gebruikt hem alleen om elementen te groeperen.
+2. **Alles tussen `<div>` en `</div>` hoort bij elkaar.** In het voorbeeld vormen een heading en een alinea samen één vak. Zo'n vak met informatie die bij elkaar hoort, heet een card.
+3. **Geef de `<div>` een class.** Met die class wijs je de `<div>` aan in je CSS. Als je in `.card { }` een achtergrondkleur opgeeft, wordt de `<div>` zichtbaar op je pagina.
 
 ```html
 <div class="card">
@@ -213,25 +212,25 @@ Met een `<div>` zet je elementen bij elkaar die bij elkaar horen.
 </div>
 ```
 
-!!! tip "Waarom zou je dat doen?"
-    Zodra je twee elementen samen een kleur wilt geven, of in module 4 naast elkaar wilt zetten, heb je een container nodig om ze in te zetten.
+!!! tip "Waarom gebruik je een container?"
+    Met een container kun je meerdere elementen samen opmaken. Je geeft bijvoorbeeld een heading en een alinea samen één achtergrondkleur. In module 4 gebruik je containers om elementen naast elkaar te zetten.
 
 ## Nesting: een element in een element
 
-De `<div>` is hier de container. De andere elementen staan erin. Een element in een ander element zetten heet **nesting**.
+Als je een element in een ander element zet, heet dat **nesting**. In het voorbeeld is de `<div>` de container. De `<h2>` en de `<p>` staan in de `<div>`.
 {: .sub}
 
-1. **Wat je als laatste opent, sluit je als eerste.** Dus `<div><p>Hoi</p></div>` en niet `<div><p>Hoi</div></p>`.
-2. **Zorg voor goede indentation.** Alles wat binnen een tag staat, zet je met de Tab-toets één stap naar rechts. Snel rechtzetten: Shift + Alt + F.
+1. **De tag die je als laatste opent, sluit je als eerste.** Goed is `<div><p>Hoi</p></div>`. Fout is `<div><p>Hoi</div></p>`.
+2. **Zorg voor de juiste indentation.** Staat een element in een ander element, zet het dan met de Tab-toets één stap naar rechts. Met Shift + Alt + F doet Prettier dit voor je.
 
-```demo titel="De `<h2>` en de `<p>` staan in de code binnen de `<div>`, dus op de pagina ook"
+```demo titel="De `<h2>` en de `<p>` staan in de code in de `<div>`. Op de pagina staan ze daarom ook in de `<div>`."
 <style>.div{border:3px solid #2965F1;padding:8px;border-radius:8px;position:relative}.l{font-family:Consolas,monospace;font-size:11px;font-weight:bold;color:#fff;padding:1px 6px;border-radius:4px;margin-right:6px}h2,p{margin:4px 0;padding:4px;border-radius:4px}h2{border:2px solid #E44D26;font-size:17px}p{border:2px solid #1E8E4E}</style>
 <div class="div"><span class="l" style="background:#2965F1">div</span>
 <h2><span class="l" style="background:#E44D26">h2</span>Mijn hobby's</h2>
 <p><span class="l" style="background:#1E8E4E">p</span>Ik game graag.</p></div>
 ```
 
-Zo maak je de container zichtbaar. Zonder CSS zie je een `<div>` niet.
+Zonder CSS zie je een `<div>` niet. Met deze CSS maak je de container zichtbaar:
 
 ```css
 .card {
@@ -262,11 +261,11 @@ Zo maak je de container zichtbaar. Zonder CSS zie je een `<div>` niet.
     - D. `<div><p>Hoi<div></p>`
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – om elementen te groeperen.** Een `<div>` doet uit zichzelf niets. Hij zet dingen bij elkaar, zodat je ze samen kunt stylen of verplaatsen.
+        **1. B – om elementen te groeperen.** Een `<div>` is een container. Met een `<div>` zet je elementen bij elkaar, zodat je ze samen kunt opmaken.
 
-        **2. B – `<div><p>Hoi</p></div>`.** De `<p>` is als laatste geopend, dus die sluit je als eerste. Bij de andere antwoorden lopen de tags door elkaar heen.
+        **2. B – `<div><p>Hoi</p></div>`.** De `<p>` is als laatste geopend, dus de `<p>` sluit je als eerste. Bij A en C worden de tags in de verkeerde volgorde gesloten. Bij D heeft de tweede `<div>` geen `/`, dus dat is geen closing tag.
 
-!!! opdracht "2. Maak je eerste card"
+!!! opdracht "2. Maak je eerste cards"
     Ongeveer 10 minuten · Je werkt in: `opdracht-2`
     {: .meta}
 
@@ -274,8 +273,8 @@ Zo maak je de container zichtbaar. Zonder CSS zie je een `<div>` niet.
     2. Zet een `<h2>` en een alinea samen in een `<div class="card">`.
     3. Geef `.card` in `style.css` een achtergrondkleur.
     4. Geef `.card` ook `padding: 20px` en `border-radius: 8px`.
-    5. Maak eronder een tweede card met dezelfde class.
-    6. Zet er ruimte tussen met `margin-bottom: 20px`.
+    5. Maak onder de eerste card een tweede card met dezelfde class.
+    6. Maak met `margin-bottom: 20px` ruimte tussen de twee cards.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -288,38 +287,42 @@ Zo maak je de container zichtbaar. Zonder CSS zie je een `<div>` niet.
         ```
 
     !!! klaar "Je bent klaar als:"
-        Je ziet twee gekleurde cards onder elkaar staan, met ruimte tussen de rand en de tekst, en ruimte tussen de cards.
+        Je ziet twee gekleurde cards onder elkaar. In elke card is er ruimte tussen de rand en de tekst. Ook tussen de twee cards is er ruimte.
 
 === blok-3 | Semantic HTML
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **semantic HTML** | HTML met betekenis | Tags waarvan de naam zegt wat erin staat, zoals `<header>` en `<nav>`. |
-    | **header** | bovenkant | Het bovenste deel van je pagina. |
-    | **nav** (navigation) | navigatie | Het deel met je menu. |
-    | **main** | hoofddeel | Het deel waar het op je pagina om gaat. |
-    | **footer** | onderkant, voettekst | Het onderste deel van je pagina. |
-    | **section** | deel, sectie | Een stuk van je pagina met een eigen heading. |
+    | **semantic HTML** | HTML met betekenis | HTML met tags waarvan de naam aangeeft wat voor inhoud erin staat, zoals `<header>` en `<nav>`. |
+    | **header** | bovenkant | Het bovenste deel van je pagina, meestal met je naam of een logo. |
+    | **nav** (navigation) | navigatie | Het deel van je pagina met het menu. |
+    | **main** | hoofddeel | Het deel met de belangrijkste inhoud van je pagina. |
+    | **footer** | onderkant, voettekst | Het onderste deel van je pagina, bijvoorbeeld met je mailadres. |
+    | **section** | deel, sectie | Een deel van je pagina over één onderwerp, met een eigen heading. |
     | **screen reader** | schermlezer | Een programma dat een pagina voorleest aan blinde bezoekers. |
 
-## Divs met een naam
+## Tags die een deel van je pagina aangeven
 
-Deze vier tags werken net als een `<div>`, maar de naam zegt welk deel van de pagina het is.
+De vier tags hieronder zijn containers, net als een `<div>`. Het verschil is dat de naam van de tag aangeeft welk deel van de pagina erin staat. Dat heet **semantic HTML**.
 {: .sub}
 
 | Tag | Wat is het? | Wat staat erin? |
 |---|---|---|
-| `<header>` | De bovenkant | Meestal je naam of het logo van de site. |
+| `<header>` | De bovenkant van de pagina | Meestal je naam of het logo van de site. |
 | `<nav>` | Het menu | De links naar de andere pagina's van je site. |
-| `<main>` | De hoofdinhoud | Waar het op deze pagina echt om gaat. Eén keer per pagina, net als `<h1>`. |
-| `<footer>` | De onderkant | Contactgegevens, je mailadres, het jaartal. |
+| `<main>` | De hoofdinhoud | De belangrijkste inhoud van de pagina. Je gebruikt `<main>` één keer per pagina. |
+| `<footer>` | De onderkant van de pagina | Bijvoorbeeld je mailadres en het jaartal. |
 
-!!! tip "Waarom niet gewoon overal `<div>`?"
-    Omdat je dan in je code sneller ziet welk deel van de pagina waar staat. Google leest je pagina ook beter. En blinde bezoekers gebruiken een screen reader die met deze tags meteen naar het menu of de hoofdinhoud kan springen. Dat heet **semantic HTML**: de tag zegt wat het is.
+!!! tip "Waarom gebruik je niet overal een `<div>`?"
+    Semantic HTML heeft drie voordelen:
 
-## Zo ziet je `<body>` er dan uit
+    - In je code zie je snel waar elk deel van je pagina staat.
+    - Zoekmachines zoals Google begrijpen beter wat er op je pagina staat.
+    - Blinde bezoekers gebruiken een screen reader. Dankzij deze tags kan de screen reader direct naar het menu of de hoofdinhoud gaan.
 
-Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
+## De `<body>` met semantic HTML
+
+In dit voorbeeld is de inhoud van de pagina verdeeld over een `<header>`, een `<nav>`, een `<main>` en een `<footer>`.
 {: .sub}
 
 ```html
@@ -348,12 +351,12 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
 <div style="border-color:#1B1F3B">footer</div>
 ```
 
-1. **Alles zit nog steeds in de `<body>`.** Je verandert niets aan je tekst. Je zet er containers omheen.
-2. **`<section>` is een stuk pagina.** Een deel met een eigen heading. Je mag er zoveel gebruiken als je wilt.
-3. **In CSS gebruik je ze net als elke andere tag.** `header { }` en `footer { }` werken precies zoals `p { }` of `h1 { }`.
+1. **Alle inhoud staat nog steeds in de `<body>`.** Je tekst verandert niet. Je zet alleen containers om de tekst heen.
+2. **Een `<section>` is een deel van je pagina over één onderwerp.** In een `<section>` staat meestal een eigen heading. Je mag meerdere `<section>`'s op een pagina gebruiken.
+3. **In CSS gebruik je de tagnaam als selector.** Je schrijft `header { }` en `footer { }`, net zoals je `p { }` en `h1 { }` schrijft.
 
 !!! let-op "Let op de volgorde"
-    De browser tekent de tags van boven naar beneden. Zet je de `<footer>` bovenaan in je `<body>`, dan staat hij ook bovenaan op je pagina.
+    De browser toont de elementen in dezelfde volgorde als in je code. Staat de `<footer>` in je code bovenaan in de `<body>`, dan staat hij ook bovenaan op je pagina.
 
 ??? check "Check: semantic HTML"
     **1. Je maakt een menu met links naar de pagina's van je site. In welke tag zet je dat menu?**
@@ -371,9 +374,9 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
     - D. Alleen images
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – `<nav>`.** `<nav>` komt van navigatie. `<navigatie>` en `<navbar>` bestaan niet. `<header>` is de bovenkant van je pagina, en daar staat je `<nav>` vaak wel in.
+        **1. B – `<nav>`.** `<nav>` is de afkorting van navigation. De tags `<navigatie>` en `<navbar>` bestaan niet. `<header>` is de bovenkant van je pagina. Een `<nav>` mag wel in een `<header>` staan.
 
-        **2. C – de hoofdinhoud van de pagina.** De titel van het tabblad en de link naar je CSS staan in de `<head>`. Die zie je niet op de pagina zelf.
+        **2. C – de hoofdinhoud van de pagina.** De titel van het tabblad en de koppeling naar je CSS horen in de `<head>`, want dat is informatie over de pagina. In `<main>` mag alle soorten inhoud staan, dus niet alleen images.
 
 !!! opdracht "3. Verdeel je pagina met semantic HTML"
     Ongeveer 10 minuten · Je werkt in: `opdracht-3`
@@ -381,10 +384,10 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
 
     1. Kopieer alle bestanden en mappen uit `opdracht-2` naar `opdracht-3`.
     2. Zet je `<h1>` in een `<header>`.
-    3. Zet je cards samen in een `<main>`.
-    4. Maak onderaan een `<footer>` met je mailadres erin.
+    3. Zet je alinea's en je cards samen in een `<main>`.
+    4. Maak onder de `<main>` een `<footer>` met je mailadres erin.
     5. Geef `header` en `footer` in `style.css` een achtergrondkleur en `padding`.
-    6. Controleer of de indentation goed is: Shift + Alt + F.
+    6. Verbeter de indentation van je code met Shift + Alt + F.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -395,25 +398,25 @@ Dezelfde inhoud als in opdracht 2, maar nu netjes verdeeld.
         ```
 
     !!! klaar "Je bent klaar als:"
-        Bovenaan je pagina staat een gekleurde balk met je naam, onderaan een balk met je mailadres, en je cards staan ertussen.
+        Bovenaan je pagina staat een gekleurde balk met je naam. Onderaan staat een gekleurde balk met je mailadres. Je cards staan tussen de twee balken.
 
 === blok-4 | `id` en anchor links
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **id** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
-    | **anchor link** | ankerlink | Een link die naar een plek op dezelfde pagina springt. |
+    | **id** (identifier) | uniek kenmerk | Een naam die je aan één element geeft. Hetzelfde `id` mag maar één keer op een pagina voorkomen. |
+    | **anchor link** | ankerlink | Een link naar een plek op dezelfde pagina. |
 
-## `id`: elke naam maar één keer per pagina
+## Het `id`: een unieke naam voor één element
 
-Naast de class is er nog een manier om iets aan te wijzen: het **`id`**.
+Een **`id`** is een naam die je aan één element op de pagina geeft. Met een `id` kun je dat ene element aanwijzen.
 {: .sub}
 
-| | class | id |
+| Verschil | class | id |
 |---|---|---|
-| Teken in CSS | punt: `.card` | hekje: `#contact` |
-| Hoe vaak? | Zo vaak je wilt | Elk `id` maar één keer per pagina |
-| Gebruik je voor | Styling van alles wat vaker terugkomt: cards, knoppen, headings. Dat is verreweg het meest. | Precies één plek op de pagina aanwijzen. Vooral handig om ergens naartoe te springen. |
+| Welk teken schrijf je in CSS? | Een punt: `.card` | Een hekje: `#contact` |
+| Hoe vaak mag de naam op een pagina voorkomen? | Zo vaak als je wilt | Eén keer |
+| Waarvoor gebruik je het? | Voor de styling van elementen die vaker voorkomen, zoals cards en knoppen. Voor styling gebruik je meestal een class. | Voor één bepaalde plek op de pagina, bijvoorbeeld om er met een link naartoe te gaan. |
 
 HTML
 {: .bestandsnaam}
@@ -436,14 +439,14 @@ CSS
 }
 ```
 
-## Springen naar een plek op je pagina
+## Een link naar een plek op dezelfde pagina
 
-Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op dezelfde pagina. Zo'n link heet een **anchor link**.
+Met een **anchor link** ga je niet naar een andere pagina, maar naar een plek op dezelfde pagina. De browser scrolt dan naar die plek.
 {: .sub}
 
-1. **Geef het doel een `id`.** Bijvoorbeeld je `<footer>`: `<footer id="contact">`. De naam verzin je zelf.
-2. **Verwijs ernaar met een hekje.** In de link schrijf je `href="#contact"`. Dat hekje zegt: blijf op deze pagina.
-3. **In `id="..."` zelf schrijf je geen hekje.** In de HTML: `id="contact"`. In de link en in je CSS: `#contact`. Net als bij de punt van een class.
+1. **Geef het element waar je naartoe wilt een `id`.** Voor je `<footer>` schrijf je bijvoorbeeld `<footer id="contact">`. De naam van het `id` kies je zelf.
+2. **Zet in de link een hekje met de naam van het `id`.** Je schrijft dus `href="#contact"`. Door het hekje weet de browser dat de link naar een plek op dezelfde pagina gaat.
+3. **Bij het `id` zelf schrijf je geen hekje.** In de tag staat `id="contact"`. In de link en in je CSS staat `#contact`.
 
 ```html
 <header>
@@ -455,8 +458,8 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
 </footer>
 ```
 
-!!! tip "Zie je niks gebeuren?"
-    Springen kan alleen als je pagina langer is dan je scherm. Zet er tijdelijk wat extra alinea's in en probeer het opnieuw.
+!!! tip "Gebeurt er niets als je op de link klikt?"
+    De browser kan alleen scrollen als je pagina langer is dan je scherm. Zet tijdelijk een paar extra alinea's op je pagina en klik opnieuw op de link.
 
 ??? check "Check: `id` en anchor links"
     **1. Hoe schrijf je in CSS een rule voor `id="contact"`?**
@@ -468,17 +471,17 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
 
     **2. Op je pagina staat de link `<a href="#contact">Contact</a>`. Wat gebeurt er als je erop klikt?**
 
-    - A. Opent een nieuwe pagina
-    - B. Springt naar het element met dat id
-    - C. Maakt de tekst blauw
-    - D. Koppelt je CSS
+    - A. De browser opent een nieuwe pagina.
+    - B. De browser scrolt naar het element met `id="contact"`.
+    - C. De tekst van de link wordt blauw.
+    - D. De browser koppelt je CSS.
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – `#contact { }`.** Een `id` herken je in CSS aan het hekje. Met een punt zoekt de browser naar een class, en die heet hier anders.
+        **1. B – `#contact { }`.** In CSS staat er een hekje voor de naam van een `id`. Met een punt zoekt de browser naar een class met de naam `contact`.
 
-        **2. B – springt naar het element met dat `id`.** Een `href` zonder hekje gaat naar een ander bestand. Met een hekje blijf je op dezelfde pagina en scrollt de browser erheen.
+        **2. B – de browser scrolt naar het element met `id="contact"`.** Door het hekje in de `href` blijf je op dezelfde pagina. Zonder hekje gaat een link naar een ander bestand of een andere website.
 
-!!! opdracht "4. Maak een link die naar je footer springt"
+!!! opdracht "4. Maak een link naar je footer"
     Ongeveer 10 minuten · Je werkt in: `opdracht-4`
     {: .meta}
 
@@ -486,8 +489,8 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
     2. Geef je `<footer>` het `id` `contact`.
     3. Zet in je `<header>` een link: `<a href="#contact">Mail mij</a>`.
     4. Maak in `style.css` een rule `#contact` met een eigen achtergrondkleur.
-    5. Maak je pagina langer met een paar extra alinea's.
-    6. Klik op de link en kijk of de pagina naar beneden springt.
+    5. Maak je pagina langer met een paar extra alinea's in de `<main>`.
+    6. Klik op de link en controleer of de browser naar je `<footer>` scrolt.
 
     ??? hint "Codehint (niet het antwoord)"
         ```html
@@ -502,7 +505,7 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
         ```
 
     !!! klaar "Je bent klaar als:"
-        Je klikt bovenaan op Mail mij en je komt onderaan bij je `<footer>` uit. Gebeurt er niets? Dan past je hele pagina nog op één scherm.
+        Je klikt bovenaan je pagina op Mail mij en je ziet daarna je `<footer>`. Gebeurt er niets? Dan past je hele pagina nog op één scherm. Zet dan meer alinea's op je pagina.
 
 === blok-5 | Een tweede pagina
 !!! vakterm "Nieuwe vakterm"
@@ -510,9 +513,9 @@ Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op d
     |---|---|---|
     | **homepage** | startpagina | De eerste pagina van je site. Dat is `index.html`. |
 
-## Een site is meer dan één bestand
+## Elke pagina is een eigen bestand
 
-Elke pagina van je site is een eigen `.html`-bestand.
+Een website bestaat meestal uit meerdere pagina's. Voor elke pagina maak je een apart `.html`-bestand.
 {: .sub}
 
 ```text
@@ -523,19 +526,19 @@ opdracht-5/
    style.css
 ```
 
-1. **`index.html` is je homepage.** Die naam is geen toeval: een browser opent `index.html` automatisch als eerste.
-2. **Elke pagina een eigen naam:** `hobbys.html`, `contact.html`. Allemaal in dezelfde map als je `index.html`.
-3. **Kleine letters, geen spaties.** Gebruik een streepje: `mijn-hobbys.html`. Geen accenten, geen hoofdletters en geen tekens als ' of &.
+1. **De homepage heet altijd `index.html`.** Dat is een vaste afspraak. Gaat een bezoeker naar het adres van je website, dan opent automatisch `index.html`.
+2. **Elke andere pagina krijgt een eigen naam.** Voorbeelden zijn `hobbys.html` en `contact.html`. Zet deze bestanden in dezelfde map als `index.html`.
+3. **Gebruik in de namen alleen kleine letters, cijfers en streepjes.** Schrijf bijvoorbeeld `mijn-hobbys.html`. Gebruik geen spaties, accenten, hoofdletters of tekens zoals `'` en `&`.
 
-!!! tip "Waarom geen spaties?"
-    In een webadres mag geen spatie staan. De browser maakt van `mijn hobbys.html` dan `mijn%20hobbys.html`, en daardoor werken links naar die pagina vaak niet.
+!!! tip "Waarom gebruik je geen spaties?"
+    In een webadres mag geen spatie staan. De browser verandert een spatie daarom in `%20`. Het adres van `mijn hobbys.html` wordt dan `mijn%20hobbys.html`. Dat is moeilijk te lezen en je maakt er snel fouten mee.
 
-## Linken en één `style.css`
+## Links tussen je pagina's en één `style.css`
 
-Een link naar een pagina van je eigen site is korter dan een link naar een andere website.
+Een link naar een pagina van je eigen site schrijf je anders dan een link naar een andere website.
 {: .sub}
 
-Linken naar je eigen pagina, en naar een andere website
+Een link naar je eigen pagina en een link naar een andere website
 {: .bestandsnaam}
 
 ```html
@@ -554,8 +557,8 @@ In de `<head>` van élke pagina
 </head>
 ```
 
-1. **Eigen bestand? Alleen de naam.** Staat het bestand in dezelfde map, dan is de bestandsnaam genoeg. Geen `https://` en geen `www` ervoor.
-2. **Wij werken met één `style.css`.** In deze cursus koppel je één CSS-bestand aan al je pagina's. Verander je een kleur, dan verandert hij meteen op alle pagina's. Het is geen wet: bij een grote site, of als één pagina een heel eigen styling krijgt, kun je ook meerdere CSS-bestanden maken.
+1. **Voor een pagina van je eigen site schrijf je alleen de bestandsnaam.** Dat werkt als het bestand in dezelfde map staat. Je zet er geen `https://` en geen `www` voor.
+2. **Koppel hetzelfde `style.css` aan al je pagina's.** Verander je een kleur in `style.css`, dan verandert die kleur op al je pagina's. Grote websites gebruiken soms meerdere CSS-bestanden, maar in deze cursus gebruik je er één.
 
 ??? check "Check: een tweede pagina"
     **1. Hoe link je naar `hobbys.html` in dezelfde map?**
@@ -565,26 +568,26 @@ In de `<head>` van élke pagina
     - C. `src="hobbys.html"`
     - D. `href="#hobbys"`
 
-    **2. Hoeveel `style.css`-bestanden heb je nodig voor drie pagina's?**
+    **2. Een website heeft drie pagina's die er hetzelfde uit moeten zien. Hoeveel CSS-bestanden heb je daarvoor minimaal nodig?**
 
-    - A. Drie, één per pagina
-    - B. Eén, gekoppeld in elke `<head>`
-    - C. Geen enkele
-    - D. Eén per map
+    - A. Drie bestanden: voor elke pagina één bestand
+    - B. Eén bestand, dat je in de `<head>` van elke pagina koppelt
+    - C. Geen bestand
+    - D. Twee bestanden: één voor de homepage en één voor de andere pagina's
 
     ??? antwoord "Bekijk de antwoorden"
         **1. B – `href="hobbys.html"`.** Voor een bestand in dezelfde map is de naam genoeg. `src` gebruik je bij een image, niet bij een link. Met een hekje blijf je op dezelfde pagina.
 
-        **2. B – één, gekoppeld in elke `<head>`.** Je maakt één `style.css` en zet in elke pagina dezelfde link-tag in de `<head>`. Zo zien al je pagina's er hetzelfde uit.
+        **2. B – één bestand, dat je in de `<head>` van elke pagina koppelt.** Je maakt één `style.css`. In de `<head>` van elke pagina zet je dezelfde link-tag. Alle pagina's krijgen dan dezelfde styling.
 
 !!! opdracht "5. Maak je tweede pagina"
     Ongeveer 10 minuten · Je werkt in: `opdracht-5`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-4` naar `opdracht-5`.
-    2. Maak een nieuw bestand `hobbys.html`. Typ `!` en druk op Tab.
+    2. Maak in `opdracht-5` een nieuw bestand `hobbys.html`. Typ `!` en druk op Tab. Pas `lang` en `<title>` aan.
     3. Koppel `style.css` in de `<head>` van `hobbys.html`.
-    4. Zet op `hobbys.html` een `<h1>` en je lijstje met drie hobby's.
+    4. Zet op `hobbys.html` een `<h1>` en een lijst met drie hobby's.
     5. Zet op `index.html` een link naar `hobbys.html`.
     6. Zet op `hobbys.html` een link terug naar `index.html`.
 
@@ -594,19 +597,21 @@ In de `<head>` van élke pagina
         ```
 
     !!! klaar "Je bent klaar als:"
-        Je klikt heen en weer tussen je twee pagina's, en ze hebben allebei dezelfde achtergrondkleur. Is de tweede pagina wit? Dan mist de link-tag in de `<head>`.
+        Je kunt met de links van `index.html` naar `hobbys.html` gaan en weer terug. Beide pagina's hebben dezelfde achtergrondkleur. Is `hobbys.html` wit? Dan ontbreekt de link-tag in de `<head>` van die pagina.
 
 === blok-6 | Paths
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **path** | pad, route | De route naar een bestand, zoals `images/foto.jpg`. |
+    | **path** | pad, route | De route naar een bestand, bijvoorbeeld `images/foto.jpg`. Een path bestaat uit namen van mappen en de naam van het bestand. |
     | **subfolder** | submap | Een map in een andere map, zoals `images`. |
 
-## Waar staat dat bestand?
+## Wat is een path?
 
-Een **path** is de route van je HTML-bestand naar het bestand dat je zoekt.
+Een **path** is de route van je HTML-bestand naar een ander bestand, bijvoorbeeld een foto. De browser gebruikt het path om dat bestand te vinden.
 {: .sub}
+
+In de voorbeelden hieronder staan de mappen en bestanden zo:
 
 ```text
 opdracht-6/
@@ -620,34 +625,34 @@ opdracht-6/
       oud.html
 ```
 
-| Locatie van bestand | Zo schrijf je het path | Uitleg |
+| Waar staat het bestand? | Zo schrijf je het path | Uitleg |
 |---|---|---|
-| In dezelfde map | In `index.html`: `href="style.css"` | Alleen de naam, want `style.css` staat ernaast. |
-| Een map naar beneden | In `index.html`: `src="images/foto.jpg"` | Eerst de mapnaam, dan een schuine streep, dan het bestand. |
-| Een map naar boven | In `oud.html`: `src="../images/logo.png"` | Twee puntjes en een streep: ga één map omhoog. `oud.html` staat in de map `extra`. Met `../` ga je terug naar `opdracht-6`, en daarna de map `images` in. Die heb je pas nodig als je bestanden in verschillende mappen staan. |
+| In dezelfde map | In `index.html`: `href="style.css"` | `style.css` staat in dezelfde map als `index.html`. Je schrijft daarom alleen de bestandsnaam. |
+| In een submap | In `index.html`: `src="images/foto.jpg"` | De foto staat in de map `images`. Je schrijft eerst de naam van de map, dan een schuine streep en dan de bestandsnaam. |
+| In een andere map, naast de map van je HTML-bestand | In `oud.html`: `src="../images/logo.png"` | `oud.html` staat in de map `extra`. Met `../` ga je één map omhoog, dus van `extra` naar `opdracht-6`. Daarna ga je naar de map `images`. |
 
-!!! let-op "Let op de richting"
-    Het is een schuine streep vooruit: `/` en niet `\`. Op je toetsenbord zit die naast de rechter Shift.
+!!! let-op "Gebruik de goede schuine streep"
+    In een path gebruik je altijd `/` en nooit `\`. Op de meeste toetsenborden zit de `/` naast de rechter Shift-toets.
 
-## Waarom je image niet laadt
+## Waarom zie je je image niet?
 
-Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je foto staat alleen je alt-tekst.
+Zie je alleen je alt-tekst en niet je foto? Dan kan de browser het bestand niet vinden. Dit zijn zes oorzaken die vaak voorkomen.
 {: .sub}
 
 | # | Oorzaak | Oplossing |
 |---|---|---|
-| 1 | Een hoofdletter te veel | Online is `Foto.JPG` iets anders dan `foto.jpg`. Op je eigen laptop werkt het soms toch, maar zet je je site online, dan gaat het mis. Gebruik altijd kleine letters. |
-| 2 | Een spatie in de naam | `mijn foto.jpg` werkt niet. Maak er `mijn-foto.jpg` van. |
-| 3 | De map vergeten | `src="foto.jpg"` terwijl hij in `images` staat. Het moet `images/foto.jpg` zijn. |
-| 4 | De streep de verkeerde kant op | `images\foto.jpg` werkt niet. Het is `images/foto.jpg`. |
-| 5 | Het bestand staat er niet | Hij staat nog in je map Downloads. Sleep hem eerst naar je opdrachtmap. |
-| 6 | De extensie klopt niet: je foto heet bijvoorbeeld `foto.png` of `foto.jpeg` en niet `foto.jpg` | Windows verbergt het stukje achter de punt vaak. Zet de extensies aan in de Verkenner: in Windows 11 bij **Weergave > Weergeven > Bestandsnaamextensies**, in Windows 10 bij het tabblad **Beeld** en dan **Bestandsnaamextensies**. Dan zie je hoe je bestand echt heet. |
+| 1 | De hoofdletters zijn niet gelijk. | Op internet zijn `Foto.JPG` en `foto.jpg` twee verschillende bestanden. Op je eigen laptop werkt een verkeerde hoofdletter vaak wel, maar op internet niet. Gebruik daarom altijd kleine letters. |
+| 2 | Er staat een spatie in de naam. | Een spatie geeft snel fouten. Verander `mijn foto.jpg` in `mijn-foto.jpg`, ook in je HTML. |
+| 3 | De naam van de map ontbreekt. | De foto staat in de map `images`, maar in je HTML staat `src="foto.jpg"`. Schrijf dan `src="images/foto.jpg"`. |
+| 4 | De schuine streep is verkeerd. | Schrijf `images/foto.jpg` en niet `images\foto.jpg`. |
+| 5 | De foto staat niet in je opdrachtmap. | De foto staat bijvoorbeeld nog in de map Downloads. Verplaats de foto naar de map `images` in je opdrachtmap. |
+| 6 | De extensie klopt niet. Je foto heet bijvoorbeeld `foto.png` of `foto.jpeg` en niet `foto.jpg`. | Windows verbergt de extensie vaak. De extensie is het deel achter de punt. Zet de extensies aan in de Verkenner: in Windows 11 bij **Weergave > Weergeven > Bestandsnaamextensies**, in Windows 10 bij het tabblad **Beeld** en dan **Bestandsnaamextensies**. Dan zie je hoe je bestand echt heet. |
 
-!!! tip "Laat VS Code het voor je typen"
-    Typ `src="` en druk daarna op Ctrl + Spatie. VS Code laat zien welke bestanden en mappen er echt zijn. Kies je er een, dan is het path altijd goed.
+!!! tip "Laat VS Code het path typen"
+    Typ `src=""`, zet je cursor tussen de aanhalingstekens en druk op Ctrl + Spatie. VS Code toont dan de mappen en bestanden in je opdrachtmap. Kies een map of bestand uit deze lijst. Zo maak je geen typefouten in het path.
 
 ??? check "Check: paths"
-    **1. Je HTML-bestand staat naast de map `images`. In die map staat `foto.jpg`. Wat zet je in de `src` van je `<img>`?**
+    **1. In een map staan `index.html` en de map `images`. In de map `images` staat `foto.jpg`. Welk path zet je in `index.html` in de `src` van je `<img>`?**
 
     - A. `foto.jpg`
     - B. `images/foto.jpg`
@@ -657,14 +662,14 @@ Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je fot
     **2. Wat betekent `../` aan het begin van een path?**
 
     - A. Ga één map omlaag
-    - B. Ga naar de hoofdmap
+    - B. Ga naar het bureaublad
     - C. Ga naar internet
     - D. Ga één map omhoog
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – `images/foto.jpg`.** Eerst de mapnaam, dan een schuine streep vooruit, dan het bestand. De backslash werkt niet op het web. `../` zou je juist uit de map halen.
+        **1. B – `images/foto.jpg`.** Je schrijft eerst de naam van de map, dan een schuine streep en dan de bestandsnaam. De streep `\` hoort niet in een path. Met `../` ga je één map omhoog, maar de map `images` staat naast `index.html`.
 
-        **2. D – ga één map omhoog.** Twee puntjes betekenen: één map terug. Dat heb je nodig als je HTML-bestand in een andere map staat dan het bestand dat je zoekt.
+        **2. D – ga één map omhoog.** Je gebruikt `../` als het bestand dat je zoekt niet in de map van je HTML-bestand staat en ook niet in een submap daarvan.
 
 !!! opdracht "6. Zet je foto in een eigen map"
     Ongeveer 10 minuten · Je werkt in: `opdracht-6`
@@ -672,9 +677,9 @@ Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je fot
 
     1. Kopieer alle bestanden en mappen uit `opdracht-5` naar `opdracht-6`.
     2. Maak in `opdracht-6` een map `images`.
-    3. Zet een foto in die map. Kleine letters, geen spaties in de naam.
-    4. Toon de foto op `index.html` met `<img>` en een alt-tekst.
-    5. Zie je alleen je alt-tekst? Loop het lijstje 'Waarom je image niet laadt' hierboven af.
+    3. Zet een foto in die map. Gebruik in de bestandsnaam alleen kleine letters en geen spaties.
+    4. Zet de foto met `<img>` op `index.html`. Geef de foto een alt-tekst.
+    5. Zie je alleen je alt-tekst? Controleer dan de zes oorzaken uit de tabel hierboven.
     6. Geef de foto in `style.css` een `border-radius` van `8px`.
 
     ??? hint "Codehint (niet het antwoord)"
@@ -688,23 +693,23 @@ Er zijn zes bekende oorzaken. Meestal zie je dan hetzelfde: in plaats van je fot
         ```
 
     !!! klaar "Je bent klaar als:"
-        Je foto staat op de pagina, terwijl het bestand netjes in de map `images` zit en niet los in je opdrachtmap.
+        Je ziet je foto op de pagina. Het bestand staat in de map `images`.
 
 === blok-7 | De navbar
 !!! vakterm "Nieuwe vaktermen"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **navbar** (navigation bar) | menubalk | De balk met links naar je pagina's. |
-    | **active** | actief | De naam van de class voor de link van de pagina die nu open is. |
+    | **navbar** (navigation bar) | menubalk | Een balk met links naar de pagina's van je site. |
+    | **active** | actief | De naam van de class die je geeft aan de link van de pagina die nu open is. |
 
-## Een menu is een lijstje met links
+## Een menu is een lijst met links
 
-Drie tags die je allemaal al kent, in elkaar gezet.
+Een menu maak je met tags die je al kent. Je zet een lijst met links in een `<nav>`.
 {: .sub}
 
-1. **`<nav>` zegt: dit is het menu.** De container eromheen. Hierin zet je je hele menu.
-2. **`<ul>` is het lijstje.** Precies hetzelfde lijstje als bij je hobby's. In blok 8 haal je de bolletjes weg.
-3. **In elke `<li>` een `<a>`.** Elke regel van het lijstje is een link naar een andere pagina van je site.
+1. **De `<nav>` is de container van het menu.** Met deze tag geef je aan dat de links in de container het menu vormen.
+2. **De `<ul>` is de lijst.** Je maakt deze lijst op dezelfde manier als de lijst met je hobby's. In blok 8 haal je de bolletjes weg.
+3. **In elke `<li>` staat een `<a>`.** Elk onderdeel van de lijst is een link naar een pagina van je site.
 
 ```html
 <nav>
@@ -716,16 +721,16 @@ Drie tags die je allemaal al kent, in elkaar gezet.
 </nav>
 ```
 
-```demo titel="Zonder CSS ziet je menu eruit als een gewoon lijstje met bolletjes. Dat is goed."
+```demo titel="Zonder CSS ziet je menu eruit als een lijst met bolletjes. Dat klopt: de CSS maak je in blok 8."
 <nav><ul><li><a href="#">Home</a></li><li><a href="#">Hobby's</a></li><li><a href="#">Contact</a></li></ul></nav>
 ```
 
-!!! onthoud "Op elke pagina plaats je hetzelfde menu."
-    Staat het menu op elke pagina anders, dan raakt je bezoeker de weg kwijt. Kopieer daarom de hele `<nav>` van `index.html` naar je andere pagina's. Alleen `class="active"` verplaats je (zie hieronder).
+!!! onthoud "Zet op elke pagina hetzelfde menu"
+    Met hetzelfde menu op elke pagina kan je bezoeker altijd naar alle pagina's gaan. Kopieer daarom de hele `<nav>` van `index.html` naar je andere pagina's. Alleen de plek van `class="active"` is op elke pagina anders. Dat lees je hieronder.
 
-## Laat zien waar je bent
+## Laat zien welke pagina open is
 
-Eén extra class maakt duidelijk welke pagina open is. Het enige verschil tussen de pagina's is waar `class="active"` staat. De rest is letterlijk gelijk.
+Geef de link van de pagina die open is de class `active`. In blok 8 geef je deze class een eigen kleur. Je bezoeker ziet dan op welke pagina hij is. De rest van het menu is op elke pagina gelijk.
 {: .sub}
 
 index.html
@@ -752,11 +757,11 @@ hobbys.html
 </nav>
 ```
 
-!!! tip "Werkvolgorde"
-    Kopieer eerst je `<nav>` naar alle pagina's. Zet daarna op elke pagina `class="active"` bij de link naar die pagina zelf. Zo vergeet je niets.
+!!! tip "In welke volgorde werk je?"
+    Kopieer eerst je `<nav>` naar alle pagina's. Zet daarna op elke pagina `class="active"` bij de link naar die pagina zelf. Op `hobbys.html` staat `class="active"` dus bij de link naar `hobbys.html`.
 
 ??? check "Check: de navbar"
-    **1. Je menu is een `<nav>` met daarin een `<ul>`, en elke menuregel is een `<li>`. Wat zet je binnen elke `<li>`?**
+    **1. Je menu is een `<nav>` met daarin een `<ul>`, en elk onderdeel van het menu is een `<li>`. Welke tag zet je in elke `<li>`, zodat de bezoeker erop kan klikken?**
 
     - A. Een `<ul>`
     - B. Een `<a>`
@@ -765,26 +770,26 @@ hobbys.html
 
     **2. In een menu geef je vaak één link een extra class, bijvoorbeeld `class="active"`. Waarom doe je dat?**
 
-    - A. Anders werkt de link niet
-    - B. Om te laten zien op welke pagina je bent
-    - C. Om de link te openen
-    - D. Dat moet van HTML
+    - A. Omdat de link anders niet werkt
+    - B. Om te laten zien welke pagina open is
+    - C. Om de link in een nieuw tabblad te openen
+    - D. Omdat elke link in HTML een class moet hebben
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – een `<a>`.** De `<li>` is de regel van het lijstje, en de link staat daarin. De `<nav>` en de `<ul>` zitten er juist omheen.
+        **1. B – een `<a>`.** Een `<a>` is een link. De `<li>` is een onderdeel van de lijst en de link staat in dat onderdeel. De `<ul>` en de `<nav>` staan om de `<li>`'s heen.
 
-        **2. B – om te laten zien op welke pagina je bent.** De link werkt ook zonder die class prima. Hij is er alleen zodat jij hem in je CSS een andere kleur kunt geven.
+        **2. B – om te laten zien welke pagina open is.** De link werkt ook zonder deze class. Met de class kun je de link in je CSS een andere kleur geven dan de andere links.
 
 !!! opdracht "7. Bouw je menu op alle pagina's"
     Ongeveer 15 minuten · Je werkt in: `opdracht-7`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-6` naar `opdracht-7`.
-    2. Maak een derde pagina `contact.html` en koppel `style.css`.
-    3. Bouw op `index.html` een `<nav>` met een `<ul>` en drie `<li>`'s met links.
-    4. Kopieer die hele `<nav>` naar `hobbys.html` en `contact.html`.
-    5. Geef op elke pagina de juiste link de class `active`.
-    6. Test: klik vanaf elke pagina naar elke andere pagina.
+    2. Maak een derde pagina `contact.html` met de boilerplate en een `<h1>`. Koppel `style.css` in de `<head>`.
+    3. Maak op `index.html` onder je `<header>` een `<nav>`. Zet daarin een `<ul>` met drie `<li>`'s. Zet in elke `<li>` een link.
+    4. Kopieer de hele `<nav>` naar `hobbys.html` en `contact.html`.
+    5. Geef op elke pagina de link naar die pagina zelf de class `active`.
+    6. Test je menu: klik vanaf elke pagina naar elke andere pagina.
 
     ??? hint "Codehint (niet het antwoord)"
         ```html
@@ -796,22 +801,22 @@ hobbys.html
         ```
 
     !!! klaar "Je bent klaar als:"
-        Je kunt vanaf elke pagina naar elke andere pagina klikken en je komt nooit vast te zitten. Het menu ziet er nog uit als een lijstje met bolletjes, dat is goed.
+        Je kunt vanaf elke pagina naar elke andere pagina klikken. Het menu ziet er nog uit als een lijst met bolletjes. Dat klopt, want de styling maak je in blok 8.
 
 === blok-8 | Navbar stylen
 !!! vakterm "Nieuwe vakterm"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **hover** | zweven | Met je muis boven een element staan, zonder te klikken. |
+    | **hover** | zweven | Je muis staat op een element, maar je klikt niet. In CSS geef je met `:hover` aan hoe het element er dan uitziet. |
 
-## Van lijstje naar navbar
+## Van lijst naar navbar
 
-Met drie declarations wordt je lijstje met bolletjes een navbar.
+Met drie declarations maak je van je lijst met bolletjes een navbar.
 {: .sub}
 
 1. **`list-style: none`** haalt de bolletjes voor je `<li>`'s weg.
-2. **`padding: 0`** zet de indentation uit. Uit zichzelf zet de browser een lijstje iets naar rechts.
-3. **`display: inline-block`** zet de `<li>`'s naast elkaar in plaats van onder elkaar. Deze declaration ken je van je knop in module 1.
+2. **`padding: 0`** haalt de lege ruimte links van de lijst weg. De browser geeft een lijst standaard `padding` aan de linkerkant.
+3. **`display: inline-block`** zet de `<li>`'s naast elkaar in plaats van onder elkaar. Deze declaration heb je in module 1 ook bij je knop gebruikt.
 
 ```css
 nav ul {
@@ -825,17 +830,18 @@ nav li {
 }
 ```
 
-!!! let-op "Let op die spatie"
-    `nav ul` betekent: elke `<ul>` die binnen een `<nav>` staat. Zo raak je je lijstje met hobby's niet aan. Schrijf je alleen `ul`, dan pak je álle lijstjes.
+!!! let-op "Wat betekent de spatie in `nav ul`?"
+    Een spatie tussen twee selectors betekent "binnen". De selector `nav ul` geldt dus voor elke `<ul>` die in een `<nav>` staat. Je lijst met hobby's verandert dan niet. Schrijf je alleen `ul`, dan geldt de rule voor alle lijsten op je site.
 
 ## Kleur, hover en de actieve pagina
 
-Nu maak je van de links echte knoppen in de navbar.
+Met de CSS hieronder zien de links in je navbar eruit als knoppen.
 {: .sub}
 
-1. **`text-decoration: none`** haalt de streep onder je links weg, net als bij de knop van module 1.
-2. **`padding` op de link zelf.** Daardoor wordt het klikvlak groter en lijkt het een knop.
-3. **`:hover` en `.active`.** `hover` is hoe het eruitziet als je muis erover gaat. `.active` is de class op de link van de pagina die nu open is.
+1. **`text-decoration: none`** haalt de streep onder je links weg.
+2. **`padding`** maakt ruimte om de tekst van de link. Daardoor is de knop groter en kun je er makkelijker op klikken.
+3. **`nav a:hover`** bepaalt hoe een link eruitziet als je muis erop staat.
+4. **`.active`** bepaalt hoe de link van de open pagina eruitziet.
 
 ```css
 nav a {
@@ -853,13 +859,12 @@ nav a:hover {
 }
 ```
 
-```demo titel="Probeer het: beweeg je muis over Hobby's of Contact"
+```demo titel="Beweeg je muis over Hobby's of Contact. De achtergrondkleur verandert."
 <style>nav{background:#1B1F3B;padding:10px}nav ul{list-style:none;padding:0;margin:0}nav li{display:inline-block;margin-right:15px}nav a{color:#fff;text-decoration:none;padding:10px 15px}nav a:hover{background-color:#2965F1}.active{background-color:#E44D26}</style>
 <nav><ul><li><a class="active" href="#">Home</a></li><li><a href="#">Hobby's</a></li><li><a href="#">Contact</a></li></ul></nav>
 ```
 
-!!! tip "Probeer het meteen uit"
-    Beweeg met je muis over je menu zonder te klikken. Verandert de kleur? Dan werkt je hover.
+
 
 ??? check "Check: navbar stylen"
     **1. Je menu is een `<ul>`, en voor elke link staat nog een bolletje. Met welke declaration haal je die bolletjes weg?**
@@ -871,26 +876,26 @@ nav a:hover {
 
     **2. Wat betekent de spatie in `nav a { }`?**
 
-    - A. `<nav>` én alle links
-    - B. Alle links binnen een `<nav>`
-    - C. Een link met class `nav`
-    - D. Niets, dat is een typefout
+    - A. De rule geldt voor de `<nav>` en voor alle links op de pagina.
+    - B. De rule geldt voor alle links die in een `<nav>` staan.
+    - C. De rule geldt voor links met de class `nav`.
+    - D. De spatie is een typefout.
 
     ??? antwoord "Bekijk de antwoorden"
-        **1. B – `list-style: none`.** `text-decoration` haalt de streep onder een link weg. `display: none` laat het hele menu verdwijnen. `padding: 0` haalt alleen de indentation weg.
+        **1. B – `list-style: none`.** `text-decoration` haalt de streep onder een link weg. `display: none` laat het hele menu verdwijnen. `padding: 0` haalt alleen de lege ruimte links van de lijst weg.
 
-        **2. B – alle links binnen een `<nav>`.** Een spatie tussen twee selectors betekent binnen. `nav a` pakt dus wel je menulinks, maar niet de links in je `<footer>`.
+        **2. B – de rule geldt voor alle links die in een `<nav>` staan.** Een spatie tussen twee selectors betekent "binnen". De links in je menu krijgen de styling, maar de links in je `<footer>` niet.
 
-!!! opdracht "8. Maak van je lijstje een navbar"
+!!! opdracht "8. Maak van je lijst een navbar"
     Ongeveer 15 minuten · Je werkt in: `opdracht-8`
     {: .meta}
 
     1. Kopieer alle bestanden en mappen uit `opdracht-7` naar `opdracht-8`.
     2. Geef `nav` een achtergrondkleur en `padding: 10px`.
-    3. Haal met `list-style` en `padding` de bolletjes en de indentation weg.
-    4. Zet de `<li>`'s naast elkaar met `display: inline-block`.
-    5. Haal de streep onder de links weg en geef ze een kleur.
-    6. Maak een rule `nav a:hover` en een rule `.active` met een eigen kleur.
+    3. Haal bij `nav ul` met `list-style` de bolletjes weg. Haal met `padding` de lege ruimte links van de lijst weg.
+    4. Zet de `<li>`'s in je menu naast elkaar met `display: inline-block`.
+    5. Haal de streep onder de links in je menu weg. Geef deze links een tekstkleur en `padding`.
+    6. Maak een rule voor `nav a:hover` en een rule voor `.active`. Geef beide rules een eigen achtergrondkleur.
 
     ??? hint "Codehint (niet het antwoord)"
         ```css
@@ -903,78 +908,86 @@ nav a:hover {
         ```
 
     !!! klaar "Je bent klaar als:"
-        Bovenaan elke pagina staat een gekleurde balk met je drie links naast elkaar. Je ziet aan de kleur welke pagina open is, en de links reageren als je er met je muis overheen gaat.
+        Bovenaan elke pagina staat een gekleurde balk met je drie links naast elkaar. Aan de kleur van de links zie je welke pagina open is. Een link verandert van kleur als je muis erop staat.
 
 === eindopdracht | Eindopdracht
 !!! opdracht eind "Maak je eigen mini-site"
-    Je werkt in je map `eindopdracht`, met drie pagina's en één `style.css`.
+    Je werkt in je map `eindopdracht`. Kopieer eerst alle bestanden en mappen uit `opdracht-8` naar `eindopdracht`.
     {: .meta}
 
-    **Op je site staat:**
+    **In je map `eindopdracht` staan:**
 
-    - Map `eindopdracht` met `index.html`, `hobbys.html`, `contact.html` en `style.css`
-    - Een map `images` met minstens één foto erin
-    - Op elke pagina dezelfde `<nav>` met drie links naast elkaar
-    - De class `active` op de link van de pagina waar je bent
-    - `<header>`, `<main>` en `<footer>` op elke pagina
-    - Minstens twee cards met een `<div>` of een `<section>`
-    - Een foto met alt-tekst uit de map `images`
-    - Een link met een hekje die naar je `<footer>` met een `id` springt
+    - `index.html`, `hobbys.html` en `contact.html`
+    - Eén `style.css`, gekoppeld in de `<head>` van elke pagina
+    - Een map `images` met minstens één foto
+    {: .checklist}
+
+    **Op elke pagina staan:**
+
+    - Een `<header>`, een `<main>` en een `<footer>`
+    - Dezelfde `<nav>` met drie links naast elkaar
+    - De class `active` op de link van de pagina die open is
+    {: .checklist}
+
+    **Op minstens één van je pagina's staan:**
+
+    - Minstens twee cards, gemaakt met een `<div>` of een `<section>`
+    - Een foto uit de map `images`, met een alt-tekst
+    - Een anchor link naar je `<footer>`. De `<footer>` heeft daarvoor een `id`.
     {: .checklist}
 
     !!! klaar "Je bent klaar als:"
-        Alles uit de lijst hierboven staat op je site. Je kunt vanaf elke pagina naar elke andere pagina klikken, en aan de kleur in het menu zie je welke pagina open is. Klik je op de link met het hekje, dan kom je bij je `<footer>` uit. Gebeurt er bij die link niets? Dan past je hele pagina nog op één scherm.
+        Je hebt alles uit de lijsten hierboven gemaakt. Je kunt vanaf elke pagina naar elke andere pagina klikken. Aan de kleur in het menu zie je welke pagina open is. Klik je op de anchor link, dan zie je je `<footer>`. Gebeurt er bij die link niets? Dan past je hele pagina nog op één scherm.
 
     !!! tip "Bonus (niet verplicht)"
-        Geef je cards een schaduw (shadow) met `box-shadow: 0 2px 8px gray;`. Of zet je `<footer>`-tekst in het midden met `text-align: center;`.
+        Geef je cards een schaduw (shadow) met `box-shadow: 0 2px 8px gray;`. Je kunt ook de tekst in je `<footer>` in het midden zetten met `text-align: center;`.
 
-Alles wat je nodig hebt, heb je in de mini-opdrachten al een keer gemaakt. Kijk gerust terug in je eigen mappen.
+Alle onderdelen van de eindopdracht heb je al geoefend in de mini-opdrachten. Je mag je eigen mini-opdrachten erbij houden.
 
 ## Inleveren
 
-Zip de hele map `module2-jouwnaam`. Daarin zitten `opdracht-1` tot en met `opdracht-8` en de map `eindopdracht`. Noem de zip `module2-jouwnaam.zip`.
+Maak een zip-bestand van de hele map `module2-jouwnaam`. In deze map staan de mappen `opdracht-1` tot en met `opdracht-8` en de map `eindopdracht`. Geef het zip-bestand de naam `module2-jouwnaam.zip`.
 
 **Checklist: vink af voordat je inlevert**
 
-- Map `module2-jouwnaam` met `opdracht-1` tot en met `opdracht-8`
-- Map `eindopdracht` met drie html-bestanden
-- Eén `style.css`, gekoppeld in de `<head>` van elke pagina
-- Map images met je foto erin
-- Op elke pagina hetzelfde menu. Alleen `class="active"` staat steeds bij een andere link.
-- Alle map- en bestandsnamen met kleine letters
-- Alles opgeslagen met Ctrl + S
-- Elke pagina opent goed met Live Server
+- In de map `module2-jouwnaam` staan de mappen `opdracht-1` tot en met `opdracht-8`.
+- In de map `eindopdracht` staan drie HTML-bestanden, `style.css` en de map `images` met je foto.
+- `style.css` is gekoppeld in de `<head>` van elke pagina.
+- Op elke pagina staat hetzelfde menu. Alleen `class="active"` staat op elke pagina bij een andere link.
+- Alle namen van mappen en bestanden zijn met kleine letters geschreven.
+- Alle bestanden zijn opgeslagen met Ctrl + S.
+- Elke pagina opent goed met Live Server.
 {: .checklist}
 
 !!! tip "Zo maak je een zip"
     Rechtsklik op de map `module2-jouwnaam` en kies **Comprimeren naar > ZIP-bestand**. Op oudere Windows: **Kopiëren naar > Gecomprimeerde map**.
 
 !!! tip "Werk je thuis?"
-    Je hebt alleen VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit, schrijf je vraag op en neem hem mee naar de les.
+    Je hebt alleen VS Code en een browser nodig, zoals Chrome of Edge. Kom je er niet uit? Schrijf je vraag dan op en stel hem in de les.
 
-Twijfel je of iets af is? Kijk bij **Je bent klaar als** bij die opdracht.
+Weet je niet zeker of een opdracht af is? Lees dan bij die opdracht de tekst onder **Je bent klaar als**.
 
 === werkt-het-niet | Debugging: werkt het niet?
-Met meerdere bestanden gaat het vaker mis op dezelfde zes plekken.
+Werkt je site niet zoals je wilt? Controleer dan eerst deze zes punten. Dit zijn fouten die vaak voorkomen bij een site met meerdere bestanden.
 {: .sub}
 
-1. **Heb je alles opgeslagen?** Ctrl + S slaat alleen het bestand op dat je nu open hebt. Heb je in meer bestanden iets veranderd? Sla ze allemaal op, of druk Ctrl + K en daarna S om alles in één keer op te slaan.
-2. **Klopt de bestandsnaam precies?** Online is `hobbys.html` iets anders dan `Hobbys.html`. Op je eigen laptop werkt het soms toch, maar online niet. Gebruik daarom altijd kleine letters.
-3. **Staat `style.css` in elke `<head>`?** Is je pagina wit, zonder je eigen kleuren? Dan mist bijna altijd de link-tag naar `style.css` in de `<head>` van die pagina.
-4. **Klopt het path naar je foto?** `images/foto.jpg`, met een schuine streep vooruit.
-5. **Is elke tag gesloten en genest?** Kijk of elke `<tag>` ook een `</tag>` heeft. Shift + Alt + F helpt.
-6. **Puntkomma's in je CSS?** Vergeet je er één, dan doet ook de declaration eronder vaak niets.
+1. **Heb je alle bestanden opgeslagen?** Met Ctrl + S sla je alleen het bestand op dat je nu open hebt. Heb je meer bestanden veranderd? Sla die bestanden dan ook op. Je kunt ook op Ctrl + K drukken en daarna op S. Dan sla je alle bestanden in één keer op.
+2. **Klopt de bestandsnaam precies?** Op internet zijn `hobbys.html` en `Hobbys.html` twee verschillende bestanden. Op je eigen laptop werkt een verkeerde hoofdletter vaak wel, maar op internet niet. Gebruik daarom altijd kleine letters.
+3. **Is `style.css` gekoppeld in de `<head>` van elke pagina?** Zie je op een pagina je eigen kleuren niet? Dan ontbreekt waarschijnlijk de link-tag naar `style.css` in de `<head>` van die pagina.
+4. **Klopt het path naar je foto?** Staat de foto in de map `images`, dan is het path `images/foto.jpg`.
+5. **Heeft elke opening tag een closing tag, en is de nesting goed?** Sla je bestand op, zodat Prettier de indentation verbetert. Ziet de indentation er vreemd uit? Dan staat daar waarschijnlijk de fout.
+6. **Staat er achter elke declaration een puntkomma?** Als je een puntkomma vergeet, werkt ook de declaration eronder niet.
 
-!!! tip "Nog steeds niet?"
-    Rechtsklik op het stuk van je pagina dat niet goed is en kies Inspecteren. Kijk rechts bij Styles of je rule erbij staat. Vraag daarna een klasgenoot, en dan je docent.
+!!! tip "Werkt je site nog steeds niet?"
+    Vraag eerst een klasgenoot om mee te kijken. Vraag daarna je docent om hulp. Werk je zelfstandig? Vergelijk je code dan met de voorbeelden op de pagina Naslag.
 
 === naslag | Naslag
 ## HTML
 
-Alles van module 2 op een rij. Kijk hier eerst als je iets kwijt bent.
+Op deze pagina staat alle nieuwe code van module 2 bij elkaar. Gebruik de pagina om op te zoeken hoe je iets schrijft.
 {: .sub}
 
-De tags die erbij zijn gekomen
+De nieuwe tags van module 2
 {: .bestandsnaam}
 
 ```html
@@ -1004,7 +1017,7 @@ Een complete navbar
 ```
 
 !!! onthoud "Onthoud"
-    Een class mag zo vaak je wilt. Elk `id` mag maar één keer per pagina, maar je mag wel meerdere verschillende id's gebruiken. In je HTML staat er geen punt en geen hekje bij, in je CSS wel.
+    Dezelfde class mag je aan meerdere elementen geven. Hetzelfde `id` mag maar één keer op een pagina voorkomen. In je HTML schrijf je `class="card"` en `id="contact"`, zonder punt of hekje. In je CSS schrijf je `.card` en `#contact`.
 
 ## CSS
 
@@ -1044,31 +1057,31 @@ nav a {
 .active { background-color: #E44D26; }
 ```
 
-!!! onthoud "Punt, hekje of niets"
-    `.card` is een class, `#contact` is een id, en `nav` is gewoon een tagnaam. Een spatie tussen twee selectors betekent "binnen": `nav a` betekent alle links binnen de `<nav>`.
+!!! onthoud "Drie soorten selectors"
+    Voor een class schrijf je een punt: `.card`. Voor een `id` schrijf je een hekje: `#contact`. Voor een tagnaam schrijf je geen teken: `nav`. Een spatie tussen twee selectors betekent "binnen". De selector `nav a` geldt dus voor alle links in een `<nav>`.
 
-!!! tip "Koppelen blijft hetzelfde"
-    `<link rel="stylesheet" href="style.css">` in de `<head>` van élke pagina, en `style.css` in dezelfde map.
+!!! tip "Zo koppel je je CSS aan al je pagina's"
+    Zet `<link rel="stylesheet" href="style.css">` in de `<head>` van elke pagina. Zorg dat `style.css` in dezelfde map staat als je pagina's.
 
 === vaktermen | Vaktermen
-Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 staan op de pagina Vaktermen van module 1.
+Leer vooral de Engelse vakterm. De vertaling helpt je om de term te begrijpen, maar in je werk gebruik je de Engelse vakterm. De termen van module 1 staan op de pagina Vaktermen van module 1.
 {: .sub}
 
 !!! vakterm "De belangrijkste vaktermen van module 2"
     | Vakterm | Vertaling | Uitleg |
     |---|---|---|
-    | **indentation** | inspringing | Code naar rechts zetten met Tab, zodat je ziet welk element in welk ander element staat. |
-    | **container** | houder, doos | Een element waar je andere elementen in zet, zoals een `<div>`. |
-    | **card** | kaart | Een vak met informatie die bij elkaar hoort, bijvoorbeeld een heading met een stukje tekst. |
-    | **nesting** | nesten | Een element in een ander element zetten. Je zegt dan: het element is genest. |
-    | **semantic HTML** | HTML met betekenis | Tags waarvan de naam zegt wat erin staat, zoals `<header>` en `<nav>`. |
-    | **header** | bovenkant | Het bovenste deel van je pagina. |
-    | **footer** | onderkant, voettekst | Het onderste deel van je pagina. |
-    | **id** (identifier) | uniek kenmerk | Een naam voor precies één element. Elk `id` mag maar één keer op een pagina staan. |
+    | **indentation** | inspringing | De ruimte aan het begin van een regel code. Je maakt die ruimte met de Tab-toets. Door de indentation zie je welk element in een ander element staat. |
+    | **container** | houder, doos | Een element waarin je andere elementen zet, bijvoorbeeld een `<div>`. |
+    | **card** | kaart | Een vak op je pagina met informatie die bij elkaar hoort, bijvoorbeeld een heading met een alinea. |
+    | **nesting** | nesten | Een element in een ander element zetten. Het binnenste element is dan genest. |
+    | **semantic HTML** | HTML met betekenis | HTML met tags waarvan de naam aangeeft wat voor inhoud erin staat, zoals `<header>` en `<nav>`. |
+    | **header** | bovenkant | Het bovenste deel van je pagina, meestal met je naam of een logo. |
+    | **footer** | onderkant, voettekst | Het onderste deel van je pagina, bijvoorbeeld met je mailadres. |
+    | **id** (identifier) | uniek kenmerk | Een naam die je aan één element geeft. Hetzelfde `id` mag maar één keer op een pagina voorkomen. |
     | **homepage** | startpagina | De eerste pagina van je site. Dat is `index.html`. |
-    | **path** | pad, route | De route naar een bestand, zoals `images/foto.jpg`. |
-    | **navbar** (navigation bar) | menubalk | De balk met links naar je pagina's. |
-    | **hover** | zweven | Met je muis boven een element staan, zonder te klikken. |
+    | **path** | pad, route | De route naar een bestand, bijvoorbeeld `images/foto.jpg`. Een path bestaat uit namen van mappen en de naam van het bestand. |
+    | **navbar** (navigation bar) | menubalk | Een balk met links naar de pagina's van je site. |
+    | **hover** | zweven | Je muis staat op een element, maar je klikt niet. In CSS geef je met `:hover` aan hoe het element er dan uitziet. |
 
 ## Andere vaktermen in deze module
 
@@ -1077,16 +1090,16 @@ Deze termen kom je in module 2 ook tegen. Je hoeft ze niet uit je hoofd te leren
 
 | Vakterm | Vertaling | Uitleg |
 |---|---|---|
-| **format** | netjes opmaken | Je code automatisch netjes rechtzetten. Dat doet Prettier. |
-| **div** (division) | deel, vak | De tag voor een container zonder eigen betekenis. |
-| **nav** (navigation) | navigatie | Het deel met je menu. |
-| **main** | hoofddeel | Het deel waar het op je pagina om gaat. |
-| **section** | deel, sectie | Een stuk van je pagina met een eigen heading. |
+| **format** | netjes opmaken | Je code automatisch overzichtelijk laten neerzetten, met de juiste indentation. Dat doet Prettier voor je. |
+| **div** (division) | deel, vak | Een container waarmee je elementen groepeert. De naam `div` zegt niets over de inhoud. |
+| **nav** (navigation) | navigatie | Het deel van je pagina met het menu. |
+| **main** | hoofddeel | Het deel met de belangrijkste inhoud van je pagina. |
+| **section** | deel, sectie | Een deel van je pagina over één onderwerp, met een eigen heading. |
 | **screen reader** | schermlezer | Een programma dat een pagina voorleest aan blinde bezoekers. |
-| **anchor link** | ankerlink | Een link die naar een plek op dezelfde pagina springt. |
+| **anchor link** | ankerlink | Een link naar een plek op dezelfde pagina. |
 | **subfolder** | submap | Een map in een andere map, zoals `images`. |
-| **active** | actief | De naam van de class voor de link van de pagina die nu open is. |
-| **index** | inhoudsopgave | Daarom heet je homepage `index.html`. |
+| **active** | actief | De naam van de class die je geeft aan de link van de pagina die nu open is. |
+| **index** | inhoudsopgave | Komt voor in `index.html`, de vaste bestandsnaam van een homepage. |
 | **list-style** | stijl van de lijst | De property waarmee je de bolletjes van een lijst weghaalt. |
 | **inline-block** | vak in de regel | De value die elementen naast elkaar zet, met eigen `padding` en `margin`. |
 | **shadow** | schaduw | Komt voor in `box-shadow`. In module 3 leer je er meer over. |

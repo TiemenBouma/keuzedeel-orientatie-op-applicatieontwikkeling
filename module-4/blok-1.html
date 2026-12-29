@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Opfrissen · Module 4 · Webdevelopment</title>
+<title>block en inline · Module 4 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -23,14 +23,14 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html" class="actief"><small>1</small>Opfrissen</a>
+<a href="blok-1.html" class="actief"><small>1</small>block en inline</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
 <a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
 <a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: je site op een telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
 <a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 1</div>
-    <h2 class="paginatitel">Opfrissen</h2>
+    <h2 class="paginatitel"><code>block</code> en <code>inline</code></h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -55,80 +55,39 @@
 <tr>
 <td><strong>layout</strong></td>
 <td>indeling</td>
-<td>Hoe de elementen op je pagina staan.</td>
+<td>De indeling van je pagina: welke elementen naast elkaar staan en welke onder elkaar.</td>
 </tr>
 <tr>
 <td><strong>flexbox</strong> (flexible box)</td>
 <td>flexibele doos</td>
-<td>De techniek in CSS om elementen in een rij of onder elkaar te zetten.</td>
+<td>Een onderdeel van CSS waarmee je elementen naast elkaar of onder elkaar zet en de ruimte ertussen verdeelt.</td>
 </tr>
 <tr>
 <td><strong>block</strong></td>
 <td>blok</td>
-<td>Een element dat de hele breedte pakt, zoals <code>&lt;div&gt;</code>. Het volgende element komt eronder.</td>
+<td>Een element dat de hele breedte inneemt, zoals een <code>&lt;div&gt;</code>. Het volgende element staat eronder.</td>
 </tr>
 <tr>
 <td><strong>inline</strong></td>
 <td>in de regel</td>
-<td>Een element dat zo breed is als de inhoud, zoals <code>&lt;a&gt;</code>. Het volgende element komt ernaast.</td>
+<td>Een element dat zo breed is als de inhoud, zoals een <code>&lt;a&gt;</code>. Het volgende inline-element staat ernaast.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Je nieuwe gereedschap: de flex-knoppen</h2>
-<p class="sub">De DevTools van je browser laten je precies zien wat flexbox doet.</p>
+<h2>Waarom staan je cards onder elkaar?</h2>
+<p class="sub">Op je site van module 3 staan je cards onder elkaar. Je links in een zin staan naast elkaar. Dat komt doordat er twee soorten elementen zijn: block-elementen en inline-elementen.</p>
 <ol>
-<li><strong>Open je pagina.</strong> Met Live Server. Druk daarna op F12.</li>
-<li><strong>Zoek het label <code>flex</code>.</strong> In Elements staat een label <code>flex</code> achter elk element met <code>display: flex</code>.</li>
-<li><strong>Klik op <code>flex</code>.</strong> Op je pagina zie je paarse lijnen om elk item en de ruimte ertussen.</li>
-<li><strong>Klik op het icoontje.</strong> Bij Styles staat naast <code>display: flex</code> een klein icoontje met blokjes.</li>
-<li><strong>Probeer de knoppen.</strong> Je ziet knoppen voor <code>justify-content</code> en <code>align-items</code>. Klik en kijk wat er gebeurt.</li>
+<li><strong>Een block-element neemt de hele breedte in.</strong> Het volgende element staat daarom op een nieuwe regel. Voorbeelden zijn <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code> en <code>&lt;section&gt;</code>.</li>
+<li><strong>Een inline-element is zo breed als de inhoud.</strong> Het volgende inline-element staat ernaast. Voorbeelden zijn <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code> en <code>&lt;span&gt;</code>.</li>
+<li><strong>Met de property <code>display</code> verander je dit gedrag.</strong> In module 2 heb je bijvoorbeeld <code>display: inline-block</code> gebruikt om de onderdelen van je menu naast elkaar te zetten.</li>
 </ol>
-<p>Zo ziet het stukje Elements eruit:</p>
-<div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">main</span><span class="p">&gt;</span>
-  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"cards"</span><span class="p">&gt;</span>   flex
-    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>
-    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>
-  <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
-<span class="p">&lt;/</span><span class="nt">main</span><span class="p">&gt;</span>
-</code></pre></div>
-<div class="admonition tip">
-<p class="admonition-title">Wat heb je eraan?</p>
-<p>Je ziet de ruimte die flexbox verdeelt. Zonder die lijnen is dat lastig te zien.</p>
-</div>
-<div class="admonition let-op">
-<p class="admonition-title">Zie je geen label flex?</p>
-<p>Nu zie je dit label nog nergens, want je gebruikt <code>display: flex</code> pas vanaf blok 2. Kijk er in opdracht 2 opnieuw naar.</p>
-</div>
-<h2>Waar waren we gebleven?</h2>
-<p class="sub">Je site van module 3 is het startpunt.</p>
-<ol>
-<li><strong>Mooie styling.</strong> Een palette, een Google Font, een foto achter je <code>&lt;header&gt;</code> en shadow op je cards.</li>
-<li><strong><code>&lt;main&gt;</code> in het midden.</strong> Met <code>max-width</code> en <code>margin: 0 auto</code> staat je inhoud netjes in het midden.</li>
-<li><strong>Alles staat onder elkaar.</strong> Je cards staan nog onder elkaar. In deze module zet je ze naast elkaar.</li>
-</ol>
-<div class="code"><pre><span></span><code><span class="nt">main</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="k">max-width</span><span class="p">:</span><span class="w"> </span><span class="mi">800</span><span class="kt">px</span><span class="p">;</span>
-<span class="w">  </span><span class="k">margin</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="kc">auto</span><span class="p">;</span>
-<span class="p">}</span>
-<span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="k">box-shadow</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="mi">4</span><span class="kt">px</span><span class="w"> </span><span class="mi">12</span><span class="kt">px</span><span class="w"> </span><span class="nb">rgba</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.15</span><span class="p">);</span>
-<span class="w">  </span><span class="k">transition</span><span class="p">:</span><span class="w"> </span><span class="kc">all</span><span class="w"> </span><span class="mf">0.3</span><span class="kt">s</span><span class="p">;</span>
-<span class="p">}</span>
-</code></pre></div>
-<h2><code>block</code> en <code>inline</code></h2>
-<p class="sub">Waarom staan sommige dingen onder elkaar, en andere naast elkaar?</p>
-<ol>
-<li><strong><code>block</code></strong> neemt de hele breedte. Het volgende element begint op een nieuwe regel. Bijvoorbeeld <code>div</code>, <code>p</code>, <code>h1</code> en <code>section</code>.</li>
-<li><strong><code>inline</code></strong> is zo breed als de inhoud en staat naast andere inline-elementen. Bijvoorbeeld <code>a</code>, <code>img</code> en <code>span</code>.</li>
-<li><strong><code>display</code></strong> verandert dat. In module 2 zette <code>display: inline-block</code> je menu naast elkaar.</li>
-</ol>
-<figure class="demo"><div class="demo-titel"><code>block</code>: onder elkaar · <code>inline</code>: naast elkaar</div><iframe class="demo-frame" loading="lazy" title="block: onder elkaar · inline: naast elkaar" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.b{background:#E8EAF6;padding:6px 10px;margin:4px 0;border-radius:6px}.i{background:#ffe0d6;padding:4px 8px;border-radius:6px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">De block-elementen staan onder elkaar. De inline-elementen staan naast elkaar.</div><iframe class="demo-frame" loading="lazy" title="De block-elementen staan onder elkaar. De inline-elementen staan naast elkaar." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.b{background:#E8EAF6;padding:6px 10px;margin:4px 0;border-radius:6px}.i{background:#ffe0d6;padding:4px 8px;border-radius:6px}&lt;/style&gt;
 &lt;div class=&quot;b&quot;&gt;div&lt;/div&gt;&lt;div class=&quot;b&quot;&gt;p&lt;/div&gt;&lt;div class=&quot;b&quot;&gt;section&lt;/div&gt;
 &lt;p&gt;&lt;span class=&quot;i&quot;&gt;a&lt;/span&gt; &lt;span class=&quot;i&quot;&gt;img&lt;/span&gt; &lt;span class=&quot;i&quot;&gt;span&lt;/span&gt;&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">Kijk het zelf na</p>
-<p>Klik in de DevTools op een element. Typ bij Computed in het zoekvak (Filter) het woord <code>display</code>. Dan zie je of het <code>block</code> of <code>inline</code> is.</p>
+<p class="admonition-title">Zoek op of een element <code>block</code> of <code>inline</code> is</p>
+<p>Kies in de DevTools een element en open het tabblad Computed. Typ in het zoekvak (Filter) het woord <code>display</code>. Je ziet nu de value van <code>display</code> voor dat element.</p>
 </div>
 <details class="check">
 <summary><span>Check: <code>block</code> en <code>inline</code></span></summary>
@@ -137,9 +96,9 @@
 <li>A. Naast elkaar</li>
 <li>B. Onder elkaar</li>
 <li>C. Over elkaar heen</li>
-<li>D. Schuin</li>
+<li>D. In twee kolommen</li>
 </ul>
-<p><strong>2. Welk element is inline?</strong></p>
+<p><strong>2. Welk element is een inline-element?</strong></p>
 <ul>
 <li>A. <code>&lt;div&gt;</code></li>
 <li>B. <code>&lt;p&gt;</code></li>
@@ -148,20 +107,20 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – onder elkaar.</strong> Een <code>&lt;div&gt;</code> is een block: hij pakt de hele breedte, dus de volgende begint op een nieuwe regel. Naast elkaar kan wel, maar daar heb je CSS voor nodig.</p>
-<p><strong>2. C – <code>&lt;a&gt;</code>.</strong> Een link staat midden in een zin, dus is hij inline. <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code> en <code>&lt;section&gt;</code> zijn block-elementen die de hele breedte pakken.</p>
+<p><strong>1. B – onder elkaar.</strong> Een <code>&lt;div&gt;</code> is een block-element en neemt de hele breedte in. De volgende <code>&lt;div&gt;</code> staat daarom op een nieuwe regel. Wil je de <code>&lt;div&gt;</code>'s naast elkaar zetten, dan heb je daar CSS voor nodig.</p>
+<p><strong>2. C – <code>&lt;a&gt;</code>.</strong> Een link kan midden in een zin staan en is zo breed als de tekst van de link. <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code> en <code>&lt;section&gt;</code> zijn block-elementen. Die nemen de hele breedte in.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">1. Zet je werkmap klaar en kijk rond</p>
+<p class="admonition-title">1. Zet je werkmap klaar en zoek block- en inline-elementen</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-1</code></p>
 <ol>
 <li>Maak in Documenten een map <code>module4-jouwnaam</code>. Maak daarin de mappen <code>opdracht-1</code> tot en met <code>opdracht-8</code> en de map <code>eindopdracht</code>.</li>
 <li>Kopieer alle bestanden en mappen uit de map <code>eindopdracht</code> van module 3 naar <code>opdracht-1</code>.</li>
 <li>Open <code>module4-jouwnaam</code> in VS Code en start Live Server op <code>index.html</code>.</li>
-<li>Druk op F12 en klik met het pijltje op een card. Typ bij Computed in het zoekvak (Filter) het woord <code>display</code> en kijk wat er staat.</li>
-<li>Doe hetzelfde bij een link in je menu en bij je foto.</li>
-<li>Schrijf bovenaan in <code>style.css</code> tussen <code>/*</code> en <code>*/</code> een comment met drie voorbeelden van block-elementen en drie voorbeelden van inline-elementen.</li>
+<li>Druk op F12 en kies met het icoon met het pijltje een card. Open het tabblad Computed en typ in het zoekvak (Filter) het woord <code>display</code>. Lees of de card <code>block</code> of <code>inline</code> is.</li>
+<li>Doe hetzelfde voor een link in je menu en voor je foto.</li>
+<li>Schrijf bovenaan in <code>style.css</code> een comment. Noem daarin drie block-elementen en drie inline-elementen. Een comment staat tussen <code>/*</code> en <code>*/</code>.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -171,7 +130,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je site van module 3 werkt in <code>opdracht-1</code>. Bovenin <code>style.css</code> staat een comment met minstens drie block-elementen en drie inline-elementen.</p>
+<p>In <code>opdracht-1</code> staat een kopie van je site van module 3 en die site werkt. Bovenaan in <code>style.css</code> staat een comment met drie block-elementen en drie inline-elementen.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="index.html">← Start</a><a class="volgende" href="blok-2.html">Blok 2 · display: flex →</a></div>

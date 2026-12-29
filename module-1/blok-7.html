@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
 <a href="blok-3.html"><small>3</small>De boilerplate</a>
-<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html" class="actief"><small>7</small>Selectors</a>
@@ -56,31 +56,31 @@
 <tr>
 <td><strong>class</strong></td>
 <td>klasse, groepsnaam</td>
-<td>Een naam die je aan elementen geeft, zodat je ze in CSS kunt aanwijzen. Je mag dezelfde class bij meer elementen gebruiken.</td>
+<td>Een naam die je aan een of meer elementen geeft, zodat je die elementen in CSS kunt aanwijzen. Je mag dezelfde class aan meerdere elementen geven.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Wie krijgt de styling?</h2>
-<p class="sub">Met een selector wijs je aan wat je wilt aanpassen. Je kent er nu twee.</p>
+<h2>Twee soorten selectors</h2>
+<p class="sub">Met een selector geef je aan welke elementen je wilt aanpassen. In deze module leer je twee soorten selectors: de tagnaam en de class.</p>
 <table>
 <thead>
 <tr>
 <th>Soort</th>
-<th>Zo schrijf je het</th>
-<th>Wat pakt het?</th>
+<th>Zo schrijf je de selector</th>
+<th>Welke elementen krijgen de styling?</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Tagnaam</td>
-<td><code>p { }</code> (geen teken ervoor)</td>
-<td>Alle <code>&lt;p&gt;</code> op je hele pagina.</td>
+<td><code>p { }</code> (zonder teken voor de naam)</td>
+<td>Alle <code>&lt;p&gt;</code>'s op de hele pagina.</td>
 </tr>
 <tr>
 <td>Class</td>
-<td><code>.button { }</code> (punt ervoor)</td>
-<td>Alles met <code>class="button"</code>. Je mag dezelfde class aan zoveel elementen geven als je wilt.</td>
+<td><code>.button { }</code> (met een punt voor de naam)</td>
+<td>Alle elementen met <code>class="button"</code>. Je mag dezelfde class aan zoveel elementen geven als je wilt.</td>
 </tr>
 </tbody>
 </table>
@@ -88,8 +88,8 @@
 <p class="admonition-title">Let op: de punt staat alleen in je CSS</p>
 <p>In je HTML schrijf je <code>class="button"</code>, zonder punt. In je CSS wordt dat <code>.button { }</code>.</p>
 </div>
-<h2>Allebei in één voorbeeld</h2>
-<p class="sub">Eerst de HTML, daaronder de CSS die erbij hoort.</p>
+<h2>Voorbeeld met beide selectors</h2>
+<p class="sub">Hieronder staat eerst de HTML en daarna de CSS die erbij hoort.</p>
 <p class="bestandsnaam">index.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span> <span class="na">class</span><span class="o">=</span><span class="s">"heading"</span><span class="p">&gt;</span>Sam<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Ik woon in Utrecht.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
@@ -101,11 +101,11 @@
 <span class="nt">p</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">gray</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
 <span class="p">.</span><span class="nc">button</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">red</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Beide alinea's worden grijs, want <code>p</code> pakt ze allebei. De <code>&lt;h1&gt;</code> en de link hebben elk hun eigen class.</div><iframe class="demo-frame" loading="lazy" title="Beide alinea&#x27;s worden grijs, want p pakt ze allebei. De &lt;h1&gt; en de link hebben elk hun eigen class." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.heading{color:navy}p{color:gray}.button{color:red}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Beide alinea's zijn grijs, want de selector <code>p</code> geldt voor elke <code>&lt;p&gt;</code>. De <code>&lt;h1&gt;</code> en de link hebben elk een eigen class.</div><iframe class="demo-frame" loading="lazy" title="Beide alinea&#x27;s zijn grijs, want de selector p geldt voor elke &lt;p&gt;. De &lt;h1&gt; en de link hebben elk een eigen class." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.heading{color:navy}p{color:gray}.button{color:red}&lt;/style&gt;
 &lt;h1 class=&quot;heading&quot;&gt;Sam&lt;/h1&gt;&lt;p&gt;Ik woon in Utrecht.&lt;/p&gt;&lt;p&gt;Ik game graag.&lt;/p&gt;&lt;a href=&quot;#&quot; class=&quot;button&quot;&gt;Mail&lt;/a&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">Er komt er later nog één bij</p>
-<p>Naast de tagnaam en de class bestaat er ook nog een <code>id</code>. Die leer je in module 2. Voor module 1 heb je genoeg aan deze twee.</p>
+<p class="admonition-title">In module 2 leer je een derde soort selector</p>
+<p>Deze derde soort is het <code>id</code>. In module 1 gebruik je alleen de tagnaam en de class.</p>
 </div>
 <details class="check">
 <summary><span>Check: selectors</span></summary>
@@ -125,8 +125,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>.button</code>.</strong> Een class herken je in CSS aan de punt ervoor. Zonder punt zoekt de browser naar een tag.</p>
-<p><strong>2. B – in je CSS.</strong> In je HTML staat <code>class="button"</code> zonder punt. In je CSS schrijf je <code>.button { }</code>. Die punt zegt tegen de browser: zoek naar een class.</p>
+<p><strong>1. B – <code>.button</code>.</strong> In CSS staat er een punt voor de naam van een class. Zonder punt zoekt de browser naar een tag met de naam <code>button</code>.</p>
+<p><strong>2. B – in je CSS.</strong> In je HTML staat <code>class="button"</code> zonder punt. In je CSS schrijf je <code>.button { }</code>. Door die punt weet de browser dat <code>button</code> de naam van een class is.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -148,7 +148,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je link en je heading hebben allebei hun eigen kleur, terwijl je alinea's onveranderd blijven.</p>
+<p>Je link en je heading hebben allebei een eigen kleur. De kleur van je alinea's is niet veranderd.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · CSS koppelen</a><a class="volgende" href="blok-8.html">Blok 8 · Kleur en tekst →</a></div>

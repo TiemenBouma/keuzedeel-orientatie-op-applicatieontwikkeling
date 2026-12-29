@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>De DevTools en herhaling</a>
 <a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
@@ -55,22 +55,22 @@
 <tr>
 <td><strong>transition</strong></td>
 <td>overgang</td>
-<td>Een verandering die rustig gaat, in plaats van in één keer.</td>
+<td>Een verandering die geleidelijk gaat en niet in één keer.</td>
 </tr>
 <tr>
 <td><strong>transform</strong></td>
 <td>vervormen</td>
-<td>De property waarmee je een element verschuift of groter maakt.</td>
+<td>De property waarmee je een element verschuift, draait of groter maakt.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Reageren op je muis</h2>
-<p class="sub"><code>:hover</code> kende je al van je menu. Het werkt op elk element.</p>
+<h2>Een element verandert als je muis erop staat</h2>
+<p class="sub">In module 2 heb je <code>:hover</code> gebruikt voor de links in je menu. Je kunt <code>:hover</code> bij elk element gebruiken.</p>
 <ol>
-<li><strong><code>:hover</code> op een card.</strong> <code>.card:hover</code> geldt alleen zolang je muis op de card staat.</li>
-<li><strong>Geen spatie voor de dubbele punt.</strong> <code>.card:hover</code> werkt. <code>.card :hover</code> niet, want een spatie betekent binnen.</li>
-<li><strong><code>transform</code>.</strong> <code>translateY(-4px)</code> schuift iets 4 pixels omhoog. <code>scale(1.05)</code> maakt het een beetje groter.</li>
+<li><strong>De rule <code>.card:hover</code> geldt alleen als je muis op de card staat.</strong> Haal je je muis weg, dan ziet de card er weer normaal uit.</li>
+<li><strong>Schrijf geen spatie voor de dubbele punt.</strong> Goed is <code>.card:hover</code>. Fout is <code>.card :hover</code>, want een spatie betekent "binnen". Die rule geldt dan voor elementen in de card.</li>
+<li><strong>Met <code>transform</code> verschuif je een element of maak je het groter.</strong> Met <code>translateY(-4px)</code> schuift het element 4 pixels omhoog. Met <code>scale(1.05)</code> wordt het element 5% groter.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="p">:</span><span class="nd">hover</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">box-shadow</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="mi">8</span><span class="kt">px</span><span class="w"> </span><span class="mi">20</span><span class="kt">px</span><span class="w"> </span><span class="nb">rgba</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.25</span><span class="p">);</span>
@@ -78,15 +78,15 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Testen met <code>:hov</code></p>
-<p>In de DevTools staat bij Styles een knopje <code>:hov</code>. Vink daar hover aan. Dan blijft het element in de hover-stand staan, ook als je je muis weghaalt.</p>
+<p class="admonition-title">Je hover testen met de knop <code>:hov</code></p>
+<p>Kies in de DevTools een element. Klik bij Styles op de knop <code>:hov</code> en zet een vinkje bij <code>:hover</code>. Het element ziet er nu uit alsof je muis erop staat, ook als je je muis weghaalt. Zo kun je de CSS rustig bekijken.</p>
 </div>
-<h2>Rustig veranderen met <code>transition</code></h2>
-<p class="sub">Zonder <code>transition</code> springt een kleur in één keer om. Met <code>transition</code> glijdt hij.</p>
+<h2>Een geleidelijke verandering met <code>transition</code></h2>
+<p class="sub">Zonder <code>transition</code> verandert een element in één keer. Met <code>transition</code> gaat de verandering geleidelijk.</p>
 <ol>
-<li><strong>Zet <code>transition</code> in de gewone rule.</strong> Dus in <code>.card</code>, niet in <code>.card:hover</code>. Dan gaat het heen én terug soepel.</li>
-<li><strong>Eerst schrijf je wát er verandert, dan hoe lang het duurt.</strong> <code>transition: background-color 0.3s;</code> <code>0.3s</code> is drie tiende van een seconde.</li>
-<li><strong><code>all</code> voor alles tegelijk.</strong> <code>transition: all 0.3s;</code> Handig als er meerdere dingen veranderen.</li>
+<li><strong>Zet <code>transition</code> in de rule zonder <code>:hover</code>.</strong> Je zet <code>transition</code> dus bij <code>.card</code> en niet bij <code>.card:hover</code>. De verandering gaat dan geleidelijk als je muis op de card komt en ook als je muis weer weggaat.</li>
+<li><strong>Schrijf eerst welke property verandert en daarna hoe lang dat duurt.</strong> Een voorbeeld is <code>transition: background-color 0.3s;</code>. De letter <code>s</code> staat voor seconden. De verandering duurt dus 0,3 seconde.</li>
+<li><strong>Gebruik <code>all</code> als er meerdere properties veranderen.</strong> Bij <code>transition: all 0.3s;</code> veranderen alle properties geleidelijk.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">nav</span><span class="w"> </span><span class="nt">a</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">transition</span><span class="p">:</span><span class="w"> </span><span class="k">background-color</span><span class="w"> </span><span class="mf">0.3</span><span class="kt">s</span><span class="p">;</span>
@@ -97,22 +97,22 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Zonder <code>transition</code>: ga met je muis erover</div><iframe class="demo-frame" loading="lazy" title="Zonder transition: ga met je muis erover" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6}.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}&lt;/style&gt;
-&lt;div class=&quot;card&quot;&gt;Springt in één keer&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">Met <code>transition: all 0.3s</code></div><iframe class="demo-frame" loading="lazy" title="Met transition: all 0.3s" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6}.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px;transition:all .3s}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}&lt;/style&gt;
-&lt;div class=&quot;card&quot;&gt;Glijdt rustig omhoog&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Zonder <code>transition</code>. Ga met je muis op de card staan.</div><iframe class="demo-frame" loading="lazy" title="Zonder transition. Ga met je muis op de card staan." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6}.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}&lt;/style&gt;
+&lt;div class=&quot;card&quot;&gt;Deze card verandert in één keer&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Met <code>transition: all 0.3s</code>. Ga met je muis op de card staan.</div><iframe class="demo-frame" loading="lazy" title="Met transition: all 0.3s. Ga met je muis op de card staan." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6}.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15);margin-top:6px;transition:all .3s}.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.25)}&lt;/style&gt;
+&lt;div class=&quot;card&quot;&gt;Deze card verandert geleidelijk&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Houd het kort</p>
-<p>Tussen <code>0.2s</code> en <code>0.5s</code> voelt goed. Duurt het langer, dan zit je bezoeker te wachten.</p>
+<p class="admonition-title">Hoe lang laat je een <code>transition</code> duren?</p>
+<p>Kies een tijd tussen <code>0.2s</code> en <code>0.5s</code>. Duurt de verandering langer, dan lijkt je site traag.</p>
 </div>
 <details class="check">
 <summary><span>Check: hover en <code>transition</code></span></summary>
-<p><strong>1. Een element met de class <code>card</code> krijgt bij <code>.card:hover</code> een andere kleur. Je wilt dat die kleur rustig verandert, met <code>transition</code>. Waar zet je <code>transition</code>?</strong></p>
+<p><strong>1. Een element met de class <code>card</code> krijgt bij <code>.card:hover</code> een andere kleur. Je wilt dat de kleur geleidelijk verandert als je muis op het element komt en ook als je muis weggaat. Waar zet je <code>transition</code>?</strong></p>
 <ul>
-<li>A. Alleen bij <code>:hover</code></li>
-<li>B. In je HTML</li>
-<li>C. Bij de gewone rule, zoals <code>.card</code></li>
+<li>A. In de rule <code>.card:hover</code></li>
+<li>B. In je HTML, bij de class</li>
+<li>C. In de rule <code>.card</code></li>
 <li>D. In de <code>&lt;head&gt;</code></li>
 </ul>
 <p><strong>2. Een element met de class <code>card</code> moet veranderen als je muis erop staat. Welke selector is goed geschreven?</strong></p>
@@ -124,20 +124,20 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. C – bij de gewone rule, zoals <code>.card</code>.</strong> Dan werkt de <code>transition</code> als je muis erop gaat én als je muis weggaat. Staat hij alleen bij <code>:hover</code>, dan springt het terug.</p>
-<p><strong>2. B – <code>.card:hover</code>.</strong> Geen spatie, en een dubbele punt. Met een spatie zoekt de browser binnen de card. Met een punt zoekt hij een class <code>hover</code>, en zonder punt een tag <code>card</code>.</p>
+<p><strong>1. C – in de rule <code>.card</code>.</strong> De <code>transition</code> werkt dan in beide richtingen. Staat <code>transition</code> alleen in de rule <code>.card:hover</code>, dan verandert de kleur in één keer terug als je muis weggaat.</p>
+<p><strong>2. B – <code>.card:hover</code>.</strong> Tussen <code>.card</code> en <code>:hover</code> staat geen spatie. Bij A geldt de rule door de spatie voor elementen in de card. Bij C zoekt de browser naar een class met de naam <code>hover</code>. Bij D ontbreekt de punt, waardoor de browser naar een tag met de naam <code>card</code> zoekt.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">8. Laat je site reageren</p>
+<p class="admonition-title">8. Laat je cards en je menu veranderen bij hover</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-8</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-7</code> naar <code>opdracht-8</code>.</li>
 <li>Maak een rule <code>.card:hover</code> met een grotere shadow.</li>
-<li>Laat de card bij hover <code>4px</code> omhoog schuiven met <code>transform</code>.</li>
-<li>Geef <code>.card</code> een <code>transition: all 0.3s</code>.</li>
-<li>Geef ook <code>nav a</code> een <code>transition</code> op <code>background-color</code>.</li>
-<li>Test je hover met het knopje <code>:hov</code> in de DevTools.</li>
+<li>Laat de card in dezelfde rule <code>4px</code> omhoog schuiven met <code>transform</code>.</li>
+<li>Zet in de rule <code>.card</code> de declaration <code>transition: all 0.3s</code>.</li>
+<li>Zet in de rule <code>nav a</code> een <code>transition</code> voor <code>background-color</code>.</li>
+<li>Test je hover met de knop <code>:hov</code> in de DevTools.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -151,7 +151,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Gaat je muis over een card, dan komt die soepel een stukje omhoog. De knoppen in je menu veranderen rustig van kleur.</p>
+<p>Staat je muis op een card, dan schuift de card geleidelijk omhoog. De links in je menu veranderen geleidelijk van kleur.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-7.html">← Blok 7 · Breedte en centreren</a><a class="volgende" href="eindopdracht.html">Eindopdracht →</a></div>

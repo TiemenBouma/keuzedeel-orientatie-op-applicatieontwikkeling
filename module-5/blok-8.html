@@ -23,12 +23,12 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-1.html"><small>1</small>Kennismaken met JavaScript</a>
 <a href="blok-2.html"><small>2</small>Variabelen</a>
-<a href="blok-3.html"><small>3</small>Vind en verander</a>
+<a href="blok-3.html"><small>3</small>Een element zoeken en veranderen</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
-<a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-5.html"><small>5</small>Classes toevoegen en weghalen</a>
+<a href="blok-6.html"><small>6</small>Lezen wat de bezoeker typt</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
 <a href="blok-8.html" class="actief"><small>8</small>Random, counter en reset</a>
 <hr>
@@ -55,12 +55,12 @@
 <tr>
 <td><strong>random</strong></td>
 <td>willekeurig</td>
-<td>Een getal dat de computer zomaar kiest, met <code>Math.random</code>.</td>
+<td>Niet te voorspellen. Met <code>Math.random</code> kiest de computer een willekeurig getal.</td>
 </tr>
 <tr>
 <td><strong>floor</strong></td>
 <td>vloer, naar beneden</td>
-<td>Komt voor in <code>Math.floor</code>: haalt alles na de komma weg.</td>
+<td>Komt voor in <code>Math.floor</code>. Daarmee rond je een getal naar beneden af op een heel getal.</td>
 </tr>
 <tr>
 <td><strong>counter</strong></td>
@@ -70,23 +70,24 @@
 <tr>
 <td><strong>reset</strong></td>
 <td>terugzetten</td>
-<td>Alles terug naar het begin zetten.</td>
+<td>Alles terugzetten naar hoe het aan het begin was.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Een geheim getal kiezen</h2>
-<p class="sub">De computer kiest het getal, zodat jij het ook niet weet.</p>
+<h2>De computer kiest een geheim getal</h2>
+<p class="sub">Tot nu toe was het geheime getal altijd 42. Met <code>Math.random</code> kiest de computer elke keer een ander getal.</p>
 <ol>
-<li><strong><code>Math.random()</code>.</strong> <code>Math.random()</code> geeft een random (willekeurig) kommagetal van 0 tot 1, zoals <code>0.7312</code>.</li>
-<li><strong>Keer 100 en naar beneden.</strong> <code>* 100</code> maakt er een getal van 0 tot 100 van, zoals <code>73.12</code>. <code>Math.floor</code> haalt alles na de komma weg: <code>73</code>.</li>
-<li><strong>Plus 1.</strong> <code>Math.floor</code> kan ook <code>0</code> geven, en nooit <code>100</code>. Met <code>+ 1</code> krijg je een getal van 1 tot en met 100.</li>
+<li><strong><code>Math.random()</code> geeft een willekeurig kommagetal.</strong> Het getal is 0 of hoger en altijd lager dan 1, bijvoorbeeld <code>0.7312</code>. In code schrijf je een punt in plaats van een komma.</li>
+<li><strong>Met <code>* 100</code> maak je het getal honderd keer zo groot.</strong> Uit <code>0.7312</code> komt dan <code>73.12</code>.</li>
+<li><strong><code>Math.floor</code> rondt het getal naar beneden af.</strong> Uit <code>73.12</code> komt dan <code>73</code>. De uitkomst is een heel getal van 0 tot en met 99.</li>
+<li><strong>Met <code>+ 1</code> tel je er één bij op.</strong> De uitkomst is dan een heel getal van 1 tot en met 100.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">let</span><span class="w"> </span><span class="nx">geheim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">floor</span><span class="p">(</span><span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">100</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
 <span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">geheim</span><span class="p">);</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Stap voor stap van <code>Math.random()</code> naar een getal van 1 tot 100</div><iframe class="demo-frame" loading="lazy" title="Stap voor stap van Math.random() naar een getal van 1 tot 100" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">De vier stappen van <code>Math.random()</code> naar een getal van 1 tot en met 100</div><iframe class="demo-frame" loading="lazy" title="De vier stappen van Math.random() naar een getal van 1 tot en met 100" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -102,25 +103,28 @@ small{color:#5b6075}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
 &lt;/style&gt;&lt;div style=&quot;display:flex;gap:6px&quot;&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;Math.random()&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;0.7312&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;* 100&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;73.12&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#E8EAF6;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;Math.floor&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;73&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:26px;color:#2965F1;align-self:center&quot;&gt;&amp;#10140;&lt;/div&gt;&lt;div style=&quot;flex:1;background:#e9f8ee;border-radius:10px;padding:10px 12px&quot;&gt;&lt;b style=&quot;font-size:16px&quot;&gt;+ 1&lt;/b&gt;&lt;div style=&quot;font-size:14px;margin-top:4px&quot;&gt;&lt;code&gt;74&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title">Verander je oude regel, maak geen nieuwe</p>
-<p>Bovenaan je <code>script.js</code> staat al <code>const geheim = 42;</code> uit opdracht 2. Die regel verander je: maak van <code>const</code> een <code>let</code>, en zet de berekening met <code>Math.random</code> achter het <code>=</code>. Zet er geen tweede regel met <code>geheim</code> bij. Dan krijg je een rode error: <em>Identifier 'geheim' has already been declared</em>. Dat betekent: deze naam bestaat al. Hetzelfde geldt voor <code>let pogingen = 0;</code>. Die regel heb je ook al sinds opdracht 2, dus die maak je niet opnieuw.</p>
+<p class="admonition-title">Verander de regel die je al hebt</p>
+<p>Bovenaan in je <code>script.js</code> staat al <code>const geheim = 42;</code> uit opdracht 2. Verander in deze regel <code>const</code> in <code>let</code>. Vervang daarna <code>42</code> door de berekening met <code>Math.random</code>.</p>
+<p>Maak geen tweede regel met <code>let geheim</code>. Een naam mag je maar één keer met <code>let</code> of <code>const</code> maken. Doe je dat twee keer, dan krijg je de error <em>Identifier 'geheim' has already been declared</em>. Dat betekent dat de naam <code>geheim</code> al bestaat. Ook de regel <code>let pogingen = 0;</code> heb je al sinds opdracht 2.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Spieken mag tijdens het testen</p>
-<p>Met <code>console.log(geheim)</code> zie je in de Console welk getal de computer heeft gekozen. Zo kun je testen of goed geraden werkt. Haal die regel weg als je spel af is.</p>
+<p class="admonition-title">Bekijk het geheime getal tijdens het testen</p>
+<p>Met <code>console.log(geheim)</code> zie je in de Console welk getal de computer heeft gekozen. Dan kun je testen wat er gebeurt als je het goede getal invult. Haal deze regel weg als je spel af is.</p>
 </div>
-<h2>Counter en reset</h2>
-<p class="sub">Een counter laat zien hoe vaak je hebt geraden.</p>
+<h2>Het aantal pogingen tellen en opnieuw beginnen</h2>
+<p class="sub">Met een counter tel je hoe vaak de speler heeft geraden. Met een reset zet je het spel terug naar het begin.</p>
 <ol>
-<li><strong>De counter begint bij 0.</strong> De regel <code>let pogingen = 0;</code> heb je al sinds opdracht 2. Hij moet bovenaan je script staan, buiten de <code>function</code>. Het is <code>let</code>, want de waarde verandert.</li>
-<li><strong>Bij elke gok eentje erbij.</strong> <code>pogingen = pogingen + 1;</code> betekent: <code>pogingen</code> wordt wat hij was, plus 1. Een lege input is geen gok: dan krijg je alleen de melding en telt het niet mee. Zet de regel daarom in de drie stukken van je <code>if</code> waar een getal is ingevuld: bij Lager!, bij Hoger! en bij Goed geraden!. Zet het getal daarna, onder je <code>if</code>, met <code>textContent</code> op de pagina.</li>
-<li><strong>Een knop Opnieuw.</strong> Een tweede knop doet een reset. Hij zet alles terug: een nieuw geheim getal, de counter op 0, de melding leeg en de input leeg met <code>invoer.value = ""</code>.</li>
+<li><strong>De counter begint bij 0.</strong> Daarvoor gebruik je de regel <code>let pogingen = 0;</code> uit opdracht 2. Deze regel staat bovenaan in je script, buiten de <code>function</code>.</li>
+<li><strong>Bij elke gok tel je één op.</strong> Met <code>pogingen = pogingen + 1;</code> wordt de waarde van <code>pogingen</code> één hoger. Een lege input is geen gok en telt niet mee. Zet deze regel daarom alleen bij Lager!, bij Hoger! en bij Goed geraden!</li>
+<li><strong>Zet het aantal pogingen op de pagina.</strong> Dat doe je onder je <code>if</code> met <code>textContent</code>.</li>
+<li><strong>Met de knop Opnieuw doe je een reset.</strong> De computer kiest een nieuw geheim getal en de counter wordt 0. De melding en de input worden leeg. De input maak je leeg met <code>invoer.value = "";</code>. De kleur van de melding haal je weg met <code>classList.remove</code>, net als in blok 7.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">let</span><span class="w"> </span><span class="nx">pogingen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
 
 <span class="nx">knop</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="s2">"click"</span><span class="p">,</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="c1">// ... je if van blok 7, met in elk stuk met een getal:</span>
+<span class="w">  </span><span class="c1">// Hier staat je if uit blok 7.</span>
+<span class="w">  </span><span class="c1">// Zet bij Lager!, Hoger! en Goed geraden! deze regel:</span>
 <span class="w">  </span><span class="c1">// pogingen = pogingen + 1;</span>
 <span class="w">  </span><span class="nx">teller</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">pogingen</span><span class="p">;</span>
 <span class="p">});</span>
@@ -133,7 +137,7 @@ small{color:#5b6075}
 <span class="w">  </span><span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">""</span><span class="p">;</span>
 <span class="p">});</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Je hele spel. Probeer het maar.</div><iframe class="demo-frame" loading="lazy" title="Je hele spel. Probeer het maar." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">Het hele spel. Je kunt het hier spelen.</div><iframe class="demo-frame" loading="lazy" title="Het hele spel. Je kunt het hier spelen." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -147,7 +151,7 @@ input{width:90px;padding:6px;font-size:15px;border:1px solid #9aa0c3;border-radi
 small{color:#5b6075}
 .label{font-size:12px;color:#5b6075;margin:0 0 4px}
 .twee{display:flex;gap:14px}.twee&gt;div{flex:1}
-&lt;/style&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Raad het getal&lt;/h2&gt;&lt;p&gt;Ik denk aan een getal van 1 tot 100.&lt;/p&gt;
+&lt;/style&gt;&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Raad het getal&lt;/h2&gt;&lt;p&gt;Ik denk aan een getal van 1 tot en met 100.&lt;/p&gt;
 &lt;div class=&quot;row&quot;&gt;&lt;input id=&quot;gok&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;100&quot; placeholder=&quot;1 - 100&quot;&gt;&lt;button id=&quot;raad&quot;&gt;Raad!&lt;/button&gt;&lt;button id=&quot;opnieuw&quot; class=&quot;donkerknop&quot;&gt;Opnieuw&lt;/button&gt;&lt;/div&gt;
 &lt;p id=&quot;melding&quot;&gt;&lt;/p&gt;&lt;small&gt;Pogingen: &lt;span id=&quot;teller&quot;&gt;0&lt;/span&gt;&lt;/small&gt;&lt;/div&gt;&lt;script&gt;
 const invoer = document.querySelector(&quot;#gok&quot;);
@@ -173,8 +177,8 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 });
 &lt;/script&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title"><code>let pogingen</code> buiten de <code>function</code></p>
-<p>Staat <code>let pogingen = 0;</code> binnen de <code>function</code>, dan begint de counter bij elke klik weer bij 0. Daarom staat hij erbuiten, bovenaan je script.</p>
+<p class="admonition-title">Zet <code>let pogingen = 0;</code> buiten de <code>function</code></p>
+<p>De browser voert alle code in de <code>function</code> bij elke klik opnieuw uit. Staat <code>let pogingen = 0;</code> in de <code>function</code>, dan begint de counter dus bij elke klik weer bij 0. Zet deze regel daarom bovenaan in je script, buiten de <code>function</code>.</p>
 </div>
 <details class="check">
 <summary><span>Check: random, counter en reset</span></summary>
@@ -187,27 +191,27 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 </ul>
 <p><strong>2. De variabele <code>pogingen</code> telt hoe vaak iemand op de knop Raad! klikt. Bij elke klik doet de <code>function</code> van die knop <code>pogingen = pogingen + 1;</code>. Waarom staat <code>let pogingen = 0;</code> buiten die <code>function</code>?</strong></p>
 <ul>
-<li>A. Anders begint de counter bij elke klik weer bij 0</li>
-<li>B. Dan staat het netter</li>
-<li>C. Binnen een <code>function</code> mag geen <code>let</code></li>
-<li>D. Anders werkt <code>Math.random</code> niet</li>
+<li>A. Omdat de counter anders bij elke klik weer bij 0 begint</li>
+<li>B. Omdat je code dan overzichtelijker is</li>
+<li>C. Omdat je in een <code>function</code> geen <code>let</code> mag gebruiken</li>
+<li>D. Omdat <code>Math.random</code> anders niet werkt</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – 1 tot en met 10.</strong> <code>Math.random() * 10</code> geeft 0 tot 10, maar nooit precies 10. <code>Math.floor</code> maakt daar 0 tot en met 9 van. Met <code>+ 1</code> wordt het 1 tot en met 10.</p>
-<p><strong>2. A – Anders begint de counter bij elke klik weer bij 0.</strong> Alles tussen de <code>{ }</code> wordt bij elke klik opnieuw uitgevoerd. Staat <code>let pogingen = 0;</code> daar, dan begint de counter steeds opnieuw. <code>let</code> mag wel in een <code>function</code>, en met <code>Math.random</code> heeft het niets te maken.</p>
+<p><strong>1. B – 1 tot en met 10.</strong> De uitkomst van <code>Math.random() * 10</code> is 0 of hoger en altijd lager dan 10. Met <code>Math.floor</code> wordt dat een heel getal van 0 tot en met 9. Met <code>+ 1</code> wordt het een heel getal van 1 tot en met 10.</p>
+<p><strong>2. A – omdat de counter anders bij elke klik weer bij 0 begint.</strong> De browser voert alle code in de <code>function</code> bij elke klik opnieuw uit. Staat <code>let pogingen = 0;</code> in de <code>function</code>, dan wordt <code>pogingen</code> dus bij elke klik weer 0. Je mag <code>let</code> wel in een <code>function</code> gebruiken.</p>
 </details>
 </details>
 <div class="admonition opdracht">
 <p class="admonition-title">8. Maak je spel compleet</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-8</code></p>
 <ol>
-<li>Kopieer alle bestanden en mappen uit opdracht-7 naar opdracht-8.</li>
-<li>Verander bovenaan <code>script.js</code> je regel <code>const geheim = 42;</code>. Maak er een <code>let</code> van, want bij Opnieuw verandert het getal, en laat de computer een getal van 1 tot 100 kiezen. Zet er geen tweede regel met <code>geheim</code> bij. Zet het geheime getal met <code>console.log</code> in de Console.</li>
-<li>Zet in je card een regel Pogingen: met daarachter een <code>&lt;span&gt;</code> met een <code>id</code> en het getal <code>0</code>.</li>
-<li>Tel in je klik-functie een poging, maar alleen als er een getal is ingevuld. Bij een lege input komt alleen je melding en telt het niet mee. Zet daarna het aantal op de pagina. Gebruik daarvoor de variabele <code>pogingen</code> die je al hebt.</li>
-<li>Maak een knop Opnieuw die een reset doet en alles terugzet: een nieuw getal, de counter, de melding, de kleur en de input.</li>
-<li>Speel je spel een paar keer. Werkt alles? Haal dan <code>console.log(geheim)</code> weg.</li>
+<li>Kopieer alle bestanden en mappen uit <code>opdracht-7</code> naar <code>opdracht-8</code>.</li>
+<li>Verander bovenaan in <code>script.js</code> de regel <code>const geheim = 42;</code>. Gebruik <code>let</code> in plaats van <code>const</code>, want bij Opnieuw krijgt <code>geheim</code> een nieuwe waarde. Laat de computer een getal van 1 tot en met 100 kiezen. Zet <code>geheim</code> daaronder met <code>console.log</code> in de Console.</li>
+<li>Zet in je card een <code>&lt;p&gt;</code> met de tekst Pogingen: en daarachter een <code>&lt;span&gt;</code> met het getal <code>0</code>. Geef de <code>&lt;span&gt;</code> een <code>id</code>.</li>
+<li>Tel in de <code>function</code> van je knop Raad! bij elke gok één op bij <code>pogingen</code>. Een lege input telt niet mee. Zet daarna het aantal pogingen in de <code>&lt;span&gt;</code>.</li>
+<li>Maak een knop met de tekst Opnieuw die een reset doet. De computer kiest dan een nieuw getal en de counter wordt 0. De melding en de input worden leeg en de kleur van de melding verdwijnt.</li>
+<li>Speel je spel een paar keer en controleer of alles werkt. Haal daarna de regel <code>console.log(geheim)</code> weg.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -219,7 +223,7 @@ document.querySelector(&quot;#opnieuw&quot;).addEventListener(&quot;click&quot;,
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>De computer kiest steeds een ander getal. De counter gaat bij elke ingevulde gok één omhoog. Klik je met een lege input, dan krijg je een melding en blijft de counter staan. Na Opnieuw staat alles weer zoals aan het begin.</p>
+<p>De computer kiest bij elk nieuw spel een willekeurig getal. Bij elke gok wordt de counter één hoger. Klik je op Raad! met een lege input, dan krijg je een melding en verandert de counter niet. Klik je op Opnieuw, dan ziet je spel er weer uit zoals aan het begin.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-7.html">← Blok 7 · Hoger of lager</a><a class="volgende" href="eindopdracht.html">Eindopdracht →</a></div>

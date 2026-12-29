@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>Herhaling en Prettier</a>
 <a href="blok-2.html"><small>2</small>Groeperen met &lt;div&gt;</a>
 <a href="blok-3.html"><small>3</small>Semantic HTML</a>
 <a href="blok-4.html" class="actief"><small>4</small>id en anchor links</a>
@@ -55,41 +55,41 @@
 <tr>
 <td><strong>id</strong> (identifier)</td>
 <td>uniek kenmerk</td>
-<td>Een naam voor precies één element. Elk <code>id</code> mag maar één keer op een pagina staan.</td>
+<td>Een naam die je aan één element geeft. Hetzelfde <code>id</code> mag maar één keer op een pagina voorkomen.</td>
 </tr>
 <tr>
 <td><strong>anchor link</strong></td>
 <td>ankerlink</td>
-<td>Een link die naar een plek op dezelfde pagina springt.</td>
+<td>Een link naar een plek op dezelfde pagina.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2><code>id</code>: elke naam maar één keer per pagina</h2>
-<p class="sub">Naast de class is er nog een manier om iets aan te wijzen: het <strong><code>id</code></strong>.</p>
+<h2>Het <code>id</code>: een unieke naam voor één element</h2>
+<p class="sub">Een <strong><code>id</code></strong> is een naam die je aan één element op de pagina geeft. Met een <code>id</code> kun je dat ene element aanwijzen.</p>
 <table>
 <thead>
 <tr>
-<th></th>
+<th>Verschil</th>
 <th>class</th>
 <th>id</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Teken in CSS</td>
-<td>punt: <code>.card</code></td>
-<td>hekje: <code>#contact</code></td>
+<td>Welk teken schrijf je in CSS?</td>
+<td>Een punt: <code>.card</code></td>
+<td>Een hekje: <code>#contact</code></td>
 </tr>
 <tr>
-<td>Hoe vaak?</td>
-<td>Zo vaak je wilt</td>
-<td>Elk <code>id</code> maar één keer per pagina</td>
+<td>Hoe vaak mag de naam op een pagina voorkomen?</td>
+<td>Zo vaak als je wilt</td>
+<td>Eén keer</td>
 </tr>
 <tr>
-<td>Gebruik je voor</td>
-<td>Styling van alles wat vaker terugkomt: cards, knoppen, headings. Dat is verreweg het meest.</td>
-<td>Precies één plek op de pagina aanwijzen. Vooral handig om ergens naartoe te springen.</td>
+<td>Waarvoor gebruik je het?</td>
+<td>Voor de styling van elementen die vaker voorkomen, zoals cards en knoppen. Voor styling gebruik je meestal een class.</td>
+<td>Voor één bepaalde plek op de pagina, bijvoorbeeld om er met een link naartoe te gaan.</td>
 </tr>
 </tbody>
 </table>
@@ -106,12 +106,12 @@
 <span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="kc">navy</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<h2>Springen naar een plek op je pagina</h2>
-<p class="sub">Een link met een hekje gaat niet naar een andere pagina, maar naar een plek op dezelfde pagina. Zo'n link heet een <strong>anchor link</strong>.</p>
+<h2>Een link naar een plek op dezelfde pagina</h2>
+<p class="sub">Met een <strong>anchor link</strong> ga je niet naar een andere pagina, maar naar een plek op dezelfde pagina. De browser scrolt dan naar die plek.</p>
 <ol>
-<li><strong>Geef het doel een <code>id</code>.</strong> Bijvoorbeeld je <code>&lt;footer&gt;</code>: <code>&lt;footer id="contact"&gt;</code>. De naam verzin je zelf.</li>
-<li><strong>Verwijs ernaar met een hekje.</strong> In de link schrijf je <code>href="#contact"</code>. Dat hekje zegt: blijf op deze pagina.</li>
-<li><strong>In <code>id="..."</code> zelf schrijf je geen hekje.</strong> In de HTML: <code>id="contact"</code>. In de link en in je CSS: <code>#contact</code>. Net als bij de punt van een class.</li>
+<li><strong>Geef het element waar je naartoe wilt een <code>id</code>.</strong> Voor je <code>&lt;footer&gt;</code> schrijf je bijvoorbeeld <code>&lt;footer id="contact"&gt;</code>. De naam van het <code>id</code> kies je zelf.</li>
+<li><strong>Zet in de link een hekje met de naam van het <code>id</code>.</strong> Je schrijft dus <code>href="#contact"</code>. Door het hekje weet de browser dat de link naar een plek op dezelfde pagina gaat.</li>
+<li><strong>Bij het <code>id</code> zelf schrijf je geen hekje.</strong> In de tag staat <code>id="contact"</code>. In de link en in je CSS staat <code>#contact</code>.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">header</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"#contact"</span><span class="p">&gt;</span>Mail mij<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
@@ -122,8 +122,8 @@
 <span class="p">&lt;/</span><span class="nt">footer</span><span class="p">&gt;</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Zie je niks gebeuren?</p>
-<p>Springen kan alleen als je pagina langer is dan je scherm. Zet er tijdelijk wat extra alinea's in en probeer het opnieuw.</p>
+<p class="admonition-title">Gebeurt er niets als je op de link klikt?</p>
+<p>De browser kan alleen scrollen als je pagina langer is dan je scherm. Zet tijdelijk een paar extra alinea's op je pagina en klik opnieuw op de link.</p>
 </div>
 <details class="check">
 <summary><span>Check: <code>id</code> en anchor links</span></summary>
@@ -136,27 +136,27 @@
 </ul>
 <p><strong>2. Op je pagina staat de link <code>&lt;a href="#contact"&gt;Contact&lt;/a&gt;</code>. Wat gebeurt er als je erop klikt?</strong></p>
 <ul>
-<li>A. Opent een nieuwe pagina</li>
-<li>B. Springt naar het element met dat id</li>
-<li>C. Maakt de tekst blauw</li>
-<li>D. Koppelt je CSS</li>
+<li>A. De browser opent een nieuwe pagina.</li>
+<li>B. De browser scrolt naar het element met <code>id="contact"</code>.</li>
+<li>C. De tekst van de link wordt blauw.</li>
+<li>D. De browser koppelt je CSS.</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>#contact { }</code>.</strong> Een <code>id</code> herken je in CSS aan het hekje. Met een punt zoekt de browser naar een class, en die heet hier anders.</p>
-<p><strong>2. B – springt naar het element met dat <code>id</code>.</strong> Een <code>href</code> zonder hekje gaat naar een ander bestand. Met een hekje blijf je op dezelfde pagina en scrollt de browser erheen.</p>
+<p><strong>1. B – <code>#contact { }</code>.</strong> In CSS staat er een hekje voor de naam van een <code>id</code>. Met een punt zoekt de browser naar een class met de naam <code>contact</code>.</p>
+<p><strong>2. B – de browser scrolt naar het element met <code>id="contact"</code>.</strong> Door het hekje in de <code>href</code> blijf je op dezelfde pagina. Zonder hekje gaat een link naar een ander bestand of een andere website.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">4. Maak een link die naar je footer springt</p>
+<p class="admonition-title">4. Maak een link naar je footer</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-4</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-3</code> naar <code>opdracht-4</code>.</li>
 <li>Geef je <code>&lt;footer&gt;</code> het <code>id</code> <code>contact</code>.</li>
 <li>Zet in je <code>&lt;header&gt;</code> een link: <code>&lt;a href="#contact"&gt;Mail mij&lt;/a&gt;</code>.</li>
 <li>Maak in <code>style.css</code> een rule <code>#contact</code> met een eigen achtergrondkleur.</li>
-<li>Maak je pagina langer met een paar extra alinea's.</li>
-<li>Klik op de link en kijk of de pagina naar beneden springt.</li>
+<li>Maak je pagina langer met een paar extra alinea's in de <code>&lt;main&gt;</code>.</li>
+<li>Klik op de link en controleer of de browser naar je <code>&lt;footer&gt;</code> scrolt.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -171,7 +171,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je klikt bovenaan op Mail mij en je komt onderaan bij je <code>&lt;footer&gt;</code> uit. Gebeurt er niets? Dan past je hele pagina nog op één scherm.</p>
+<p>Je klikt bovenaan je pagina op Mail mij en je ziet daarna je <code>&lt;footer&gt;</code>. Gebeurt er niets? Dan past je hele pagina nog op één scherm. Zet dan meer alinea's op je pagina.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-3.html">← Blok 3 · Semantic HTML</a><a class="volgende" href="blok-5.html">Blok 5 · Een tweede pagina →</a></div>

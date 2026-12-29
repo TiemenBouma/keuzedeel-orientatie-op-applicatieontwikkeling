@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>De DevTools en herhaling</a>
 <a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html" class="actief"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
@@ -55,21 +55,21 @@
 <tr>
 <td><strong>embed code</strong></td>
 <td>insluitcode</td>
-<td>Code die je kopieert om iets van een andere site te gebruiken, zoals een Google Font.</td>
+<td>Code die je van een andere website kopieert om iets van die website op je eigen site te gebruiken, zoals een Google Font.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Fonts van internet</h2>
-<p class="sub">Op Google Fonts kies je uit honderden gratis fonts.</p>
+<h2>Een font kiezen op Google Fonts</h2>
+<p class="sub">Google Fonts is een website met meer dan duizend gratis fonts. Deze fonts hoeven niet op de computer van je bezoeker te staan, want de browser haalt ze van internet.</p>
 <ol>
-<li><strong>Ga naar fonts.google.com.</strong> Typ het adres in je browser.</li>
-<li><strong>Klik op een font.</strong> Bijvoorbeeld Poppins of Roboto.</li>
-<li><strong>Klik op Get font.</strong> De knop staat rechtsboven.</li>
-<li><strong>Klik op Get embed code.</strong> Je ziet nu stukjes code.</li>
-<li><strong>Kopieer de link-tags.</strong> Onder het kopje Web staan drie regels. Kopieer ze alle drie.</li>
+<li><strong>Ga naar fonts.google.com.</strong> Typ dit adres in de adresbalk van je browser.</li>
+<li><strong>Klik op een font.</strong> Kies bijvoorbeeld Poppins of Roboto.</li>
+<li><strong>Klik op Get font.</strong> Deze knop staat rechtsboven.</li>
+<li><strong>Klik op Get embed code.</strong> Je ziet nu de code die je nodig hebt.</li>
+<li><strong>Kopieer de link-tags.</strong> Onder het kopje Web staan drie link-tags. Kopieer ze alle drie.</li>
 </ol>
-<p>Dat plak je in de <code>&lt;head&gt;</code>:</p>
+<p>Plak de link-tags in de <code>&lt;head&gt;</code> van je pagina, boven de koppeling naar <code>style.css</code>:</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Sam Jansen<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">"preconnect"</span> <span class="err">...</span><span class="p">&gt;</span>
@@ -80,18 +80,18 @@
 </code></pre></div>
 <div class="admonition tip">
 <p class="admonition-title">Waarom boven <code>style.css</code>?</p>
-<p>Dan kent de browser het font al als hij je CSS gaat lezen.</p>
+<p>De browser leest je code van boven naar beneden. Staan de link-tags van Google bovenaan, dan kent de browser het font al als hij je <code>style.css</code> leest.</p>
 </div>
 <div class="admonition onthoud">
-<p class="admonition-title">Kies er hooguit twee</p>
-<p>Eén voor headings, één voor tekst. Meer maakt je site onrustig en traag.</p>
+<p class="admonition-title">Gebruik niet meer dan twee fonts</p>
+<p>Kies één font voor je headings en één font voor je tekst. Met meer fonts ziet je site er onrustig uit. Ook duurt het laden van de pagina dan langer.</p>
 </div>
-<h2>Het font gebruiken</h2>
-<p class="sub">Na het koppelen gebruik je de naam gewoon in je CSS.</p>
+<h2>Het font gebruiken in je CSS</h2>
+<p class="sub">Heb je het font gekoppeld? Dan gebruik je de naam van het font in <code>font-family</code>.</p>
 <ol>
-<li><strong>Google geeft je een voorbeeld.</strong> Onder de link-tags staat een stukje CSS met <code>font-family</code>. Dat mag je overnemen.</li>
-<li><strong>Spatie in de naam? Aanhalingstekens.</strong> <code>"Open Sans"</code> schrijf je tussen aanhalingstekens. Een naam van één woord mag zonder.</li>
-<li><strong>Op elke pagina koppelen.</strong> De link-tags van Google horen in de <code>&lt;head&gt;</code> van al je drie pagina's.</li>
+<li><strong>Google geeft een voorbeeld.</strong> Onder de link-tags staat CSS met de goede <code>font-family</code>. Deze declaration mag je overnemen.</li>
+<li><strong>Zet een naam met een spatie tussen aanhalingstekens.</strong> Je schrijft dus <code>"Open Sans"</code>. Bij een naam van één woord, zoals <code>Poppins</code>, zijn aanhalingstekens niet nodig.</li>
+<li><strong>Koppel het font op elke pagina.</strong> Zet de link-tags van Google in de <code>&lt;head&gt;</code> van alle drie je pagina's.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">body</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">font-family</span><span class="p">:</span><span class="w"> </span><span class="s2">"Open Sans"</span><span class="p">,</span><span class="w"> </span><span class="kc">sans-serif</span><span class="p">;</span>
@@ -101,8 +101,8 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition let-op">
-<p class="admonition-title">Verandert er niets?</p>
-<p>Kijk of de naam precies zo gespeld is als op Google Fonts, met precies dezelfde hoofdletters. Zonder internet laadt het font niet.</p>
+<p class="admonition-title">Verandert het font niet?</p>
+<p>Controleer of je de naam precies zo hebt geschreven als op Google Fonts. Controleer ook of je internetverbinding werkt. Zonder internet kan de browser het font niet laden.</p>
 </div>
 <details class="check">
 <summary><span>Check: Google Fonts</span></summary>
@@ -122,8 +122,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. C – in de <code>&lt;head&gt;</code>.</strong> Net als de koppeling naar je <code>style.css</code>. Zet ze daarboven, en doe het op elke pagina.</p>
-<p><strong>2. A – <code>font-family: "Open Sans", sans-serif;</code></strong> Aanhalingstekens om een naam met een spatie, en een fallback erachter voor als het font niet laadt. Bij B mist de fallback, C en D zijn geen goede CSS.</p>
+<p><strong>1. C – in de <code>&lt;head&gt;</code>.</strong> Daar staat ook de koppeling naar je <code>style.css</code>. Zet de link-tags van Google boven die koppeling, en doe dat op elke pagina.</p>
+<p><strong>2. A – <code>font-family: "Open Sans", sans-serif;</code></strong> De naam heeft een spatie en staat daarom tussen aanhalingstekens. Achter de komma staat een fallback, voor als het font niet geladen kan worden. Bij B ontbreken de aanhalingstekens en de fallback. C en D zijn geen geldige CSS.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -132,10 +132,10 @@
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-2</code> naar <code>opdracht-3</code>.</li>
 <li>Kies op fonts.google.com een font voor je headings.</li>
-<li>Kopieer de link-tags via Get font en Get embed code.</li>
-<li>Plak ze in de <code>&lt;head&gt;</code> van alle drie je pagina's, boven <code>style.css</code>.</li>
+<li>Klik op Get font en daarna op Get embed code. Kopieer de drie link-tags.</li>
+<li>Plak de link-tags in de <code>&lt;head&gt;</code> van alle drie je pagina's, boven de koppeling naar <code>style.css</code>.</li>
 <li>Gebruik het font in <code>style.css</code> voor <code>h1</code> en <code>h2</code>.</li>
-<li>Controleer met F12 bij Computed, helemaal onderaan bij <strong>Rendered Fonts</strong>, of het echt gebruikt wordt.</li>
+<li>Controleer in de DevTools of de browser het font gebruikt. Kies een heading en open het tabblad Computed. Helemaal onderaan, bij <strong>Rendered Fonts</strong>, staat de naam van het font.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -146,7 +146,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je headings staan in het font van Google, op alle drie je pagina's. Bij Computed in de DevTools zie je de naam van dat font staan.</p>
+<p>Op alle drie je pagina's hebben je headings het font van Google. Bij Computed in de DevTools staat de naam van dat font.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · Fonts</a><a class="volgende" href="blok-4.html">Blok 4 · Kleuren →</a></div>

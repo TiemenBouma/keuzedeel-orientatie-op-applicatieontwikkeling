@@ -23,14 +23,14 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>block en inline</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
 <a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html" class="actief"><small>5</small>align-items</a>
 <a href="blok-6.html"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: je site op een telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
 <a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
@@ -60,23 +60,23 @@
 <tr>
 <td><strong>align</strong></td>
 <td>uitlijnen</td>
-<td>Komt voor in <code>align-items</code>: de items goed zetten op de cross axis.</td>
+<td>Komt voor in <code>align-items</code>: de property waarmee je de items op de cross axis uitlijnt.</td>
 </tr>
 <tr>
 <td><strong>stretch</strong></td>
 <td>uitrekken</td>
-<td>Alle items worden even hoog.</td>
+<td>Alle items worden zo hoog als het hoogste item.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Uitlijnen met <code>align-items</code></h2>
-<p class="sub">Bij een rij verdeelt <code>justify-content</code> de items van links naar rechts. <code>align-items</code> zet ze van boven naar beneden goed.</p>
+<p class="sub">Met <code>align-items</code> bepaal je waar de items in de hoogte staan: bovenaan, in het midden of onderaan de rij. Je zet deze property op de container.</p>
 <ol>
-<li><strong><code>stretch</code>:</strong> even hoog. De default. Alle items rekken uit tot het hoogste.</li>
-<li><strong><code>flex-start</code>:</strong> bovenaan. Elk item houdt zijn eigen hoogte en staat bovenaan.</li>
-<li><strong><code>center</code>:</strong> in het midden. Elk item staat in het midden van de hoogte.</li>
-<li><strong><code>flex-end</code>:</strong> onderaan. Elk item staat onderaan de rij.</li>
+<li><strong><code>stretch</code>:</strong> alle items worden zo hoog als het hoogste item. Dit is de default.</li>
+<li><strong><code>flex-start</code>:</strong> elk item houdt zijn eigen hoogte en staat bovenaan in de rij.</li>
+<li><strong><code>center</code>:</strong> elk item houdt zijn eigen hoogte en staat in het midden van de hoogte.</li>
+<li><strong><code>flex-end</code>:</strong> elk item houdt zijn eigen hoogte en staat onderaan in de rij.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Drie items van verschillende hoogte</div><iframe class="demo-frame" loading="lazy" title="Drie items van verschillende hoogte" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.w{display:flex;gap:10px}.w&gt;div{flex:1}.r{display:flex;gap:4px;height:80px;background:#f6f7fc;border:1px dashed #b8bddc;border-radius:6px;padding:4px}.r div{background:#2965F1;color:#fff;flex:1;text-align:center;border-radius:4px}.a{height:30px}.b{height:50px}.c{height:20px}small{display:block;font-family:Consolas,monospace;font-size:12px;color:#5b6075;margin-bottom:2px}&lt;/style&gt;
 &lt;div class=&quot;w&quot;&gt;&lt;div&gt;&lt;small&gt;stretch&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;align-items:stretch&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
@@ -84,15 +84,15 @@
 &lt;div&gt;&lt;small&gt;center&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;align-items:center&quot;&gt;&lt;div class=&quot;a&quot;&gt;1&lt;/div&gt;&lt;div class=&quot;b&quot;&gt;2&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;div&gt;&lt;small&gt;flex-end&lt;/small&gt;&lt;div class=&quot;r&quot; style=&quot;align-items:flex-end&quot;&gt;&lt;div class=&quot;a&quot;&gt;1&lt;/div&gt;&lt;div class=&quot;b&quot;&gt;2&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">Main axis en cross axis</p>
-<p><code>justify-content</code> werkt op de main axis: bij <code>row</code> van links naar rechts. <code>align-items</code> werkt op de cross axis: bij <code>row</code> van boven naar beneden.</p>
+<p class="admonition-title">Het verschil tussen <code>justify-content</code> en <code>align-items</code></p>
+<p>Met <code>justify-content</code> verdeel je de items over de main axis. Bij een rij is dat van links naar rechts. Met <code>align-items</code> lijn je de items uit op de cross axis. Bij een rij is dat van boven naar beneden.</p>
 </div>
-<h2>Een foto naast tekst</h2>
-<p class="sub">Het bekendste voorbeeld van <code>align-items: center</code>.</p>
+<h2>Een foto naast een tekst</h2>
+<p class="sub">Met flexbox en <code>align-items: center</code> zet je een foto en een tekst naast elkaar. De tekst staat dan in het midden van de hoogte van de foto.</p>
 <ol>
-<li><strong>Een <code>&lt;div&gt;</code> om foto en tekst.</strong> De <code>&lt;div&gt;</code> wordt de container. De <code>&lt;img&gt;</code> en de <code>&lt;p&gt;</code> zijn de items.</li>
-<li><strong><code>align-items: center</code>.</strong> De tekst staat netjes in het midden naast de foto, niet bovenaan.</li>
-<li><strong>Maak de foto kleiner.</strong> Met <code>max-width: 40%</code> pakt de foto niet de hele rij.</li>
+<li><strong>Zet een <code>&lt;div&gt;</code> om de foto en de tekst.</strong> De <code>&lt;div&gt;</code> is de container. De <code>&lt;img&gt;</code> en de <code>&lt;p&gt;</code> zijn de items.</li>
+<li><strong>Geef de container <code>align-items: center</code>.</strong> Zonder deze declaration staat de tekst bovenaan naast de foto.</li>
+<li><strong>Maak de foto kleiner met <code>max-width: 40%</code>.</strong> De foto neemt dan niet meer dan 40% van de breedte in. Zo blijft er genoeg ruimte over voor de tekst.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"profile"</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">img</span> <span class="na">src</span><span class="o">=</span><span class="s">"images/sam.jpg"</span> <span class="na">alt</span><span class="o">=</span><span class="s">"Sam op de fiets"</span><span class="p">&gt;</span>
@@ -108,11 +108,11 @@
 <span class="w">  </span><span class="k">max-width</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="kt">%</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Een foto links met de tekst in het midden van de hoogte ernaast</div><iframe class="demo-frame" loading="lazy" title="Een foto links met de tekst in het midden van de hoogte ernaast" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.profile{display:flex;align-items:center;gap:20px}.photo{width:40%;height:110px;background:#c5cae9;border-radius:8px;display:grid;place-items:center;color:#5b6075}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Links staat de foto. De tekst staat ernaast, in het midden van de hoogte.</div><iframe class="demo-frame" loading="lazy" title="Links staat de foto. De tekst staat ernaast, in het midden van de hoogte." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.profile{display:flex;align-items:center;gap:20px}.photo{width:40%;height:110px;background:#c5cae9;border-radius:8px;display:grid;place-items:center;color:#5b6075}&lt;/style&gt;
 &lt;div class=&quot;profile&quot;&gt;&lt;div class=&quot;photo&quot;&gt;foto&lt;/div&gt;&lt;p&gt;Ik ben Sam. Ik woon in Utrecht en fiets elke dag naar school.&lt;/p&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Waarom zijn je cards even hoog?</p>
-<p>Zonder <code>align-items</code> is de value <code>stretch</code>. Daarom zijn je cards sinds opdracht 2 even hoog.</p>
+<p>De default van <code>align-items</code> is <code>stretch</code>. Omdat je bij <code>.cards</code> geen <code>align-items</code> hebt opgegeven, zijn al je cards zo hoog als de hoogste card.</p>
 </div>
 <details class="check">
 <summary><span>Check: <code>align-items</code></span></summary>
@@ -132,8 +132,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – door <code>stretch</code>.</strong> <code>align-items: stretch</code> is de default. De items rekken uit tot het hoogste item. <code>gap</code> en <code>justify-content</code> gaan over de ruimte in de rij, niet over de hoogte.</p>
-<p><strong>2. C – <code>align-items: center;</code></strong> <code>align-items</code> werkt in de hoogte. <code>justify-content: center</code> zet de items in het midden van links naar rechts, en <code>text-align</code> zet alleen de tekst in het midden.</p>
+<p><strong>1. B – door <code>stretch</code>.</strong> De default van <code>align-items</code> is <code>stretch</code>. Alle items worden dan zo hoog als het hoogste item. Met <code>gap</code> en <code>justify-content</code> verander je de ruimte in de breedte, niet de hoogte van de items.</p>
+<p><strong>2. C – <code>align-items: center;</code></strong> Met <code>align-items</code> bepaal je in een rij waar de items in de hoogte staan. Met <code>justify-content: center</code> zet je de items in de breedte in het midden. Met <code>text-align</code> zet je alleen de tekst in het midden van een element.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -141,11 +141,11 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-5</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-4</code> naar <code>opdracht-5</code>.</li>
-<li>Zet op <code>index.html</code> een <code>&lt;div&gt;</code> met een eigen class om je foto en een nieuwe alinea over jezelf.</li>
-<li>Geef die <code>&lt;div&gt;</code> <code>display: flex</code> en een <code>gap</code>.</li>
-<li>Zet de tekst in de hoogte in het midden naast de foto.</li>
-<li>Maak de foto in die <code>&lt;div&gt;</code> kleiner met <code>max-width: 40%</code>.</li>
-<li>Zet in de DevTools <code>align-items: flex-start</code> op <code>.cards</code>. Wat zie je? Haal het daarna weer weg.</li>
+<li>Schrijf op <code>index.html</code> een nieuwe alinea over jezelf, direct onder je foto. Zet een <code>&lt;div&gt;</code> om de foto en de alinea heen en geef deze <code>&lt;div&gt;</code> een eigen class.</li>
+<li>Geef deze <code>&lt;div&gt;</code> in <code>style.css</code> <code>display: flex</code> en een <code>gap</code>.</li>
+<li>Zorg dat de tekst in de hoogte in het midden naast de foto staat.</li>
+<li>Maak de foto in deze <code>&lt;div&gt;</code> kleiner met <code>max-width: 40%</code>.</li>
+<li>Kies in de DevTools op <code>hobbys.html</code> je <code>&lt;div class="cards"&gt;</code> en voeg bij Styles <code>align-items: flex-start</code> toe. Je cards zijn nu niet meer even hoog als ze niet evenveel tekst hebben. Ververs daarna de pagina met F5.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -160,7 +160,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Op je homepage staat je foto met de tekst in het midden ernaast. En je weet waarom je cards even hoog zijn.</p>
+<p>Op je homepage staan je foto en je tekst naast elkaar. De tekst staat in het midden van de hoogte. Je kunt uitleggen waarom je cards even hoog zijn.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · justify-content</a><a class="volgende" href="blok-6.html">Blok 6 · Cards in een rij →</a></div>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Opfrissen · Module 2 · Webdevelopment</title>
+<title>Herhaling en Prettier · Module 2 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html" class="actief"><small>1</small>Opfrissen</a>
+<a href="blok-1.html" class="actief"><small>1</small>Herhaling en Prettier</a>
 <a href="blok-2.html"><small>2</small>Groeperen met &lt;div&gt;</a>
 <a href="blok-3.html"><small>3</small>Semantic HTML</a>
 <a href="blok-4.html"><small>4</small>id en anchor links</a>
@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 1</div>
-    <h2 class="paginatitel">Opfrissen</h2>
+    <h2 class="paginatitel">Herhaling en Prettier</h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -55,24 +55,24 @@
 <tr>
 <td><strong>indentation</strong></td>
 <td>inspringing</td>
-<td>Code naar rechts zetten met Tab, zodat je ziet welk element in welk ander element staat.</td>
+<td>De ruimte aan het begin van een regel code. Je maakt die ruimte met de Tab-toets. Door de indentation zie je welk element in een ander element staat.</td>
 </tr>
 <tr>
 <td><strong>format</strong></td>
 <td>netjes opmaken</td>
-<td>Je code automatisch netjes rechtzetten. Dat doet Prettier.</td>
+<td>Je code automatisch overzichtelijk laten neerzetten, met de juiste indentation. Dat doet Prettier voor je.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Nieuw gereedschap: Prettier</h2>
-<p class="sub">Elke keer als je opslaat, zet deze extension je code netjes onder elkaar, met de goede indentation.</p>
+<h2>Een nieuwe extension: Prettier</h2>
+<p class="sub">Prettier is een extension voor VS Code. Elke keer dat je een bestand opslaat, zet Prettier je code overzichtelijk onder elkaar met de juiste indentation.</p>
 <ol>
-<li><strong>Open VS Code.</strong> Kijk in de balk helemaal links.</li>
-<li><strong>Klik op het blokjes-icoon.</strong> Dat is Extensions. Sneltoets: Ctrl + Shift + X.</li>
-<li><strong>Zoek op: Prettier.</strong> Kies <strong>Prettier - Code formatter</strong> van Prettier.</li>
-<li><strong>Controleer de naam en klik op Install.</strong> Controleer eerst dat onder de naam <code>esbenp.prettier-vscode</code> staat. Klik dan op Install.</li>
-<li><strong>Zet de instellingen erin.</strong> Druk Ctrl + Shift + P, typ <strong>settings json</strong> en kies <strong>Open User Settings (JSON)</strong>. Zet de regels hieronder tussen de accolades <code>{ }</code>.</li>
+<li><strong>Open VS Code.</strong> Helemaal links in het venster staat een smalle balk met icoontjes.</li>
+<li><strong>Klik in die balk op het icoon met de blokjes.</strong> Dit onderdeel heet Extensions. De sneltoets is Ctrl + Shift + X.</li>
+<li><strong>Zoek op Prettier.</strong> Klik in de lijst op <strong>Prettier - Code formatter</strong>.</li>
+<li><strong>Controleer de naam en klik op Install.</strong> De volledige naam van de goede extension is <code>esbenp.prettier-vscode</code>.</li>
+<li><strong>Open de instellingen van VS Code.</strong> Druk op Ctrl + Shift + P, typ <strong>settings json</strong> en kies <strong>Open User Settings (JSON)</strong>. Zorg dat de regels hieronder in dit bestand staan en sla het bestand op.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">"editor.formatOnSave"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
@@ -81,19 +81,19 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Wat doet het?</p>
-<p>Bij elke Ctrl + S zet Prettier je code netjes recht, met de goede indentation. Is de indentation na het opslaan vreemd? Dan ben je waarschijnlijk ergens vergeten een tag te sluiten. Handmatig rechtzetten: Shift + Alt + F.</p>
+<p class="admonition-title">Wat merk je van Prettier?</p>
+<p>Sla je een bestand op met Ctrl + S, dan verbetert Prettier de indentation van je code. Ziet de indentation er na het opslaan vreemd uit? Dan ben je waarschijnlijk een closing tag vergeten. Je kunt Prettier ook zelf starten met Shift + Alt + F.</p>
 </div>
 <div class="admonition let-op">
-<p class="admonition-title">Staat er al iets in je settings?</p>
-<p>Staan er al regels tussen de accolades <code>{ }</code>? Zet dan een komma achter de laatste regel en plak de drie nieuwe regels eronder. Er hoort maar één paar accolades <code>{ }</code> in het bestand.</p>
+<p class="admonition-title">Staat er al iets in het bestand met instellingen?</p>
+<p>Er hoort maar één paar accolades <code>{ }</code> in het bestand. Staan er al regels tussen de accolades? Zet dan een komma achter de laatste regel. Plak daaronder alleen de drie nieuwe regels, zonder de accolades.</p>
 </div>
-<h2>Waar waren we gebleven?</h2>
-<p class="sub">Elke pagina begint met dezelfde boilerplate.</p>
+<h2>Herhaling: de boilerplate</h2>
+<p class="sub">Elke HTML-pagina begint met dezelfde boilerplate.</p>
 <ol>
-<li><strong>Typ <code>!</code> en druk op Tab.</strong> In een leeg bestand dat op <code>.html</code> eindigt. VS Code typt de boilerplate voor je.</li>
-<li><strong>In de <code>&lt;head&gt;</code> zet je informatie.</strong> De <code>&lt;title&gt;</code> voor het tabblad, en de koppeling naar je CSS. <code>style.css</code> staat in dezelfde map.</li>
-<li><strong>In de <code>&lt;body&gt;</code> zet je de inhoud.</strong> Alles wat de bezoeker moet zien staat tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>.</li>
+<li><strong>Maak de boilerplate met <code>!</code> en Tab.</strong> Dit werkt in een leeg bestand dat op <code>.html</code> eindigt. VS Code typt de boilerplate voor je.</li>
+<li><strong>In de <code>&lt;head&gt;</code> zet je informatie over de pagina.</strong> Dat zijn de <code>&lt;title&gt;</code> voor het tabblad en de koppeling naar <code>style.css</code>. Het bestand <code>style.css</code> staat in dezelfde map als je HTML-bestand.</li>
+<li><strong>In de <code>&lt;body&gt;</code> zet je de inhoud van de pagina.</strong> Alles wat de bezoeker moet zien, staat tussen <code>&lt;body&gt;</code> en <code>&lt;/body&gt;</code>.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="cp">&lt;!DOCTYPE html&gt;</span>
 <span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">"nl"</span><span class="p">&gt;</span>
@@ -108,10 +108,11 @@
 <span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </code></pre></div>
 <div class="admonition let-op">
-<p class="admonition-title">Let op die link-tag</p>
-<p>Zonder die regel in de <code>&lt;head&gt;</code> doet je <code>style.css</code> helemaal niets. Dit was in module 1 de fout die het vaakst gemaakt werd.</p>
+<p class="admonition-title">Vergeet de link-tag niet</p>
+<p>Met <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> koppel je <code>style.css</code> aan je pagina. Staat deze regel niet in de <code>&lt;head&gt;</code>, dan gebruikt de browser je CSS niet. Deze fout wordt vaak gemaakt.</p>
 </div>
-<h2>Tags en classes, kort herhaald</h2>
+<h2>Herhaling: tags en classes</h2>
+<p class="sub">Je kunt elementen in CSS aanwijzen met de tagnaam of met een class.</p>
 <p class="bestandsnaam">index.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span> <span class="na">class</span><span class="o">=</span><span class="s">"heading"</span><span class="p">&gt;</span>Sam<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Ik woon in Utrecht.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
@@ -131,10 +132,10 @@
 </code></pre></div>
 <ol>
 <li><strong>De punt staat alleen in je CSS.</strong> In je HTML schrijf je <code>class="heading"</code> zonder punt. In je CSS wordt dat <code>.heading { }</code>.</li>
-<li><strong>Een tagnaam pakt alles.</strong> <code>p { }</code> past elke alinea op je pagina aan. Een class gebruik je zo vaak als je wilt.</li>
+<li><strong>Een tagnaam geldt voor alle elementen met die tag.</strong> Met <code>p { }</code> pas je elke alinea op je pagina aan. Met een class pas je alleen de elementen aan die jij die class hebt gegeven.</li>
 </ol>
 <details class="check">
-<summary><span>Check: opfrissen</span></summary>
+<summary><span>Check: herhaling</span></summary>
 <p><strong>1. Welke regel koppelt je CSS aan je HTML?</strong></p>
 <ul>
 <li>A. <code>&lt;link rel="stylesheet" href="style.css"&gt;</code></li>
@@ -151,8 +152,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. A – <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.</strong> Die regel zet je in de <code>&lt;head&gt;</code>. <code>rel</code> zegt wat voor bestand het is, <code>href</code> zegt waar het staat.</p>
-<p><strong>2. B – <code>.card { }</code>.</strong> Een class herken je in CSS aan de punt ervoor. Zonder punt zoekt de browser naar een tag die <code>card</code> heet, en die bestaat niet.</p>
+<p><strong>1. A – <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.</strong> Die regel zet je in de <code>&lt;head&gt;</code>. Met <code>rel</code> geef je aan wat voor bestand het is. Met <code>href</code> geef je aan waar het bestand staat.</p>
+<p><strong>2. B – <code>.card { }</code>.</strong> In CSS staat er een punt voor de naam van een class. Zonder punt zoekt de browser naar een tag met de naam <code>card</code>, en die tag bestaat niet.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -161,10 +162,10 @@
 <ol>
 <li>Maak in Documenten een map <code>module2-jouwnaam</code>. Maak daarin de mappen <code>opdracht-1</code> tot en met <code>opdracht-8</code> en de map <code>eindopdracht</code>.</li>
 <li>Open VS Code, kies File &gt; Open Folder en kies <code>module2-jouwnaam</code>.</li>
-<li>Maak in <code>opdracht-1</code> een bestand <code>index.html</code>. Typ <code>!</code> en druk op Tab.</li>
-<li>Zet je naam in de <code>&lt;title&gt;</code>. Maak een <code>&lt;h1&gt;</code> en twee alinea's.</li>
-<li>Maak <code>style.css</code>, koppel hem in de <code>&lt;head&gt;</code> en geef de <code>&lt;body&gt;</code> een kleur.</li>
-<li>Open met Live Server en kijk of je kleur er staat.</li>
+<li>Maak in <code>opdracht-1</code> een bestand <code>index.html</code>. Typ <code>!</code> en druk op Tab. Verander <code>lang="en"</code> in <code>lang="nl"</code>.</li>
+<li>Zet je naam in de <code>&lt;title&gt;</code>. Maak in de <code>&lt;body&gt;</code> een <code>&lt;h1&gt;</code> en twee alinea's.</li>
+<li>Maak in <code>opdracht-1</code> een bestand <code>style.css</code>. Koppel dit bestand in de <code>&lt;head&gt;</code> van <code>index.html</code>. Geef de <code>&lt;body&gt;</code> een achtergrondkleur.</li>
+<li>Open je pagina met Live Server en controleer of je de achtergrondkleur ziet.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -177,7 +178,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je pagina heeft een eigen achtergrondkleur en in het tabblad staat je naam. Lukt het niet uit je hoofd? De naslag van module 1 mag erbij. Probeer het daarna nog een keer zonder.</p>
+<p>Je pagina heeft een eigen achtergrondkleur en in het tabblad staat je naam. Weet je niet meer hoe het moet? Gebruik dan de pagina Naslag van module 1.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="index.html">← Start</a><a class="volgende" href="blok-2.html">Blok 2 · Groeperen met &lt;div&gt; →</a></div>

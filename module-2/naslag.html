@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>Herhaling en Prettier</a>
 <a href="blok-2.html"><small>2</small>Groeperen met &lt;div&gt;</a>
 <a href="blok-3.html"><small>3</small>Semantic HTML</a>
 <a href="blok-4.html"><small>4</small>id en anchor links</a>
@@ -42,8 +42,8 @@
     
     <h2 class="paginatitel">Naslag</h2>
     <h2>HTML</h2>
-<p class="sub">Alles van module 2 op een rij. Kijk hier eerst als je iets kwijt bent.</p>
-<p class="bestandsnaam">De tags die erbij zijn gekomen</p>
+<p class="sub">Op deze pagina staat alle nieuwe code van module 2 bij elkaar. Gebruik de pagina om op te zoeken hoe je iets schrijft.</p>
+<p class="bestandsnaam">De nieuwe tags van module 2</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"card"</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">header</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">header</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">nav</span><span class="p">&gt;</span>...<span class="p">&lt;/</span><span class="nt">nav</span><span class="p">&gt;</span>
@@ -66,7 +66,7 @@
 </code></pre></div>
 <div class="admonition onthoud">
 <p class="admonition-title">Onthoud</p>
-<p>Een class mag zo vaak je wilt. Elk <code>id</code> mag maar één keer per pagina, maar je mag wel meerdere verschillende id's gebruiken. In je HTML staat er geen punt en geen hekje bij, in je CSS wel.</p>
+<p>Dezelfde class mag je aan meerdere elementen geven. Hetzelfde <code>id</code> mag maar één keer op een pagina voorkomen. In je HTML schrijf je <code>class="card"</code> en <code>id="contact"</code>, zonder punt of hekje. In je CSS schrijf je <code>.card</code> en <code>#contact</code>.</p>
 </div>
 <h2>CSS</h2>
 <p class="bestandsnaam">Nieuw in module 2</p>
@@ -98,12 +98,12 @@
 <span class="p">.</span><span class="nc">active</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="mh">#E44D26</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
 <div class="admonition onthoud">
-<p class="admonition-title">Punt, hekje of niets</p>
-<p><code>.card</code> is een class, <code>#contact</code> is een id, en <code>nav</code> is gewoon een tagnaam. Een spatie tussen twee selectors betekent "binnen": <code>nav a</code> betekent alle links binnen de <code>&lt;nav&gt;</code>.</p>
+<p class="admonition-title">Drie soorten selectors</p>
+<p>Voor een class schrijf je een punt: <code>.card</code>. Voor een <code>id</code> schrijf je een hekje: <code>#contact</code>. Voor een tagnaam schrijf je geen teken: <code>nav</code>. Een spatie tussen twee selectors betekent "binnen". De selector <code>nav a</code> geldt dus voor alle links in een <code>&lt;nav&gt;</code>.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Koppelen blijft hetzelfde</p>
-<p><code>&lt;link rel="stylesheet" href="style.css"&gt;</code> in de <code>&lt;head&gt;</code> van élke pagina, en <code>style.css</code> in dezelfde map.</p>
+<p class="admonition-title">Zo koppel je je CSS aan al je pagina's</p>
+<p>Zet <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> in de <code>&lt;head&gt;</code> van elke pagina. Zorg dat <code>style.css</code> in dezelfde map staat als je pagina's.</p>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Debugging: werkt het niet?</a><a class="volgende" href="vaktermen.html">Vaktermen →</a></div>
   </article>

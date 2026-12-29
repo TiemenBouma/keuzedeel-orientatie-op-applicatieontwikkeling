@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>Herhaling en Prettier</a>
 <a href="blok-2.html"><small>2</small>Groeperen met &lt;div&gt;</a>
 <a href="blok-3.html"><small>3</small>Semantic HTML</a>
 <a href="blok-4.html"><small>4</small>id en anchor links</a>
@@ -55,22 +55,22 @@
 <tr>
 <td><strong>navbar</strong> (navigation bar)</td>
 <td>menubalk</td>
-<td>De balk met links naar je pagina's.</td>
+<td>Een balk met links naar de pagina's van je site.</td>
 </tr>
 <tr>
 <td><strong>active</strong></td>
 <td>actief</td>
-<td>De naam van de class voor de link van de pagina die nu open is.</td>
+<td>De naam van de class die je geeft aan de link van de pagina die nu open is.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Een menu is een lijstje met links</h2>
-<p class="sub">Drie tags die je allemaal al kent, in elkaar gezet.</p>
+<h2>Een menu is een lijst met links</h2>
+<p class="sub">Een menu maak je met tags die je al kent. Je zet een lijst met links in een <code>&lt;nav&gt;</code>.</p>
 <ol>
-<li><strong><code>&lt;nav&gt;</code> zegt: dit is het menu.</strong> De container eromheen. Hierin zet je je hele menu.</li>
-<li><strong><code>&lt;ul&gt;</code> is het lijstje.</strong> Precies hetzelfde lijstje als bij je hobby's. In blok 8 haal je de bolletjes weg.</li>
-<li><strong>In elke <code>&lt;li&gt;</code> een <code>&lt;a&gt;</code>.</strong> Elke regel van het lijstje is een link naar een andere pagina van je site.</li>
+<li><strong>De <code>&lt;nav&gt;</code> is de container van het menu.</strong> Met deze tag geef je aan dat de links in de container het menu vormen.</li>
+<li><strong>De <code>&lt;ul&gt;</code> is de lijst.</strong> Je maakt deze lijst op dezelfde manier als de lijst met je hobby's. In blok 8 haal je de bolletjes weg.</li>
+<li><strong>In elke <code>&lt;li&gt;</code> staat een <code>&lt;a&gt;</code>.</strong> Elk onderdeel van de lijst is een link naar een pagina van je site.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">nav</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
@@ -80,13 +80,13 @@
   <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
 <span class="p">&lt;/</span><span class="nt">nav</span><span class="p">&gt;</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Zonder CSS ziet je menu eruit als een gewoon lijstje met bolletjes. Dat is goed.</div><iframe class="demo-frame" loading="lazy" title="Zonder CSS ziet je menu eruit als een gewoon lijstje met bolletjes. Dat is goed." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hobby&#x27;s&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Zonder CSS ziet je menu eruit als een lijst met bolletjes. Dat klopt: de CSS maak je in blok 8.</div><iframe class="demo-frame" loading="lazy" title="Zonder CSS ziet je menu eruit als een lijst met bolletjes. Dat klopt: de CSS maak je in blok 8." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hobby&#x27;s&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">Op elke pagina plaats je hetzelfde menu.</p>
-<p>Staat het menu op elke pagina anders, dan raakt je bezoeker de weg kwijt. Kopieer daarom de hele <code>&lt;nav&gt;</code> van <code>index.html</code> naar je andere pagina's. Alleen <code>class="active"</code> verplaats je (zie hieronder).</p>
+<p class="admonition-title">Zet op elke pagina hetzelfde menu</p>
+<p>Met hetzelfde menu op elke pagina kan je bezoeker altijd naar alle pagina's gaan. Kopieer daarom de hele <code>&lt;nav&gt;</code> van <code>index.html</code> naar je andere pagina's. Alleen de plek van <code>class="active"</code> is op elke pagina anders. Dat lees je hieronder.</p>
 </div>
-<h2>Laat zien waar je bent</h2>
-<p class="sub">Eén extra class maakt duidelijk welke pagina open is. Het enige verschil tussen de pagina's is waar <code>class="active"</code> staat. De rest is letterlijk gelijk.</p>
+<h2>Laat zien welke pagina open is</h2>
+<p class="sub">Geef de link van de pagina die open is de class <code>active</code>. In blok 8 geef je deze class een eigen kleur. Je bezoeker ziet dan op welke pagina hij is. De rest van het menu is op elke pagina gelijk.</p>
 <p class="bestandsnaam">index.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">nav</span><span class="p">&gt;</span>
   <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
@@ -104,12 +104,12 @@
 <span class="p">&lt;/</span><span class="nt">nav</span><span class="p">&gt;</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Werkvolgorde</p>
-<p>Kopieer eerst je <code>&lt;nav&gt;</code> naar alle pagina's. Zet daarna op elke pagina <code>class="active"</code> bij de link naar die pagina zelf. Zo vergeet je niets.</p>
+<p class="admonition-title">In welke volgorde werk je?</p>
+<p>Kopieer eerst je <code>&lt;nav&gt;</code> naar alle pagina's. Zet daarna op elke pagina <code>class="active"</code> bij de link naar die pagina zelf. Op <code>hobbys.html</code> staat <code>class="active"</code> dus bij de link naar <code>hobbys.html</code>.</p>
 </div>
 <details class="check">
 <summary><span>Check: de navbar</span></summary>
-<p><strong>1. Je menu is een <code>&lt;nav&gt;</code> met daarin een <code>&lt;ul&gt;</code>, en elke menuregel is een <code>&lt;li&gt;</code>. Wat zet je binnen elke <code>&lt;li&gt;</code>?</strong></p>
+<p><strong>1. Je menu is een <code>&lt;nav&gt;</code> met daarin een <code>&lt;ul&gt;</code>, en elk onderdeel van het menu is een <code>&lt;li&gt;</code>. Welke tag zet je in elke <code>&lt;li&gt;</code>, zodat de bezoeker erop kan klikken?</strong></p>
 <ul>
 <li>A. Een <code>&lt;ul&gt;</code></li>
 <li>B. Een <code>&lt;a&gt;</code></li>
@@ -118,15 +118,15 @@
 </ul>
 <p><strong>2. In een menu geef je vaak één link een extra class, bijvoorbeeld <code>class="active"</code>. Waarom doe je dat?</strong></p>
 <ul>
-<li>A. Anders werkt de link niet</li>
-<li>B. Om te laten zien op welke pagina je bent</li>
-<li>C. Om de link te openen</li>
-<li>D. Dat moet van HTML</li>
+<li>A. Omdat de link anders niet werkt</li>
+<li>B. Om te laten zien welke pagina open is</li>
+<li>C. Om de link in een nieuw tabblad te openen</li>
+<li>D. Omdat elke link in HTML een class moet hebben</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – een <code>&lt;a&gt;</code>.</strong> De <code>&lt;li&gt;</code> is de regel van het lijstje, en de link staat daarin. De <code>&lt;nav&gt;</code> en de <code>&lt;ul&gt;</code> zitten er juist omheen.</p>
-<p><strong>2. B – om te laten zien op welke pagina je bent.</strong> De link werkt ook zonder die class prima. Hij is er alleen zodat jij hem in je CSS een andere kleur kunt geven.</p>
+<p><strong>1. B – een <code>&lt;a&gt;</code>.</strong> Een <code>&lt;a&gt;</code> is een link. De <code>&lt;li&gt;</code> is een onderdeel van de lijst en de link staat in dat onderdeel. De <code>&lt;ul&gt;</code> en de <code>&lt;nav&gt;</code> staan om de <code>&lt;li&gt;</code>'s heen.</p>
+<p><strong>2. B – om te laten zien welke pagina open is.</strong> De link werkt ook zonder deze class. Met de class kun je de link in je CSS een andere kleur geven dan de andere links.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -134,11 +134,11 @@
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-7</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-6</code> naar <code>opdracht-7</code>.</li>
-<li>Maak een derde pagina <code>contact.html</code> en koppel <code>style.css</code>.</li>
-<li>Bouw op <code>index.html</code> een <code>&lt;nav&gt;</code> met een <code>&lt;ul&gt;</code> en drie <code>&lt;li&gt;</code>'s met links.</li>
-<li>Kopieer die hele <code>&lt;nav&gt;</code> naar <code>hobbys.html</code> en <code>contact.html</code>.</li>
-<li>Geef op elke pagina de juiste link de class <code>active</code>.</li>
-<li>Test: klik vanaf elke pagina naar elke andere pagina.</li>
+<li>Maak een derde pagina <code>contact.html</code> met de boilerplate en een <code>&lt;h1&gt;</code>. Koppel <code>style.css</code> in de <code>&lt;head&gt;</code>.</li>
+<li>Maak op <code>index.html</code> onder je <code>&lt;header&gt;</code> een <code>&lt;nav&gt;</code>. Zet daarin een <code>&lt;ul&gt;</code> met drie <code>&lt;li&gt;</code>'s. Zet in elke <code>&lt;li&gt;</code> een link.</li>
+<li>Kopieer de hele <code>&lt;nav&gt;</code> naar <code>hobbys.html</code> en <code>contact.html</code>.</li>
+<li>Geef op elke pagina de link naar die pagina zelf de class <code>active</code>.</li>
+<li>Test je menu: klik vanaf elke pagina naar elke andere pagina.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -151,7 +151,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je kunt vanaf elke pagina naar elke andere pagina klikken en je komt nooit vast te zitten. Het menu ziet er nog uit als een lijstje met bolletjes, dat is goed.</p>
+<p>Je kunt vanaf elke pagina naar elke andere pagina klikken. Het menu ziet er nog uit als een lijst met bolletjes. Dat klopt, want de styling maak je in blok 8.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-6.html">← Blok 6 · Paths</a><a class="volgende" href="blok-8.html">Blok 8 · Navbar stylen →</a></div>

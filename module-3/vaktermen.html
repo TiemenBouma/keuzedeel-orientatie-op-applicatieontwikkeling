@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>De DevTools en herhaling</a>
 <a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
@@ -41,7 +41,7 @@
   <article>
     
     <h2 class="paginatitel">Vaktermen</h2>
-    <p class="sub">Leer vooral de Engelse vakterm. De vertaling helpt je om hem te begrijpen, maar in het werk gebruik je de vakterm. De termen van module 1 tot en met 2 staan op de pagina Vaktermen van die modules.</p>
+    <p class="sub">Leer vooral de Engelse vakterm. De vertaling helpt je om de term te begrijpen, maar in je werk gebruik je de Engelse vakterm. De termen van module 1 en 2 staan op de pagina Vaktermen van die modules.</p>
 <div class="admonition vakterm">
 <p class="admonition-title">De belangrijkste vaktermen van module 3</p>
 <table>
@@ -56,37 +56,37 @@
 <tr>
 <td><strong>override</strong></td>
 <td>overschrijven, voorgaan</td>
-<td>Een declaration gaat voor op een andere declaration voor dezelfde property.</td>
+<td>Twee declarations geven hetzelfde element een andere value voor dezelfde property. De browser gebruikt er maar één. De andere declaration is dan overschreven.</td>
 </tr>
 <tr>
 <td><strong>Console</strong></td>
 <td>berichtenvenster</td>
-<td>Het tabblad in de DevTools met meldingen en fouten.</td>
+<td>Het tabblad in de DevTools waarop de browser meldingen en fouten laat zien.</td>
 </tr>
 <tr>
 <td><strong>fallback</strong></td>
 <td>reserve</td>
-<td>Wat de browser gebruikt als het eerste font niet werkt.</td>
+<td>Wat de browser gebruikt als de eerste keuze er niet is, bijvoorbeeld een ander font.</td>
 </tr>
 <tr>
 <td><strong>color palette</strong></td>
 <td>kleurenpalet</td>
-<td>De vaste kleuren van je site.</td>
+<td>De vaste groep kleuren die je op je hele site gebruikt.</td>
 </tr>
 <tr>
 <td><strong>contrast</strong></td>
 <td>verschil</td>
-<td>Het verschil tussen de tekstkleur en de achtergrond. Veel contrast is goed leesbaar.</td>
+<td>Het verschil tussen de kleur van de tekst en de kleur van de achtergrond. Met veel contrast is tekst goed te lezen.</td>
 </tr>
 <tr>
 <td><strong>opacity</strong></td>
 <td>dekking</td>
-<td>Hoe dekkend een kleur is: <code>0</code> is onzichtbaar en <code>1</code> is helemaal dekkend.</td>
+<td>Hoe doorzichtig een kleur is. Bij <code>0</code> is de kleur onzichtbaar. Bij <code>1</code> is de kleur helemaal niet doorzichtig.</td>
 </tr>
 <tr>
 <td><strong>comment</strong></td>
 <td>opmerking</td>
-<td>Tekst in je code die de browser overslaat. In CSS zet je die tussen <code>/*</code> en <code>*/</code>.</td>
+<td>Tekst in je code die alleen voor mensen bedoeld is. De browser slaat een comment over. In CSS zet je een comment tussen <code>/*</code> en <code>*/</code>.</td>
 </tr>
 <tr>
 <td><strong>background image</strong></td>
@@ -96,12 +96,12 @@
 <tr>
 <td><strong>gradient</strong></td>
 <td>kleurverloop</td>
-<td>De ene kleur loopt langzaam over in de andere.</td>
+<td>Een vlak waarin de ene kleur geleidelijk overgaat in een andere kleur.</td>
 </tr>
 <tr>
 <td><strong>overlay</strong></td>
 <td>laag eroverheen</td>
-<td>Een doorzichtige laag over een foto, zodat je de tekst beter kunt lezen.</td>
+<td>Een doorzichtige laag over een foto. Door een donkere overlay is witte tekst op de foto beter te lezen.</td>
 </tr>
 <tr>
 <td><strong>shadow</strong></td>
@@ -111,12 +111,12 @@
 <tr>
 <td><strong>max-width</strong></td>
 <td>maximale breedte</td>
-<td>Een element wordt nooit breder dan deze maat.</td>
+<td>De grootste breedte die een element mag hebben. Het element mag wel smaller worden.</td>
 </tr>
 <tr>
 <td><strong>transition</strong></td>
 <td>overgang</td>
-<td>Een verandering die rustig gaat, in plaats van in één keer.</td>
+<td>Een verandering die geleidelijk gaat en niet in één keer.</td>
 </tr>
 </tbody>
 </table>
@@ -135,77 +135,77 @@
 <tr>
 <td><strong>404</strong> (not found)</td>
 <td>niet gevonden</td>
-<td>De browser kan een bestand niet vinden.</td>
+<td>De foutcode die je ziet als de browser een bestand niet kan vinden.</td>
 </tr>
 <tr>
 <td><strong>inspect</strong></td>
 <td>inspecteren, bekijken</td>
-<td>Met de DevTools kijken hoe een element gemaakt is.</td>
+<td>Met de DevTools de HTML en de CSS van een element bekijken.</td>
 </tr>
 <tr>
 <td><strong>sans-serif</strong></td>
 <td>zonder schreef</td>
-<td>Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif.</td>
+<td>Een font zonder schreven. Schreven zijn de kleine streepjes aan de uiteinden van letters. Een font met schreven heet serif.</td>
 </tr>
 <tr>
 <td><strong>weight</strong></td>
 <td>gewicht, dikte</td>
-<td>Hoe dik de letters zijn, met <code>font-weight</code>.</td>
+<td>De dikte van de letters. Die stel je in met <code>font-weight</code>.</td>
 </tr>
 <tr>
 <td><strong>italic</strong></td>
 <td>cursief, schuin</td>
-<td>Schuine letters, met <code>font-style: italic</code>.</td>
+<td>Schuine letters. Die maak je met <code>font-style: italic</code>.</td>
 </tr>
 <tr>
 <td><strong>line-height</strong></td>
 <td>regelhoogte</td>
-<td>De ruimte tussen de regels van je tekst.</td>
+<td>De hoogte van een regel tekst. Met een grotere <code>line-height</code> staan de regels verder uit elkaar.</td>
 </tr>
 <tr>
 <td><strong>embed code</strong></td>
 <td>insluitcode</td>
-<td>Code die je kopieert om iets van een andere site te gebruiken, zoals een Google Font.</td>
+<td>Code die je van een andere website kopieert om iets van die website op je eigen site te gebruiken, zoals een Google Font.</td>
 </tr>
 <tr>
 <td><strong>cover</strong></td>
 <td>bedekken</td>
-<td>De foto vult het hele vlak.</td>
+<td>Komt voor in <code>background-size: cover</code>: de foto vult het hele vlak.</td>
 </tr>
 <tr>
 <td><strong>repeat</strong></td>
 <td>herhalen</td>
-<td>De foto komt steeds opnieuw naast en onder elkaar, als tegels.</td>
+<td>Dezelfde foto staat meerdere keren naast en onder elkaar, zoals tegels op een muur.</td>
 </tr>
 <tr>
 <td><strong>blur</strong></td>
 <td>vervaging</td>
-<td>Hoe vaag de rand van de shadow is.</td>
+<td>Hoe onscherp de rand van een shadow is.</td>
 </tr>
 <tr>
 <td><strong>width</strong></td>
 <td>breedte</td>
-<td>Hoe breed een element is.</td>
+<td>De breedte van een element.</td>
 </tr>
 <tr>
 <td><strong>center</strong></td>
 <td>midden</td>
-<td>Iets in het midden zetten. In het Nederlands zeg je ook wel centreren.</td>
+<td>Een element of tekst in het midden zetten heet centreren.</td>
 </tr>
 <tr>
 <td><strong>transform</strong></td>
 <td>vervormen</td>
-<td>De property waarmee je een element verschuift of groter maakt.</td>
+<td>De property waarmee je een element verschuift, draait of groter maakt.</td>
 </tr>
 <tr>
 <td><strong>styles</strong></td>
 <td>stijlen</td>
-<td>Het tabblad in de DevTools met de CSS van een element.</td>
+<td>Het onderdeel van de DevTools waarin je de CSS-rules van een element ziet.</td>
 </tr>
 <tr>
 <td><strong>computed</strong></td>
 <td>berekend</td>
-<td>Het tabblad in de DevTools met de values die de browser echt gebruikt.</td>
+<td>Het tabblad in de DevTools met de values die de browser voor een element gebruikt.</td>
 </tr>
 <tr>
 <td><strong>font-family</strong></td>
@@ -215,17 +215,17 @@
 <tr>
 <td><strong>contrast ratio</strong></td>
 <td>contrastverhouding</td>
-<td>Het getal in de DevTools dat zegt hoe goed je tekst te lezen is.</td>
+<td>Een getal voor het contrast tussen tekst en achtergrond. Hoe hoger het getal, hoe beter de tekst te lezen is.</td>
 </tr>
 <tr>
 <td><strong>rgba</strong> (red, green, blue, alpha)</td>
 <td>rood, groen, blauw, dekking</td>
-<td>Een kleur met een eigen opacity.</td>
+<td>Een manier om een kleur op te geven met hoeveelheden rood, groen en blauw en een opacity.</td>
 </tr>
 <tr>
 <td><strong>url</strong> (uniform resource locator)</td>
 <td>webadres, path</td>
-<td>Geeft in CSS aan waar je foto staat.</td>
+<td>Een adres. In CSS zet je in <code>url()</code> het path naar je foto.</td>
 </tr>
 <tr>
 <td><strong>position</strong></td>
@@ -240,7 +240,7 @@
 <tr>
 <td><strong>auto</strong></td>
 <td>automatisch</td>
-<td>De browser verdeelt de lege ruimte zelf.</td>
+<td>De browser kiest de value zelf. Komt voor in <code>margin: 0 auto</code>.</td>
 </tr>
 <tr>
 <td><strong>translate</strong></td>

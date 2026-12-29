@@ -23,14 +23,14 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>block en inline</a>
 <a href="blok-2.html"><small>2</small>display: flex</a>
 <a href="blok-3.html"><small>3</small>gap en flex-direction</a>
 <a href="blok-4.html"><small>4</small>justify-content</a>
 <a href="blok-5.html"><small>5</small>align-items</a>
 <a href="blok-6.html" class="actief"><small>6</small>Cards in een rij</a>
 <a href="blok-7.html"><small>7</small>Header en menu</a>
-<a href="blok-8.html"><small>8</small>Responsive: op je telefoon</a>
+<a href="blok-8.html"><small>8</small>Responsive: je site op een telefoon</a>
 <hr>
 <a href="eindopdracht.html">Eindopdracht</a>
 <a href="werkt-het-niet.html">Debugging: werkt het niet?</a>
@@ -55,22 +55,22 @@
 <tr>
 <td><strong>wrap</strong></td>
 <td>laten doorlopen</td>
-<td>Items die niet meer passen, gaan naar een nieuwe regel.</td>
+<td>Komt voor in <code>flex-wrap: wrap</code>: items die niet meer in de rij passen, komen op een nieuwe rij te staan.</td>
 </tr>
 <tr>
 <td><strong>min-width</strong></td>
 <td>minimale breedte</td>
-<td>Een element wordt nooit smaller dan deze maat.</td>
+<td>De kleinste breedte die een element mag hebben. Het element mag wel breder worden.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Te veel cards voor één rij</h2>
-<p class="sub">Met <code>flex-wrap</code> schuiven items door naar de volgende regel.</p>
+<p class="sub">Met <code>flex-wrap</code> verdeel je de items over meerdere rijen als ze niet in één rij passen.</p>
 <ol>
-<li><strong>De default: alles op één regel.</strong> Flexbox propt alle items in één rij. Bij veel cards worden ze heel smal.</li>
-<li><strong><code>flex-wrap: wrap</code>.</strong> Past het niet meer, dan gaat het volgende item naar een nieuwe regel.</li>
-<li><strong><code>gap</code> werkt ook tussen de regels.</strong> De ruimte tussen de rijen is net zo groot als tussen de cards.</li>
+<li><strong>Standaard zet flexbox alle items in één rij.</strong> Heb je veel cards, dan worden de cards heel smal.</li>
+<li><strong>Met <code>flex-wrap: wrap</code> komt er een nieuwe rij.</strong> Een item dat niet meer in de rij past, komt op de volgende rij te staan.</li>
+<li><strong>De <code>gap</code> geldt ook tussen de rijen.</strong> De ruimte tussen de rijen is even groot als de ruimte tussen de cards.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">cards</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">flex</span><span class="p">;</span>
@@ -79,66 +79,66 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Zonder <code>wrap</code>: te smal</div><iframe class="demo-frame" loading="lazy" title="Zonder wrap: te smal" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{background:#E8EAF6;padding:10px 0;min-width:0;flex:1;text-align:center;border-radius:6px;font-weight:bold}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Zonder <code>wrap</code> staan alle cards in één rij</div><iframe class="demo-frame" loading="lazy" title="Zonder wrap staan alle cards in één rij" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;gap:8px}.k div{background:#E8EAF6;padding:10px 0;min-width:0;flex:1;text-align:center;border-radius:6px;font-weight:bold}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;div&gt;4&lt;/div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">Met <code>wrap</code>: door naar de volgende regel</div><iframe class="demo-frame" loading="lazy" title="Met wrap: door naar de volgende regel" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-wrap:wrap;gap:8px}.k div{background:#E8EAF6;padding:10px 0;width:28%;text-align:center;border-radius:6px;font-weight:bold}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">Met <code>wrap</code> staan de cards op twee rijen</div><iframe class="demo-frame" loading="lazy" title="Met wrap staan de cards op twee rijen" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.k{display:flex;flex-wrap:wrap;gap:8px}.k div{background:#E8EAF6;padding:10px 0;width:28%;text-align:center;border-radius:6px;font-weight:bold}&lt;/style&gt;
 &lt;div class=&quot;k&quot;&gt;&lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;&lt;div&gt;4&lt;/div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Maak je venster smaller</p>
-<p>Pas bij een smal venster zie je wrap aan het werk. Sleep je browservenster smaller en kijk hoe de cards doorschuiven.</p>
+<p class="admonition-title">Zo test je <code>flex-wrap</code></p>
+<p>Op een breed scherm passen je cards vaak in één rij. Maak je browservenster smaller. De cards die niet meer passen, komen dan op een nieuwe rij te staan.</p>
 </div>
-<h2>Even breed met <code>flex: 1</code></h2>
-<p class="sub">Laat de items de ruimte eerlijk verdelen.</p>
+<h2>Items even breed maken met <code>flex: 1</code></h2>
+<p class="sub">Met <code>flex: 1</code> verdeel je de breedte van de rij gelijk over de items.</p>
 <ol>
-<li><strong><code>flex: 1</code> op de items.</strong> Nu op de card zelf, niet op de container. Elke card krijgt een even groot deel van de rij.</li>
-<li><strong><code>min-width</code> als grens.</strong> Met <code>min-width: 200px</code> wordt een card nooit smaller. Past het niet, dan schuift hij door.</li>
-<li><strong><code>flex: 2</code> is dubbel.</strong> Een item met <code>flex: 2</code> wordt twee keer zo breed als een item met <code>flex: 1</code>.</li>
+<li><strong>Zet <code>flex: 1</code> op de items.</strong> Je schrijft deze declaration dus bij <code>.card</code> en niet bij <code>.cards</code>. Elke card krijgt dan een even groot deel van de rij.</li>
+<li><strong>Geef de items ook een <code>min-width</code>.</strong> Met <code>min-width: 200px</code> wordt een card nooit smaller dan 200 pixels. Past een card niet meer in de rij, dan komt hij door <code>flex-wrap: wrap</code> op een nieuwe rij te staan.</li>
+<li><strong>Met <code>flex: 2</code> krijgt een item een groter deel.</strong> Een item met <code>flex: 2</code> krijgt een twee keer zo groot deel van de rij als een item met <code>flex: 1</code>.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">flex</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <span class="w">  </span><span class="k">min-width</span><span class="p">:</span><span class="w"> </span><span class="mi">200</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Boven: alle drie <code>flex: 1</code>. Onder: de eerste <code>flex: 2</code></div><iframe class="demo-frame" loading="lazy" title="Boven: alle drie flex: 1. Onder: de eerste flex: 2" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:8px;margin-bottom:8px}.r div{background:#E8EAF6;padding:8px;text-align:center;border-radius:6px;font-family:Consolas,monospace;font-size:13px}&lt;/style&gt;
+<figure class="demo"><div class="demo-titel">In de bovenste rij hebben alle items <code>flex: 1</code>. In de onderste rij heeft het eerste item <code>flex: 2</code>.</div><iframe class="demo-frame" loading="lazy" title="In de bovenste rij hebben alle items flex: 1. In de onderste rij heeft het eerste item flex: 2." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:8px;margin-bottom:8px}.r div{background:#E8EAF6;padding:8px;text-align:center;border-radius:6px;font-family:Consolas,monospace;font-size:13px}&lt;/style&gt;
 &lt;div class=&quot;r&quot;&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;/div&gt;
 &lt;div class=&quot;r&quot;&gt;&lt;div style=&quot;flex:2;background:#ffe0d6&quot;&gt;flex: 2&lt;/div&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;div style=&quot;flex:1&quot;&gt;flex: 1&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">Container of item?</p>
-<p><code>display</code>, <code>gap</code>, <code>justify-content</code>, <code>align-items</code> en <code>flex-wrap</code> zet je op de container. <code>flex</code> en <code>min-width</code> zet je op het item.</p>
+<p class="admonition-title">Welke properties zet je op de container en welke op de items?</p>
+<p>Op de container zet je <code>display</code>, <code>gap</code>, <code>justify-content</code>, <code>align-items</code> en <code>flex-wrap</code>. Op de items zet je <code>flex</code> en <code>min-width</code>.</p>
 </div>
 <details class="check">
 <summary><span>Check: cards in een rij</span></summary>
 <p><strong>1. Wat doet <code>flex-wrap: wrap</code> op een flex container?</strong></p>
 <ul>
-<li>A. Alle items worden even breed</li>
-<li>B. Items die niet meer passen, gaan naar een nieuwe regel</li>
-<li>C. Er komt een rand om de items</li>
-<li>D. Lange woorden worden afgebroken</li>
+<li>A. Alle items worden even breed.</li>
+<li>B. Items die niet meer in de rij passen, komen op een nieuwe rij te staan.</li>
+<li>C. Er komt een rand om de items.</li>
+<li>D. Lange woorden worden afgebroken.</li>
 </ul>
 <p><strong>2. Drie cards staan naast elkaar in een flex container en hebben alle drie <code>flex: 1</code>. Hoe breed worden ze?</strong></p>
 <ul>
-<li>A. Allemaal even breed</li>
-<li>B. <code>1</code> pixel breed</li>
-<li>C. De eerste het breedst</li>
-<li>D. Zo breed als het scherm</li>
+<li>A. Alle cards worden even breed.</li>
+<li>B. Elke card wordt <code>1</code> pixel breed.</li>
+<li>C. De eerste card wordt het breedst.</li>
+<li>D. Elke card wordt zo breed als het scherm.</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – Items die niet meer passen, gaan naar een nieuwe regel.</strong> wrap betekent: laat het doorlopen. Items die niet meer passen, gaan naar de volgende regel. Even breed maken doe je met <code>flex: 1</code>, een rand met <code>border</code>.</p>
-<p><strong>2. A – allemaal even breed.</strong> <code>flex: 1</code> betekent: neem een even groot deel van de ruimte. Het is geen maat in pixels.</p>
+<p><strong>1. B – items die niet meer in de rij passen, komen op een nieuwe rij te staan.</strong> Even brede items maak je met <code>flex: 1</code>. Een rand maak je met <code>border</code>.</p>
+<p><strong>2. A – alle cards worden even breed.</strong> Met <code>flex: 1</code> krijgt elke card een even groot deel van de rij. Het getal <code>1</code> is dus geen maat in pixels.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">6. Laat je cards meeschuiven</p>
+<p class="admonition-title">6. Verdeel je cards over meerdere rijen</p>
 <p class="meta">Ongeveer 15 minuten · Je werkt in: <code>opdracht-6</code></p>
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-5</code> naar <code>opdracht-6</code>.</li>
-<li>Maak <code>main</code> breder: een <code>max-width</code> van <code>1000px</code>.</li>
-<li>Laat de cards in <code>.cards</code> doorschuiven naar een nieuwe regel.</li>
-<li>Geef <code>.card</code> <code>flex: 1</code> en een <code>min-width</code>.</li>
-<li>Rijen te ver uit elkaar? Haal <code>margin-top</code> en <code>margin-bottom</code> weg bij <code>.card</code>. Geef <code>.cards</code> <code>margin: 20px 0</code>.</li>
-<li>Maak je browservenster smaller en kijk op <code>hobbys.html</code> hoe de cards doorschuiven.</li>
+<li>Maak <code>main</code> breder. Geef <code>main</code> daarvoor een <code>max-width</code> van <code>1000px</code>.</li>
+<li>Zorg dat cards die niet meer in de rij passen, op een nieuwe rij komen te staan. Dat doe je in de rule <code>.cards</code>.</li>
+<li>Geef <code>.card</code> de declaration <code>flex: 1</code> en een <code>min-width</code>.</li>
+<li>Staan de rijen te ver uit elkaar? Haal dan bij <code>.card</code> de <code>margin-top</code> en de <code>margin-bottom</code> weg. Geef <code>.cards</code> een <code>margin</code> van <code>20px 0</code>.</li>
+<li>Open <code>hobbys.html</code> en maak je browservenster smaller. Controleer of de cards op een nieuwe rij komen te staan.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -150,7 +150,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Op <code>hobbys.html</code> staan je cards naast elkaar en zijn ze even breed. Maak je het venster smaller, dan schuiven ze netjes door.</p>
+<p>Op <code>hobbys.html</code> staan je cards naast elkaar. Cards in dezelfde rij zijn even breed. Maak je het venster smaller, dan komen cards die niet meer passen op een nieuwe rij te staan.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-5.html">← Blok 5 · align-items</a><a class="volgende" href="blok-7.html">Blok 7 · Header en menu →</a></div>

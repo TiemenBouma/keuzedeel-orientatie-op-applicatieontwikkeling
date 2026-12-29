@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>De DevTools en herhaling</a>
 <a href="blok-2.html" class="actief"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
@@ -55,50 +55,50 @@
 <tr>
 <td><strong>fallback</strong></td>
 <td>reserve</td>
-<td>Wat de browser gebruikt als het eerste font niet werkt.</td>
+<td>Wat de browser gebruikt als de eerste keuze er niet is, bijvoorbeeld een ander font.</td>
 </tr>
 <tr>
 <td><strong>sans-serif</strong></td>
 <td>zonder schreef</td>
-<td>Een font zonder kleine voetjes aan de letters. Een font met voetjes heet serif.</td>
+<td>Een font zonder schreven. Schreven zijn de kleine streepjes aan de uiteinden van letters. Een font met schreven heet serif.</td>
 </tr>
 <tr>
 <td><strong>weight</strong></td>
 <td>gewicht, dikte</td>
-<td>Hoe dik de letters zijn, met <code>font-weight</code>.</td>
+<td>De dikte van de letters. Die stel je in met <code>font-weight</code>.</td>
 </tr>
 <tr>
 <td><strong>italic</strong></td>
 <td>cursief, schuin</td>
-<td>Schuine letters, met <code>font-style: italic</code>.</td>
+<td>Schuine letters. Die maak je met <code>font-style: italic</code>.</td>
 </tr>
 <tr>
 <td><strong>line-height</strong></td>
 <td>regelhoogte</td>
-<td>De ruimte tussen de regels van je tekst.</td>
+<td>De hoogte van een regel tekst. Met een grotere <code>line-height</code> staan de regels verder uit elkaar.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Een font kiezen</h2>
-<p class="sub">Met <code>font-family</code> bepaal je welk font de browser gebruikt.</p>
+<p class="sub">Met de property <code>font-family</code> bepaal je welk font een tekst heeft.</p>
 <figure class="demo"><div class="demo-titel">Vier fonts die op elke Windows-laptop staan</div><iframe class="demo-frame" loading="lazy" title="Vier fonts die op elke Windows-laptop staan" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:10px;flex-wrap:wrap}.r div{flex:1;min-width:130px;background:#f6f7fc;border-radius:8px;padding:10px}.n{font-size:20px;margin-bottom:4px}small{color:#5b6075;font-family:Arial;font-size:12px}&lt;/style&gt;
 &lt;div class=&quot;r&quot;&gt;
-&lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:Arial&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Arial&lt;/b&gt; · zonder schreef. Strak en rustig.&lt;/small&gt;&lt;/div&gt;
-&lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:Verdana&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Verdana&lt;/b&gt; · extra breed. Makkelijk te lezen.&lt;/small&gt;&lt;/div&gt;
-&lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:Georgia&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Georgia&lt;/b&gt; · met schreef. Voelt als een boek.&lt;/small&gt;&lt;/div&gt;
-&lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:&#x27;Courier New&#x27;&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Courier New&lt;/b&gt; · allemaal even breed, zoals code.&lt;/small&gt;&lt;/div&gt;
+&lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:Arial&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Arial&lt;/b&gt; · zonder schreven. Ziet er strak en rustig uit.&lt;/small&gt;&lt;/div&gt;
+&lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:Verdana&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Verdana&lt;/b&gt; · zonder schreven, met brede letters. Is makkelijk te lezen.&lt;/small&gt;&lt;/div&gt;
+&lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:Georgia&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Georgia&lt;/b&gt; · met schreven. Lijkt op de letters in een boek.&lt;/small&gt;&lt;/div&gt;
+&lt;div&gt;&lt;div class=&quot;n&quot; style=&quot;font-family:&#x27;Courier New&#x27;&quot;&gt;Sam Jansen&lt;/div&gt;&lt;small&gt;&lt;b&gt;Courier New&lt;/b&gt; · alle letters zijn even breed. Lijkt op code.&lt;/small&gt;&lt;/div&gt;
 &lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition onthoud">
-<p class="admonition-title">Zet er altijd een fallback achter</p>
-<p><code>font-family: Verdana, sans-serif;</code> De komma betekent: lukt het eerste font niet, gebruik dan het volgende. Heeft een computer Verdana niet, dan pakt de browser een ander font zonder schreef (zonder de kleine voetjes onderaan de letters).</p>
+<p class="admonition-title">Geef altijd een fallback op</p>
+<p>Niet elke computer heeft dezelfde fonts. Zet daarom achter het eerste font een komma en een tweede keuze: <code>font-family: Verdana, sans-serif;</code>. Staat Verdana niet op de computer, dan gebruikt de browser een ander font zonder schreven. Zo'n tweede keuze heet een fallback.</p>
 </div>
 <h2>Weight, <code>italic</code> en <code>line-height</code></h2>
-<p class="sub">Drie properties die je tekst beter leesbaar maken.</p>
+<p class="sub">Met deze drie properties bepaal je hoe dik en schuin de letters zijn en hoe ver de regels uit elkaar staan.</p>
 <ol>
-<li><strong><code>font-weight</code>.</strong> Hoe dik de letters zijn. <code>bold</code> is dik, <code>normal</code> is gewoon.</li>
-<li><strong><code>font-style</code>.</strong> <code>italic</code> maakt je tekst schuin. <code>normal</code> zet het weer recht.</li>
-<li><strong><code>line-height</code>.</strong> De ruimte tussen de regels. Hier schrijf je een getal zonder <code>px</code>. <code>1.5</code> betekent: elke regel is anderhalf keer zo hoog als de letters.</li>
+<li><strong><code>font-weight</code> bepaalt de dikte van de letters.</strong> Met <code>bold</code> worden de letters dik. Met <code>normal</code> hebben ze de normale dikte.</li>
+<li><strong><code>font-style</code> bepaalt of de letters schuin staan.</strong> Met <code>italic</code> staan de letters schuin. Met <code>normal</code> staan ze recht.</li>
+<li><strong><code>line-height</code> bepaalt de hoogte van elke regel.</strong> Je schrijft een getal zonder <code>px</code>. Bij <code>1.5</code> is een regel anderhalf keer zo hoog als de lettergrootte. Er is dan meer ruimte tussen de regels, waardoor een lange tekst makkelijker te lezen is.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">body</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">font-family</span><span class="p">:</span><span class="w"> </span><span class="n">Verdana</span><span class="p">,</span><span class="w"> </span><span class="kc">sans-serif</span><span class="p">;</span>
@@ -116,17 +116,17 @@
 <figure class="demo"><div class="demo-titel"><code>line-height: 1.5</code></div><iframe class="demo-frame" loading="lazy" title="line-height: 1.5" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;p style=&quot;line-height:1.5;margin:0&quot;&gt;Ik ben Sam. Ik woon in Utrecht en fiets elke dag naar school. In het weekend game ik met vrienden.&lt;/p&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Probeer het in de DevTools</p>
-<p>Klik op een alinea en verander <code>line-height</code> van <code>1</code> naar <code>2</code>. Zie je de regels uit elkaar schuiven?</p>
+<p class="admonition-title">Probeer <code>line-height</code> uit in de DevTools</p>
+<p>Kies in de DevTools een alinea met meerdere regels. Voeg bij Styles <code>line-height: 2</code> toe. De regels staan nu verder uit elkaar.</p>
 </div>
 <details class="check">
 <summary><span>Check: fonts</span></summary>
 <p><strong>1. Wat betekent de komma in <code>font-family: Verdana, sans-serif;</code>?</strong></p>
 <ul>
-<li>A. <code>Verdana</code>, en anders <code>sans-serif</code></li>
-<li>B. Gebruik ze allebei tegelijk</li>
-<li>C. <code>Verdana</code> wordt schuin</li>
-<li>D. Het is een typefout</li>
+<li>A. De browser gebruikt Verdana. Is dat font er niet, dan gebruikt hij een ander font zonder schreven.</li>
+<li>B. De browser gebruikt beide fonts door elkaar in dezelfde tekst.</li>
+<li>C. De browser maakt de letters van Verdana schuin.</li>
+<li>D. De komma is een typefout.</li>
 </ul>
 <p><strong>2. Welke property zet meer ruimte tussen de regels?</strong></p>
 <ul>
@@ -137,7 +137,7 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. A – <code>Verdana</code>, en anders <code>sans-serif</code>.</strong> De browser probeert eerst het eerste font. Heeft de computer dat niet, dan pakt hij het volgende uit het rijtje.</p>
+<p><strong>1. A.</strong> De browser zoekt eerst het eerste font. Staat dat font niet op de computer, dan gebruikt de browser het volgende font. Het woord <code>sans-serif</code> staat voor een font zonder schreven.</p>
 <p><strong>2. C – <code>line-height</code>.</strong> <code>font-size</code> maakt de letters zelf groter. <code>padding</code> maakt ruimte binnen de rand van een element, niet tussen de regels.</p>
 </details>
 </details>
@@ -150,7 +150,7 @@
 <li>Kies een ander font voor je <code>&lt;h1&gt;</code>.</li>
 <li>Geef <code>body</code> een <code>line-height</code> van <code>1.5</code>.</li>
 <li>Maak de tekst in je <code>&lt;footer&gt;</code> schuin met <code>font-style</code>.</li>
-<li>Druk op F12 en klik met het pijltje op een alinea. Kijk rechts bij het tabblad Computed. Helemaal onderaan, bij <strong>Rendered Fonts</strong>, staat welk font de browser echt gebruikt.</li>
+<li>Druk op F12 en kies met het icoon met het pijltje een alinea. Open het tabblad Computed. Helemaal onderaan, bij <strong>Rendered Fonts</strong>, staat welk font de browser voor die alinea gebruikt.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -162,10 +162,10 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je heading heeft een ander font dan je gewone tekst, je regels staan wat verder uit elkaar en je <code>&lt;footer&gt;</code> is schuin gedrukt.</p>
+<p>Je <code>&lt;h1&gt;</code> heeft een ander font dan je gewone tekst. De regels van je tekst staan verder uit elkaar dan eerst. De tekst in je <code>&lt;footer&gt;</code> is schuin.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Opfrissen</a><a class="volgende" href="blok-3.html">Blok 3 · Google Fonts →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · De DevTools en herhaling</a><a class="volgende" href="blok-3.html">Blok 3 · Google Fonts →</a></div>
   </article>
 </div>
 <script>

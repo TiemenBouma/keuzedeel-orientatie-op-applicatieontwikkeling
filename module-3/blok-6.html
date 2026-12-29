@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Opfrissen</a>
+<a href="blok-1.html"><small>1</small>De DevTools en herhaling</a>
 <a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
@@ -55,12 +55,12 @@
 <tr>
 <td><strong>gradient</strong></td>
 <td>kleurverloop</td>
-<td>De ene kleur loopt langzaam over in de andere.</td>
+<td>Een vlak waarin de ene kleur geleidelijk overgaat in een andere kleur.</td>
 </tr>
 <tr>
 <td><strong>overlay</strong></td>
 <td>laag eroverheen</td>
-<td>Een doorzichtige laag over een foto, zodat je de tekst beter kunt lezen.</td>
+<td>Een doorzichtige laag over een foto. Door een donkere overlay is witte tekst op de foto beter te lezen.</td>
 </tr>
 <tr>
 <td><strong>shadow</strong></td>
@@ -70,17 +70,16 @@
 <tr>
 <td><strong>blur</strong></td>
 <td>vervaging</td>
-<td>Hoe vaag de rand van de shadow is.</td>
+<td>Hoe onscherp de rand van een shadow is.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Een gradient</h2>
-<p class="sub">Met <code>linear-gradient</code> loopt de ene kleur langzaam over in de andere.</p>
+<p class="sub">Met <code>linear-gradient</code> maak je een achtergrond waarin de ene kleur geleidelijk overgaat in een andere kleur.</p>
 <ol>
-<li><strong>Een gradient is een image.</strong> Daarom schrijf je hem bij <code>background-image</code>, niet bij <code>background-color</code>.</li>
-<li><strong>Eerst de richting, dan de kleuren.</strong> <code>to right</code> loopt van links naar rechts. Zonder richting gaat het van boven naar beneden.</li>
-<li><strong>Ook voor een donkere overlay.</strong> Een gradient kan ook bovenop je foto liggen. Hoe dat werkt, zie je hieronder.</li>
+<li><strong>Schrijf een gradient bij <code>background-image</code>.</strong> Voor de browser is een gradient een image en geen kleur. Bij <code>background-color</code> werkt een gradient daarom niet.</li>
+<li><strong>Schrijf eerst de richting en daarna de kleuren.</strong> Met <code>to right</code> gaat de gradient van links naar rechts. Geef je geen richting op, dan gaat de gradient van boven naar beneden.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">nav</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-image</span><span class="p">:</span><span class="w"> </span><span class="nb">linear-gradient</span><span class="p">(</span><span class="kc">to</span><span class="w"> </span><span class="kc">right</span><span class="p">,</span><span class="w"> </span><span class="mh">#2965F1</span><span class="p">,</span><span class="w"> </span><span class="mh">#1B1F3B</span><span class="p">);</span>
@@ -88,11 +87,11 @@
 </code></pre></div>
 <figure class="demo"><div class="demo-titel"><code>linear-gradient(to right, #2965F1, #1B1F3B)</code></div><iframe class="demo-frame" loading="lazy" title="linear-gradient(to right, #2965F1, #1B1F3B)" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;div style=&quot;height:50px;border-radius:8px;background-image:linear-gradient(to right,#2965F1,#1B1F3B)&quot;&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <h2>Een donkere overlay over je foto</h2>
-<p class="sub">Je foto wordt donkerder, zodat witte tekst er goed op te lezen is.</p>
+<p class="sub">Een overlay is een doorzichtige laag over je foto. Met een donkere overlay wordt de foto donkerder. Witte tekst op de foto is dan goed te lezen.</p>
 <ol>
-<li><strong>Wat is het?</strong> Een doorzichtige zwarte laag over je foto. Net een zonnebril: je ziet de foto nog, maar donkerder.</li>
-<li><strong>Waarom een gradient?</strong> <code>background-color</code> ligt altijd ónder je foto. Een gradient is een image, en die mag erbovenop.</li>
-<li><strong>Twee keer dezelfde kleur.</strong> Je gaat van zwart naar hetzelfde zwart. Daardoor zie je geen gradient, maar één egale laag. Een opacity van <code>0.5</code> is half doorzichtig.</li>
+<li><strong>Een overlay maak je met een gradient.</strong> Een <code>background-color</code> ligt altijd onder de foto. Een gradient kan wel boven op de foto liggen.</li>
+<li><strong>Gebruik in de gradient twee keer dezelfde kleur.</strong> De kleur is dan overal gelijk. Je ziet geen overgang, maar één donkere laag.</li>
+<li><strong>Gebruik <code>rgba</code> om de laag doorzichtig te maken.</strong> De kleur <code>rgba(0, 0, 0, 0.5)</code> is zwart en half doorzichtig. Je ziet de foto dus nog.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">header</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">background-image</span><span class="p">:</span>
@@ -106,22 +105,53 @@
 <figure class="demo"><div class="demo-titel">Met donkere overlay</div><iframe class="demo-frame" loading="lazy" title="Met donkere overlay" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;div style=&quot;padding:26px;color:#fff;text-align:center;font-size:20px;font-weight:bold;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),linear-gradient(135deg,#bcd3f5,#f5d7a8)&quot;&gt;Sam Jansen&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
 <div class="admonition let-op">
-<p class="admonition-title">Eén <code>background-image</code>, met een komma</p>
-<p>Zet de overlay vóór je <code>url()</code>, in dezelfde declaration. Wat je als eerste noemt, ligt bovenop. Typ je een tweede <code>background-image</code> eronder, dan gaat die voor (override) en is je foto weg.</p>
+<p class="admonition-title">Zet de overlay en de foto in één declaration</p>
+<p>Schrijf na <code>background-image:</code> eerst de overlay, dan een komma en dan de <code>url()</code> van je foto. Wat je als eerste schrijft, ligt bovenop. Schrijf geen tweede <code>background-image</code> in dezelfde rule. De browser gebruikt dan alleen de laatste, en je ziet je foto of je overlay niet meer.</p>
 </div>
-<h2>Shadow geven</h2>
-<p class="sub">Een shadow laat je card een beetje boven de pagina zweven.</p>
+<h2>Een shadow</h2>
+<p class="sub">Met <code>box-shadow</code> geef je een element een schaduw. Het lijkt dan alsof het element een beetje boven de pagina zweeft.</p>
 <div class="code"><pre><span></span><code><span class="nt">box-shadow</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="nt">4px</span><span class="w"> </span><span class="nt">12px</span><span class="w"> </span><span class="nt">rgba</span><span class="o">(</span><span class="nt">0</span><span class="o">,</span><span class="w"> </span><span class="nt">0</span><span class="o">,</span><span class="w"> </span><span class="nt">0</span><span class="o">,</span><span class="w"> </span><span class="nt">0</span><span class="p">.</span><span class="nc">15</span><span class="o">);</span>
-<span class="c">/*          opzij omlaag blur  kleur          */</span>
 </code></pre></div>
+<p>De vier values hebben elk een eigen betekenis:</p>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>In het voorbeeld</th>
+<th>Wat betekent het?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eerste getal</td>
+<td><code>0</code></td>
+<td>Hoe ver de shadow naar rechts staat.</td>
+</tr>
+<tr>
+<td>Tweede getal</td>
+<td><code>4px</code></td>
+<td>Hoe ver de shadow naar beneden staat.</td>
+</tr>
+<tr>
+<td>Derde getal</td>
+<td><code>12px</code></td>
+<td>De blur: hoe onscherp de rand van de shadow is.</td>
+</tr>
+<tr>
+<td>Kleur</td>
+<td><code>rgba(0, 0, 0, 0.15)</code></td>
+<td>De kleur van de shadow. Deze kleur is zwart en bijna helemaal doorzichtig.</td>
+</tr>
+</tbody>
+</table>
 <div class="naast">
-<figure class="demo"><div class="demo-titel">Zonder shadow</div><iframe class="demo-frame" loading="lazy" title="Zonder shadow" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6}&lt;/style&gt;&lt;div style=&quot;background:#fff;padding:16px;border-radius:8px&quot;&gt;Plakt plat op de pagina&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<figure class="demo"><div class="demo-titel">Met shadow</div><iframe class="demo-frame" loading="lazy" title="Met shadow" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6}&lt;/style&gt;&lt;div style=&quot;background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15)&quot;&gt;Lijkt los van de pagina&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Zonder shadow</div><iframe class="demo-frame" loading="lazy" title="Zonder shadow" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6}&lt;/style&gt;&lt;div style=&quot;background:#fff;padding:16px;border-radius:8px&quot;&gt;Deze card heeft geen shadow&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
+<figure class="demo"><div class="demo-titel">Met shadow</div><iframe class="demo-frame" loading="lazy" title="Met shadow" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;body{background:#E8EAF6}&lt;/style&gt;&lt;div style=&quot;background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15)&quot;&gt;Deze card heeft een shadow&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 </div>
-<p>Houd het rustig: een lichte, vage shadow ziet er netter uit dan een harde zwarte rand.</p>
+<p>Kies een lichte shadow met een onscherpe rand. Een donkere shadow met een scherpe rand valt te veel op.</p>
 <div class="admonition tip">
-<p class="admonition-title"><code>text-shadow</code> werkt net zo</p>
-<p>Alleen om de letters, niet om het hele element. Handig voor witte tekst op een foto. De vier values betekenen hetzelfde als bij <code>box-shadow</code>: opzij, omlaag, blur (hoe vaag) en de kleur. <code>h1 { text-shadow: 1px 1px 3px black; }</code></p>
+<p class="admonition-title">Een schaduw achter letters: <code>text-shadow</code></p>
+<p>Met <code>text-shadow</code> geef je de letters een schaduw in plaats van het hele element. Witte tekst op een foto is daardoor beter te lezen. De vier values betekenen hetzelfde als bij <code>box-shadow</code>. Een voorbeeld is <code>h1 { text-shadow: 1px 1px 3px black; }</code>.</p>
 </div>
 <details class="check">
 <summary><span>Check: gradient en shadow</span></summary>
@@ -134,15 +164,15 @@
 </ul>
 <p><strong>2. Wat doet de <code>12px</code> in <code>box-shadow: 0 4px 12px gray;</code>?</strong></p>
 <ul>
-<li>A. Shadow <code>12px</code> naar rechts</li>
-<li>B. Shadow <code>12px</code> omlaag</li>
-<li>C. Hoe dik de rand is</li>
-<li>D. Blur: hoe vaag de shadow is</li>
+<li>A. Die bepaalt hoe ver de shadow naar rechts staat.</li>
+<li>B. Die bepaalt hoe ver de shadow naar beneden staat.</li>
+<li>C. Die bepaalt hoe dik de <code>border</code> van het element is.</li>
+<li>D. Die bepaalt hoe onscherp de rand van de shadow is.</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>background-image</code>.</strong> Voor de browser is een gradient een image. Daarom hoort hij bij <code>background-image</code>, net als een foto.</p>
-<p><strong>2. D – blur: hoe vaag de shadow is.</strong> Het eerste getal is opzij, het tweede omlaag en het derde de blur. Hoe groter dat getal, hoe zachter de shadow.</p>
+<p><strong>1. B – <code>background-image</code>.</strong> Voor de browser is een gradient een image. Daarom schrijf je een gradient bij <code>background-image</code>, net als een foto.</p>
+<p><strong>2. D – die bepaalt hoe onscherp de rand van de shadow is.</strong> Dit heet de blur. Het eerste getal bepaalt hoe ver de shadow naar rechts staat. Het tweede getal bepaalt hoe ver de shadow naar beneden staat.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -151,10 +181,10 @@
 <ol>
 <li>Kopieer alle bestanden en mappen uit <code>opdracht-5</code> naar <code>opdracht-6</code>.</li>
 <li>Geef je <code>&lt;nav&gt;</code> een gradient met twee kleuren uit je palette.</li>
-<li>Leg een donkere overlay over de foto in je <code>&lt;header&gt;</code>. Hoe? Zie 'Een donkere overlay over je foto' hierboven.</li>
+<li>Leg een donkere overlay over de foto in je <code>&lt;header&gt;</code>. Gebruik daarvoor de uitleg onder het kopje Een donkere overlay over je foto.</li>
 <li>Geef je <code>&lt;h1&gt;</code> witte tekst en een <code>text-shadow</code>.</li>
 <li>Geef <code>.card</code> een <code>box-shadow</code>.</li>
-<li>Verander in de DevTools de getallen van je shadow tot je hem mooi vindt.</li>
+<li>Probeer in de DevTools andere getallen voor je <code>box-shadow</code>. Typ de getallen die je het mooist vindt over in <code>style.css</code>.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -168,7 +198,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je navbar loopt van de ene kleur in de andere, je naam is goed te lezen op de foto, en je cards zweven een beetje.</p>
+<p>Je navbar heeft een gradient van twee kleuren. Je naam is goed te lezen op de foto. Je cards hebben een shadow.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-5.html">← Blok 5 · Background image</a><a class="volgende" href="blok-7.html">Blok 7 · Breedte en centreren →</a></div>

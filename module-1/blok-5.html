@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
 <a href="blok-3.html"><small>3</small>De boilerplate</a>
-<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html" class="actief"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
@@ -56,17 +56,17 @@
 <tr>
 <td><strong>attribute</strong></td>
 <td>kenmerk, extra informatie</td>
-<td>Extra informatie in een opening tag, zoals <code>href</code> of <code>src</code>.</td>
+<td>Extra informatie die je in een opening tag zet, zoals <code>href</code> of <code>src</code>.</td>
 </tr>
 <tr>
 <td><strong>link</strong> (&lt;a&gt;)</td>
 <td>koppeling</td>
-<td>Een tekst of knop waarmee je naar een andere pagina gaat.</td>
+<td>Een tekst, knop of image waarop je klikt om naar een andere pagina te gaan.</td>
 </tr>
 <tr>
 <td><strong>href</strong> (hypertext reference)</td>
 <td>adres van de link</td>
-<td>Het attribute dat zegt waar een link naartoe gaat.</td>
+<td>Het attribute met het adres waar een link naartoe gaat.</td>
 </tr>
 <tr>
 <td><strong>image</strong> (&lt;img&gt;)</td>
@@ -76,35 +76,35 @@
 <tr>
 <td><strong>src</strong> (source)</td>
 <td>bron</td>
-<td>Het attribute dat zegt waar je image staat.</td>
+<td>Het attribute met de naam en de plek van je image.</td>
 </tr>
 <tr>
 <td><strong>alt</strong> (alternative text)</td>
 <td>vervangende tekst</td>
-<td>Het attribute met een beschrijving van je image.</td>
+<td>Het attribute met een beschrijving van je image. Je ziet deze tekst als de browser de image niet kan laden.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Links en images</h2>
-<p class="sub">Deze twee tags hebben extra informatie nodig. Die extra informatie heet een <strong>attribute</strong> en zet je in de opening tag.</p>
+<p class="sub">Een link en een image hebben extra informatie nodig, bijvoorbeeld het adres van de link. Die extra informatie heet een <strong>attribute</strong>. Een attribute zet je in de opening tag.</p>
 <ol>
-<li><strong>Een link: <code>&lt;a&gt;</code>.</strong> <code>href</code> is het adres waar de link naartoe gaat. De tekst tussen <code>&lt;a&gt;</code> en <code>&lt;/a&gt;</code> is wat je aanklikt.</li>
-<li><strong>Een image: <code>&lt;img&gt;</code>.</strong> <code>src</code> is de bestandsnaam van je foto. <code>alt</code> beschrijft wat erop staat. <code>&lt;img&gt;</code> sluit je niet: er is geen <code>&lt;/img&gt;</code>.</li>
+<li><strong>Een link maak je met <code>&lt;a&gt;</code>.</strong> In <code>href</code> zet je het adres waar de link naartoe gaat. Tussen <code>&lt;a&gt;</code> en <code>&lt;/a&gt;</code> zet je de tekst waarop de bezoeker klikt.</li>
+<li><strong>Een image maak je met <code>&lt;img&gt;</code>.</strong> In <code>src</code> zet je de bestandsnaam van je foto. In <code>alt</code> beschrijf je wat er op de foto staat. Een <code>&lt;img&gt;</code> heeft geen closing tag: <code>&lt;/img&gt;</code> bestaat niet.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"https://nu.nl"</span><span class="p">&gt;</span>Naar het nieuws<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
 
 <span class="p">&lt;</span><span class="nt">img</span> <span class="na">src</span><span class="o">=</span><span class="s">"foto.jpg"</span> <span class="na">alt</span><span class="o">=</span><span class="s">"Foto van Sam"</span><span class="p">&gt;</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Een link, en een foto die niet gevonden wordt: dan zie je de <code>alt</code>-tekst</div><iframe class="demo-frame" loading="lazy" title="Een link, en een foto die niet gevonden wordt: dan zie je de alt-tekst" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;a href=&quot;#&quot;&gt;Naar het nieuws&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+<figure class="demo"><div class="demo-titel">Een link en een foto die de browser niet kan vinden. In plaats van de foto zie je de <code>alt</code>-tekst.</div><iframe class="demo-frame" loading="lazy" title="Een link en een foto die de browser niet kan vinden. In plaats van de foto zie je de alt-tekst." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;a href=&quot;#&quot;&gt;Naar het nieuws&lt;/a&gt;&lt;br&gt;&lt;br&gt;
 &lt;img src=&quot;bestaat-niet.jpg&quot; alt=&quot;Foto van Sam&quot; style=&quot;border:1px dashed #b8bddc;padding:20px&quot;&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title">Let op: dezelfde map</p>
-<p>Je foto moet in dezelfde map staan als je <code>index.html</code>. Staat hij ergens anders, dan blijft de plek op je pagina leeg.</p>
+<p class="admonition-title">Zet je foto in dezelfde map als je <code>index.html</code></p>
+<p>Staat de foto in een andere map, dan kan de browser hem niet vinden. Je ziet dan alleen de alt-tekst.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Waarom <code>alt</code>-tekst?</p>
-<p>Blinde bezoekers laten de tekst voorlezen door hun computer. En als je foto kapot is, zie je de alt-tekst staan.</p>
+<p class="admonition-title">Waarom schrijf je een <code>alt</code>-tekst?</p>
+<p>Blinde bezoekers kunnen de foto niet zien. Hun computer leest de alt-tekst aan hen voor. Ook als de browser de foto niet kan laden, toont hij de alt-tekst.</p>
 </div>
 <details class="check">
 <summary><span>Check: links en images</span></summary>
@@ -125,7 +125,7 @@
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. B – <code>src</code>.</strong> <code>src</code> betekent source, oftewel bron. <code>href</code> gebruik je bij een link, niet bij een image. <code>link</code> en <code>file</code> bestaan niet als attribute van <code>&lt;img&gt;</code>.</p>
-<p><strong>2. B.</strong> Een link is een <code>&lt;a&gt;</code> met het adres in <code>href</code>. Bij A staat <code>src</code>: dat is voor images. Bij C mist <code>href</code>, dus de browser weet niet waar hij heen moet. D gebruikt <code>&lt;link&gt;</code>: dat is een andere tag, die zet je in blok 6 in de <code>&lt;head&gt;</code> om je CSS te koppelen.</p>
+<p><strong>2. B.</strong> Een link is een <code>&lt;a&gt;</code> met het adres in <code>href</code>. Bij A staat <code>src</code>, maar dat attribute is voor images. Bij C ontbreekt <code>href</code>, dus de browser weet niet naar welk adres de link gaat. Bij D staat <code>&lt;link&gt;</code>. Dat is een andere tag, waarmee je in blok 6 je CSS koppelt.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -133,11 +133,11 @@
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-5</code></p>
 <ol>
 <li>Kopieer alle bestanden uit <code>opdracht-4</code> naar <code>opdracht-5</code>.</li>
-<li>Zet onder je lijstjes een link naar een site die je vaak gebruikt.</li>
-<li>Zoek een foto, van jezelf of van een hobby, en zet hem in de map <code>opdracht-5</code>.</li>
-<li>Laat de foto op je pagina zien met <code>&lt;img&gt;</code>.</li>
-<li>Geef de foto een alt-tekst die zegt wat erop staat.</li>
-<li>Klik in je browser op je link. Kom je op de goede site?</li>
+<li>Zet onder je lijsten een link naar een website die je vaak gebruikt.</li>
+<li>Zoek een foto van jezelf of van een hobby. Zet de foto in de map <code>opdracht-5</code>.</li>
+<li>Zet de foto met <code>&lt;img&gt;</code> op je pagina.</li>
+<li>Geef de foto een alt-tekst die beschrijft wat er op de foto staat.</li>
+<li>Klik in je browser op je link en controleer of de goede website opent.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -148,10 +148,10 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je link opent de goede site en je foto staat op je pagina. Typ je de bestandsnaam van je foto even fout, dan zie je je alt-tekst.</p>
+<p>Je link opent de goede website en je foto staat op je pagina. Controleer ook je alt-tekst: typ de bestandsnaam in <code>src</code> met opzet verkeerd en sla op. Je ziet dan de alt-tekst in plaats van de foto. Verbeter daarna de bestandsnaam.</p>
 </div>
 </div>
-    <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Headings en lijstjes</a><a class="volgende" href="blok-6.html">Blok 6 · CSS koppelen →</a></div>
+    <div class="vorige-volgende"><a class="vorige" href="blok-4.html">← Blok 4 · Headings en lijsten</a><a class="volgende" href="blok-6.html">Blok 6 · CSS koppelen →</a></div>
   </article>
 </div>
 <script>

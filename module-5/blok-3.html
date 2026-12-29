@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vind en verander · Module 5 · Webdevelopment</title>
+<title>Een element zoeken en veranderen · Module 5 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -23,12 +23,12 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-1.html"><small>1</small>Kennismaken met JavaScript</a>
 <a href="blok-2.html"><small>2</small>Variabelen</a>
-<a href="blok-3.html" class="actief"><small>3</small>Vind en verander</a>
+<a href="blok-3.html" class="actief"><small>3</small>Een element zoeken en veranderen</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
-<a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-5.html"><small>5</small>Classes toevoegen en weghalen</a>
+<a href="blok-6.html"><small>6</small>Lezen wat de bezoeker typt</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
 <a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 3</div>
-    <h2 class="paginatitel">Vind en verander</h2>
+    <h2 class="paginatitel">Een element zoeken en veranderen</h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -55,17 +55,17 @@
 <tr>
 <td><strong>function</strong></td>
 <td>functie</td>
-<td>Een groep opdrachten met één doel. De opdrachten worden pas uitgevoerd als je de function gebruikt.</td>
+<td>Een groep regels code die bij elkaar horen. De browser voert deze regels pas uit als de function wordt gebruikt.</td>
 </tr>
 <tr>
 <td><strong>document</strong></td>
 <td>document</td>
-<td>De hele pagina, zoals JavaScript hem ziet.</td>
+<td>De naam waarmee je in JavaScript de hele pagina aanwijst.</td>
 </tr>
 <tr>
 <td><strong>querySelector</strong></td>
 <td>zoeken met een selector</td>
-<td>Zoekt een element op je pagina.</td>
+<td>Een function waarmee je een element op je pagina zoekt. Je gebruikt daarvoor een selector, net als in CSS.</td>
 </tr>
 <tr>
 <td><strong>textContent</strong></td>
@@ -75,17 +75,17 @@
 <tr>
 <td><strong>null</strong></td>
 <td>niets</td>
-<td>Dit krijg je als <code>querySelector</code> niets heeft gevonden.</td>
+<td>De waarde die je krijgt als <code>querySelector</code> geen element heeft gevonden.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>Een element vinden</h2>
-<p class="sub">Eerst zoek je op je pagina het element dat je wilt veranderen.</p>
+<h2>Een element zoeken</h2>
+<p class="sub">Wil je met JavaScript een element veranderen? Dan zoek je eerst dat element op je pagina.</p>
 <ol>
-<li><strong>Geef het element een <code>id</code>.</strong> In je HTML geef je het element een <code>id</code>, bijvoorbeeld <code>&lt;p id="melding"&gt;</code>. Een <code>id</code> mag maar één keer op een pagina staan.</li>
-<li><strong>Zoek het met <code>querySelector</code>.</strong> <code>document.querySelector("#melding")</code> zoekt op de pagina het element met die <code>id</code>. Je gebruikt dezelfde selector als in CSS: <code>#</code> voor een <code>id</code>.</li>
-<li><strong>Bewaar het in een <code>const</code>.</strong> Je zet het gevonden element in een <code>const</code>. Dan hoef je het maar één keer te zoeken en kun je de naam steeds gebruiken.</li>
+<li><strong>Geef het element in je HTML een <code>id</code>.</strong> Een voorbeeld is <code>&lt;p id="melding"&gt;</code>. Hetzelfde <code>id</code> mag maar één keer op een pagina voorkomen.</li>
+<li><strong>Zoek het element met <code>querySelector</code>.</strong> De code <code>document.querySelector("#melding")</code> zoekt het element met <code>id="melding"</code>. Je gebruikt dezelfde selectors als in CSS. Voor een <code>id</code> schrijf je dus een <code>#</code>.</li>
+<li><strong>Bewaar het element in een variabele.</strong> Je hoeft het element dan maar één keer te zoeken. Daarna gebruik je in je code de naam van de variabele. Gebruik <code>const</code>, want het is steeds hetzelfde element.</li>
 </ol>
 <p class="bestandsnaam">spel.html</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">p</span> <span class="na">id</span><span class="o">=</span><span class="s">"melding"</span><span class="p">&gt;</span>Ik denk aan een getal.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
@@ -94,7 +94,7 @@
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">melding</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#melding"</span><span class="p">);</span>
 <span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">melding</span><span class="p">);</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">De zoekregel in stukjes</div><iframe class="demo-frame" loading="lazy" title="De zoekregel in stukjes" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">De onderdelen van <code>document.querySelector</code></div><iframe class="demo-frame" loading="lazy" title="De onderdelen van document.querySelector" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -115,31 +115,29 @@ small{color:#5b6075}
 .cl span{font-size:13px;font-weight:bold;text-align:center;max-width:130px}
 &lt;/style&gt;&lt;div class=&quot;cl&quot;&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#2965F1&quot;&gt;document&lt;/code&gt;&lt;span style=&quot;color:#2965F1&quot;&gt;de hele pagina&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#E44D26&quot;&gt;.querySelector&lt;/code&gt;&lt;span style=&quot;color:#E44D26&quot;&gt;zoek een element&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;st&quot;&gt;&lt;code style=&quot;border-color:#1E8E4E&quot;&gt;(&quot;#melding&quot;)&lt;/code&gt;&lt;span style=&quot;color:#1E8E4E&quot;&gt;met deze selector&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
-<p class="admonition-title">Lees de regel van links naar rechts</p>
-<p>In gewone taal staat er: zoek in de pagina het element met de <code>id</code> <code>melding</code>.</p>
-<p><strong>Wat betekent de punt?</strong> De punt betekent: gebruik iets wat hierbij hoort. Links van de punt staat het ding. Rechts van de punt staat wat je van dat ding gebruikt.</p>
+<p class="admonition-title">Wat betekent de punt in deze code?</p>
+<p>Links van de punt staat waar je iets mee doet, bijvoorbeeld de pagina. Rechts van de punt staat wat je ermee doet.</p>
 <p><strong>Voorbeeld 1</strong></p>
 <div class="code"><pre><span></span><code><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#melding"</span><span class="p">);</span>
 </code></pre></div>
-<p>Links van de punt staat <code>document</code>, dus de pagina. Rechts van de punt staat <code>querySelector</code>. Dat is een functie die bij de pagina hoort. Samen betekent het: zoek in de pagina het element met de <code>id</code> <code>melding</code>.</p>
+<p>Links van de punt staat <code>document</code>. Dat is de pagina. Rechts van de punt staat <code>querySelector</code>. Dat is een function die een element zoekt. De hele regel betekent: zoek op de pagina het element met <code>id="melding"</code>.</p>
 <p><strong>Voorbeeld 2</strong></p>
 <div class="code"><pre><span></span><code><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">melding</span><span class="p">);</span>
 </code></pre></div>
-<p>Links van de punt staat <code>console</code>, dus de Console in je browser. Rechts van de punt staat <code>log</code>. Dat is een functie die bij de Console hoort. Samen betekent het: schrijf <code>melding</code> op in de Console.</p>
-<p>Je kunt de punt dus lezen als "van", maar dan van rechts naar links: <code>console.log</code> is de <code>log</code> van de Console.</p>
+<p>Links van de punt staat <code>console</code>. Dat is de Console in de DevTools. Rechts van de punt staat <code>log</code>. Dat is een function die een bericht opschrijft. De hele regel betekent: zet de waarde van <code>melding</code> in de Console.</p>
 </div>
 <h2>De tekst veranderen</h2>
-<p class="sub">Met <code>textContent</code> zet je nieuwe tekst in een element.</p>
+<p class="sub">Met <code>textContent</code> verander je de tekst in een element.</p>
 <ol>
-<li><strong><code>textContent</code> is de tekst.</strong> <code>melding.textContent</code> is de tekst die in het element staat.</li>
-<li><strong>Een nieuwe tekst met <code>=</code>.</strong> Met <code>=</code> geef je het element een nieuwe tekst. De oude tekst verdwijnt.</li>
-<li><strong>Je HTML-bestand verandert niet.</strong> JavaScript verandert de pagina in je browser. In <code>spel.html</code> in VS Code blijft de oude tekst staan. In Elements zie je de nieuwe tekst wel.</li>
+<li><strong><code>textContent</code> is de tekst die in het element staat.</strong> De code <code>melding.textContent</code> is dus de tekst in het element dat je in de variabele <code>melding</code> hebt bewaard.</li>
+<li><strong>Met <code>=</code> geef je het element een nieuwe tekst.</strong> De oude tekst verdwijnt.</li>
+<li><strong>Je HTML-bestand verandert niet.</strong> JavaScript verandert alleen de pagina in de browser. In VS Code staat in <code>spel.html</code> nog steeds de oude tekst. In de DevTools zie je bij Elements de nieuwe tekst.</li>
 </ol>
 <p class="bestandsnaam">script.js</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">melding</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#melding"</span><span class="p">);</span>
 <span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Raad maar!"</span><span class="p">;</span>
 </code></pre></div>
-<figure class="demo"><div class="demo-titel">Zonder en met deze twee regels JavaScript</div><iframe class="demo-frame" loading="lazy" title="Zonder en met deze twee regels JavaScript" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
+<figure class="demo"><div class="demo-titel">De tekst op de pagina zonder en met deze twee regels JavaScript</div><iframe class="demo-frame" loading="lazy" title="De tekst op de pagina zonder en met deze twee regels JavaScript" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;
 body{font-family:Arial,sans-serif;color:#1B1F3B;margin:0;padding:14px;font-size:15px;background:#fff}
 .card{background:#E8EAF6;border-radius:10px;padding:14px 16px}
 .card h2{margin:0 0 6px;font-size:19px}.card p{margin:6px 0}
@@ -156,11 +154,11 @@ small{color:#5b6075}
 &lt;/style&gt;&lt;div class=&quot;twee&quot;&gt;&lt;div&gt;&lt;p class=&quot;label&quot;&gt;Zonder JavaScript&lt;/p&gt;&lt;div class=&quot;card&quot;&gt;&lt;p id=&quot;a&quot;&gt;Ik denk aan een getal.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;div&gt;&lt;p class=&quot;label&quot;&gt;Met JavaScript&lt;/p&gt;&lt;div class=&quot;card&quot;&gt;&lt;p&gt;&lt;b&gt;Raad maar!&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition let-op">
-<p class="admonition-title"><code>null</code> in de Console?</p>
-<p>Staat er <code>null</code> of een rode error met <code>null</code> erin? Dan heeft <code>querySelector</code> niets gevonden. Kijk of de <code>id</code> in je HTML precies hetzelfde is, en of je het hekje <code>#</code> niet bent vergeten.</p>
+<p class="admonition-title">Staat er <code>null</code> in de Console?</p>
+<p>Dan heeft <code>querySelector</code> geen element gevonden. Controleer of het <code>id</code> in je HTML precies hetzelfde is geschreven als in je JavaScript. Controleer ook of je in <code>querySelector</code> een <code>#</code> voor de naam hebt gezet.</p>
 </div>
 <details class="check">
-<summary><span>Check: vind en verander</span></summary>
+<summary><span>Check: een element zoeken en veranderen</span></summary>
 <p><strong>1. Welke regel vindt het element <code>&lt;p id="uitslag"&gt;</code>?</strong></p>
 <ul>
 <li>A. <code>document.querySelector("uitslag");</code></li>
@@ -168,29 +166,29 @@ small{color:#5b6075}
 <li>C. <code>document.querySelector(".uitslag");</code></li>
 <li>D. <code>document.find("#uitslag");</code></li>
 </ul>
-<p><strong>2. In de variabele <code>melding</code> staat een <code>&lt;p&gt;</code> van je pagina, die je met <code>querySelector</code> hebt gevonden. Wat doet <code>melding.textContent = "Hoger!";</code>?</strong></p>
+<p><strong>2. Met <code>querySelector</code> heb je een <code>&lt;p&gt;</code> op je pagina gezocht en in de variabele <code>melding</code> bewaard. Wat doet <code>melding.textContent = "Hoger!";</code>?</strong></p>
 <ul>
-<li>A. Het schrijft Hoger! in de Console</li>
-<li>B. Het zet Hoger! in het element op de pagina</li>
-<li>C. Het past <code>spel.html</code> aan in VS Code</li>
-<li>D. Het maakt een nieuwe <code>&lt;p&gt;</code></li>
+<li>A. In de Console komt de tekst Hoger! te staan.</li>
+<li>B. In de <code>&lt;p&gt;</code> op de pagina komt de tekst Hoger! te staan.</li>
+<li>C. In je HTML-bestand in VS Code komt de tekst Hoger! te staan.</li>
+<li>D. Op de pagina komt een tweede <code>&lt;p&gt;</code> met de tekst Hoger! te staan.</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. B – <code>document.querySelector("#uitslag");</code>.</strong> Voor een id zet je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag <code>uitslag</code>, en met een punt naar een class. <code>find</code> bestaat niet: dan krijg je een rode error.</p>
-<p><strong>2. B – Het zet Hoger! in het element op de pagina.</strong> <code>textContent</code> is de tekst in het element. Met <code>=</code> komt er Hoger! te staan, op de pagina in je browser. Je bestand in VS Code verandert niet. In de Console schrijf je met <code>console.log</code>, en er komt geen nieuw element bij.</p>
+<p><strong>1. B – <code>document.querySelector("#uitslag");</code>.</strong> Voor een <code>id</code> schrijf je een hekje, net als in CSS. Zonder hekje zoekt JavaScript naar een tag met de naam <code>uitslag</code>. Met een punt zoekt JavaScript naar een class. <code>document.find</code> bestaat niet en geeft een error.</p>
+<p><strong>2. B – in de <code>&lt;p&gt;</code> op de pagina komt de tekst Hoger! te staan.</strong> <code>textContent</code> is de tekst in het element. Met <code>=</code> verander je die tekst op de pagina in de browser. Je HTML-bestand verandert niet. Een bericht in de Console maak je met <code>console.log</code>.</p>
 </details>
 </details>
 <div class="admonition opdracht">
 <p class="admonition-title">3. Zet tekst op je pagina met JavaScript</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-3</code></p>
 <ol>
-<li>Kopieer alle bestanden en mappen uit <code>opdracht-2</code> naar <code>opdracht-3</code>. Haal in <code>script.js</code> de oefenregels van opdracht 2 weg, behalve <code>geheim</code> en <code>pogingen</code>.</li>
-<li>Zet in de <code>&lt;main&gt;</code> van <code>spel.html</code> een <code>&lt;div&gt;</code> met de class <code>card</code>. Zet daar je <code>&lt;h2&gt;</code> in, en een <code>&lt;p&gt;</code> met de tekst Ik denk aan een getal van 1 tot 100.</li>
-<li>Zet daaronder in de card een lege <code>&lt;p&gt;</code> met de <code>id</code> <code>melding</code>.</li>
-<li>Zoek in <code>script.js</code> dat element op en bewaar het in een <code>const</code>.</li>
-<li>Zet met <code>textContent</code> een tekst in je melding, bijvoorbeeld Succes!</li>
-<li>Kijk in de DevTools bij Elements: staat de tekst in je <code>&lt;p&gt;</code>? Kijk daarna in VS Code in <code>spel.html</code>: staat hij daar ook?</li>
+<li>Kopieer alle bestanden en mappen uit <code>opdracht-2</code> naar <code>opdracht-3</code>. Bewaar in <code>script.js</code> alleen de regels <code>const geheim = 42;</code> en <code>let pogingen = 0;</code>. Haal de andere regels weg.</li>
+<li>Maak in de <code>&lt;main&gt;</code> van <code>spel.html</code> een <code>&lt;div&gt;</code> met de class <code>card</code>. Zet je <code>&lt;h2&gt;</code> in deze card. Zet onder de <code>&lt;h2&gt;</code> een <code>&lt;p&gt;</code> met de tekst Ik denk aan een getal van 1 tot en met 100.</li>
+<li>Zet onder deze <code>&lt;p&gt;</code> nog een <code>&lt;p&gt;</code> zonder tekst. Geef de lege <code>&lt;p&gt;</code> het <code>id</code> <code>melding</code>.</li>
+<li>Zoek in <code>script.js</code> het element met <code>id="melding"</code> en bewaar het in een <code>const</code>.</li>
+<li>Geef dit element met <code>textContent</code> een tekst, bijvoorbeeld Succes!</li>
+<li>Bekijk je pagina in de browser. Zoek in de DevTools bij Elements de <code>&lt;p&gt;</code> met <code>id="melding"</code>. Vergelijk die met dezelfde <code>&lt;p&gt;</code> in <code>spel.html</code> in VS Code.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -200,7 +198,7 @@ small{color:#5b6075}
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Op <code>spel.html</code> staat in je melding de tekst die je in <code>script.js</code> hebt gezet. In <code>spel.html</code> in VS Code is de <code>&lt;p&gt;</code> nog leeg. Er staan geen rode errors in de Console.</p>
+<p>In je browser staat op de pagina de tekst die je in <code>script.js</code> hebt geschreven. In VS Code is de <code>&lt;p&gt;</code> in <code>spel.html</code> nog steeds leeg. In de Console staan geen errors.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-2.html">← Blok 2 · Variabelen</a><a class="volgende" href="blok-4.html">Blok 4 · Een knop die werkt →</a></div>

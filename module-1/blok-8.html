@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
 <a href="blok-3.html"><small>3</small>De boilerplate</a>
-<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
@@ -56,28 +56,28 @@
 <tr>
 <td><strong>font</strong></td>
 <td>lettertype</td>
-<td>Hoe de letters eruitzien, bijvoorbeeld Arial.</td>
+<td>De vorm van de letters. Arial en Georgia zijn bijvoorbeeld twee verschillende fonts.</td>
 </tr>
 <tr>
 <td><strong>background</strong></td>
 <td>achtergrond</td>
-<td>Het vlak achter de tekst, zoals bij <code>background-color</code>.</td>
+<td>Het vlak achter de inhoud van een element. De kleur ervan stel je in met <code>background-color</code>.</td>
 </tr>
 <tr>
 <td><strong>hex code</strong></td>
 <td>hexcode, kleurcode</td>
-<td>Een kleur als code, zoals <code>#2965F1</code>.</td>
+<td>Een code voor een kleur. De code begint met een <code>#</code>, zoals <code>#2965F1</code>.</td>
 </tr>
 <tr>
 <td><strong>pixel</strong> (px)</td>
 <td>beeldpunt</td>
-<td>Een puntje op je scherm. Je geeft er een maat mee aan.</td>
+<td>Een puntje op je scherm. In CSS geef je maten op in pixels, zoals <code>20px</code>.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>Properties: kleur</h2>
-<p class="sub">Twee properties die je constant gebruikt.</p>
+<p class="sub">Met deze twee properties geef je elementen een kleur.</p>
 <table>
 <thead>
 <tr>
@@ -89,26 +89,26 @@
 <tbody>
 <tr>
 <td><code>color</code></td>
-<td>De kleur van de tekst zelf.</td>
+<td>Bepaalt de kleur van de tekst.</td>
 <td><code>h1 { color: white; }</code></td>
 </tr>
 <tr>
 <td><code>background-color</code></td>
-<td>De kleur van het vlak erachter.</td>
+<td>Bepaalt de kleur van het vlak achter de tekst.</td>
 <td><code>h1 { background-color: navy; }</code></td>
 </tr>
 </tbody>
 </table>
-<p>Een kleur opgeven kan op twee manieren:</p>
+<p>Je kunt een kleur op twee manieren opgeven:</p>
 <ol>
-<li><strong>Met een naam:</strong> red, blue, white, navy, lightblue, gray. Handig, maar er is maar een beperkt aantal namen.</li>
-<li><strong>Met een hexcode:</strong> een <code>#</code> met daarachter zes cijfers of letters (0 t/m 9 en A t/m F), bijvoorbeeld <code>#2965F1</code>. Hiermee kun je elke kleur maken die bestaat. In VS Code zie je een gekleurd vierkantje naast de code. Klik erop voor de kleurenkiezer.</li>
+<li><strong>Met een naam.</strong> Voorbeelden zijn <code>red</code>, <code>blue</code>, <code>white</code>, <code>navy</code>, <code>lightblue</code> en <code>gray</code>. Een naam is makkelijk te onthouden, maar niet elke kleur heeft een naam.</li>
+<li><strong>Met een hexcode.</strong> Een hexcode is een <code>#</code> met daarachter zes cijfers of letters (0 tot en met 9 en A tot en met F), bijvoorbeeld <code>#2965F1</code>. Met een hexcode kun je kiezen uit ruim 16 miljoen kleuren. VS Code toont een gekleurd vierkantje naast de code. Ga met je muis op dat vierkantje staan om de kleurenkiezer te openen.</li>
 </ol>
 <figure class="demo"><div class="demo-titel">Kleuren met een naam en met een hexcode. Onder: witte tekst op een navy achtergrond.</div><iframe class="demo-frame" loading="lazy" title="Kleuren met een naam en met een hexcode. Onder: witte tekst op een navy achtergrond." srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;style&gt;.r{display:flex;gap:8px;margin-bottom:10px}.r div{color:#fff;padding:8px 12px;border-radius:6px;font-family:Consolas,monospace;font-size:13px}&lt;/style&gt;
 &lt;div class=&quot;r&quot;&gt;&lt;div style=&quot;background:red&quot;&gt;red&lt;/div&gt;&lt;div style=&quot;background:navy&quot;&gt;navy&lt;/div&gt;&lt;div style=&quot;background:#2965F1&quot;&gt;#2965F1&lt;/div&gt;&lt;div style=&quot;background:#1E8E4E&quot;&gt;#1E8E4E&lt;/div&gt;&lt;/div&gt;
 &lt;h1 style=&quot;color:white;background-color:navy;margin:0;padding:8px 12px&quot;&gt;Sam Jansen&lt;/h1&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <h2>Properties: tekst</h2>
-<p class="sub">Hiermee bepaal je hoe je tekst eruitziet.</p>
+<p class="sub">Met deze vier properties bepaal je hoe je tekst eruitziet.</p>
 <table>
 <thead>
 <tr>
@@ -120,22 +120,22 @@
 <tbody>
 <tr>
 <td><code>font-size</code></td>
-<td>Hoe groot de letters zijn.</td>
+<td>Bepaalt hoe groot de letters zijn.</td>
 <td><code>font-size: 20px;</code></td>
 </tr>
 <tr>
 <td><code>font-family</code></td>
-<td>Welk font je gebruikt.</td>
+<td>Bepaalt welk font de tekst heeft.</td>
 <td><code>font-family: Arial;</code></td>
 </tr>
 <tr>
 <td><code>text-align</code></td>
-<td>Of de tekst links, in het midden of rechts staat.</td>
+<td>Bepaalt of de tekst links, in het midden of rechts staat.</td>
 <td><code>text-align: center;</code></td>
 </tr>
 <tr>
 <td><code>text-decoration</code></td>
-<td>Hiermee haal je de streep onder een link weg.</td>
+<td>Bepaalt of er een streep bij de tekst staat. Met de value <code>none</code> haal je de streep onder een link weg.</td>
 <td><code>text-decoration: none;</code></td>
 </tr>
 </tbody>
@@ -146,7 +146,7 @@
 &lt;a href=&quot;#&quot; style=&quot;text-decoration:none&quot;&gt;text-decoration: none (geen streep)&lt;/a&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
 <div class="admonition tip">
 <p class="admonition-title">Wat is <code>px</code>?</p>
-<p>px staat voor pixels: de puntjes waaruit je scherm bestaat. <code>font-size: 20px</code> betekent dus letters van twintig puntjes hoog.</p>
+<p>De afkorting <code>px</code> staat voor pixels. Pixels zijn de puntjes waaruit je scherm bestaat. Met <code>font-size: 20px</code> geef je de letters een grootte van 20 pixels.</p>
 </div>
 <details class="check">
 <summary><span>Check: properties</span></summary>
@@ -176,7 +176,7 @@
 <ol>
 <li>Kopieer alle bestanden uit <code>opdracht-7</code> naar <code>opdracht-8</code>: <code>index.html</code>, <code>style.css</code> en je foto.</li>
 <li>Geef de <code>&lt;body&gt;</code> een <code>font-family</code>, bijvoorbeeld Arial.</li>
-<li>Geef <code>.heading</code> een achtergrondkleur, witte tekst en tekst in het midden.</li>
+<li>Geef <code>.heading</code> een achtergrondkleur en witte tekst. Zet de tekst in het midden.</li>
 <li>Geef <code>.button</code> een achtergrondkleur met een hexcode.</li>
 <li>Haal met <code>text-decoration</code> de streep onder je link weg.</li>
 </ol>
@@ -191,7 +191,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je pagina heeft een eigen font, een gekleurde balk bovenaan en je link ziet er niet meer uit als gewone linktekst.</p>
+<p>Je pagina heeft het font dat je hebt gekozen. Bovenaan staat je naam in een gekleurde balk. Je link heeft een achtergrondkleur en geen streep meer.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-7.html">← Blok 7 · Selectors</a><a class="volgende" href="blok-9.html">Blok 9 · Box model →</a></div>

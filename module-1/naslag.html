@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html"><small>2</small>Tags</a>
 <a href="blok-3.html"><small>3</small>De boilerplate</a>
-<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
@@ -43,15 +43,18 @@
     
     <h2 class="paginatitel">Naslag</h2>
     <h2>HTML</h2>
-<p class="sub">Alles van module 1 op een rij. Kijk hier eerst als je iets kwijt bent.</p>
-<p class="bestandsnaam">De tags die je nu kent</p>
+<p class="sub">Op deze pagina staat alle code van module 1 bij elkaar. Gebruik de pagina om op te zoeken hoe je iets schrijft.</p>
+<p class="bestandsnaam">De tags van module 1</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Grote heading<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">h2</span><span class="p">&gt;</span>Kleinere heading<span class="p">&lt;/</span><span class="nt">h2</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Een alinea tekst<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
-  <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;</span>Regel met bolletje<span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;</span>Onderdeel met een bolletje<span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
 <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
-<span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"https://nu.nl"</span><span class="p">&gt;</span>Kliktekst<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">ol</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;</span>Onderdeel met een nummer<span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">ol</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"https://nu.nl"</span><span class="p">&gt;</span>Tekst waarop je klikt<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
 <span class="p">&lt;</span><span class="nt">img</span> <span class="na">src</span><span class="o">=</span><span class="s">"foto.jpg"</span> <span class="na">alt</span><span class="o">=</span><span class="s">"Foto van Sam"</span><span class="p">&gt;</span>
 </code></pre></div>
 <p class="bestandsnaam">Een complete pagina</p>
@@ -69,10 +72,10 @@
 </code></pre></div>
 <div class="admonition onthoud">
 <p class="admonition-title">Onthoud</p>
-<p>Openen en sluiten hoort bij elkaar: <code>&lt;p&gt; ... &lt;/p&gt;</code>. Een paar tags sluit je niet, want ze hebben geen closing tag: <code>&lt;img&gt;</code>, <code>&lt;link&gt;</code> en <code>&lt;meta&gt;</code>. Typ de boilerplate met ! en dan Tab.</p>
+<p>De meeste elementen hebben een opening tag en een closing tag: <code>&lt;p&gt; ... &lt;/p&gt;</code>. De tags <code>&lt;img&gt;</code>, <code>&lt;link&gt;</code> en <code>&lt;meta&gt;</code> hebben geen closing tag. De boilerplate maak je door <code>!</code> te typen en op Tab te drukken.</p>
 </div>
 <h2>CSS</h2>
-<p class="bestandsnaam">Properties die je kent</p>
+<p class="bestandsnaam">De properties van module 1</p>
 <div class="code"><pre><span></span><code><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="nt">navy</span><span class="o">;</span>
 <span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">2965F1</span><span class="o">;</span>
 <span class="nt">font-family</span><span class="o">:</span><span class="w"> </span><span class="nt">Arial</span><span class="o">;</span>
@@ -101,12 +104,12 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition onthoud">
-<p class="admonition-title">De vorm van elke rule</p>
-<p><code>selector { property: value; }</code> Een dubbele punt tussen property en value, en een puntkomma erachter.</p>
+<p class="admonition-title">Zo schrijf je een rule</p>
+<p>Een rule ziet er zo uit: <code>selector { property: value; }</code>. Tussen de property en de value staat een dubbele punt. Achter de value staat een puntkomma.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Koppelen aan je HTML</p>
-<p>Zet <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> in de <code>&lt;head&gt;</code>, en houd beide bestanden in dezelfde map.</p>
+<p class="admonition-title">Zo koppel je je CSS aan je HTML</p>
+<p>Zet <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> in de <code>&lt;head&gt;</code> van je HTML-bestand. Zorg dat <code>style.css</code> in dezelfde map staat als je HTML-bestand.</p>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Debugging: werkt het niet?</a><a class="volgende" href="vaktermen.html">Vaktermen →</a></div>
   </article>

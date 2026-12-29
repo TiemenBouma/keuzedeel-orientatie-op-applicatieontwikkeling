@@ -26,7 +26,7 @@
 <a href="blok-1.html"><small>1</small>Aan de slag</a>
 <a href="blok-2.html" class="actief"><small>2</small>Tags</a>
 <a href="blok-3.html"><small>3</small>De boilerplate</a>
-<a href="blok-4.html"><small>4</small>Headings en lijstjes</a>
+<a href="blok-4.html"><small>4</small>Headings en lijsten</a>
 <a href="blok-5.html"><small>5</small>Links en images</a>
 <a href="blok-6.html"><small>6</small>CSS koppelen</a>
 <a href="blok-7.html"><small>7</small>Selectors</a>
@@ -56,7 +56,7 @@
 <tr>
 <td><strong>tag</strong></td>
 <td>label</td>
-<td>Een stukje HTML tussen <code>&lt;</code> en <code>&gt;</code>, zoals <code>&lt;h1&gt;</code>.</td>
+<td>Een code in HTML die tussen <code>&lt;</code> en <code>&gt;</code> staat, zoals <code>&lt;h1&gt;</code>. Met tags bouw je je pagina op.</td>
 </tr>
 <tr>
 <td><strong>opening tag</strong></td>
@@ -66,7 +66,7 @@
 <tr>
 <td><strong>closing tag</strong></td>
 <td>sluitlabel, einde</td>
-<td>De tag waarmee een element eindigt, met een <code>/</code> erin, zoals <code>&lt;/h1&gt;</code>.</td>
+<td>De tag waarmee een element eindigt. In deze tag staat een <code>/</code>, zoals in <code>&lt;/h1&gt;</code>.</td>
 </tr>
 <tr>
 <td><strong>element</strong></td>
@@ -76,24 +76,24 @@
 <tr>
 <td><strong>heading</strong> (&lt;h1&gt; tot en met &lt;h6&gt;)</td>
 <td>kop, titel</td>
-<td>Een titel boven je pagina of boven een stukje tekst.</td>
+<td>Een titel boven je pagina of boven een deel van je tekst.</td>
 </tr>
 <tr>
 <td><strong>paragraph</strong> (&lt;p&gt;)</td>
 <td>alinea</td>
-<td>Een stukje gewone tekst.</td>
+<td>Een stuk gewone tekst van een of meer zinnen.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2>HTML werkt met tags</h2>
-<p class="sub">Met een tag vertel je de browser wat voor soort tekst het is, bijvoorbeeld een heading, een alinea of een lijstje.</p>
+<p class="sub">Met een tag geef je aan wat een stuk tekst is, bijvoorbeeld een heading, een alinea of een lijst.</p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Sam Jansen<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
 </code></pre></div>
 <ol>
-<li><strong>Elke tag staat tussen punthaken.</strong> <code>&lt;</code> typ je met Shift + komma, <code>&gt;</code> met Shift + punt.</li>
-<li><strong>Openen en sluiten hoort bij elkaar.</strong> De closing tag is dezelfde tag, met een <code>/</code> direct na de <code>&lt;</code>. Dus <code>&lt;h1&gt;</code> wordt <code>&lt;/h1&gt;</code>.</li>
-<li><strong>Wat ertussen staat, zie je op de pagina.</strong> De tags zelf zie je niet in de browser.</li>
+<li><strong>Elke tag staat tussen punthaken.</strong> Het teken <code>&lt;</code> typ je met Shift + komma. Het teken <code>&gt;</code> typ je met Shift + punt.</li>
+<li><strong>Bij een opening tag hoort een closing tag.</strong> De closing tag is gelijk aan de opening tag, maar heeft een <code>/</code> direct na de <code>&lt;</code>. Bij <code>&lt;h1&gt;</code> hoort dus <code>&lt;/h1&gt;</code>.</li>
+<li><strong>De tekst tussen de tags zie je op de pagina.</strong> De tags zelf zie je niet in de browser.</li>
 </ol>
 <h2>Drie tags om mee te beginnen</h2>
 <table>
@@ -107,17 +107,17 @@
 <tbody>
 <tr>
 <td><code>&lt;h1&gt;</code></td>
-<td>Een grote heading. Gebruik je één keer, voor je naam bovenaan.</td>
+<td>De belangrijkste heading van de pagina. Je gebruikt <code>&lt;h1&gt;</code> één keer per pagina. Op jouw pagina is dat je naam.</td>
 <td><code>&lt;h1&gt;Sam Jansen&lt;/h1&gt;</code></td>
 </tr>
 <tr>
 <td><code>&lt;p&gt;</code></td>
-<td>Een stukje tekst, een alinea. <code>&lt;p&gt;</code> staat voor paragraph.</td>
+<td>Een alinea: een stuk gewone tekst. De letter <code>p</code> staat voor paragraph.</td>
 <td><code>&lt;p&gt;Ik woon in Utrecht.&lt;/p&gt;</code></td>
 </tr>
 <tr>
 <td><code>&lt;h2&gt;</code></td>
-<td>Een kleinere heading, voor boven een stukje tekst.</td>
+<td>Een kleinere heading. Je zet een <code>&lt;h2&gt;</code> boven een deel van je tekst.</td>
 <td><code>&lt;h2&gt;Mijn hobby's&lt;/h2&gt;</code></td>
 </tr>
 </tbody>
@@ -129,7 +129,7 @@
 <figure class="demo"><div class="demo-titel">Zo ziet de code hierboven eruit in je browser</div><iframe class="demo-frame" loading="lazy" title="Zo ziet de code hierboven eruit in je browser" srcdoc="&lt;style&gt;body{margin:0;padding:14px;font-family:Arial,sans-serif;font-size:15px;color:#1B1F3B;background:#fff}&lt;/style&gt;&lt;h1&gt;Sam Jansen&lt;/h1&gt;
 &lt;p&gt;Ik woon in Utrecht.&lt;/p&gt;
 &lt;h2&gt;Mijn hobby&#x27;s&lt;/h2&gt;" style="height:40px" onload="this.style.height=(this.contentDocument.body.offsetHeight+4)+'px'"></iframe></figure>
-<p>Er zijn honderden tags. Deze drie en de tags uit de volgende blokken zijn genoeg voor je eerste pagina.</p>
+<p>HTML heeft ruim honderd verschillende tags. Voor je eerste pagina heb je alleen deze drie tags en de tags uit de volgende blokken nodig.</p>
 <details class="check">
 <summary><span>Check: tags</span></summary>
 <p><strong>1. Hoe sluit je <code>&lt;h1&gt;</code> af?</strong></p>
@@ -148,8 +148,8 @@
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
-<p><strong>1. A – <code>&lt;/h1&gt;</code>.</strong> De closing tag is dezelfde tag als de opening tag, maar met een schuine streep erin.</p>
-<p><strong>2. B – <code>&lt;h2&gt;</code>.</strong> <code>&lt;h1&gt;</code> is de grootste heading en gebruik je één keer, bovenaan. Daaronder gebruik je <code>&lt;h2&gt;</code>. <code>&lt;h6&gt;</code> bestaat wel, maar is de kleinste. <code>&lt;kop&gt;</code> bestaat niet.</p>
+<p><strong>1. A – <code>&lt;/h1&gt;</code>.</strong> De closing tag is gelijk aan de opening tag, maar heeft een schuine streep direct na de <code>&lt;</code>.</p>
+<p><strong>2. B – <code>&lt;h2&gt;</code>.</strong> <code>&lt;h1&gt;</code> is de grootste heading. Die gebruik je één keer, bovenaan de pagina. Voor de headings daaronder gebruik je <code>&lt;h2&gt;</code>. <code>&lt;h6&gt;</code> bestaat ook, maar dat is de kleinste heading. <code>&lt;kop&gt;</code> bestaat niet.</p>
 </details>
 </details>
 <div class="admonition opdracht">
@@ -159,8 +159,8 @@
 <li>Maak in je map <code>opdracht-2</code> een nieuw bestand <code>index.html</code>.</li>
 <li>Maak een <code>&lt;h1&gt;</code> met je eigen naam erin.</li>
 <li>Zet daaronder een <code>&lt;p&gt;</code> met een zin over jezelf.</li>
-<li>Maak nog een <code>&lt;p&gt;</code> met je favoriete game of sport.</li>
-<li>Sla op met Ctrl + S en bekijk het met Live Server.</li>
+<li>Maak nog een <code>&lt;p&gt;</code>. Schrijf daarin wat je favoriete game of sport is.</li>
+<li>Sla je bestand op met Ctrl + S en bekijk je pagina met Live Server.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -173,7 +173,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je ziet je naam groot en dik. Daaronder staan twee stukjes gewone tekst.</p>
+<p>Je naam staat in grote, dikke letters op de pagina. Daaronder staan twee alinea's in gewone letters.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="blok-1.html">← Blok 1 · Aan de slag</a><a class="volgende" href="blok-3.html">Blok 3 · De boilerplate →</a></div>

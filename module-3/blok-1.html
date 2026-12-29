@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Opfrissen · Module 3 · Webdevelopment</title>
+<title>De DevTools en herhaling · Module 3 · Webdevelopment</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -23,7 +23,7 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html" class="actief"><small>1</small>Opfrissen</a>
+<a href="blok-1.html" class="actief"><small>1</small>De DevTools en herhaling</a>
 <a href="blok-2.html"><small>2</small>Fonts</a>
 <a href="blok-3.html"><small>3</small>Google Fonts</a>
 <a href="blok-4.html"><small>4</small>Kleuren</a>
@@ -40,7 +40,7 @@
   </aside>
   <article>
     <div class="bloklabel">BLOK 1</div>
-    <h2 class="paginatitel">Opfrissen</h2>
+    <h2 class="paginatitel">De DevTools en herhaling</h2>
     <div class="admonition vakterm">
 <p class="admonition-title">Nieuwe vaktermen</p>
 <table>
@@ -55,36 +55,36 @@
 <tr>
 <td><strong>override</strong></td>
 <td>overschrijven, voorgaan</td>
-<td>Een declaration gaat voor op een andere declaration voor dezelfde property.</td>
+<td>Twee declarations geven hetzelfde element een andere value voor dezelfde property. De browser gebruikt er maar één. De andere declaration is dan overschreven.</td>
 </tr>
 <tr>
 <td><strong>Console</strong></td>
 <td>berichtenvenster</td>
-<td>Het tabblad in de DevTools met meldingen en fouten.</td>
+<td>Het tabblad in de DevTools waarop de browser meldingen en fouten laat zien.</td>
 </tr>
 <tr>
 <td><strong>404</strong> (not found)</td>
 <td>niet gevonden</td>
-<td>De browser kan een bestand niet vinden.</td>
+<td>De foutcode die je ziet als de browser een bestand niet kan vinden.</td>
 </tr>
 <tr>
 <td><strong>inspect</strong></td>
 <td>inspecteren, bekijken</td>
-<td>Met de DevTools kijken hoe een element gemaakt is.</td>
+<td>Met de DevTools de HTML en de CSS van een element bekijken.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2>De DevTools: kijken in je CSS</h2>
-<p class="sub">In module 1 keek je met F12 al naar het box model van je knop. In hetzelfde venster kun je ook de CSS van elke pagina bekijken.</p>
+<h2>De DevTools: de CSS van een element bekijken</h2>
+<p class="sub">De DevTools zijn een onderdeel van je browser waarmee je een webpagina onderzoekt. In module 1 heb je er het box model van je knop mee bekeken. In deze module gebruik je de DevTools om te zien welke CSS bij een element hoort.</p>
 <ol>
-<li><strong>Open je pagina.</strong> Met Live Server. Je browser opent vanzelf.</li>
-<li><strong>Druk op F12.</strong> Of rechtsklik op je pagina en kies Inspecteren.</li>
-<li><strong>Tabblad Elements.</strong> Links zie je je HTML, rechts je CSS.</li>
-<li><strong>Klik op het pijltje.</strong> Sneltoets: Ctrl + Shift + C. Klik daarna op iets op je pagina.</li>
-<li><strong>Kijk rechts bij Styles.</strong> Daar staat de CSS van het element dat je aanklikte.</li>
+<li><strong>Open je pagina in je browser.</strong> Dat doe je met Live Server.</li>
+<li><strong>Druk op F12.</strong> De DevTools openen. Je kunt ook rechtsklikken op je pagina en Inspecteren kiezen.</li>
+<li><strong>Open het tabblad Elements.</strong> Op dit tabblad zie je de HTML van je pagina.</li>
+<li><strong>Kies een element.</strong> Klik linksboven in de DevTools op het icoon met het pijltje. De sneltoets is Ctrl + Shift + C. Klik daarna op je pagina op het element dat je wilt bekijken.</li>
+<li><strong>Bekijk de CSS bij Styles.</strong> Het onderdeel Styles staat rechts naast de HTML. In een smal venster staat het onder de HTML. Je ziet hier alle rules die bij het gekozen element horen.</li>
 </ol>
-<p>Zo ziet het stukje Styles eruit:</p>
+<p>Bij Styles zie je bijvoorbeeld dit:</p>
 <div class="code"><pre><span></span><code><span class="nt">element</span><span class="p">.</span><span class="nc">style</span><span class="w"> </span><span class="p">{</span>
 <span class="p">}</span>
 <span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
@@ -94,19 +94,19 @@
 <span class="p">}</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Wat heb je eraan?</p>
-<p>Je ziet precies welke CSS de browser gebruikt, en uit welke rule die komt.</p>
+<p class="admonition-title">Waarvoor gebruik je Styles?</p>
+<p>Ziet een element er anders uit dan je wilt? Bij Styles zie je welke CSS de browser voor dat element gebruikt en in welke rule die CSS staat. Zo vind je snel wat je moet veranderen.</p>
 </div>
 <div class="admonition let-op">
-<p class="admonition-title">Gebeurt er niets bij F12?</p>
-<p>Op veel laptops moet je Fn ingedrukt houden: Fn + F12.</p>
+<p class="admonition-title">Gebeurt er niets als je op F12 drukt?</p>
+<p>Op veel laptops moet je de Fn-toets ingedrukt houden. Druk dan op Fn + F12.</p>
 </div>
-<h2>Waar waren we gebleven?</h2>
-<p class="sub">Je mini-site van module 2 is het startpunt.</p>
+<h2>Herhaling: je site van module 2</h2>
+<p class="sub">In deze module werk je verder aan je site van module 2. Die site bestaat uit deze onderdelen:</p>
 <ol>
-<li><strong>Drie pagina's, één <code>style.css</code>.</strong> <code>index.html</code>, <code>hobbys.html</code> en <code>contact.html</code> gebruiken allemaal dezelfde styling.</li>
-<li><strong>Een <code>&lt;nav&gt;</code> op elke pagina.</strong> Een <code>&lt;ul&gt;</code> met links, naast elkaar gezet met <code>display: inline-block</code>.</li>
-<li><strong>Tag, punt of hekje.</strong> <code>nav</code> is een tag, <code>.card</code> een class en <code>#contact</code> een id. Een spatie betekent binnen.</li>
+<li><strong>Drie pagina's met één <code>style.css</code>.</strong> <code>index.html</code>, <code>hobbys.html</code> en <code>contact.html</code> hebben dezelfde styling.</li>
+<li><strong>Een <code>&lt;nav&gt;</code> op elke pagina.</strong> In de <code>&lt;nav&gt;</code> staat een <code>&lt;ul&gt;</code> met links. Met <code>display: inline-block</code> staan de links naast elkaar.</li>
+<li><strong>Drie soorten selectors.</strong> <code>nav</code> is een tagnaam, <code>.card</code> is een class en <code>#contact</code> is een <code>id</code>. Een spatie tussen twee selectors betekent "binnen": <code>nav a</code> geldt voor alle links in de <code>&lt;nav&gt;</code>.</li>
 </ol>
 <div class="code"><pre><span></span><code><span class="nt">nav</span><span class="w"> </span><span class="nt">a</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">white</span><span class="p">;</span>
@@ -120,8 +120,8 @@
 <span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span><span class="kt">px</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<h2>Wat vertellen de DevTools je?</h2>
-<p class="sub">Vier dingen die je in deze module steeds tegenkomt.</p>
+<h2>Fouten opsporen met de DevTools</h2>
+<p class="sub">In de DevTools staan tekens en meldingen die je helpen om fouten te vinden. Deze vier kom je vaak tegen:</p>
 <table>
 <thead>
 <tr>
@@ -131,29 +131,29 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Streep erdoor</strong></td>
-<td>Een override: een andere declaration gaat voor. Er staat nog een declaration voor dezelfde property. De browser gebruikt die andere en slaat deze over.</td>
+<td><strong>Een streep door een declaration</strong></td>
+<td>De browser gebruikt deze declaration niet, want een andere declaration voor dezelfde property gaat voor. Dat heet een override.</td>
 </tr>
 <tr>
-<td><strong>Geel driehoekje</strong></td>
-<td>Een typefout. Deze property of value bestaat niet, bijvoorbeeld <code>colr</code> in plaats van <code>color</code>.</td>
+<td><strong>Een geel driehoekje voor een declaration</strong></td>
+<td>De browser begrijpt deze declaration niet. Meestal is dat een typefout, bijvoorbeeld <code>colr</code> in plaats van <code>color</code>.</td>
 </tr>
 <tr>
-<td><strong>Vinkje</strong></td>
-<td>Hiermee zet je een declaration tijdelijk uit en weer aan. Haal het vinkje voor een declaration weg en kijk wat er verandert. Zet het daarna weer aan.</td>
+<td><strong>Een vinkje voor een declaration</strong></td>
+<td>Met dit vinkje zet je de declaration tijdelijk uit en weer aan. Zo zie je wat de declaration op je pagina doet. Het vinkje verschijnt als je muis op de rule staat.</td>
 </tr>
 <tr>
-<td><strong>Console: 404</strong></td>
-<td>De browser kan een bestand (bijvoorbeeld een foto) niet vinden. Het staat niet op de plek die in je code staat. De Console is een tabblad bovenin de DevTools.</td>
+<td><strong>De melding 404 in de Console</strong></td>
+<td>De browser kan een bestand niet vinden, bijvoorbeeld een foto. Het path in je code klopt dan niet. De Console is een tabblad bovenin de DevTools.</td>
 </tr>
 </tbody>
 </table>
 <div class="admonition let-op">
-<p class="admonition-title">Let op: niets wordt opgeslagen</p>
-<p>Wat je in de DevTools verandert, is weg zodra je de pagina ververst. Werkt het? Typ het dan over in je <code>style.css</code> en sla op met Ctrl + S.</p>
+<p class="admonition-title">Wijzigingen in de DevTools worden niet opgeslagen</p>
+<p>Wat je in de DevTools verandert, verdwijnt als je de pagina ververst. Wil je een wijziging bewaren? Typ de wijziging dan over in je <code>style.css</code> en sla het bestand op met Ctrl + S.</p>
 </div>
 <details class="check">
-<summary><span>Check: opfrissen en DevTools</span></summary>
+<summary><span>Check: DevTools en herhaling</span></summary>
 <p><strong>1. Hoe open je de DevTools in je browser?</strong></p>
 <ul>
 <li>A. F5</li>
@@ -163,27 +163,27 @@
 </ul>
 <p><strong>2. Je kijkt in de DevTools bij Styles. Daar staat een declaration met een streep erdoor. Wat betekent dat?</strong></p>
 <ul>
-<li>A. Er zit een typefout in</li>
-<li>B. Een andere declaration gaat voor</li>
-<li>C. De declaration is opgeslagen</li>
-<li>D. Het bestand is kwijt</li>
+<li>A. In de declaration staat een typefout.</li>
+<li>B. Een andere declaration voor dezelfde property gaat voor.</li>
+<li>C. De declaration is opgeslagen.</li>
+<li>D. De browser kan het CSS-bestand niet vinden.</li>
 </ul>
 <details class="antwoord">
 <summary><span>Bekijk de antwoorden</span></summary>
 <p><strong>1. D – F12.</strong> Je kunt ook rechtsklikken op je pagina en Inspecteren kiezen. F5 ververst alleen de pagina.</p>
-<p><strong>2. B – een andere declaration gaat voor.</strong> Dat heet een override. De browser gebruikt voor die property een andere declaration. Een typefout herken je juist aan het gele driehoekje.</p>
+<p><strong>2. B – een andere declaration voor dezelfde property gaat voor.</strong> Dat heet een override. Een typefout herken je aan het gele driehoekje.</p>
 </details>
 </details>
 <div class="admonition opdracht">
-<p class="admonition-title">1. Zet je werkmap klaar en kijk rond</p>
+<p class="admonition-title">1. Zet je werkmap klaar en gebruik de DevTools</p>
 <p class="meta">Ongeveer 10 minuten · Je werkt in: <code>opdracht-1</code></p>
 <ol>
 <li>Maak in Documenten een map <code>module3-jouwnaam</code>. Maak daarin de mappen <code>opdracht-1</code> tot en met <code>opdracht-8</code> en de map <code>eindopdracht</code>.</li>
 <li>Kopieer alle bestanden en mappen uit de map <code>eindopdracht</code> van module 2 naar <code>opdracht-1</code>.</li>
 <li>Open <code>module3-jouwnaam</code> in VS Code en start Live Server op <code>index.html</code>.</li>
-<li>Druk op F12, klik op het pijltje en klik daarna op een card.</li>
+<li>Druk op F12. Klik in de DevTools op het icoon met het pijltje en klik daarna op je pagina op een card.</li>
 <li>Verander bij Styles de achtergrondkleur van <code>.card</code>.</li>
-<li>Typ die nieuwe kleur over in <code>style.css</code> en sla op met Ctrl + S.</li>
+<li>Typ de nieuwe kleur over in <code>style.css</code> en sla het bestand op met Ctrl + S.</li>
 </ol>
 <details class="hint">
 <summary><span>Codehint (niet het antwoord)</span></summary>
@@ -194,7 +194,7 @@
 </details>
 <div class="admonition klaar">
 <p class="admonition-title">Je bent klaar als:</p>
-<p>Je cards hebben een nieuwe kleur, en die kleur blijft staan als je de pagina ververst met F5.</p>
+<p>Je cards hebben een nieuwe kleur. Ververs je de pagina met F5, dan hebben je cards nog steeds de nieuwe kleur.</p>
 </div>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="index.html">← Start</a><a class="volgende" href="blok-2.html">Blok 2 · Fonts →</a></div>

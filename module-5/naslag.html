@@ -23,12 +23,12 @@
     <details class="inhoudsopgave" open>
       <summary>In deze module</summary>
       <nav><a href="index.html">Start</a>
-<a href="blok-1.html"><small>1</small>Kennismaken</a>
+<a href="blok-1.html"><small>1</small>Kennismaken met JavaScript</a>
 <a href="blok-2.html"><small>2</small>Variabelen</a>
-<a href="blok-3.html"><small>3</small>Vind en verander</a>
+<a href="blok-3.html"><small>3</small>Een element zoeken en veranderen</a>
 <a href="blok-4.html"><small>4</small>Een knop die werkt</a>
-<a href="blok-5.html"><small>5</small>Classes aan en uit</a>
-<a href="blok-6.html"><small>6</small>Input lezen</a>
+<a href="blok-5.html"><small>5</small>Classes toevoegen en weghalen</a>
+<a href="blok-6.html"><small>6</small>Lezen wat de bezoeker typt</a>
 <a href="blok-7.html"><small>7</small>Hoger of lager</a>
 <a href="blok-8.html"><small>8</small>Random, counter en reset</a>
 <hr>
@@ -42,13 +42,13 @@
     
     <h2 class="paginatitel">Naslag</h2>
     <h2>JavaScript: de basis</h2>
-<p class="sub">Alles van blok 1 t/m 5 bij elkaar. Kijk hier eerst als je iets kwijt bent.</p>
-<p class="bestandsnaam">Koppelen (in de head)</p>
+<p class="sub">Hieronder staat de code van blok 1 tot en met 5 bij elkaar. Gebruik deze pagina om op te zoeken hoe je iets schrijft.</p>
+<p class="bestandsnaam">Je script koppelen in de <code>&lt;head&gt;</code></p>
 <div class="code"><pre><span></span><code><span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">"script.js"</span> <span class="na">defer</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
 </code></pre></div>
 <p class="bestandsnaam">Variabelen</p>
-<div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">naam</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Sam"</span><span class="p">;</span><span class="w"> </span><span class="c1">// blijft hetzelfde</span>
-<span class="kd">let</span><span class="w"> </span><span class="nx">pogingen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span><span class="w"> </span><span class="c1">// mag veranderen</span>
+<div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">naam</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Sam"</span><span class="p">;</span><span class="w"> </span><span class="c1">// de waarde blijft hetzelfde</span>
+<span class="kd">let</span><span class="w"> </span><span class="nx">pogingen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span><span class="w"> </span><span class="c1">// de waarde mag veranderen</span>
 <span class="nx">pogingen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">pogingen</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
 <span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Hoi "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nx">naam</span><span class="p">);</span>
 </code></pre></div>
@@ -64,20 +64,20 @@
 <span class="p">});</span>
 </code></pre></div>
 <div class="admonition onthoud">
-<p class="admonition-title">Het recept</p>
+<p class="admonition-title">Vind, wacht, verander</p>
 <p>Vind het element met <code>querySelector</code>. Wacht op een klik met <code>addEventListener</code>. Verander de tekst met <code>textContent</code> of de styling met <code>classList</code>.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Selectors</p>
-<p><code>#</code> voor een <code>id</code>, <code>.</code> voor een class, net als in CSS. In <code>classList</code> schrijf je de naam zonder punt.</p>
+<p class="admonition-title">Selectors in JavaScript</p>
+<p>In <code>querySelector</code> schrijf je <code>#</code> voor een <code>id</code> en <code>.</code> voor een class, net als in CSS. Bij <code>classList</code> schrijf je de naam van de class zonder punt.</p>
 </div>
 <h2>Het spel</h2>
-<p class="sub">Alles van blok 6 t/m 8, en de Console.</p>
-<p class="bestandsnaam">Input lezen</p>
+<p class="sub">Hieronder staat de code van blok 6 tot en met 8 bij elkaar.</p>
+<p class="bestandsnaam">Lezen wat de bezoeker heeft ingevuld</p>
 <div class="code"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">gok</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Number</span><span class="p">(</span><span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="p">);</span>
-<span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">""</span><span class="p">;</span><span class="w"> </span><span class="c1">// input leegmaken</span>
+<span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">""</span><span class="p">;</span><span class="w"> </span><span class="c1">// maakt de input leeg</span>
 </code></pre></div>
-<p class="bestandsnaam">Kiezen</p>
+<p class="bestandsnaam">Kiezen met <code>if</code> en <code>else</code></p>
 <div class="code"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">invoer</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">""</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Vul eerst een getal in."</span><span class="p">;</span>
 <span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">gok</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="nx">geheim</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -88,16 +88,16 @@
 <span class="w">  </span><span class="nx">melding</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Goed geraden!"</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
-<p class="bestandsnaam">Random</p>
+<p class="bestandsnaam">Een willekeurig getal van 1 tot en met 100</p>
 <div class="code"><pre><span></span><code><span class="kd">let</span><span class="w"> </span><span class="nx">geheim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">floor</span><span class="p">(</span><span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">100</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
 </code></pre></div>
 <div class="admonition tip">
-<p class="admonition-title">Vergelijken</p>
-<p><code>&gt;</code> groter dan, <code>&lt;</code> kleiner dan, <code>===</code> is gelijk aan. Eén <code>=</code> geeft een waarde.</p>
+<p class="admonition-title">Waarden vergelijken</p>
+<p>Het teken <code>&gt;</code> betekent "is groter dan". Het teken <code>&lt;</code> betekent "is kleiner dan". De tekens <code>===</code> betekenen "is gelijk aan". Met één <code>=</code> geef je een variabele een waarde.</p>
 </div>
 <div class="admonition onthoud">
-<p class="admonition-title">Console</p>
-<p>F12 en dan het tabblad Console. Rood is een error: klik rechts op <code>script.js</code> met het regelnummer.</p>
+<p class="admonition-title">Errors zoeken in de Console</p>
+<p>Druk op F12 en open het tabblad Console. Een fout in je JavaScript zie je als een rode melding. Klik rechts naast de melding op <code>script.js</code> met het regelnummer om de regel met de fout te zien.</p>
 </div>
     <div class="vorige-volgende"><a class="vorige" href="werkt-het-niet.html">← Debugging: werkt het niet?</a><a class="volgende" href="vaktermen.html">Vaktermen →</a></div>
   </article>
